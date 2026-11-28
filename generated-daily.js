@@ -1,11 +1,11 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-11-28T16:52:07.568Z",
+  "updatedAt": "2026-11-28T23:39:27.185Z",
   "issueDate": "2026-11-28",
   "issue": "VOL.261128",
   "title": "手机情报日报",
-  "intro": "今日筛出 16 条重点，其中 8 条是重点爆料，包含 10 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 12 条重点，其中 8 条是重点爆料，包含 10 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 16,
+    "total": 12,
     "iphone": 10,
     "leaks": 8,
     "official": 0,
@@ -50,8 +50,8 @@ window.phoneRadarDaily = {
           "type": "爆料",
           "trust": "高关注爆料源",
           "date": "2026-11-28",
-          "time": "16:52",
-          "publishedAt": "2026-11-28T16:52:07.568Z",
+          "time": "23:39",
+          "publishedAt": "2026-11-28T23:39:27.185Z",
           "url": "https://x.com/ApplesClubs/status/2100574601294348508",
           "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
           "verdict": "先看",
@@ -211,6 +211,29 @@ window.phoneRadarDaily = {
       "hint": "不是硬件爆料，但和 iPhone 体验或路线有关。",
       "items": [
         {
+          "id": "newsnow-737b2d1d85c2",
+          "title": "又把iPhone拿出来尝试着当主力机",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-11-28",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75321143",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "又把iPhone拿出来尝试着当主力机",
+          "detail": "又把iPhone拿出来尝试着当主力机",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
           "id": "auto-1d0dbd54d096",
           "title": "iPhone 芯片 / 性能相关消息",
           "originalTitle": "",
@@ -255,29 +278,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "newsnow-4b24d9be2481",
-          "title": "iPhone Duo开合超63万次无法闭合",
-          "originalTitle": "",
-          "source": "今日头条热榜",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-28",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.toutiao.com/trending/7712038485574713882/",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "iPhone Duo开合超63万次无法闭合",
-          "detail": "iPhone Duo开合超63万次无法闭合",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -306,99 +306,6 @@ window.phoneRadarDaily = {
             "爆料"
           ],
           "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "coolapk-user-34f6c97fda44",
-          "title": "JSCHEN小小狐：荣耀700系列战报公布: 26年安卓首销第一",
-          "originalTitle": "",
-          "source": "JSCHEN小小狐",
-          "brand": "HONOR",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-11-27",
-          "time": "09:48",
-          "publishedAt": "2026-11-27T09:48:36.000Z",
-          "url": "https://www.coolapk.com/feed/75303752",
-          "image": "http://image.coolapk.com/feed/2026/1127/17/4702274_4c62409b_2913_5761_533@2160x3837.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "『荣耀 700 系列战报公布：26 年安卓首销第一』 11 月 27 日，荣耀终端 CEO 李健 公布战报，宣布荣耀 700 系列自当日 10:08 开售以来，全系激活销量已打破 2026 年安卓新品首销日记录，并同时登顶安卓首销排行榜第一。 随后，荣耀高管 关海涛 转发了该条微博，并配文“真诚开路，创新破局！感谢所有用户的支持”。 另据三方媒体统计，荣耀…",
-          "detail": "『荣耀 700 系列战报公布：26 年安卓首销第一』 11 月 27 日，荣耀终端 CEO 李健 公布战报，宣布荣耀 700 系列自当日 10:08 开售以来，全系激活销量已打破 2026 年安卓新品首销日记录，并同时登顶安卓首销排行榜第一。 随后，荣耀高管 关海涛 转发了该条微博，并配文“真诚开路，创新破局！感谢所有用户的支持”。 另据三方媒体统计，荣耀…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-bc918a82c721",
-          "title": "Samsung 相关消息",
-          "originalTitle": "",
-          "source": "Android Authority",
-          "brand": "Samsung",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-28",
-          "time": "16:43",
-          "publishedAt": "2026-11-28T16:43:25.000Z",
-          "url": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/",
-          "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-Ultras-design-and-camera-module.jpg",
-          "verdict": "可略过",
-          "takeaway": "Samsung 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "Samsung 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "影像硬件",
-            "屏幕形态"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响拍照体验，买旗舰机时值得关注。",
-          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
-        },
-        {
-          "id": "auto-11e442b5276c",
-          "title": "Samsung 折叠屏相关消息",
-          "originalTitle": "",
-          "source": "Android Police",
-          "brand": "Samsung",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-28",
-          "time": "16:31",
-          "publishedAt": "2026-11-28T16:31:11.000Z",
-          "url": "https://www.androidpolice.com/how-i-best-use-my-z-fold-8s-inner-display/",
-          "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/z-fold-8-showing-instagram.jpg",
-          "verdict": "可略过",
-          "takeaway": "Samsung 折叠屏相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "Samsung 折叠屏相关消息。重点看折痕、铰链、厚度、屏幕可靠性和重量是否有实质改善。",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-3e7dfe9bdf30",
-          "title": "iPhone 18 Pro 系统功能 / AI 体验相关消息",
-          "originalTitle": "",
-          "source": "Android Authority",
-          "brand": "Pixel",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-28",
-          "time": "12:00",
-          "publishedAt": "2026-11-28T12:00:20.000Z",
-          "url": "https://www.androidauthority.com/iphone-18-pro-settings-for-android-users-3738127/",
-          "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/iPhone-18-Pro-Siri-AI.jpg",
-          "verdict": "可略过",
-          "takeaway": "iPhone 18 Pro 系统功能 / AI 体验相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "iPhone 18 Pro 系统功能 / AI 体验相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }

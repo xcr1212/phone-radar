@@ -1,5 +1,5 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-11-28T16:52:07.568Z",
+  "updatedAt": "2026-11-28T23:39:27.185Z",
   "news": [
     {
       "id": "x-73315225d9bd",
@@ -10,8 +10,8 @@ window.phoneRadarAuto = {
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-11-28",
-      "time": "16:52",
-      "publishedAt": "2026-11-28T16:52:07.568Z",
+      "time": "23:39",
+      "publishedAt": "2026-11-28T23:39:27.185Z",
       "url": "https://x.com/ApplesClubs/status/2100574601294348508",
       "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
       "summary": "Apple CEOs and their iconic iPhones",
@@ -19,6 +19,66 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "X"
+      ]
+    },
+    {
+      "id": "auto-87b215dc021e",
+      "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
+      "source": "9to5Mac",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-28",
+      "time": "19:44",
+      "publishedAt": "2026-11-28T19:44:43.000Z",
+      "url": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/DSC04408-2-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
+      "summary": "I’ve been a loving user of the iPhone Duo since it launched just over a month ago. That said, it isn’t perfect. Over the same period of time, I’ve also had the opportunity to try…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-874d0ccf7d0c",
+      "title": "竹本青：【华为星芒总经理回应“O1 Pro 首销3天激活量约4700台”：呵呵，不予置评】 11月27日，据博主数码闲聊站…",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-11-28",
+      "time": "18:47",
+      "publishedAt": "2026-11-28T18:47:02.000Z",
+      "url": "https://www.coolapk.com/feed/75329345",
+      "image": "http://image.coolapk.com/feed/2026/1129/03/4248714_166c0033_2559_8386_120@1272x844.jpg",
+      "summary": "【华为星芒总经理回应“O1 Pro 首销3天激活量约4700台”：呵呵，不予置评】 11月27日，据博主数码闲聊站披露，华为星芒OSTA O1 Pro截止至11月22日，首销3天的激活量约为4700台。 11月28日，有网友就该数据向星芒品牌总经理刘赫求证，其直接回应：“呵呵，不予置评”。 此前11月21日，刘赫曾汇报OSTA O1 Pro首销进展，称开售…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-02afe1044ea3",
+      "title": "Vivo X500e launches with 6.59-inch 1.5K AMOLED, 50MP 3x periscope, 7,200mAh battery",
+      "source": "Gizmochina",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-28",
+      "time": "17:32",
+      "publishedAt": "2026-11-28T17:32:28.000Z",
+      "url": "https://www.gizmochina.com/2026/11/28/vivo-x500e-launched/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/featured-vivo-x500e-1200x675-1-300x169.jpg?x39984",
+      "summary": "Vivo recently unveiled the Vivo X500 series in multiple markets. The China lineup includes the X500, X500 Pro, and X500 Pro Max, while global markets get those phones plus a new a…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
       ]
     },
     {
@@ -42,21 +102,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-11e442b5276c",
-      "title": "My Samsung Galaxy Z Fold 8 felt like a regular phone, until I discovered these tricks",
-      "source": "Android Police",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
+      "id": "auto-80c984f58bc2",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+      "source": "The Verge",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-11-28",
-      "time": "16:31",
-      "publishedAt": "2026-11-28T16:31:11.000Z",
-      "url": "https://www.androidpolice.com/how-i-best-use-my-z-fold-8s-inner-display/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/11/z-fold-8-showing-instagram.jpg",
-      "summary": "Foldable phones are a big change from what we're used to. Here are some tips that help bridge the gap.",
+      "time": "15:16",
+      "publishedAt": "2026-11-28T15:16:00.000Z",
+      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "image": "",
+      "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you ca…",
       "tags": [
-        "Samsung",
+        "Pixel",
         "爆料",
         "自动抓取"
       ]
@@ -302,26 +362,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-daf5869662b3",
-      "title": "Samsung's Galaxy S25 and S25 Ultra could be banned in the US after a patent ruling",
-      "source": "Android Police",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-11-28",
-      "time": "03:14",
-      "publishedAt": "2026-11-28T03:14:09.000Z",
-      "url": "https://www.androidpolice.com/samsung-galaxy-s25-ultra-could-be-banned-us-over-camera-patent-infringement/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2025/02/samsung-galaxy-s25-rear-geometric.jpg",
-      "summary": "A new complaint targets the Galaxy S26+, Fold 7, and Flip 7",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "coolapk-user-9b8a99d010a6",
       "title": "竹本青：REDMI Turbo6 系列新机入网，标准版未能搭载天玑8600",
       "source": "竹本青",
@@ -402,6 +442,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-e12467cb06a8",
+      "title": "怀旧手记｜Palm Pre：内藏「划时代」系统的手机",
+      "source": "少数派热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-11-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://sspai.com/post/118791",
+      "image": "",
+      "summary": "怀旧手记｜Palm Pre：内藏「划时代」系统的手机",
+      "tags": [
+        "行业",
+        "评测",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-1b7fcb6420e4",
       "title": "我超威，你们的嘴这么严的吗，以前总听说苹果有多么多么流畅，再加上销量高得离谱。想着高低搞一台尝尝咸淡，今天总算收到一台，一手就感觉不对劲，设置里划拉卡卡的，抖音划拉几下评论区也卡卡的，包括现在酷安划拉信息流也卡卡，就像那种安卓抖音刷久了突然变得卡卡的感觉，这真的是一张刷新率120hz的屏幕吗[捂脸]，一下对苹果去魅了。当然除了这些，也有好的点，就是震动做得真棒包括，扬声器也很不错，玻璃是真好看啊哪里都是玻璃，不像x300u那么割裂自己的软件都没适配，打算再用几天看看。 #vivoX300Ultra# #小米18ProMax# #华为Mate90ProMax#",
       "source": "酷安热榜",
@@ -415,6 +475,86 @@ window.phoneRadarAuto = {
       "url": "https://www.coolapk.com/feed/75311192",
       "image": "",
       "summary": "我超威，你们的嘴这么严的吗，以前总听说苹果有多么多么流畅，再加上销量高得离谱。想着高低搞一台尝尝咸淡，今天总算收到一台，一手就感觉不对劲，设置里划拉卡卡的，抖音划拉几下评论区也卡卡的，包括现在酷安划拉信息流也卡卡，就像那种安卓抖音刷久了突然变得卡卡的感觉，这真的是一张刷新率120hz的屏幕吗[捂脸]，一下对苹果去魅了。当然除了这些，也有好的点，就是震动做得…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-d81a25d6875e",
+      "title": "华为这折痕控制确实是有点说法的，可以说就是消灭了折痕，这几年也只有华为在创新了！#iPhone18ProMax# #REDMIK100ProMax# #鸿蒙7#",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-11-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75323808",
+      "image": "",
+      "summary": "华为这折痕控制确实是有点说法的，可以说就是消灭了折痕，这几年也只有华为在创新了！#iPhone18ProMax# #REDMIK100ProMax# #鸿蒙7#",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-737b2d1d85c2",
+      "title": "又把iPhone拿出来尝试着当主力机",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-11-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75321143",
+      "image": "",
+      "summary": "又把iPhone拿出来尝试着当主力机",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-82fac9c6d275",
+      "title": "建议你们不要开充电启动风扇，或者改变一下习惯，尽量屏幕朝下[doge]我的突然今天出问题了，回想了一下，大概率是睡觉前充电给背面扣毯子上了[doge]可惜了，我的风扇只存活了20天[受虐滑稽]希望下个手机体质会好一些",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-11-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75320754",
+      "image": "",
+      "summary": "建议你们不要开充电启动风扇，或者改变一下习惯，尽量屏幕朝下[doge]我的突然今天出问题了，回想了一下，大概率是睡觉前充电给背面扣毯子上了[doge]可惜了，我的风扇只存活了20天[受虐滑稽]希望下个手机体质会好一些",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-45c6393830e0",
+      "title": "目前来看这折痕控制还不是很理想，这鸿沟，跟kfc们吹的差远了，不知道他们是怎么找角度拍的，不得不说拍照技术这块确实牛。[受虐滑稽]#iPhone18ProMax# #华为MateX8# #小米18Fold#",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-11-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75298075",
+      "image": "",
+      "summary": "目前来看这折痕控制还不是很理想，这鸿沟，跟kfc们吹的差远了，不知道他们是怎么找角度拍的，不得不说拍照技术这块确实牛。[受虐滑稽]#iPhone18ProMax# #华为MateX8# #小米18Fold#",
       "tags": [
         "Huawei",
         "爆料",
@@ -442,8 +582,8 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-e95650f336bc",
-      "title": "家长熬夜刷手机孩子迟到",
+      "id": "newsnow-284c8b1c5f9e",
+      "title": "律师解读司机送还乘客手机收100元",
       "source": "微博热搜",
       "brand": "行业",
       "model": "智能手机市场",
@@ -452,11 +592,31 @@ window.phoneRadarAuto = {
       "date": "2026-11-28",
       "time": "",
       "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%E5%AE%B6%E9%95%BF%E7%86%AC%E5%A4%9C%E5%88%B7%E6%89%8B%E6%9C%BA%E5%AD%A9%E5%AD%90%E8%BF%9F%E5%88%B0&t=31&band_rank=24&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%BE%8B%E5%B8%88%E8%A7%A3%E8%AF%BB%E5%8F%B8%E6%9C%BA%E9%80%81%E8%BF%98%E4%B9%98%E5%AE%A2%E6%89%8B%E6%9C%BA%E6%94%B6100%E5%85%83%23&t=31&band_rank=28&Refer=top",
       "image": "",
-      "summary": "家长熬夜刷手机孩子迟到",
+      "summary": "律师解读司机送还乘客手机收100元",
       "tags": [
         "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-064dc91262be",
+      "title": "iPhone Duo各应用适配实测",
+      "source": "B站热搜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://search.bilibili.com/all?keyword=iPhone%20Duo%E5%90%84%E5%BA%94%E7%94%A8%E9%80%82%E9%85%8D%E5%AE%9E%E6%B5%8B",
+      "image": "",
+      "summary": "iPhone Duo各应用适配实测",
+      "tags": [
+        "iPhone",
         "爆料",
         "NewsNow"
       ]
@@ -497,26 +657,6 @@ window.phoneRadarAuto = {
       "summary": "iPhone Duo开合超63万次无法闭合",
       "tags": [
         "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-4836d12d54b2",
-      "title": "女子怀疑大爷偷拍 民警查手机无证据",
-      "source": "百度热搜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-11-28",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E6%80%80%E7%96%91%E5%A4%A7%E7%88%B7%E5%81%B7%E6%8B%8D+%E6%B0%91%E8%AD%A6%E6%9F%A5%E6%89%8B%E6%9C%BA%E6%97%A0%E8%AF%81%E6%8D%AE",
-      "image": "",
-      "summary": "女子怀疑大爷偷拍 民警查手机无证据",
-      "tags": [
-        "行业",
         "爆料",
         "NewsNow"
       ]
