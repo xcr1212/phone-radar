@@ -1,5 +1,5 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-11-29T07:23:54.796Z",
+  "updatedAt": "2026-11-29T16:55:42.128Z",
   "news": [
     {
       "id": "x-73315225d9bd",
@@ -10,8 +10,8 @@ window.phoneRadarAuto = {
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-11-29",
-      "time": "07:23",
-      "publishedAt": "2026-11-29T07:23:54.796Z",
+      "time": "16:55",
+      "publishedAt": "2026-11-29T16:55:42.128Z",
       "url": "https://x.com/ApplesClubs/status/2100574601294348508",
       "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
       "summary": "Apple CEOs and their iconic iPhones",
@@ -22,19 +22,179 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-d35c70e1f558",
-      "title": "消息称《植物大战僵尸 2》制作组正测鸿蒙版包体，预计 12 月开启稳定性测试",
+      "id": "auto-69974ff215f4",
+      "title": "Telegram warns iPhone users of widespread hacking risk, urges them to update iOS immediately",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-29",
+      "time": "16:53",
+      "publishedAt": "2026-11-29T16:53:28.000Z",
+      "url": "https://www.gizmochina.com/2026/11/29/telegram-warns-iphone-users-of-widespread-hacking-risk-urges-them-to-update-ios-immediately/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/iphone-duo-warranty-policy-has-changed-300x200.jpg?x39984",
+      "summary": "Pavel Durov claimed iPhone users “are being hacked on a massive scale” and that “if your iOS is even slightly outdated, all your data is at risk,” adding that “just opening a webs…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "x-5db10e0c9d17",
+      "title": "Apple Club：Apple could launch three new iPhon…",
+      "source": "Apple Club",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-11-29",
+      "time": "14:33",
+      "publishedAt": "2026-11-29T14:33:56.000Z",
+      "url": "https://x.com/ApplesClubs/status/2127048419357454677",
+      "image": "https://pbs.twimg.com/media/HYTLQBLasAAu9-z?format=jpg&name=orig",
+      "summary": "Apple could launch three new iPhone models in March 2027: - iPhone 18e - iPhone 18 - iPhone Air 2",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "X"
+      ]
+    },
+    {
+      "id": "auto-cc0fbb674cf9",
+      "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-29",
+      "time": "14:06",
+      "publishedAt": "2026-11-29T14:06:02.000Z",
+      "url": "https://www.ithome.com/1/034/230.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/f60f2165-17ee-4b6a-a1d8-a2240a5dbdd2.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。 IT之家汇总如下： vivo S70 系列 ：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言 小米 18 ：无背屏无防窥的小米 18 Pro 华为 nova 17 系列 ：麒麟 8 系 + 200MP 超大底影…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-7b536b770aeb",
+      "title": "iQOO 新机跑分曝光，搭载骁龙 8 Gen5 处理器",
+      "source": "IT之家",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-29",
+      "time": "14:05",
+      "publishedAt": "2026-11-29T14:05:40.000Z",
+      "url": "https://www.ithome.com/1/034/229.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/f1e5953b-73ff-4c0d-89b6-18200fbcde43.jpg",
+      "summary": "IT之家 11 月 29 日消息，一款型号为 V2642A 的 vivo 新机于 11 月 28 日现身 Geekbench 跑分平台，预计为 iQOO 旗下新机。 IT之家注意到，该机在 Geekbench 7.0.0 for Android AArch64 版本，跑出来了单核 2316 分、多核 8637 分的成绩。跑分机型搭载 SM8845 处理器，…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-88d766c599cf",
+      "title": "Android phones just can’t stop copying iOS as Motorola is the latest to succumb",
+      "source": "9to5Google",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-29",
+      "time": "14:00",
+      "publishedAt": "2026-11-29T14:00:00.000Z",
+      "url": "https://9to5google.com/2026/11/29/android-ios-copy-motorola/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/motorola-signature-27-display-home-screen-01.jpg?quality=82&strip=all&w=1600",
+      "summary": "Android and iPhone are two distinct experiences, but 2026 has had a frustrating trend where, more than ever, it feels like every Android phone just wants to copy iOS. The latest c…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "x-cf3cbc13c4a1",
+      "title": "Apple Club：Apple has updated its iPhone trade…",
+      "source": "Apple Club",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-11-29",
+      "time": "13:03",
+      "publishedAt": "2026-11-29T13:03:09.000Z",
+      "url": "https://x.com/ApplesClubs/status/2127025571796570192",
+      "image": "https://pbs.twimg.com/media/HYS2dBgaYAA1GmF?format=jpg&name=orig",
+      "summary": "Apple has updated its iPhone trade-in values. Some models are now worth less, while several older iPhones have seen an increase.",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "X"
+      ]
+    },
+    {
+      "id": "auto-8be7ab677808",
+      "title": "消息称小米 REDMI Turbo 6 Max 搭载 7 英寸 2K 屏、天玑 9 系处理器",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-29",
+      "time": "11:58",
+      "publishedAt": "2026-11-29T11:58:25.000Z",
+      "url": "https://www.ithome.com/1/034/210.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/6bf6df71-8b76-440e-b434-9473c3eb60a1.png",
+      "summary": "IT之家 11 月 29 日消息，博主 @熊猫很禿然 今日曝光小米 REDMI Turbo 6 Max 手机部分配置，并称其为“第一款 7 英寸偏旗舰配置的手机”。 据其爆料，该机搭载 7 英寸显示屏并匹配 2K 超窄边框，配备 天玑 9 系处理器 、对称扬声器，内置 11000mAh 大电池。 据另一位博主 @数码闲聊站 此前爆料，某厂子系测试了 4 台…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-b381c1b06064",
+      "title": "Telegram CEO 杜罗夫敦促苹果用户尽快更新 iOS 系统，称网络攻击风险正在扩大",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-29",
+      "time": "08:29",
+      "publishedAt": "2026-11-29T08:29:13.000Z",
+      "url": "https://www.ithome.com/1/034/153.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/acc2a57e-64d9-4e1c-81dc-38be1e699f6d.png",
+      "summary": "IT之家 11 月 29 日消息，Telegram 创始人兼 CEO 帕维尔 · 杜罗夫前天在 X 平台发文称，他们正在向所有旧版苹果 iOS 系统用户发送警告，敦促这些用户尽快更新系统，并警告称“你的 iOS 版本哪怕只落后一点，所有数据都可能面临风险。 仅仅打开一个网站 ， 你的设备就可能被黑客入侵 。” 杜罗夫分享的一张截图显示，Telegram 官…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-a5ba43ef878d",
+      "title": "曝华为 Pura X Max 阔折叠手机销量突破 125 万台，标准版领先典藏版近 10 万台",
       "source": "IT之家",
       "brand": "Huawei",
       "model": "Huawei 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-11-29",
-      "time": "05:43",
-      "publishedAt": "2026-11-29T05:43:53.000Z",
-      "url": "https://www.ithome.com/1/034/091.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/ee4fb0fb-98ac-478c-aa1e-9a2465ceaf58.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 11 月 29 日消息，据B站 UP 主“Kingh-J”消息，《植物大战僵尸 2》制作组正测试鸿蒙版包体，现向官方群成员发起招募， 预计将在 12 月中下旬进行稳定性测试 。 本次测试面向鸿蒙设备招募，iOS、安卓端无法参与； 名额有限，并非报名就有资格，将会选取合适样本发放，如果筛选通过，将会有制作组工作人员联系你填写的 QQ 号（通过官方群…",
+      "time": "08:03",
+      "publishedAt": "2026-11-29T08:03:18.000Z",
+      "url": "https://www.ithome.com/1/034/147.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/c637c13f-86e0-45ee-ac97-a7f2ca12d521.png",
+      "summary": "IT之家 11 月 29 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W46（IT之家注：11 月 9 日-11 月 15 日）， 华为 Pura X Max 约 68.3 万台、Pura X Max 典藏版约 58.7 万台 。 从数据来看， 华为 Pura X Max 系列大阔折叠手机的总销量…",
       "tags": [
         "Huawei",
         "爆料",
@@ -57,26 +217,6 @@ window.phoneRadarAuto = {
       "summary": "Motorola is preparing the Razr Flex, its first wide, book-style foldable, as a rival to the Galaxy Z Fold 8 and iPhone Duo. Leaks and certifications have outlined most of the hard…",
       "tags": [
         "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-1459b49f2d61",
-      "title": "微信输入法 iOS 版 TestFlight 更新 4.0.2 版本，支持语音免跳转模式输入",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-11-29",
-      "time": "04:15",
-      "publishedAt": "2026-11-29T04:15:03.000Z",
-      "url": "https://www.ithome.com/1/034/081.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/9ba9ebf8-5f56-4403-83c8-1ab0b31d048d.jpg",
-      "summary": "IT之家 11 月 29 日消息，微信输入法 iOS 版已在苹果 TestFlight 推送了 4.0.2 版本更新。 据用户反馈，该版本微信输入法采用 WKWebView 方案， 实现了完全的免跳转语音输入 。用户可在输入法中设置语音免跳转。相关页面显示，该功能支持： 无需跳转，即用即说 仅在语音输入时占用麦克风 唤起稍慢，暂不支持离线语音 IT之家附微…",
-      "tags": [
-        "iPhone",
         "爆料",
         "自动抓取"
       ]
@@ -222,8 +362,8 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-51ec2460f149",
-      "title": "中国人不要买iphone duo",
+      "id": "newsnow-3c74336004a4",
+      "title": "韩国女主播直播中iPhone Duo突发爆屏",
       "source": "酷安热榜",
       "brand": "iPhone",
       "model": "iPhone 相关机型",
@@ -232,9 +372,49 @@ window.phoneRadarAuto = {
       "date": "2026-11-29",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75331197",
+      "url": "https://www.coolapk.com/feed/75336671",
       "image": "",
-      "summary": "中国人不要买iphone duo",
+      "summary": "韩国女主播直播中iPhone Duo突发爆屏",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-256b6d2e271d",
+      "title": "你别说，治好了我的换机瘾，最近对换手机提不起兴趣了",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-11-29",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75327477",
+      "image": "",
+      "summary": "你别说，治好了我的换机瘾，最近对换手机提不起兴趣了",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-ae644d9d48c6",
+      "title": "【酷友们，ios用了一周164g/256g，估计用一年，有点焦虑了】感觉会不够用",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-11-29",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75327488",
+      "image": "",
+      "summary": "【酷友们，ios用了一周164g/256g，估计用一年，有点焦虑了】感觉会不够用",
       "tags": [
         "iPhone",
         "爆料",
@@ -262,103 +442,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-3080a91b380c",
-      "title": "又把iPhone拿出来尝试着当主力机",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-11-29",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75321143",
-      "image": "",
-      "summary": "又把iPhone拿出来尝试着当主力机",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-33f130524a86",
-      "title": "iPhoneDuo直播中爆屏",
+      "id": "newsnow-732c27a7f49f",
+      "title": "曝高迪抢大美手机删证据",
       "source": "微博热搜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
+      "brand": "行业",
+      "model": "智能手机市场",
       "type": "爆料",
       "trust": "待验证",
       "date": "2026-11-29",
       "time": "",
       "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23&t=31&band_rank=7&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E6%9B%9D%E9%AB%98%E8%BF%AA%E6%8A%A2%E5%A4%A7%E7%BE%8E%E6%89%8B%E6%9C%BA%E5%88%A0%E8%AF%81%E6%8D%AE%23&t=31&band_rank=23&Refer=top",
       "image": "",
-      "summary": "iPhoneDuo直播中爆屏",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-6d32f17678be",
-      "title": "网约车司机跨 37 公里送还乘客遗落手机索要 100 元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？",
-      "source": "知乎热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "市场报告",
-      "trust": "媒体汇总",
-      "date": "2026-11-29",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2110161846539907822",
-      "image": "",
-      "summary": "网约车司机跨 37 公里送还乘客遗落手机索要 100 元，收费行为符合法律规定吗？归还遗失物的费用该如何界定？",
+      "summary": "曝高迪抢大美手机删证据",
       "tags": [
         "行业",
-        "市场报告",
+        "爆料",
         "NewsNow"
-      ]
-    },
-    {
-      "id": "auto-e4d6d7def79d",
-      "title": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-11-28",
-      "time": "23:57",
-      "publishedAt": "2026-11-28T23:57:34.000Z",
-      "url": "https://www.ithome.com/1/034/042.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/333ed7ef-7b70-41b2-b9b0-d367d61022ea.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 11 月 29 日消息，如果你的 iPhone Duo 出现内屏开裂问题，需要留意，现阶段苹果会优先维修设备，不再直接更换整机。 这款机型刚出现该故障时，苹果会为受影响的用户直接更换整机。不过如今苹果直营店和苹果授权服务商已经可以订购 iPhone Duo 的维修配件，苹果也通知技术人员，遇到内屏开裂的设备，优先尝试维修，只有必要时才更换整机。…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-e8609b9a7c0a",
-      "title": "韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-11-28",
-      "time": "23:52",
-      "publishedAt": "2026-11-28T23:52:15.000Z",
-      "url": "https://www.ithome.com/1/034/040.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/37265769-ca95-4ae6-8499-f04c7e129638.jpg",
-      "summary": "IT之家 11 月 29 日消息，近日， 苹果 iPhone Duo 内屏问题再度引发热议。起因是一韩国女主播在直播时，准备展开自己的 iPhone Duo，不料内屏当场“爆裂”。 录屏画面显示，伴随着“咔哒”碎裂声，女主播成功将 iPhone Duo 展开，但在开启瞬间， 内屏中央折叠区域瞬间出现裂纹，并伴有亮线显示异常问题 。同时，内屏也出现了漏液，…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
       ]
     },
     {
@@ -417,26 +517,6 @@ window.phoneRadarAuto = {
       "summary": "The unlocked Galaxy S26 Ultra with 512GB of storage is down to $1,149.99, with its 200MP camera, S Pen, and Privacy Display.",
       "tags": [
         "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-80c984f58bc2",
-      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-      "source": "The Verge",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-11-28",
-      "time": "15:16",
-      "publishedAt": "2026-11-28T15:16:00.000Z",
-      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-      "image": "",
-      "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you ca…",
-      "tags": [
-        "Pixel",
         "爆料",
         "自动抓取"
       ]
@@ -523,7 +603,7 @@ window.phoneRadarAuto = {
     },
     {
       "id": "coolapk-user-d7fb3ff03c0d",
-      "title": "竹本青：【曝华为 Mate90系列 激活销量已破100万台】 11月28日，博主数码闲聊站披露，华为 Mate90系列 实…",
+      "title": "竹本青：曝华为Mate 90系列激活销量已破100万台",
       "source": "竹本青",
       "brand": "Huawei",
       "model": "Huawei 相关机型",
@@ -537,46 +617,6 @@ window.phoneRadarAuto = {
       "summary": "【曝华为 Mate90系列 激活销量已破100万台】 11月28日，博主数码闲聊站披露，华为 Mate90系列 实时激活销量已突破100万台，成为今年下半年第二款达成百万激活量的国产旗舰机。 此前该博主曾爆料，华为Pura X View阔直板于11月13日激活销量破百万台，是今年下半年首款达成百万激活的国产旗舰机。 #今日热点# #鸿蒙7# #华为Mate…",
       "tags": [
         "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "x-d224a9e37c11",
-      "title": "Apple Club：Apple might not be changing the st…",
-      "source": "Apple Club",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-11-28",
-      "time": "07:01",
-      "publishedAt": "2026-11-28T07:01:58.000Z",
-      "url": "https://x.com/ApplesClubs/status/2126572290104328376",
-      "image": "https://pbs.twimg.com/media/HYMaOG3aQAALP1r?format=jpg&name=orig",
-      "summary": "Apple might not be changing the standard iPhone's design in 2027. iPhone 16 → iPhone 17 → iPhone 18.",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "X"
-      ]
-    },
-    {
-      "id": "coolapk-user-f005b252b388",
-      "title": "竹本青：【卢伟冰发问：小米17 Ultra是不是依然是最强的影像旗舰】 11月28日，小米集团总裁卢伟冰 转发博主使用小米…",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-11-28",
-      "time": "06:52",
-      "publishedAt": "2026-11-28T06:52:31.000Z",
-      "url": "https://www.coolapk.com/feed/75318465",
-      "image": "http://image.coolapk.com/feed/2026/1128/14/4248714_cfe82c7b_8749_7922_465@1272x1252.jpg",
-      "summary": "【卢伟冰发问：小米17 Ultra是不是依然是最强的影像旗舰】 11月28日，小米集团总裁卢伟冰 转发博主使用小米17 Ultra徕卡版拍摄的一组样张，并配文\"小米17 Ultra是不是依然是最强的影像旗舰？\" 小米17 Ultra于2025年12月发布，标准版首发6999元起，徕卡版7999元起，该机搭载骁龙8E5处理器、6.9英寸1.5K 120Hz直…",
-      "tags": [
-        "Xiaomi",
         "爆料",
         "酷安博主"
       ]
@@ -599,26 +639,6 @@ window.phoneRadarAuto = {
         "Huawei",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "coolapk-user-4d1b2f2c4375",
-      "title": "竹本青：【博主曝光各阵营芯片选择倾向：2nm首选天玑9600 Pro、米系首选玄戒O3】 2nm —— 首选天玑9600…",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-11-28",
-      "time": "05:01",
-      "publishedAt": "2026-11-28T05:01:14.000Z",
-      "url": "https://www.coolapk.com/feed/75316721",
-      "image": "http://image.coolapk.com/feed/2026/1128/13/4248714_ee2c1ea9_2073_7648_966@1270x1224.jpg",
-      "summary": "【博主曝光各阵营芯片选择倾向：2nm首选天玑9600 Pro、米系首选玄戒O3】 2nm —— 首选天玑9600 Pro 3nm —— 首选骁龙8 Elite Gen5 花系 —— 首选麒麟9050 Pro 米系 —— 首选玄戒O3 果系 —— 首选A20 Pro 11月28日，博主数码闲聊站发文称，当前各阵营芯片选择倾向。对于小米直板旗舰机搭载玄戒O3的…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {

@@ -1,11 +1,11 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-11-29T07:23:54.796Z",
+  "updatedAt": "2026-11-29T16:55:42.128Z",
   "issueDate": "2026-11-29",
   "issue": "VOL.261129",
   "title": "手机情报日报",
-  "intro": "今日筛出 21 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 20 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 21,
+    "total": 20,
     "iphone": 8,
     "leaks": 8,
     "official": 0,
@@ -18,29 +18,6 @@ window.phoneRadarDaily = {
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
         {
-          "id": "auto-e8609b9a7c0a",
-          "title": "韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-28",
-          "time": "23:52",
-          "publishedAt": "2026-11-28T23:52:15.000Z",
-          "url": "https://www.ithome.com/1/034/040.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/37265769-ca95-4ae6-8499-f04c7e129638.jpg",
-          "verdict": "先看",
-          "takeaway": "IT之家 11 月 29 日消息，近日， 苹果 iPhone Duo 内屏问题再度引发热议。起因是一韩国女主播在直播时，准备展开自己的 iPhone Duo，不料内屏当场“爆裂”。 录屏画面显示，伴随着“咔哒”碎裂声，女主播成功将 iPhone Duo 展开，但在开启瞬间， 内屏中央折叠区域瞬间出现裂纹，并伴有亮线显示异常问题 。同时，内屏也出现了漏液，…",
-          "detail": "IT之家 11 月 29 日消息，近日， 苹果 iPhone Duo 内屏问题再度引发热议。起因是一韩国女主播在直播时，准备展开自己的 iPhone Duo，不料内屏当场“爆裂”。 录屏画面显示，伴随着“咔哒”碎裂声，女主播成功将 iPhone Duo 展开，但在开启瞬间， 内屏中央折叠区域瞬间出现裂纹，并伴有亮线显示异常问题 。同时，内屏也出现了漏液，…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
           "id": "x-73315225d9bd",
           "title": "iPhone 相关消息",
           "originalTitle": "",
@@ -49,8 +26,8 @@ window.phoneRadarDaily = {
           "type": "爆料",
           "trust": "高关注爆料源",
           "date": "2026-11-29",
-          "time": "07:23",
-          "publishedAt": "2026-11-29T07:23:54.796Z",
+          "time": "16:55",
+          "publishedAt": "2026-11-29T16:55:42.128Z",
           "url": "https://x.com/ApplesClubs/status/2100574601294348508",
           "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
           "verdict": "先看",
@@ -58,6 +35,123 @@ window.phoneRadarDaily = {
           "detail": "iPhone 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
             "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "x-cf3cbc13c4a1",
+          "title": "iPhone 功能更新或覆盖范围扩大",
+          "originalTitle": "",
+          "source": "Apple Club",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-11-29",
+          "time": "13:03",
+          "publishedAt": "2026-11-29T13:03:09.000Z",
+          "url": "https://x.com/ApplesClubs/status/2127025571796570192",
+          "image": "https://pbs.twimg.com/media/HYS2dBgaYAA1GmF?format=jpg&name=orig",
+          "verdict": "先看",
+          "takeaway": "iPhone 功能更新或覆盖范围扩大。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "iPhone 功能更新或覆盖范围扩大。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-cc0fbb674cf9",
+          "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "HONOR",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-11-29",
+          "time": "14:06",
+          "publishedAt": "2026-11-29T14:06:02.000Z",
+          "url": "https://www.ithome.com/1/034/230.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/f60f2165-17ee-4b6a-a1d8-a2240a5dbdd2.jpg?x-bce-process=image/format,f_auto",
+          "verdict": "先看",
+          "takeaway": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。 IT之家汇总如下： vivo S70 系列 ：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言 小米 18 ：无背屏无防窥的小米 18 Pro 华为 nova 17 系列 ：麒麟 8 系 + 200MP 超大底影…",
+          "detail": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。 IT之家汇总如下： vivo S70 系列 ：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言 小米 18 ：无背屏无防窥的小米 18 Pro 华为 nova 17 系列 ：麒麟 8 系 + 200MP 超大底影…",
+          "keyPoints": [
+            "影像硬件"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-7b536b770aeb",
+          "title": "iQOO 新机跑分曝光，搭载骁龙 8 Gen5 处理器",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "vivo",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-11-29",
+          "time": "14:05",
+          "publishedAt": "2026-11-29T14:05:40.000Z",
+          "url": "https://www.ithome.com/1/034/229.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/f1e5953b-73ff-4c0d-89b6-18200fbcde43.jpg",
+          "verdict": "先看",
+          "takeaway": "IT之家 11 月 29 日消息，一款型号为 V2642A 的 vivo 新机于 11 月 28 日现身 Geekbench 跑分平台，预计为 iQOO 旗下新机。 IT之家注意到，该机在 Geekbench 7.0.0 for Android AArch64 版本，跑出来了单核 2316 分、多核 8637 分的成绩。跑分机型搭载 SM8845 处理器，…",
+          "detail": "IT之家 11 月 29 日消息，一款型号为 V2642A 的 vivo 新机于 11 月 28 日现身 Geekbench 跑分平台，预计为 iQOO 旗下新机。 IT之家注意到，该机在 Geekbench 7.0.0 for Android AArch64 版本，跑出来了单核 2316 分、多核 8637 分的成绩。跑分机型搭载 SM8845 处理器，…",
+          "keyPoints": [
+            "芯片 / 性能"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-8be7ab677808",
+          "title": "消息称小米 REDMI Turbo 6 Max 搭载 7 英寸 2K 屏、天玑 9 系处理器",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-11-29",
+          "time": "11:58",
+          "publishedAt": "2026-11-29T11:58:25.000Z",
+          "url": "https://www.ithome.com/1/034/210.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/6bf6df71-8b76-440e-b434-9473c3eb60a1.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 11 月 29 日消息，博主 @熊猫很禿然 今日曝光小米 REDMI Turbo 6 Max 手机部分配置，并称其为“第一款 7 英寸偏旗舰配置的手机”。 据其爆料，该机搭载 7 英寸显示屏并匹配 2K 超窄边框，配备 天玑 9 系处理器 、对称扬声器，内置 11000mAh 大电池。 据另一位博主 @数码闲聊站 此前爆料，某厂子系测试了 4 台…",
+          "detail": "IT之家 11 月 29 日消息，博主 @熊猫很禿然 今日曝光小米 REDMI Turbo 6 Max 手机部分配置，并称其为“第一款 7 英寸偏旗舰配置的手机”。 据其爆料，该机搭载 7 英寸显示屏并匹配 2K 超窄边框，配备 天玑 9 系处理器 、对称扬声器，内置 11000mAh 大电池。 据另一位博主 @数码闲聊站 此前爆料，某厂子系测试了 4 台…",
+          "keyPoints": [
+            "电池 / 充电",
+            "芯片 / 性能",
+            "爆料来源"
+          ],
+          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-a5ba43ef878d",
+          "title": "曝华为 Pura X Max 阔折叠手机销量突破 125 万台，标准版领先典藏版近 10 万台",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-11-29",
+          "time": "08:03",
+          "publishedAt": "2026-11-29T08:03:18.000Z",
+          "url": "https://www.ithome.com/1/034/147.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/c637c13f-86e0-45ee-ac97-a7f2ca12d521.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 11 月 29 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W46（IT之家注：11 月 9 日-11 月 15 日）， 华为 Pura X Max 约 68.3 万台、Pura X Max 典藏版约 58.7 万台 。 从数据来看， 华为 Pura X Max 系列大阔折叠手机的总销量…",
+          "detail": "IT之家 11 月 29 日消息，长期关注国内手机市场份额的博主 @RD观测 今日分享了华为折叠屏手机的销量情况：截至 2026 W46（IT之家注：11 月 9 日-11 月 15 日）， 华为 Pura X Max 约 68.3 万台、Pura X Max 典藏版约 58.7 万台 。 从数据来看， 华为 Pura X Max 系列大阔折叠手机的总销量…",
+          "keyPoints": [
+            "屏幕形态"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
@@ -108,100 +202,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "weibo-f13f21532bba",
-          "title": "数码闲聊站：华为Mate90系列，实时激活销量已破100万 *26年下半年唯二达成百万激活…",
-          "originalTitle": "",
-          "source": "数码闲聊站",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-11-28",
-          "time": "05:45",
-          "publishedAt": "2026-11-28T05:45:00.000Z",
-          "url": "https://weibo.com/6048569942/RtsQVB6sG",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "华为Mate90系列，实时激活销量已破100万 *26年下半年唯二达成百万激活的国产旗舰机✓",
-          "detail": "华为Mate90系列，实时激活销量已破100万 *26年下半年唯二达成百万激活的国产旗舰机✓",
-          "keyPoints": [
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "weibo-f3d474906cab",
-          "title": "数码闲聊站：REDMI Turbo6系列新机入网了，支持100W有线充。你们对这代Turb…",
-          "originalTitle": "",
-          "source": "数码闲聊站",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-11-28",
-          "time": "00:58",
-          "publishedAt": "2026-11-28T00:58:39.000Z",
-          "url": "https://weibo.com/6048569942/RtqYHvHON",
-          "image": "https://tvax4.sinaimg.cn/mw2000/006BlblIgy1ijhmbgchnuj30q807hgnf.jpg",
-          "verdict": "先看",
-          "takeaway": "REDMI Turbo6系列新机入网了，支持100W有线充。你们对这代Turbo Max有何期待？旗舰级超大屏？百瓦万级大电池？简约ID设计？ *前代有天玑9系性能芯+3D超声波指纹+对称双扬+满级防水+金属中框，这代应该也有吧。",
-          "detail": "REDMI Turbo6系列新机入网了，支持100W有线充。你们对这代Turbo Max有何期待？旗舰级超大屏？百瓦万级大电池？简约ID设计？ *前代有天玑9系性能芯+3D超声波指纹+对称双扬+满级防水+金属中框，这代应该也有吧。",
-          "keyPoints": [
-            "电池 / 充电",
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "coolapk-user-d7fb3ff03c0d",
-          "title": "竹本青：【曝华为 Mate90系列 激活销量已破100万台】 11月28日，博主数码闲聊站披露，华为 Mate90系列 实…",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-11-28",
-          "time": "07:49",
-          "publishedAt": "2026-11-28T07:49:53.000Z",
-          "url": "https://www.coolapk.com/feed/75319389",
-          "image": "http://image.coolapk.com/feed/2026/1128/15/4248714_b5ef43fc_2190_0418_126@2972x2790.jpg",
-          "verdict": "先看",
-          "takeaway": "【曝华为 Mate90系列 激活销量已破100万台】 11月28日，博主数码闲聊站披露，华为 Mate90系列 实时激活销量已突破100万台，成为今年下半年第二款达成百万激活量的国产旗舰机。 此前该博主曾爆料，华为Pura X View阔直板于11月13日激活销量破百万台，是今年下半年首款达成百万激活的国产旗舰机。 #今日热点# #鸿蒙7# #华为Mate…",
-          "detail": "【曝华为 Mate90系列 激活销量已破100万台】 11月28日，博主数码闲聊站披露，华为 Mate90系列 实时激活销量已突破100万台，成为今年下半年第二款达成百万激活量的国产旗舰机。 此前该博主曾爆料，华为Pura X View阔直板于11月13日激活销量破百万台，是今年下半年首款达成百万激活的国产旗舰机。 #今日热点# #鸿蒙7# #华为Mate…",
-          "keyPoints": [
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "coolapk-user-f005b252b388",
-          "title": "竹本青：【卢伟冰发问：小米17 Ultra是不是依然是最强的影像旗舰】 11月28日，小米集团总裁卢伟冰 转发博主使用小米…",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-11-28",
-          "time": "06:52",
-          "publishedAt": "2026-11-28T06:52:31.000Z",
-          "url": "https://www.coolapk.com/feed/75318465",
-          "image": "http://image.coolapk.com/feed/2026/1128/14/4248714_cfe82c7b_8749_7922_465@1272x1252.jpg",
-          "verdict": "先看",
-          "takeaway": "【卢伟冰发问：小米17 Ultra是不是依然是最强的影像旗舰】 11月28日，小米集团总裁卢伟冰 转发博主使用小米17 Ultra徕卡版拍摄的一组样张，并配文\"小米17 Ultra是不是依然是最强的影像旗舰？\" 小米17 Ultra于2025年12月发布，标准版首发6999元起，徕卡版7999元起，该机搭载骁龙8E5处理器、6.9英寸1.5K 120Hz直…",
-          "detail": "【卢伟冰发问：小米17 Ultra是不是依然是最强的影像旗舰】 11月28日，小米集团总裁卢伟冰 转发博主使用小米17 Ultra徕卡版拍摄的一组样张，并配文\"小米17 Ultra是不是依然是最强的影像旗舰？\" 小米17 Ultra于2025年12月发布，标准版首发6999元起，徕卡版7999元起，该机搭载骁龙8E5处理器、6.9英寸1.5K 120Hz直…",
-          "keyPoints": [
-            "影像硬件",
-            "芯片 / 性能"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
       ]
     },
@@ -211,21 +211,21 @@ window.phoneRadarDaily = {
       "hint": "不是硬件爆料，但和 iPhone 体验或路线有关。",
       "items": [
         {
-          "id": "auto-1459b49f2d61",
-          "title": "微信输入法 iOS 版 TestFlight 更新 4.0.2 版本，支持语音免跳转模式输入",
+          "id": "auto-b381c1b06064",
+          "title": "Telegram CEO 杜罗夫敦促苹果用户尽快更新 iOS 系统，称网络攻击风险正在扩大",
           "originalTitle": "",
           "source": "IT之家",
           "brand": "iPhone",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-11-29",
-          "time": "04:15",
-          "publishedAt": "2026-11-29T04:15:03.000Z",
-          "url": "https://www.ithome.com/1/034/081.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/9ba9ebf8-5f56-4403-83c8-1ab0b31d048d.jpg",
+          "time": "08:29",
+          "publishedAt": "2026-11-29T08:29:13.000Z",
+          "url": "https://www.ithome.com/1/034/153.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/acc2a57e-64d9-4e1c-81dc-38be1e699f6d.png",
           "verdict": "先看",
-          "takeaway": "IT之家 11 月 29 日消息，微信输入法 iOS 版已在苹果 TestFlight 推送了 4.0.2 版本更新。 据用户反馈，该版本微信输入法采用 WKWebView 方案， 实现了完全的免跳转语音输入 。用户可在输入法中设置语音免跳转。相关页面显示，该功能支持： 无需跳转，即用即说 仅在语音输入时占用麦克风 唤起稍慢，暂不支持离线语音 IT之家附微…",
-          "detail": "IT之家 11 月 29 日消息，微信输入法 iOS 版已在苹果 TestFlight 推送了 4.0.2 版本更新。 据用户反馈，该版本微信输入法采用 WKWebView 方案， 实现了完全的免跳转语音输入 。用户可在输入法中设置语音免跳转。相关页面显示，该功能支持： 无需跳转，即用即说 仅在语音输入时占用麦克风 唤起稍慢，暂不支持离线语音 IT之家附微…",
+          "takeaway": "IT之家 11 月 29 日消息，Telegram 创始人兼 CEO 帕维尔 · 杜罗夫前天在 X 平台发文称，他们正在向所有旧版苹果 iOS 系统用户发送警告，敦促这些用户尽快更新系统，并警告称“你的 iOS 版本哪怕只落后一点，所有数据都可能面临风险。 仅仅打开一个网站 ， 你的设备就可能被黑客入侵 。” 杜罗夫分享的一张截图显示，Telegram 官…",
+          "detail": "IT之家 11 月 29 日消息，Telegram 创始人兼 CEO 帕维尔 · 杜罗夫前天在 X 平台发文称，他们正在向所有旧版苹果 iOS 系统用户发送警告，敦促这些用户尽快更新系统，并警告称“你的 iOS 版本哪怕只落后一点，所有数据都可能面临风险。 仅仅打开一个网站 ， 你的设备就可能被黑客入侵 。” 杜罗夫分享的一张截图显示，Telegram 官…",
           "keyPoints": [
             "爆料"
           ],
@@ -234,31 +234,8 @@ window.phoneRadarDaily = {
           "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
         },
         {
-          "id": "auto-e4d6d7def79d",
-          "title": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-28",
-          "time": "23:57",
-          "publishedAt": "2026-11-28T23:57:34.000Z",
-          "url": "https://www.ithome.com/1/034/042.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/333ed7ef-7b70-41b2-b9b0-d367d61022ea.jpg?x-bce-process=image/format,f_auto",
-          "verdict": "先看",
-          "takeaway": "IT之家 11 月 29 日消息，如果你的 iPhone Duo 出现内屏开裂问题，需要留意，现阶段苹果会优先维修设备，不再直接更换整机。 这款机型刚出现该故障时，苹果会为受影响的用户直接更换整机。不过如今苹果直营店和苹果授权服务商已经可以订购 iPhone Duo 的维修配件，苹果也通知技术人员，遇到内屏开裂的设备，优先尝试维修，只有必要时才更换整机。…",
-          "detail": "IT之家 11 月 29 日消息，如果你的 iPhone Duo 出现内屏开裂问题，需要留意，现阶段苹果会优先维修设备，不再直接更换整机。 这款机型刚出现该故障时，苹果会为受影响的用户直接更换整机。不过如今苹果直营店和苹果授权服务商已经可以订购 iPhone Duo 的维修配件，苹果也通知技术人员，遇到内屏开裂的设备，优先尝试维修，只有必要时才更换整机。…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        },
-        {
-          "id": "newsnow-51ec2460f149",
-          "title": "中国人不要买iphone duo",
+          "id": "newsnow-3c74336004a4",
+          "title": "韩国女主播直播中iPhone Duo突发爆屏",
           "originalTitle": "",
           "source": "酷安热榜",
           "brand": "iPhone",
@@ -267,11 +244,11 @@ window.phoneRadarDaily = {
           "date": "2026-11-29",
           "time": "",
           "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75331197",
+          "url": "https://www.coolapk.com/feed/75336671",
           "image": "",
           "verdict": "先看",
-          "takeaway": "中国人不要买iphone duo",
-          "detail": "中国人不要买iphone duo",
+          "takeaway": "韩国女主播直播中iPhone Duo突发爆屏",
+          "detail": "韩国女主播直播中iPhone Duo突发爆屏",
           "keyPoints": [
             "爆料"
           ],
@@ -280,8 +257,8 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "newsnow-3080a91b380c",
-          "title": "又把iPhone拿出来尝试着当主力机",
+          "id": "newsnow-ae644d9d48c6",
+          "title": "【酷友们，ios用了一周164g/256g，估计用一年，有点焦虑了】感觉会不够用",
           "originalTitle": "",
           "source": "酷安热榜",
           "brand": "iPhone",
@@ -290,11 +267,57 @@ window.phoneRadarDaily = {
           "date": "2026-11-29",
           "time": "",
           "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75321143",
+          "url": "https://www.coolapk.com/feed/75327488",
           "image": "",
           "verdict": "先看",
-          "takeaway": "又把iPhone拿出来尝试着当主力机",
-          "detail": "又把iPhone拿出来尝试着当主力机",
+          "takeaway": "【酷友们，ios用了一周164g/256g，估计用一年，有点焦虑了】感觉会不够用",
+          "detail": "【酷友们，ios用了一周164g/256g，估计用一年，有点焦虑了】感觉会不够用",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "auto-69974ff215f4",
+          "title": "iPhone 芯片 / 性能相关消息",
+          "originalTitle": "",
+          "source": "Gizmochina",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-11-29",
+          "time": "16:53",
+          "publishedAt": "2026-11-29T16:53:28.000Z",
+          "url": "https://www.gizmochina.com/2026/11/29/telegram-warns-iphone-users-of-widespread-hacking-risk-urges-them-to-update-ios-immediately/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/iphone-duo-warranty-policy-has-changed-300x200.jpg?x39984",
+          "verdict": "扫一眼",
+          "takeaway": "iPhone 芯片 / 性能相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "iPhone 芯片 / 性能相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "auto-88d766c599cf",
+          "title": "iPhone 系统功能 / AI 体验相关消息",
+          "originalTitle": "",
+          "source": "9to5Google",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-11-29",
+          "time": "14:00",
+          "publishedAt": "2026-11-29T14:00:00.000Z",
+          "url": "https://9to5google.com/2026/11/29/android-ios-copy-motorola/",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/motorola-signature-27-display-home-screen-01.jpg?quality=82&strip=all&w=1600",
+          "verdict": "扫一眼",
+          "takeaway": "iPhone 系统功能 / AI 体验相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "iPhone 系统功能 / AI 体验相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
             "爆料"
           ],
@@ -323,29 +346,6 @@ window.phoneRadarDaily = {
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "newsnow-33f130524a86",
-          "title": "iPhoneDuo直播中爆屏",
-          "originalTitle": "",
-          "source": "微博热搜",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "待验证",
-          "date": "2026-11-29",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://s.weibo.com/weibo?q=%23iPhoneDuo%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%88%86%E5%B1%8F%23&t=31&band_rank=7&Refer=top",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "iPhoneDuo直播中爆屏",
-          "detail": "iPhoneDuo直播中爆屏",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
@@ -456,6 +456,29 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
+          "id": "newsnow-256b6d2e271d",
+          "title": "你别说，治好了我的换机瘾，最近对换手机提不起兴趣了",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "行业",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-11-29",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75327477",
+          "image": "",
+          "verdict": "扫一眼",
+          "takeaway": "你别说，治好了我的换机瘾，最近对换手机提不起兴趣了",
+          "detail": "你别说，治好了我的换机瘾，最近对换手机提不起兴趣了",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
           "id": "coolapk-user-851ed05f79f2",
           "title": "竹本青：【媒体实测十品牌仅小米电视有开机广告，官方客服：产品属OTT电视，用户申请才能取消】 11月27日，国家广播电视总…",
           "originalTitle": "",
@@ -475,53 +498,6 @@ window.phoneRadarDaily = {
             "爆料"
           ],
           "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-bc918a82c721",
-          "title": "Samsung 相关消息",
-          "originalTitle": "",
-          "source": "Android Authority",
-          "brand": "Samsung",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-28",
-          "time": "16:43",
-          "publishedAt": "2026-11-28T16:43:25.000Z",
-          "url": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/",
-          "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-Ultras-design-and-camera-module.jpg",
-          "verdict": "可略过",
-          "takeaway": "Samsung 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "Samsung 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "影像硬件",
-            "屏幕形态"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响拍照体验，买旗舰机时值得关注。",
-          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
-        },
-        {
-          "id": "auto-80c984f58bc2",
-          "title": "Pixel 11 Pro 价格 / 成本相关消息",
-          "originalTitle": "",
-          "source": "The Verge",
-          "brand": "Pixel",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-28",
-          "time": "15:16",
-          "publishedAt": "2026-11-28T15:16:00.000Z",
-          "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-          "image": "",
-          "verdict": "可略过",
-          "takeaway": "Pixel 11 Pro 价格 / 成本相关消息。如果涉及订阅、售价或硬件成本，才需要进一步看细节。",
-          "detail": "Pixel 11 Pro 价格 / 成本相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "成本 / 价格"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
