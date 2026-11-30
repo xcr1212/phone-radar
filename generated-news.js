@@ -1,5 +1,5 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-11-30T00:11:04.426Z",
+  "updatedAt": "2026-11-30T08:18:08.338Z",
   "news": [
     {
       "id": "x-73315225d9bd",
@@ -10,8 +10,8 @@ window.phoneRadarAuto = {
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-11-30",
-      "time": "00:11",
-      "publishedAt": "2026-11-30T00:11:04.426Z",
+      "time": "08:18",
+      "publishedAt": "2026-11-30T08:18:08.338Z",
       "url": "https://x.com/ApplesClubs/status/2100574601294348508",
       "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
       "summary": "Apple CEOs and their iconic iPhones",
@@ -19,6 +19,206 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "X"
+      ]
+    },
+    {
+      "id": "weibo-edf19e569382",
+      "title": "数码闲聊站：截至11月29日，华为阔家族出货量超500万： 其中大阔折出货量165万，小阔…",
+      "source": "数码闲聊站",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-11-30",
+      "time": "08:02",
+      "publishedAt": "2026-11-30T08:02:00.000Z",
+      "url": "https://weibo.com/6048569942/RtMBx9yqk",
+      "image": "",
+      "summary": "截至11月29日，华为阔家族出货量超500万： 其中大阔折出货量165万，小阔折出货量185万，华为Pura X View阔直板出货150万。",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "auto-4b2f613c836e",
+      "title": "Samsung’s Galaxy S25 series could face a US sales ban over a camera patent",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-30",
+      "time": "07:54",
+      "publishedAt": "2026-11-30T07:54:23.000Z",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s25-us-sales-ban-3741134/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/samsung-galaxy-s25-back-in-hand-outside-scaled.jpg",
+      "summary": "A camera patent ruling threatens Galaxy S25 availability in the US.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-acd9176ceb43",
+      "title": "竹本青：【荣耀X90 Pro Max 被曝12月发布：13500mAh电池，中低端处理器】 ▫️6.96/7英寸1.5K屏…",
+      "source": "竹本青",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-11-30",
+      "time": "07:24",
+      "publishedAt": "2026-11-30T07:24:13.000Z",
+      "url": "https://www.coolapk.com/feed/75353081",
+      "image": "http://image.coolapk.com/feed/2026/1130/15/4248714_b6fc52e9_3452_1165_703@1270x849.jpg",
+      "summary": "【荣耀X90 Pro Max 被曝12月发布：13500mAh电池，中低端处理器】 ▫️6.96/7英寸1.5K屏 ▫️常规中低端处理器 ▫️13500mAh电池+90W快充 ▫️5G N79 频段 ▫️外观高端设计大众化 ▫️幻夜黑/月影白/年年有鱼 作为参考，目前在售的荣耀X80 Pro Max于今年6月发布，起售价1999元，后调价至2499元起；搭…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-f0af7184d61f",
+      "title": "消息称某子系 2nm 旗舰新机搭载 2K+185Hz 新屏，预计为小米 REDMI 旗下",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-30",
+      "time": "07:10",
+      "publishedAt": "2026-11-30T07:10:49.000Z",
+      "url": "https://www.ithome.com/1/034/439.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/2dfa5a5a-0a0f-441c-8121-3b4005421534.png",
+      "summary": "IT之家 11 月 30 日消息，博主 @数码闲聊站 今日曝光某子系 2nm 旗舰新机的部分屏幕规格，预计为小米 REDMI 旗下。 据其爆料，该机搭载“大满配新屏”， 搭载 2K 分辨率 +185Hz 刷新率 ，支持 Pol-less 去偏光，采用 Lipo 物理四等边设计，配备 AR 抗反射膜，手动亮度超 1000nit。 在此之前，该博主还爆料某厂子…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-70b5030cd9b8",
+      "title": "Vivo X500 Ultra camera setup locked, 200MP periscope gets 1/1.12-inch sensor",
+      "source": "Gizmochina",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-30",
+      "time": "07:04",
+      "publishedAt": "2026-11-30T07:04:12.000Z",
+      "url": "https://www.gizmochina.com/2026/11/30/vivo-x500-ultra-camera-setup-locked-200mp-periscope-gets-1-1-12-inch-sensor/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/featured-1200x675-26-300x169.jpg?x39984",
+      "summary": "Vivo X500 Ultra has been tied to a launch window spanning March and April 2027, and past leaks pointed at a triple rear camera layout while leaving the zoom camera’s sensor size o…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-d2f4882b9783",
+      "title": "消息称华为 Pura X View 阔直板手机出货量突破 150 万台",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-30",
+      "time": "06:54",
+      "publishedAt": "2026-11-30T06:54:20.000Z",
+      "url": "https://www.ithome.com/1/034/431.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/ae0fae87-8cba-478e-bbb5-c5cf8fec059c.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 11 月 30 日消息，据界面新闻消息，截止 11 月 29 日，华为 Pura X View 阔直板手机 出货量突破 150 万台 。 博主 @数码闲聊站 曾在 10 月透露， 该机为今年势头最猛的国产旗舰 ，实销均价 7000 元左右，其中约 30％用户来自苹果用户。 据IT之家此前报道， 华为 Pura X View 于 9 月 9 日开启…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6d00349cdc85",
+      "title": "荣耀 X90 Pro Max 更多信息曝光：约 7 英寸 1.5K 超大屏、高端设计大众化，暂定 12 月登场",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-30",
+      "time": "06:49",
+      "publishedAt": "2026-11-30T06:49:31.000Z",
+      "url": "https://www.ithome.com/1/034/427.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/8bc81f70-0cf4-424d-831e-b1d8dfc2d4e8.png",
+      "summary": "IT之家 11 月 30 日消息，博主 @数码闲聊站 刚刚发文，曝光了荣耀 X90 Pro Max 手机的更多信息。 6.96 / 7 英寸 1.5K 超大屏 ， 13500mAh± 超大电池 ，90W 快充，常规中低端处理器，支持 N79 5G 频段， 高端设计大众化 ，配色有幻夜黑 / 月影白 / 年年有鱼， 暂定 12 月登场 ，定位长续航 + 耐用…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-259a2c59bf1a",
+      "title": "竹本青：高通第七代骁龙8超级至尊版曝光：砍掉LPDDR6内存",
+      "source": "竹本青",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-11-30",
+      "time": "05:10",
+      "publishedAt": "2026-11-30T05:10:04.000Z",
+      "url": "https://www.coolapk.com/feed/75351108",
+      "image": "http://image.coolapk.com/feed/2026/1130/13/4248714_e0b33d19_5402_7405_250@1271x939.jpg",
+      "summary": "【高通第七代骁龙8超级至尊版曝光：砍掉LPDDR6内存，台积电N2P工艺】 11月30日，博主数码闲聊站爆料，高通第七代骁龙8超级至尊版 将砍掉LPDDR6内存接口，最高仅支持LPDDR5X规格；工艺仍为台积电N2P制程，属于常规迭代的旗舰级SoC。 该博主此前曾表示，明年手机芯片迭代节奏趋于保守，头部厂商多采取小迭代、缩减外围规格的策略控制成本；3nm制…",
+      "tags": [
+        "行业",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-689f20b385c7",
+      "title": "曝荣耀 700 系列手机首销三天销量约 13.4 万台，属今年安卓线下中端品类表现最好",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-11-30",
+      "time": "04:05",
+      "publishedAt": "2026-11-30T04:05:11.000Z",
+      "url": "https://www.ithome.com/1/034/376.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/226850c7-b5c1-4ba9-9a08-9ebc8f1c064e.png",
+      "summary": "IT之家 11 月 30 日消息，数码博主 @RD观测 今日分享了 荣耀 700 系列手机首销 3 天的数据： 荣耀 700 系列 SO 约 13.4 万（11.27-11.29）， 是近几代首销表现最好的荣耀数字系列 ，也是今年安卓线下中端品类首销表现最好的系列。 据IT之家此前报道，11 月 27 日，荣耀终端股份有限公司 CEO 李健宣布，荣耀 70…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "weibo-515e29fa52c2",
+      "title": "数码闲聊站：独家信息：Ultra超大杯定版超级长焦200Mp 1/1.12\" 85mm，再…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-11-30",
+      "time": "00:53",
+      "publishedAt": "2026-11-30T00:53:00.000Z",
+      "url": "https://weibo.com/6048569942/RtJNp1xMV",
+      "image": "",
+      "summary": "独家信息，Ultra超大杯定版超级长焦200Mp 1/1.12\" 85mm，再叠加50Mp 1/1.28\"超广角+50Mp 1/1.28\" 35mm主摄，大概可以想象大圆Deco有多凸了，完全影像怪物来的，吓哭了[笑哈哈]",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
       ]
     },
     {
@@ -162,26 +362,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-a5d0ea9ddf82",
-      "title": "目前来看这折痕控制还不是很理想，这鸿沟，跟kfc们吹的差远了，不知道他们是怎么找角度拍的，不得不说拍照技术这块确实牛。[受虐滑稽]#iPhone18ProMax# #华为MateX8# #小米18Fold#",
-      "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-11-30",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75298075",
-      "image": "",
-      "summary": "目前来看这折痕控制还不是很理想，这鸿沟，跟kfc们吹的差远了，不知道他们是怎么找角度拍的，不得不说拍照技术这块确实牛。[受虐滑稽]#iPhone18ProMax# #华为MateX8# #小米18Fold#",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-cf847dfe53df",
       "title": "都说这手机8e6翻车，防窥屏不行",
       "source": "酷安热榜",
@@ -198,6 +378,26 @@ window.phoneRadarAuto = {
       "tags": [
         "行业",
         "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-b185c8a5520c",
+      "title": "韩国主播展开 iPhoneDuo 时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+      "source": "知乎热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "市场报告",
+      "trust": "媒体汇总",
+      "date": "2026-11-30",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.zhihu.com/question/2110293899809920117",
+      "image": "",
+      "summary": "韩国主播展开 iPhoneDuo 时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+      "tags": [
+        "iPhone",
+        "市场报告",
         "NewsNow"
       ]
     },
@@ -242,26 +442,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-3612a116961c",
-      "title": "竹本青：【一加Turbo 6Xs 官网发布：天玑7360 SUPER处理器，1080P LCD屏，售价1999元】 6GB…",
-      "source": "竹本青",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-11-29",
-      "time": "17:20",
-      "publishedAt": "2026-11-29T17:20:08.000Z",
-      "url": "https://www.coolapk.com/feed/75345529",
-      "image": "http://image.coolapk.com/feed/2026/1130/01/4248714_7d1c5c83_2807_3076_639@1273x2023.jpg",
-      "summary": "【一加Turbo 6Xs 官网发布：天玑7360 SUPER处理器，1080P LCD屏，售价1999元】 6GB+256GB —— 1999元 ● 6.72\"120Hz 1080P LCD屏 ● 天玑7360 SUPER处理器 ● 7000mAh电池+45W有线 ● 50MP主摄+2MP黑白+8MP前置 ● 侧边指纹｜Wi-Fi 5｜NFC ● TF卡拓…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-69974ff215f4",
       "title": "Telegram warns iPhone users of widespread hacking risk, urges them to update iOS immediately",
       "source": "Gizmochina",
@@ -302,46 +482,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-cc0fbb674cf9",
-      "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-11-29",
-      "time": "14:06",
-      "publishedAt": "2026-11-29T14:06:02.000Z",
-      "url": "https://www.ithome.com/1/034/230.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/f60f2165-17ee-4b6a-a1d8-a2240a5dbdd2.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。 IT之家汇总如下： vivo S70 系列 ：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言 小米 18 ：无背屏无防窥的小米 18 Pro 华为 nova 17 系列 ：麒麟 8 系 + 200MP 超大底影…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-7b536b770aeb",
-      "title": "iQOO 新机跑分曝光，搭载骁龙 8 Gen5 处理器",
-      "source": "IT之家",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-11-29",
-      "time": "14:05",
-      "publishedAt": "2026-11-29T14:05:40.000Z",
-      "url": "https://www.ithome.com/1/034/229.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/f1e5953b-73ff-4c0d-89b6-18200fbcde43.jpg",
-      "summary": "IT之家 11 月 29 日消息，一款型号为 V2642A 的 vivo 新机于 11 月 28 日现身 Geekbench 跑分平台，预计为 iQOO 旗下新机。 IT之家注意到，该机在 Geekbench 7.0.0 for Android AArch64 版本，跑出来了单核 2316 分、多核 8637 分的成绩。跑分机型搭载 SM8845 处理器，…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-88d766c599cf",
       "title": "Android phones just can’t stop copying iOS as Motorola is the latest to succumb",
       "source": "9to5Google",
@@ -357,46 +497,6 @@ window.phoneRadarAuto = {
       "summary": "Android and iPhone are two distinct experiences, but 2026 has had a frustrating trend where, more than ever, it feels like every Android phone just wants to copy iOS. The latest c…",
       "tags": [
         "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "x-cf3cbc13c4a1",
-      "title": "Apple Club：Apple has updated its iPhone trade…",
-      "source": "Apple Club",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-11-29",
-      "time": "13:03",
-      "publishedAt": "2026-11-29T13:03:09.000Z",
-      "url": "https://x.com/ApplesClubs/status/2127025571796570192",
-      "image": "https://pbs.twimg.com/media/HYS2dBgaYAA1GmF?format=jpg&name=orig",
-      "summary": "Apple has updated its iPhone trade-in values. Some models are now worth less, while several older iPhones have seen an increase.",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "X"
-      ]
-    },
-    {
-      "id": "auto-8be7ab677808",
-      "title": "消息称小米 REDMI Turbo 6 Max 搭载 7 英寸 2K 屏、天玑 9 系处理器",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-11-29",
-      "time": "11:58",
-      "publishedAt": "2026-11-29T11:58:25.000Z",
-      "url": "https://www.ithome.com/1/034/210.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/6bf6df71-8b76-440e-b434-9473c3eb60a1.png",
-      "summary": "IT之家 11 月 29 日消息，博主 @熊猫很禿然 今日曝光小米 REDMI Turbo 6 Max 手机部分配置，并称其为“第一款 7 英寸偏旗舰配置的手机”。 据其爆料，该机搭载 7 英寸显示屏并匹配 2K 超窄边框，配备 天玑 9 系处理器 、对称扬声器，内置 11000mAh 大电池。 据另一位博主 @数码闲聊站 此前爆料，某厂子系测试了 4 台…",
-      "tags": [
-        "Xiaomi",
         "爆料",
         "自动抓取"
       ]

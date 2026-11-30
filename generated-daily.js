@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-11-30T00:11:04.426Z",
+  "updatedAt": "2026-11-30T08:18:08.338Z",
   "issueDate": "2026-11-30",
   "issue": "VOL.261130",
   "title": "手机情报日报",
-  "intro": "今日筛出 15 条重点，其中 8 条是重点爆料，包含 9 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 16 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 15,
-    "iphone": 9,
+    "total": 16,
+    "iphone": 8,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -26,8 +26,8 @@ window.phoneRadarDaily = {
           "type": "爆料",
           "trust": "高关注爆料源",
           "date": "2026-11-30",
-          "time": "00:11",
-          "publishedAt": "2026-11-30T00:11:04.426Z",
+          "time": "08:18",
+          "publishedAt": "2026-11-30T08:18:08.338Z",
           "url": "https://x.com/ApplesClubs/status/2100574601294348508",
           "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
           "verdict": "先看",
@@ -64,96 +64,72 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "x-cf3cbc13c4a1",
-          "title": "iPhone 功能更新或覆盖范围扩大",
-          "originalTitle": "",
-          "source": "Apple Club",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-11-29",
-          "time": "13:03",
-          "publishedAt": "2026-11-29T13:03:09.000Z",
-          "url": "https://x.com/ApplesClubs/status/2127025571796570192",
-          "image": "https://pbs.twimg.com/media/HYS2dBgaYAA1GmF?format=jpg&name=orig",
-          "verdict": "先看",
-          "takeaway": "iPhone 功能更新或覆盖范围扩大。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "iPhone 功能更新或覆盖范围扩大。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-cc0fbb674cf9",
-          "title": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "HONOR",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-29",
-          "time": "14:06",
-          "publishedAt": "2026-11-29T14:06:02.000Z",
-          "url": "https://www.ithome.com/1/034/230.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/f60f2165-17ee-4b6a-a1d8-a2240a5dbdd2.jpg?x-bce-process=image/format,f_auto",
-          "verdict": "先看",
-          "takeaway": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。 IT之家汇总如下： vivo S70 系列 ：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言 小米 18 ：无背屏无防窥的小米 18 Pro 华为 nova 17 系列 ：麒麟 8 系 + 200MP 超大底影…",
-          "detail": "IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。 IT之家汇总如下： vivo S70 系列 ：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言 小米 18 ：无背屏无防窥的小米 18 Pro 华为 nova 17 系列 ：麒麟 8 系 + 200MP 超大底影…",
-          "keyPoints": [
-            "影像硬件"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-7b536b770aeb",
-          "title": "iQOO 新机跑分曝光，搭载骁龙 8 Gen5 处理器",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "vivo",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-29",
-          "time": "14:05",
-          "publishedAt": "2026-11-29T14:05:40.000Z",
-          "url": "https://www.ithome.com/1/034/229.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/f1e5953b-73ff-4c0d-89b6-18200fbcde43.jpg",
-          "verdict": "先看",
-          "takeaway": "IT之家 11 月 29 日消息，一款型号为 V2642A 的 vivo 新机于 11 月 28 日现身 Geekbench 跑分平台，预计为 iQOO 旗下新机。 IT之家注意到，该机在 Geekbench 7.0.0 for Android AArch64 版本，跑出来了单核 2316 分、多核 8637 分的成绩。跑分机型搭载 SM8845 处理器，…",
-          "detail": "IT之家 11 月 29 日消息，一款型号为 V2642A 的 vivo 新机于 11 月 28 日现身 Geekbench 跑分平台，预计为 iQOO 旗下新机。 IT之家注意到，该机在 Geekbench 7.0.0 for Android AArch64 版本，跑出来了单核 2316 分、多核 8637 分的成绩。跑分机型搭载 SM8845 处理器，…",
-          "keyPoints": [
-            "芯片 / 性能"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-8be7ab677808",
-          "title": "消息称小米 REDMI Turbo 6 Max 搭载 7 英寸 2K 屏、天玑 9 系处理器",
+          "id": "auto-f0af7184d61f",
+          "title": "消息称某子系 2nm 旗舰新机搭载 2K+185Hz 新屏，预计为小米 REDMI 旗下",
           "originalTitle": "",
           "source": "IT之家",
           "brand": "Xiaomi",
           "type": "爆料",
           "trust": "媒体汇总",
-          "date": "2026-11-29",
-          "time": "11:58",
-          "publishedAt": "2026-11-29T11:58:25.000Z",
-          "url": "https://www.ithome.com/1/034/210.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/11/6bf6df71-8b76-440e-b434-9473c3eb60a1.png",
+          "date": "2026-11-30",
+          "time": "07:10",
+          "publishedAt": "2026-11-30T07:10:49.000Z",
+          "url": "https://www.ithome.com/1/034/439.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/2dfa5a5a-0a0f-441c-8121-3b4005421534.png",
           "verdict": "先看",
-          "takeaway": "IT之家 11 月 29 日消息，博主 @熊猫很禿然 今日曝光小米 REDMI Turbo 6 Max 手机部分配置，并称其为“第一款 7 英寸偏旗舰配置的手机”。 据其爆料，该机搭载 7 英寸显示屏并匹配 2K 超窄边框，配备 天玑 9 系处理器 、对称扬声器，内置 11000mAh 大电池。 据另一位博主 @数码闲聊站 此前爆料，某厂子系测试了 4 台…",
-          "detail": "IT之家 11 月 29 日消息，博主 @熊猫很禿然 今日曝光小米 REDMI Turbo 6 Max 手机部分配置，并称其为“第一款 7 英寸偏旗舰配置的手机”。 据其爆料，该机搭载 7 英寸显示屏并匹配 2K 超窄边框，配备 天玑 9 系处理器 、对称扬声器，内置 11000mAh 大电池。 据另一位博主 @数码闲聊站 此前爆料，某厂子系测试了 4 台…",
+          "takeaway": "IT之家 11 月 30 日消息，博主 @数码闲聊站 今日曝光某子系 2nm 旗舰新机的部分屏幕规格，预计为小米 REDMI 旗下。 据其爆料，该机搭载“大满配新屏”， 搭载 2K 分辨率 +185Hz 刷新率 ，支持 Pol-less 去偏光，采用 Lipo 物理四等边设计，配备 AR 抗反射膜，手动亮度超 1000nit。 在此之前，该博主还爆料某厂子…",
+          "detail": "IT之家 11 月 30 日消息，博主 @数码闲聊站 今日曝光某子系 2nm 旗舰新机的部分屏幕规格，预计为小米 REDMI 旗下。 据其爆料，该机搭载“大满配新屏”， 搭载 2K 分辨率 +185Hz 刷新率 ，支持 Pol-less 去偏光，采用 Lipo 物理四等边设计，配备 AR 抗反射膜，手动亮度超 1000nit。 在此之前，该博主还爆料某厂子…",
           "keyPoints": [
-            "电池 / 充电",
-            "芯片 / 性能",
+            "屏幕形态",
             "爆料来源"
           ],
           "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-d2f4882b9783",
+          "title": "消息称华为 Pura X View 阔直板手机出货量突破 150 万台",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-11-30",
+          "time": "06:54",
+          "publishedAt": "2026-11-30T06:54:20.000Z",
+          "url": "https://www.ithome.com/1/034/431.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/ae0fae87-8cba-478e-bbb5-c5cf8fec059c.jpg?x-bce-process=image/format,f_auto",
+          "verdict": "先看",
+          "takeaway": "IT之家 11 月 30 日消息，据界面新闻消息，截止 11 月 29 日，华为 Pura X View 阔直板手机 出货量突破 150 万台 。 博主 @数码闲聊站 曾在 10 月透露， 该机为今年势头最猛的国产旗舰 ，实销均价 7000 元左右，其中约 30％用户来自苹果用户。 据IT之家此前报道， 华为 Pura X View 于 9 月 9 日开启…",
+          "detail": "IT之家 11 月 30 日消息，据界面新闻消息，截止 11 月 29 日，华为 Pura X View 阔直板手机 出货量突破 150 万台 。 博主 @数码闲聊站 曾在 10 月透露， 该机为今年势头最猛的国产旗舰 ，实销均价 7000 元左右，其中约 30％用户来自苹果用户。 据IT之家此前报道， 华为 Pura X View 于 9 月 9 日开启…",
+          "keyPoints": [
+            "爆料来源"
+          ],
+          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-689f20b385c7",
+          "title": "曝荣耀 700 系列手机首销三天销量约 13.4 万台，属今年安卓线下中端品类表现最好",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "HONOR",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-11-30",
+          "time": "04:05",
+          "publishedAt": "2026-11-30T04:05:11.000Z",
+          "url": "https://www.ithome.com/1/034/376.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/11/226850c7-b5c1-4ba9-9a08-9ebc8f1c064e.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 11 月 30 日消息，数码博主 @RD观测 今日分享了 荣耀 700 系列手机首销 3 天的数据： 荣耀 700 系列 SO 约 13.4 万（11.27-11.29）， 是近几代首销表现最好的荣耀数字系列 ，也是今年安卓线下中端品类首销表现最好的系列。 据IT之家此前报道，11 月 27 日，荣耀终端股份有限公司 CEO 李健宣布，荣耀 70…",
+          "detail": "IT之家 11 月 30 日消息，数码博主 @RD观测 今日分享了 荣耀 700 系列手机首销 3 天的数据： 荣耀 700 系列 SO 约 13.4 万（11.27-11.29）， 是近几代首销表现最好的荣耀数字系列 ，也是今年安卓线下中端品类首销表现最好的系列。 据IT之家此前报道，11 月 27 日，荣耀终端股份有限公司 CEO 李健宣布，荣耀 70…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
@@ -181,25 +157,51 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "newsnow-a5d0ea9ddf82",
-          "title": "目前来看这折痕控制还不是很理想，这鸿沟，跟kfc们吹的差远了，不知道他们是怎么找角度拍的，不得不说拍照技术这块确实牛。[受虐滑稽]#iPhone18ProMax# #华为MateX8# #小米18Fold#",
+          "id": "coolapk-user-acd9176ceb43",
+          "title": "竹本青：【荣耀X90 Pro Max 被曝12月发布：13500mAh电池，中低端处理器】 ▫️6.96/7英寸1.5K屏…",
           "originalTitle": "",
-          "source": "酷安热榜",
+          "source": "竹本青",
+          "brand": "HONOR",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-11-30",
+          "time": "07:24",
+          "publishedAt": "2026-11-30T07:24:13.000Z",
+          "url": "https://www.coolapk.com/feed/75353081",
+          "image": "http://image.coolapk.com/feed/2026/1130/15/4248714_b6fc52e9_3452_1165_703@1270x849.jpg",
+          "verdict": "先看",
+          "takeaway": "【荣耀X90 Pro Max 被曝12月发布：13500mAh电池，中低端处理器】 ▫️6.96/7英寸1.5K屏 ▫️常规中低端处理器 ▫️13500mAh电池+90W快充 ▫️5G N79 频段 ▫️外观高端设计大众化 ▫️幻夜黑/月影白/年年有鱼 作为参考，目前在售的荣耀X80 Pro Max于今年6月发布，起售价1999元，后调价至2499元起；搭…",
+          "detail": "【荣耀X90 Pro Max 被曝12月发布：13500mAh电池，中低端处理器】 ▫️6.96/7英寸1.5K屏 ▫️常规中低端处理器 ▫️13500mAh电池+90W快充 ▫️5G N79 频段 ▫️外观高端设计大众化 ▫️幻夜黑/月影白/年年有鱼 作为参考，目前在售的荣耀X80 Pro Max于今年6月发布，起售价1999元，后调价至2499元起；搭…",
+          "keyPoints": [
+            "外观 / 配色 / 尺寸",
+            "电池 / 充电",
+            "芯片 / 性能",
+            "成本 / 价格"
+          ],
+          "confidence": "可信度较高，但仍属于发布前线索。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "weibo-edf19e569382",
+          "title": "数码闲聊站：截至11月29日，华为阔家族出货量超500万： 其中大阔折出货量165万，小阔…",
+          "originalTitle": "",
+          "source": "数码闲聊站",
           "brand": "Huawei",
           "type": "爆料",
           "trust": "高关注爆料源",
           "date": "2026-11-30",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75298075",
+          "time": "08:02",
+          "publishedAt": "2026-11-30T08:02:00.000Z",
+          "url": "https://weibo.com/6048569942/RtMBx9yqk",
           "image": "",
           "verdict": "先看",
-          "takeaway": "目前来看这折痕控制还不是很理想，这鸿沟，跟kfc们吹的差远了，不知道他们是怎么找角度拍的，不得不说拍照技术这块确实牛。[受虐滑稽]#iPhone18ProMax# #华为MateX8# #小米18Fold#",
-          "detail": "目前来看这折痕控制还不是很理想，这鸿沟，跟kfc们吹的差远了，不知道他们是怎么找角度拍的，不得不说拍照技术这块确实牛。[受虐滑稽]#iPhone18ProMax# #华为MateX8# #小米18Fold#",
+          "takeaway": "截至11月29日，华为阔家族出货量超500万： 其中大阔折出货量165万，小阔折出货量185万，华为Pura X View阔直板出货150万。",
+          "detail": "截至11月29日，华为阔家族出货量超500万： 其中大阔折出货量165万，小阔折出货量185万，华为Pura X View阔直板出货150万。",
           "keyPoints": [
-            "屏幕形态"
+            "爆料来源"
           ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
@@ -280,6 +282,29 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
+          "id": "newsnow-b185c8a5520c",
+          "title": "韩国主播展开 iPhoneDuo 时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+          "originalTitle": "",
+          "source": "知乎热榜",
+          "brand": "iPhone",
+          "type": "市场报告",
+          "trust": "媒体汇总",
+          "date": "2026-11-30",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.zhihu.com/question/2110293899809920117",
+          "image": "",
+          "verdict": "扫一眼",
+          "takeaway": "韩国主播展开 iPhoneDuo 时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+          "detail": "韩国主播展开 iPhoneDuo 时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+          "keyPoints": [
+            "市场报告"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "目前更像背景信息，对买手机影响不大。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
           "id": "newsnow-0380ec11f9ac",
           "title": "社区速递 166｜柯尼卡胶片机、iPhone Duo 体验与假期省钱实操大赏",
           "originalTitle": "",
@@ -324,29 +349,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-88d766c599cf",
-          "title": "iPhone 系统功能 / AI 体验相关消息",
-          "originalTitle": "",
-          "source": "9to5Google",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-11-29",
-          "time": "14:00",
-          "publishedAt": "2026-11-29T14:00:00.000Z",
-          "url": "https://9to5google.com/2026/11/29/android-ios-copy-motorola/",
-          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/motorola-signature-27-display-home-screen-01.jpg?quality=82&strip=all&w=1600",
-          "verdict": "扫一眼",
-          "takeaway": "iPhone 系统功能 / AI 体验相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "iPhone 系统功能 / AI 体验相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -377,6 +379,29 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "auto-4b2f613c836e",
+          "title": "Galaxy S25 影像能力相关消息",
+          "originalTitle": "",
+          "source": "Android Authority",
+          "brand": "Samsung",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-11-30",
+          "time": "07:54",
+          "publishedAt": "2026-11-30T07:54:23.000Z",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s25-us-sales-ban-3741134/",
+          "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/samsung-galaxy-s25-back-in-hand-outside-scaled.jpg",
+          "verdict": "可略过",
+          "takeaway": "Samsung 影像能力相关宣传或案例，主要看是否透露拍摄能力变化。",
+          "detail": "Galaxy S25 影像能力相关消息。重点看影像功能是否和新机硬件有关，如果只是拍摄案例或营销内容，参考价值会低一些。",
+          "keyPoints": [
+            "影像硬件"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "影响拍照体验，买旗舰机时值得关注。",
+          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     }
