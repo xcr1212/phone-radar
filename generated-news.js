@@ -1,5 +1,5 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-04T09:39:46.266Z",
+  "updatedAt": "2026-12-04T19:02:23.564Z",
   "news": [
     {
       "id": "x-73315225d9bd",
@@ -10,8 +10,8 @@ window.phoneRadarAuto = {
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-04",
-      "time": "09:39",
-      "publishedAt": "2026-12-04T09:39:46.266Z",
+      "time": "19:02",
+      "publishedAt": "2026-12-04T19:02:23.564Z",
       "url": "https://x.com/ApplesClubs/status/2100574601294348508",
       "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
       "summary": "Apple CEOs and their iconic iPhones",
@@ -19,6 +19,246 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "X"
+      ]
+    },
+    {
+      "id": "auto-f2b93b4d84a9",
+      "title": "T-Mobile’s latest trade-in deal gets you a free Pixel 11, even on older plans",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-04",
+      "time": "17:10",
+      "publishedAt": "2026-12-04T17:10:34.000Z",
+      "url": "https://www.androidauthority.com/t-mobile-free-pixel-11-any-trade-in-3743067/",
+      "image": "",
+      "summary": "That old phone in your drawer is now suddenly worth $900",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-ffa9492ae44e",
+      "title": "OnePlus’ upcoming sub-flagship spotted running last year’s Snapdragon chip",
+      "source": "Gizmochina",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-04",
+      "time": "17:06",
+      "publishedAt": "2026-12-04T17:06:32.000Z",
+      "url": "https://www.gizmochina.com/2026/12/04/oneplus-upcoming-sub-flagship-spotted-running-last-years-snapdragon-chip/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2025/12/OnePlus-Turbo-6-300x169.jpg?x77172",
+      "summary": "OnePlus is preparing to close out its 2026 product lineup with the Turbo 7 series, and the first benchmark results for its expected Pro model have now surfaced online. A phone car…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-1cca06ddc6dc",
+      "title": "竹本青：【荣耀官宣Magic9 Pro Max 新年限定红色，将在本月亮相】 12月4日，荣耀全球首席营销官关海涛宣布，M…",
+      "source": "竹本青",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-04",
+      "time": "15:59",
+      "publishedAt": "2026-12-04T15:59:56.000Z",
+      "url": "https://www.coolapk.com/feed/75430569",
+      "image": "http://image.coolapk.com/feed/2026/1204/23/4248714_f693067b_9993_6935_998@1271x833.jpg",
+      "summary": "【荣耀官宣Magic9 Pro Max 新年限定红色，将在本月亮相】 12月4日，荣耀全球首席营销官关海涛宣布，Magic9 Pro Max将发布新年限定红色，并透露该配色将在本月举行的全球粉丝年会和第一届影像创作者年会上首次亮相。 关海涛同时分享，截至2026年第47周，荣耀Magic9系列 累计销量已突破65万台，稳居安卓旗舰第一。 #今日热点# #荣…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-f7793800ed64",
+      "title": "Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro",
+      "source": "9to5Google",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-04",
+      "time": "14:45",
+      "publishedAt": "2026-12-04T14:45:00.000Z",
+      "url": "https://9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?w=1600",
+      "summary": "In what will likely be a pattern throughout 2027, Samsung’s Galaxy S27 series appears to have some targeted price hikes in store, specifically on the Ultra. more…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6a32e5e5dbcd",
+      "title": "一加 Turbo 7 Pro 跑分曝光：搭载骁龙 8 Gen5 处理器，本月发布",
+      "source": "IT之家",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-04",
+      "time": "14:28",
+      "publishedAt": "2026-12-04T14:28:00.000Z",
+      "url": "https://www.ithome.com/1/037/292.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ae54e302-c274-4126-8991-7230019b5be5.jpg",
+      "summary": "IT之家 12 月 4 日消息，一款型号为 OnePlus PYP110 的新机今日现身 Geekbench 跑分平台，预计为即将在本月发布的一加 Turbo 7 Pro。 该机在 Geekbench 7.0.0 for Android AArch64 版本中，取得了单核 2321 分，多核 9103 分的成绩，搭载高通 骁龙 8 Gen5 处理器 ，CP…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "x-f21ad6e19592",
+      "title": "Apple Club：iPhone 18 Pro Max vs. iPhone 20 Pr…",
+      "source": "Apple Club",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-04",
+      "time": "14:16",
+      "publishedAt": "2026-12-04T14:16:32.000Z",
+      "url": "https://x.com/ApplesClubs/status/2128855980507291877",
+      "image": "https://pbs.twimg.com/media/HYs3ObcaIAAT5XW?format=jpg&name=orig",
+      "summary": "iPhone 18 Pro Max vs. iPhone 20 Pro Max",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "X"
+      ]
+    },
+    {
+      "id": "auto-02b3b1c7994f",
+      "title": "Samsung Galaxy S27 price leak suggests another expensive year for Android phones",
+      "source": "Android Central",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-04",
+      "time": "14:04",
+      "publishedAt": "2026-12-04T14:04:39.000Z",
+      "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-galaxy-s27-price-leak-suggests-another-expensive-year-for-android-phones",
+      "image": "https://cdn.mos.cms.futurecdn.net/D2D7op7jH9q7WirYadTe7-1920-80.jpg",
+      "summary": "Samsung's rumored four-phone lineup leaves just €100 between the Pro and Ultra, raising questions about how much value the new middle tier actually offers.",
+      "tags": [
+        "Samsung",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-6f68c41bb24e",
+      "title": "竹本青：【小米手环11 × 《原神》官宣全新联动，官网现已开启预约】 12月4日，小米与《原神》官宣全新联动。官方暂未公布…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-04",
+      "time": "13:58",
+      "publishedAt": "2026-12-04T13:58:28.000Z",
+      "url": "https://www.coolapk.com/feed/75428593",
+      "image": "http://image.coolapk.com/feed/2026/1204/21/4248714_9e0bbc9d_2706_8003_357@2000x2667.jpg",
+      "summary": "【小米手环11 × 《原神》官宣全新联动，官网现已开启预约】 12月4日，小米与《原神》官宣全新联动。官方暂未公布联动新品的具体信息，但小米商城已上架小米手环11 NFC（小米×原神）预约页面。 小米手环11 于今年9月发布，提供标准版、NFC版、陶瓷版等版本，首销289元起；采用1.72英寸AMOLED四等边屏，峰值亮度2000尼特，搭载澎湃OS 4系统…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-2128853c7268",
+      "title": "Top 5 upcoming smartphone launches in December 2026",
+      "source": "Gizmochina",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-04",
+      "time": "13:57",
+      "publishedAt": "2026-12-04T13:57:20.000Z",
+      "url": "https://www.gizmochina.com/2026/12/04/top-5-upcoming-smartphone-launches-in-december-2026/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Motorola-Signature-27-2-300x200.png?x77172",
+      "summary": "Here are the top 5 upcoming smartphone launches in December 2026, featuring flagship specs from OnePlus, Oppo, iQOO, and Motorola. The post Top 5 upcoming smartphone launches in D…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-7a983ee5b34f",
+      "title": "Galaxy S27 Ultra gets price hike in leaked prices, while the Pro looks pointless",
+      "source": "Android Police",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-04",
+      "time": "11:37",
+      "publishedAt": "2026-12-04T11:37:12.000Z",
+      "url": "https://www.androidpolice.com/samsung-galaxy-s27-prices-allegedly-leak-pro-should-be-worried/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/02/galaxy-s26-range-screen.JPG",
+      "summary": "Leaked prices for Samsung's new range have price hikes for the Ultra.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-dac2d2df02e4",
+      "title": "Pixel 11 Pro XL vs iPhone 18 Pro Max camera shootout: Which is the best pocket camera?",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-04",
+      "time": "11:00",
+      "publishedAt": "2026-12-04T11:00:33.000Z",
+      "url": "https://www.androidauthority.com/pixel-11-pro-xl-vs-iphone-18-pro-max-camera-3741698/",
+      "image": "",
+      "summary": "Let's find out which of the big US brands has the best camera phone this year.",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-cd98c77f84f8",
+      "title": "iPhone 18 Delays Linked to Memory Costs and Ternus Decisions",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-04",
+      "time": "10:09",
+      "publishedAt": "2026-12-04T10:09:49.000Z",
+      "url": "https://www.macrumors.com/2026/12/04/iphone-18-delays-memory-costs-ternus-decisions/",
+      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-ceramic-shield.jpg",
+      "summary": "Rising memory prices and strategic decisions by Apple CEO John Ternus are reportedly behind repeated delays to iPhone 18 production, according to the Weibo leaker known as \" Fixed…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
       ]
     },
     {
@@ -82,46 +322,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-adbfbeef46cc",
-      "title": "传三星 Galaxy S27 系列智能手机 2027 年 2 月发布，希腊市场起价 1149 欧元",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "08:25",
-      "publishedAt": "2026-12-04T08:25:31.000Z",
-      "url": "https://www.ithome.com/1/037/072.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/796c1eca-4963-4726-a3ec-fe7fb867ca55.jpg",
-      "summary": "IT之家 12 月 4 日消息，希腊媒体 Techmaniacs 当地时间 3 日报道称， 三星电子将于 2027 年 2 月发布 Galaxy S27 系列智能手机 ，开售时间则是同月下旬。 对于希腊市场，Galaxy S27 Ultra 将搭载高通骁龙 8 Elite Extreme Gen 6 处理器，起始配置售价为 1,650 欧元 （IT之家注：…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-05a0b09acf90",
-      "title": "vivo S70 系列手机官宣 12 月 14 日发布：田曦薇代言，提供闪光人像专业套装",
-      "source": "IT之家",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "08:22",
-      "publishedAt": "2026-12-04T08:22:27.000Z",
-      "url": "https://www.ithome.com/1/037/071.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/edcb6576-e0a6-4650-b6cd-cdccff793a12.png",
-      "summary": "IT之家 12 月 4 日消息，vivo 今日官宣 S70 系列手机定档 12 月 14 日 19:00 发布，官方海报显示，新机由田曦薇担任 S70 系列美学大使，提供闪光人像专业套装（需单独购买）。 据IT之家此前报道， vivo S70 系列手机已在各大电商平台开启预约 ， 分为 vivo S70、S70 旗舰版两款机型 。消息称 vivo S70…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "weibo-78489d612ecd",
       "title": "数码闲聊站：独家，子系Turbo又摸到一款新机，Z12 Turbo确定年后见，Z系列首个上…",
       "source": "数码闲聊站",
@@ -142,66 +342,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-445703f03a52",
-      "title": "华为手机“光环境检测”新特性上线：评估蓝光与频闪，一键生成孩子学习照明报告",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "07:39",
-      "publishedAt": "2026-12-04T07:39:51.000Z",
-      "url": "https://www.ithome.com/1/037/010.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/b3038316-814c-458b-b173-890a62116723.png",
-      "summary": "IT之家 12 月 4 日消息，华为手机官方今日宣布上线“光环境检测”新特性。该功能可一键检测孩子当前的学习环境，并生成专属的“光环境报告”，供家长参考后自主调整。 华为官方以“不做突兀的打扰，只给科学的建议”来描述该功能，主要面向孩子学习场景中的照明环境评估。 根据官方资料，光环境报告不仅关注光线明暗，还能对照明环境的蓝光风险、频闪等级、光照强度、环境色…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-44cdc70945a0",
-      "title": "消息称 2027 上半年某阔屏影像旗舰搭载四摄双潜望，预计为华为 Pura 100 Pro Max",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "07:24",
-      "publishedAt": "2026-12-04T07:24:50.000Z",
-      "url": "https://www.ithome.com/1/036/942.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/9ec17f45-fce4-48cd-bb3d-c353e223fd1e.png",
-      "summary": "IT之家 12 月 4 日消息，博主 @数码闲聊站 今日曝光 2027 年上半年阔屏影像旗舰部分规格，预计为华为 Pura 100 Pro Max。据其爆料，该机搭载四摄双潜望镜头，采用 50Mp 激进望远方案，搭载 10X 超长焦镜头。 在此之前，该博主曾透露，某厂影像旗舰阔直板机 BOE 新开屏测试中，配备 6.39 英寸 1.5K 2.5D 直屏，支…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-0acbe0218175",
-      "title": "竹本青：曝REDMI K100 Pro系列激活破125万，成下半年首个百万销量子系旗舰",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-04",
-      "time": "07:23",
-      "publishedAt": "2026-12-04T07:23:02.000Z",
-      "url": "https://www.coolapk.com/feed/75422196",
-      "image": "http://image.coolapk.com/feed/2026/1204/15/4248714_ec487b88_8930_8639_428@1272x475.jpg",
-      "summary": "【曝REDMI K100 Pro系列 累计激活破125万，成为下半年首个百万销量子系旗舰】 12月4日，据数码闲聊站披露数据，REDMI K100 Pro系列 两款机型的累计激活销量已超过125万台，成为了今年下半年首个达成百万激活销量的子系旗舰。 其中，Pro版本实销均价3900元以上，Pro Max版本实销均价4600元以上。 ————————————…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-f885cad09317",
       "title": "Pixel 11 buyers are receiving empty boxes and struggling to get refunds",
       "source": "Android Authority",
@@ -217,46 +357,6 @@ window.phoneRadarAuto = {
       "summary": "Holiday shoppers are facing an unexpected delivery nightmare.",
       "tags": [
         "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-97e78d35c64e",
-      "title": "消息称小米 REDMI K100 Pro 系列手机累计激活超 125 万，是下半年首个达成百万激活销量的子系旗舰",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "07:17",
-      "publishedAt": "2026-12-04T07:17:02.000Z",
-      "url": "https://www.ithome.com/1/036/930.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/f689e10a-b3d4-426f-be71-488e5d408207.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 4 日消息，博主 @数码闲聊站 今日透露， REDMI K100 Pro 系列两款机型累计激活超 125 万，是 下半年首个达成百万激活销量的子系旗舰 。 其中，REDMI K100 Pro 实销均价超 3900 元， REDMI K100 Pro Max 实销均价超 4600 元。 据IT之家此前报道，8 月 11 日， 小米 RED…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-883b52220e64",
-      "title": "荣耀官宣 Magic9 Pro Max 新年限定红色，本月亮相",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "07:07",
-      "publishedAt": "2026-12-04T07:07:06.000Z",
-      "url": "https://www.ithome.com/1/036/927.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/4e9dbf7e-513f-4505-b850-c64219d1b5b8.png",
-      "summary": "IT之家 12 月 4 日消息，荣耀全球首席营销官关海涛今日宣布， 荣耀 Magic9 Pro Max 将推出新年限定红色，并透露该配色将于本月举行的全球粉丝年会和第一届影像创作者年会上正式亮相。 此前，荣耀MagicOS 已上线名为“赤光”的动态主题，整体以红色为主。关海涛表示，不少网友已经猜到了新主题与新配色之间的关联，并向大家送上新年祝福。 此外，关…",
-      "tags": [
-        "HONOR",
         "爆料",
         "自动抓取"
       ]
@@ -302,26 +402,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "x-2636bf24f168",
-      "title": "Apple Club：Apple says over 400,000 apps are a…",
-      "source": "Apple Club",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-04",
-      "time": "06:24",
-      "publishedAt": "2026-12-04T06:24:21.000Z",
-      "url": "https://x.com/ApplesClubs/status/2128737150552494506",
-      "image": "https://pbs.twimg.com/media/HYrLJcuaEAAbFb7?format=jpg&name=orig",
-      "summary": "Apple says over 400,000 apps are already optimized for iPhone Duo. That's a pretty strong start!",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "X"
-      ]
-    },
-    {
       "id": "auto-b55144bbe777",
       "title": "Official: Vivo S70 series launching on December 14",
       "source": "Gizmochina",
@@ -342,26 +422,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-48537df9d71e",
-      "title": "竹本青：曝安卓阵营规划中端阔直板：主打影音娱乐",
-      "source": "竹本青",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-04",
-      "time": "04:14",
-      "publishedAt": "2026-12-04T04:14:02.000Z",
-      "url": "https://www.coolapk.com/feed/75419568",
-      "image": "http://image.coolapk.com/feed/2026/1204/12/4248714_97b06755_7641_4123_801@1272x346.jpg",
-      "summary": "【曝安卓阵营规划 中端阔直板：主打影音娱乐，2K-3K价位段】 12月4日，数码闲聊站爆料，安卓阵营目前规划有三款中端阔直板机型，屏幕比例采用16:9，覆盖2000-3000元价位段，主打影音娱乐。 在硬件方面，屏幕表现较为突出，其余配置则相对常规。 #今日热点# #数码日常# #ColorOS17#",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-dfff7c499df2",
       "title": "Xiaomi 18 makes its first benchmark debut days ahead of official launch",
       "source": "Gizmochina",
@@ -379,26 +439,6 @@ window.phoneRadarAuto = {
         "Xiaomi",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-b1568f9fe460",
-      "title": "竹本青：上周国内手机市场份额曝光：华为反超苹果登顶",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-04",
-      "time": "04:04",
-      "publishedAt": "2026-12-04T04:04:30.000Z",
-      "url": "https://www.coolapk.com/feed/75419427",
-      "image": "http://image.coolapk.com/feed/2026/1204/12/4248714_c2c8405d_7069_7547_607@1271x925.jpg",
-      "summary": "【上周（W48）国内手机市场份额曝光：华为反超苹果登顶，荣耀升至第三】 ● 2026 W48：大盘略微下跌 1.华为 —— 22.8%（含OSTA 0.2%） 2.苹果 —— 21.0% 3.荣耀 —— 15.1% 4.OPPO —— 13.5%（含一加 2.3%，realme 0.2%） 5.小米 —— 12.1% 6.vivo —— 12.0%（含iQ…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -482,28 +522,8 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "x-aff45119c07f",
-      "title": "Apple Club：iPhone 20 Pro concept with a left-…",
-      "source": "Apple Club",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-04",
-      "time": "00:52",
-      "publishedAt": "2026-12-04T00:52:38.000Z",
-      "url": "https://x.com/ApplesClubs/status/2128653670854332439",
-      "image": "https://pbs.twimg.com/media/HYp_OVdagAAK5em?format=jpg&name=orig",
-      "summary": "iPhone 20 Pro concept with a left-aligned Dynamic Island and a Duo-like status bar. Interesting design direction!",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "X"
-      ]
-    },
-    {
-      "id": "newsnow-233bd811cf36",
-      "title": "社区速递 166｜柯尼卡胶片机、iPhone Duo 体验与假期省钱实操大赏",
+      "id": "newsnow-8631f38a7a2e",
+      "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
       "source": "少数派热榜",
       "brand": "iPhone",
       "model": "iPhone 相关机型",
@@ -512,9 +532,9 @@ window.phoneRadarAuto = {
       "date": "2026-12-04",
       "time": "",
       "publishedAt": "",
-      "url": "https://sspai.com/post/119184",
+      "url": "https://sspai.com/post/119862",
       "image": "",
-      "summary": "社区速递 166｜柯尼卡胶片机、iPhone Duo 体验与假期省钱实操大赏",
+      "summary": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
       "tags": [
         "iPhone",
         "评测",
@@ -562,21 +582,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-a0cf387cbd16",
-      "title": "微信iOS新版本全面适配 iPhone Duo",
+      "id": "newsnow-37e72dad00d1",
+      "title": "这小米18不是和oppofindx9spro一样的机器吗？这oppo现在的价格还便宜一半，",
       "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-04",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75409006",
+      "url": "https://www.coolapk.com/feed/75416719",
       "image": "",
-      "summary": "微信iOS新版本全面适配 iPhone Duo",
+      "summary": "这小米18不是和oppofindx9spro一样的机器吗？这oppo现在的价格还便宜一半，",
       "tags": [
-        "iPhone",
+        "Xiaomi",
         "爆料",
         "NewsNow"
       ]
@@ -602,21 +622,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-37e72dad00d1",
-      "title": "这小米18不是和oppofindx9spro一样的机器吗？这oppo现在的价格还便宜一半，",
+      "id": "newsnow-a0cf387cbd16",
+      "title": "微信iOS新版本全面适配 iPhone Duo",
       "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-04",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75416719",
+      "url": "https://www.coolapk.com/feed/75409006",
       "image": "",
-      "summary": "这小米18不是和oppofindx9spro一样的机器吗？这oppo现在的价格还便宜一半，",
+      "summary": "微信iOS新版本全面适配 iPhone Duo",
       "tags": [
-        "Xiaomi",
+        "iPhone",
         "爆料",
         "NewsNow"
       ]
@@ -638,6 +658,26 @@ window.phoneRadarAuto = {
       "tags": [
         "OPPO",
         "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-de44c413bec3",
+      "title": "在目前手机横行的时代，出门旅游带单反相机，并挂一个 70-200 这样的粗大镜头，是否显得可笑呢？",
+      "source": "知乎热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "市场报告",
+      "trust": "媒体汇总",
+      "date": "2026-12-04",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.zhihu.com/question/2109048497232146751",
+      "image": "",
+      "summary": "在目前手机横行的时代，出门旅游带单反相机，并挂一个 70-200 这样的粗大镜头，是否显得可笑呢？",
+      "tags": [
+        "行业",
+        "市场报告",
         "NewsNow"
       ]
     },
