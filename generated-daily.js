@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-04T19:02:23.564Z",
-  "issueDate": "2026-12-04",
-  "issue": "VOL.261204",
+  "updatedAt": "2026-12-05T02:25:43.419Z",
+  "issueDate": "2026-12-05",
+  "issue": "VOL.261205",
   "title": "手机情报日报",
-  "intro": "今日筛出 8 条重点，其中 8 条是重点爆料，包含 7 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 9 条重点，其中 8 条是重点爆料，包含 4 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 8,
-    "iphone": 7,
+    "total": 9,
+    "iphone": 4,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -18,29 +18,6 @@ window.phoneRadarDaily = {
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
         {
-          "id": "auto-7cd4b7d96ec4",
-          "title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
-          "originalTitle": "",
-          "source": "爱范儿",
-          "brand": "iPhone",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-03",
-          "time": "11:58",
-          "publishedAt": "2026-12-03T11:58:40.000Z",
-          "url": "https://www.ifanr.com/1698183?utm_source=rss&utm_medium=rss&utm_campaign",
-          "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/MVIMG_20261203_182323-scaled.jpg",
-          "verdict": "先看",
-          "takeaway": "告别屏幕公摊",
-          "detail": "告别屏幕公摊",
-          "keyPoints": [
-            "屏幕形态"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
           "id": "x-73315225d9bd",
           "title": "iPhone 相关消息",
           "originalTitle": "",
@@ -48,9 +25,9 @@ window.phoneRadarDaily = {
           "brand": "iPhone",
           "type": "爆料",
           "trust": "高关注爆料源",
-          "date": "2026-12-04",
-          "time": "19:02",
-          "publishedAt": "2026-12-04T19:02:23.564Z",
+          "date": "2026-12-05",
+          "time": "02:25",
+          "publishedAt": "2026-12-05T02:25:43.419Z",
           "url": "https://x.com/ApplesClubs/status/2100574601294348508",
           "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
           "verdict": "先看",
@@ -87,26 +64,25 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "weibo-19f71ab403e0",
-          "title": "数码闲聊站：2027年安卓阵营规划的阔屏高配旗舰较少，Pro Max大部分还是19.5:9…",
+          "id": "auto-0dee4a5c04e7",
+          "title": "iPhone 系统功能 / AI 体验相关消息",
           "originalTitle": "",
-          "source": "数码闲聊站",
+          "source": "MacRumors",
           "brand": "iPhone",
           "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-03",
-          "time": "08:06",
-          "publishedAt": "2026-12-03T08:06:11.000Z",
-          "url": "https://weibo.com/6048569942/RueUIAh5v",
-          "image": "",
+          "trust": "媒体汇总",
+          "date": "2026-12-04",
+          "time": "20:58",
+          "publishedAt": "2026-12-04T20:58:30.000Z",
+          "url": "https://www.macrumors.com/review/bmx-solidsafe-duo-power-bank/",
+          "image": "https://images.macrumors.com/article-new/2026/12/solidsafe-duo-box.jpg",
           "verdict": "先看",
-          "takeaway": "2027年安卓阵营规划的阔屏高配旗舰较少，Pro Max大部分还是19.5:9常规比例，但部分厂商可能会紧跟苹果上「无边四曲屏」，这也算新形态？ 阔屏新机会有旗舰线，初步定位低于Pro Max。",
-          "detail": "2027年安卓阵营规划的阔屏高配旗舰较少，Pro Max大部分还是19.5:9常规比例，但部分厂商可能会紧跟苹果上「无边四曲屏」，这也算新形态？ 阔屏新机会有旗舰线，初步定位低于Pro Max。",
+          "takeaway": "iPhone 有系统功能或 AI 体验更新，适合关注后续是否影响日常使用。",
+          "detail": "iPhone 系统功能 / AI 体验相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
-            "屏幕形态",
-            "爆料来源"
+            "爆料"
           ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
@@ -128,53 +104,6 @@ window.phoneRadarDaily = {
           "detail": "iPhone 18 价格 / 成本相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
             "成本 / 价格",
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-3e32cfcfa0a7",
-          "title": "iPhone 价格 / 成本相关消息",
-          "originalTitle": "",
-          "source": "MacRumors",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-03",
-          "time": "19:14",
-          "publishedAt": "2026-12-03T19:14:33.000Z",
-          "url": "https://www.macrumors.com/2026/12/03/cyber-week-iphone-deals/",
-          "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-blue-holiday.jpeg",
-          "verdict": "先看",
-          "takeaway": "iPhone 价格 / 成本相关消息。如果涉及订阅、售价或硬件成本，才需要进一步看细节。",
-          "detail": "iPhone 价格 / 成本相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "成本 / 价格"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-e299da462afd",
-          "title": "iPhone 20 Pro 对比 iPhone 18 Pro：差异整理",
-          "originalTitle": "",
-          "source": "Gizmochina",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-03",
-          "time": "11:10",
-          "publishedAt": "2026-12-03T11:10:04.000Z",
-          "url": "https://www.gizmochina.com/2026/12/03/iphone-20-pro-vs-iphone-18-pro-what-the-anniversary-model-changes/",
-          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/iphone-20-pro-vs-iphone-18-pro-300x169.webp?x77172",
-          "verdict": "先看",
-          "takeaway": "iPhone 20 Pro 对比 iPhone 18 Pro：重点看定位、配置差异和价格差，判断是否值得等更高端型号。",
-          "detail": "iPhone 20 Pro 对比 iPhone 18 Pro 的差异整理。重点看两款机型的定位、影像规格、屏幕尺寸、价格区间和发布时间是否拉开差距。",
-          "keyPoints": [
-            "屏幕形态",
             "爆料来源"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
@@ -204,6 +133,105 @@ window.phoneRadarDaily = {
           "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-de0eba486a52",
+          "title": "HTC 代工版本谷歌 Pixel 2 XL 原型工程机曝光，采用与标准版一致的后摄设计",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Pixel",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-05",
+          "time": "00:34",
+          "publishedAt": "2026-12-05T00:34:34.000Z",
+          "url": "https://www.ithome.com/1/037/346.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/38be7c80-1d24-4b09-a941-8220f394a3a9.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 5 日消息，一位爱好者 LCDMura 在 Reddit 论坛分享了几张尚未正式发布的 Pixel 2 XL 工程样机照片。与最终上市的版本不同，这款原型机由 HTC 负责制造，除了机身尺寸更大之外，其内部配置和外观设计均与普通版 Pixel 2 基本一致。 要理解这一设计背后的原因，还需要回顾一下 Pixel 2 系列的研发历史。第一…",
+          "detail": "IT之家 12 月 5 日消息，一位爱好者 LCDMura 在 Reddit 论坛分享了几张尚未正式发布的 Pixel 2 XL 工程样机照片。与最终上市的版本不同，这款原型机由 HTC 负责制造，除了机身尺寸更大之外，其内部配置和外观设计均与普通版 Pixel 2 基本一致。 要理解这一设计背后的原因，还需要回顾一下 Pixel 2 系列的研发历史。第一…",
+          "keyPoints": [
+            "外观 / 配色 / 尺寸"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-b040a1a191f9",
+          "title": "告别 Pixel 独占：谷歌向小米 18 Pro 系列、OPPO Find X10 系列等手机开放“轻触分享”",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-05",
+          "time": "00:00",
+          "publishedAt": "2026-12-05T00:00:29.000Z",
+          "url": "https://www.ithome.com/1/037/337.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/acc2628f-9950-4238-b8e0-9e3277fab34b.gif",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Android Drop 功能更新中，谷歌进一步推广“轻触分享”（Tap to Share）功能，告别 Pixel 手机独占，扩展到小米 17、小米 18 Pro 系列， OPPO Find X10 系列以及摩托罗拉 Sig…",
+          "detail": "IT之家 12 月 5 日消息，科技媒体 Android Central 昨日（12 月 4 日）发布博文，报道称在 12 月推送的 Android Drop 功能更新中，谷歌进一步推广“轻触分享”（Tap to Share）功能，告别 Pixel 手机独占，扩展到小米 17、小米 18 Pro 系列， OPPO Find X10 系列以及摩托罗拉 Sig…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-1683670bab17",
+          "title": "iQOO 16s 手机首秀“矢量”设计语言：流光背板主打钛金属质感",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "vivo",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-04",
+          "time": "23:24",
+          "publishedAt": "2026-12-04T23:24:39.000Z",
+          "url": "https://www.ithome.com/1/037/332.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/95098b55-9492-4ff0-b080-b543ce9518f2.png?x-bce-process=image/format,f_auto",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文， 报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。 根据曝光的渲染图，iQOO 16s 手机采用浅银色机身，背部布满几何图案，摄像头模组位于左上角。 工艺方面，iQOO 16s 手机为了提升耐用性， 背…",
+          "detail": "IT之家 12 月 5 日消息，科技媒体 smartprix 昨日（12 月 4 日）发布博文， 报道称 iQOO 16s 手机将引入名为“Vector”（矢量）的全新设计语言，关键词是精准、细节与独特性。 根据曝光的渲染图，iQOO 16s 手机采用浅银色机身，背部布满几何图案，摄像头模组位于左上角。 工艺方面，iQOO 16s 手机为了提升耐用性， 背…",
+          "keyPoints": [
+            "外观 / 配色 / 尺寸"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "行业趋势",
+      "hint": "看方向，不急着当购买依据。",
+      "items": [
+        {
+          "id": "newsnow-02520c0925ef",
+          "title": "这小米18不是和oppofindx9spro一样的机器吗？这oppo现在的价格还便宜一半，",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-05",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75416719",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "这小米18不是和oppofindx9spro一样的机器吗？这oppo现在的价格还便宜一半，",
+          "detail": "这小米18不是和oppofindx9spro一样的机器吗？这oppo现在的价格还便宜一半，",
+          "keyPoints": [
+            "成本 / 价格"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "影响购买预算，值得先看。",
+          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     }
