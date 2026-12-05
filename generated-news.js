@@ -1,5 +1,5 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-05T13:18:17.079Z",
+  "updatedAt": "2026-12-05T21:53:15.854Z",
   "news": [
     {
       "id": "x-73315225d9bd",
@@ -10,8 +10,8 @@ window.phoneRadarAuto = {
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-05",
-      "time": "13:18",
-      "publishedAt": "2026-12-05T13:18:17.079Z",
+      "time": "21:53",
+      "publishedAt": "2026-12-05T21:53:15.854Z",
       "url": "https://x.com/ApplesClubs/status/2100574601294348508",
       "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
       "summary": "Apple CEOs and their iconic iPhones",
@@ -19,6 +19,46 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "X"
+      ]
+    },
+    {
+      "id": "auto-ef3f3c8ab361",
+      "title": "Galaxy S27 Ultra's brightest upgrade could be the one nobody's talking about",
+      "source": "Android Police",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-05",
+      "time": "15:10",
+      "publishedAt": "2026-12-05T15:10:58.000Z",
+      "url": "https://www.androidpolice.com/samsung-give-galaxy-s27-ultra-brightest-upgrade-could-be-one-nobody-talking-about/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-quick-settings.JPG",
+      "summary": "Samsung could finally give the next Ultra a real display boost",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-5beca512ec5f",
+      "title": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-05",
+      "time": "14:00",
+      "publishedAt": "2026-12-05T14:00:12.000Z",
+      "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
+      "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-05.jpg",
+      "summary": "2026 is rapidly drawing to a close, with Black Friday and Cyber Week now in the rearview mirror and Apple seemingly having released its final hardware products of the year this we…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
       ]
     },
     {
@@ -142,26 +182,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-f71a75b07c9c",
-      "title": "Galaxy S27 series launch timeframe, European prices revealed in new leak",
-      "source": "Gizmochina",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-05",
-      "time": "08:53",
-      "publishedAt": "2026-12-05T08:53:30.000Z",
-      "url": "https://www.gizmochina.com/2026/12/05/galaxy-s27-series-tipped-to-launch-in-february-2027-starting-at-e1149/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-launch-timeframe-300x169.jpg?x77172",
-      "summary": "According to Greek publication Techmaniacs, Samsung will announce the Galaxy S27 series in February 2027, with sales expected to begin in the second half of the month. The post Ga…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "x-7fdfb24b9812",
       "title": "Apple Club：Apple’s first dual-camera iPhone v…",
       "source": "Apple Club",
@@ -179,26 +199,6 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "X"
-      ]
-    },
-    {
-      "id": "coolapk-user-5d5f8f033537",
-      "title": "竹本青：博主称华为Pura X View出货量破150万台，星芒卖得一般",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-05",
-      "time": "05:44",
-      "publishedAt": "2026-12-05T05:44:10.000Z",
-      "url": "https://www.coolapk.com/feed/75438636",
-      "image": "http://image.coolapk.com/feed/2026/1205/13/4248714_08efdc5e_9449_7732_429@1272x481.jpg",
-      "summary": "【博主称华为Pura X View出货量破150万台，星芒O1 Pro卖得一般】 12月5日，据数码闲聊站爆料，华为Pura X View阔直板平销期仍跻身周榜TOP3，排名仅次于苹果18系列；当前出货量已突破150万台，预计本月将达到200万台。 该博主还提到，同定位的星芒OSTA O1 Pro阔直板卖得一般，核心原因在于与华为同类产品差价过小，且新品牌…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -242,46 +242,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "x-cba1b8ccfb9c",
-      "title": "Apple Club：🚨 iPhone 18 Production Delays Rep…",
-      "source": "Apple Club",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-05",
-      "time": "04:53",
-      "publishedAt": "2026-12-05T04:53:59.000Z",
-      "url": "https://x.com/ApplesClubs/status/2129076795903455659",
-      "image": "https://pbs.twimg.com/media/HYwADq-aUAAlNz0?format=jpg&name=orig",
-      "summary": "🚨 iPhone 18 Production Delays Reportedly Linked to Rising Memory Costs",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "X"
-      ]
-    },
-    {
-      "id": "auto-58e71065477b",
-      "title": "Motorola's wide Razr Flex 27 could fix what Samsung got wrong with the Galaxy Z Fold 8",
-      "source": "Android Police",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-05",
-      "time": "04:16",
-      "publishedAt": "2026-12-05T04:16:20.000Z",
-      "url": "https://www.androidpolice.com/motorola-wide-razr-flex-27-could-fix-what-samsung-got-wrong-with-galaxy-z-fold-8/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/07/motorola-razr-fold-closing-hand-1.JPG",
-      "summary": "A passport-size Razr could undercut the Fold 8 on price",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "weibo-4f338fcffc76",
       "title": "数码闲聊站：欧加系明年新机的尺寸也很丰富，6.35\"16:9阔直板、6.89\"2K超高刷新…",
       "source": "数码闲聊站",
@@ -299,46 +259,6 @@ window.phoneRadarAuto = {
         "行业",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "coolapk-user-af5495dbd39d",
-      "title": "竹本青：2026《鸿蒙星光盛典》全阵容公布，12月5日晚深圳开演",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-05",
-      "time": "02:25",
-      "publishedAt": "2026-12-05T02:25:03.000Z",
-      "url": "https://www.coolapk.com/feed/75435127",
-      "image": "http://image.coolapk.com/feed/2026/1205/10/4248714_ff98a228_7501_8937_358@888x9340.jpg",
-      "summary": "【2026《鸿蒙星光盛典》全阵容公布，今晚深圳开演】 12月5日，央视频发布2026《鸿蒙星光盛典》全阵容及节目单。盛典以\"在一起，向未来\"为主题，即将于今晚19:00开演，并通过央视频、央视新闻、抖音、快手、B站等头部平台同步直播。 据介绍，本次盛典由马凡舒、撒贝宁、尼格买提、万茜主持，表演嘉宾包括孙楠、李宇春、齐豫、单依纯、新裤子乐队、海来阿木等人。…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-7d1b9d4b0832",
-      "title": "竹本青：【小米18 标准版 跑分曝光：单核3263/多核10406分，骁龙8 Elite Gen6处理器】 ● 骁龙8 E…",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-05",
-      "time": "01:13",
-      "publishedAt": "2026-12-05T01:13:39.000Z",
-      "url": "https://www.coolapk.com/feed/75434031",
-      "image": "http://image.coolapk.com/feed/2026/1205/09/4248714_31b13b68_3847_9957_930@1271x1796.jpg",
-      "summary": "【小米18 标准版 跑分曝光：单核3263/多核10406分，骁龙8 Elite Gen6处理器】 ● 骁龙8 Elite Gen6+LPDDR5X ● 6.4\"1.5K LIPO四等边直屏（无硬件级防窥） ● 单核3263／多核10406分（GB7.1.0） ● 影像： 主摄｜200MP 1/1.28\" 光影猎人960 潜望｜200MP 1/1.56\"…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -382,6 +302,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-1a802658daa2",
+      "title": "想买一个苹果手机，想买个二手便宜的，兄弟们你们感觉苹果真的很好吗？他们都说什么软件适配好，看抖音这些清晰度都高很多，但是我感觉总是有点太贵了，有点不划算啊[笑哭]，也是自己没钱吧，要是有钱我真想把每个手机都买一个玩玩，看他们说苹果信号差会耗电快",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-05",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75442803",
+      "image": "",
+      "summary": "想买一个苹果手机，想买个二手便宜的，兄弟们你们感觉苹果真的很好吗？他们都说什么软件适配好，看抖音这些清晰度都高很多，但是我感觉总是有点太贵了，有点不划算啊[笑哭]，也是自己没钱吧，要是有钱我真想把每个手机都买一个玩玩，看他们说苹果信号差会耗电快",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-e2c442470120",
       "title": "58开头的pm，越来越香了，双十二2000块捡一个骁龙8e的手机打配合，算下来价格也还可以[受虐滑稽][受虐滑稽]",
       "source": "酷安热榜",
@@ -397,6 +337,46 @@ window.phoneRadarAuto = {
       "summary": "58开头的pm，越来越香了，双十二2000块捡一个骁龙8e的手机打配合，算下来价格也还可以[受虐滑稽][受虐滑稽]",
       "tags": [
         "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-0d3cc56acbd8",
+      "title": "华为鸿蒙优势已一去不复返！买华为就是贪图其无广告，不恶心！现在广告越来越多！！看几集弹一下，还要等秒！#鸿蒙7# #华为Mate80ProMax# #华为Mate90ProMax#",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-05",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75440158",
+      "image": "",
+      "summary": "华为鸿蒙优势已一去不复返！买华为就是贪图其无广告，不恶心！现在广告越来越多！！看几集弹一下，还要等秒！#鸿蒙7# #华为Mate80ProMax# #华为Mate90ProMax#",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-5f1783b6698a",
+      "title": "#鸿蒙7# #华为鸿蒙# #华为Mate80ProMax#",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-05",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75448889",
+      "image": "",
+      "summary": "#鸿蒙7# #华为鸿蒙# #华为Mate80ProMax#",
+      "tags": [
+        "Huawei",
         "爆料",
         "NewsNow"
       ]
@@ -442,41 +422,41 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-22531f961305",
-      "title": "不知道各位宿舍有没有这样一个人，就是可以为了考研学习，然后不洗衣服不洗澡，身上特别臭，室友给他说呢，他就把你的话当个屁，装没听见，全班都知道他身上臭的有多恐怖，我这个人常年鼻炎基本上一半鼻孔堵住，都能闻到，常年班上同学准备一个口罩，因为害怕和他坐一堆，他一走进宿舍，我都要跑出宿舍透气这种，等他进他那个帐篷一样的窗帘里面，我才敢进去，好不夸张，说实话真的遇到这种人也是倒霉啊#酷安夜话# #OPPOFindX8Ultra# #一加13#",
+      "id": "newsnow-5d7ad7f08d6f",
+      "title": "荣耀你什么意思，什么烂钱都要？天天给我负一屏搞这种约 p 软件，想引导我干什么？[汗][汗][汗][发怒][发怒][发怒]#MagicOS11# #MagicOS10# @荣耀客服小耀 #荣耀Magic8Pro#",
       "source": "酷安热榜",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-05",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75412739",
+      "url": "https://www.coolapk.com/feed/75417925",
       "image": "",
-      "summary": "不知道各位宿舍有没有这样一个人，就是可以为了考研学习，然后不洗衣服不洗澡，身上特别臭，室友给他说呢，他就把你的话当个屁，装没听见，全班都知道他身上臭的有多恐怖，我这个人常年鼻炎基本上一半鼻孔堵住，都能闻到，常年班上同学准备一个口罩，因为害怕和他坐一堆，他一走进宿舍，我都要跑出宿舍透气这种，等他进他那个帐篷一样的窗帘里面，我才敢进去，好不夸张，说实话真的遇到…",
+      "summary": "荣耀你什么意思，什么烂钱都要？天天给我负一屏搞这种约 p 软件，想引导我干什么？[汗][汗][汗][发怒][发怒][发怒]#MagicOS11# #MagicOS10# @荣耀客服小耀 #荣耀Magic8Pro#",
       "tags": [
-        "OPPO",
+        "HONOR",
         "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "newsnow-9de58acdba7f",
-      "title": "头等舱第一排几乎全是iPhoneDuo",
-      "source": "微博热搜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
+      "id": "newsnow-c78a30e82f59",
+      "title": "博主称华为Pura X View出货量破150万台，星芒卖得一般",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
       "type": "爆料",
-      "trust": "待验证",
+      "trust": "高关注爆料源",
       "date": "2026-12-05",
       "time": "",
       "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%B4%E7%AD%89%E8%88%B1%E7%AC%AC%E4%B8%80%E6%8E%92%E5%87%A0%E4%B9%8E%E5%85%A8%E6%98%AFiPhoneDuo%23&t=31&band_rank=25&Refer=top",
+      "url": "https://www.coolapk.com/feed/75438636",
       "image": "",
-      "summary": "头等舱第一排几乎全是iPhoneDuo",
+      "summary": "博主称华为Pura X View出货量破150万台，星芒卖得一般",
       "tags": [
-        "iPhone",
+        "Huawei",
         "爆料",
         "NewsNow"
       ]
@@ -622,26 +602,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-ffa9492ae44e",
-      "title": "OnePlus’ upcoming sub-flagship spotted running last year’s Snapdragon chip",
-      "source": "Gizmochina",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "17:06",
-      "publishedAt": "2026-12-04T17:06:32.000Z",
-      "url": "https://www.gizmochina.com/2026/12/04/oneplus-upcoming-sub-flagship-spotted-running-last-years-snapdragon-chip/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2025/12/OnePlus-Turbo-6-300x169.jpg?x77172",
-      "summary": "OnePlus is preparing to close out its 2026 product lineup with the Turbo 7 series, and the first benchmark results for its expected Pro model have now surfaced online. A phone car…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-f7793800ed64",
       "title": "Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro",
       "source": "9to5Google",
@@ -678,26 +638,6 @@ window.phoneRadarAuto = {
       "tags": [
         "Samsung",
         "评测",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-2128853c7268",
-      "title": "Top 5 upcoming smartphone launches in December 2026",
-      "source": "Gizmochina",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "13:57",
-      "publishedAt": "2026-12-04T13:57:20.000Z",
-      "url": "https://www.gizmochina.com/2026/12/04/top-5-upcoming-smartphone-launches-in-december-2026/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Motorola-Signature-27-2-300x200.png?x77172",
-      "summary": "Here are the top 5 upcoming smartphone launches in December 2026, featuring flagship specs from OnePlus, Oppo, iQOO, and Motorola. The post Top 5 upcoming smartphone launches in D…",
-      "tags": [
-        "OPPO",
-        "爆料",
         "自动抓取"
       ]
     },
@@ -759,26 +699,6 @@ window.phoneRadarAuto = {
         "OPPO",
         "爆料",
         "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-83162bbf7b4f",
-      "title": "OnePlus’ upcoming phone will have a higher refresh rate than any Samsung or iPhone flagship",
-      "source": "Gizmochina",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "08:34",
-      "publishedAt": "2026-12-04T08:34:06.000Z",
-      "url": "https://www.gizmochina.com/2026/12/04/oneplus-turbo-7-prooneplus-turbo-7-pro-165hz-185hz-refresh-rate-galaxy-iphone-165hz-185hz-refresh-rate-galaxy-iphone/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2025/12/OnePlus-Turbo-6-300x169.jpg?x77172",
-      "summary": "The OnePlus Turbo 7 Pro is tipped to feature a higher refresh rate than any iPhone or Galaxy flagship on the market. According to tipster Digital Chat Station, the phone will supp…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
       ]
     },
     {
@@ -859,46 +779,6 @@ window.phoneRadarAuto = {
         "Xiaomi",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "auto-b55144bbe777",
-      "title": "Official: Vivo S70 series launching on December 14",
-      "source": "Gizmochina",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "04:28",
-      "publishedAt": "2026-12-04T04:28:35.000Z",
-      "url": "https://www.gizmochina.com/2026/12/04/vivo-s70-series-launch-date-december-14/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/featured-1200x675-20-300x169.jpg?x77172",
-      "summary": "Vivo has officially confirmed that the S70 series launches on December 14 in China. Reservations were already open, and earlier coverage had sketched a mid-range follow-up with a…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-dfff7c499df2",
-      "title": "Xiaomi 18 makes its first benchmark debut days ahead of official launch",
-      "source": "Gizmochina",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-04",
-      "time": "04:09",
-      "publishedAt": "2026-12-04T04:09:29.000Z",
-      "url": "https://www.gizmochina.com/2026/12/04/xiaomi-18-makes-its-first-benchmark-debut-days-ahead-of-official-launch/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-18-Design-Reveal-300x200.jpg?x77172",
-      "summary": "Xiaomi showed off the Xiaomi 18 yesterday, also boasting about its camera hardware and images from it. The flagship has now made its first appearance on Geekbench, confirming the…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
       ]
     },
     {
