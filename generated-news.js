@@ -1,5 +1,5 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-06T13:27:56.340Z",
+  "updatedAt": "2026-12-06T21:52:03.113Z",
   "news": [
     {
       "id": "x-73315225d9bd",
@@ -10,8 +10,8 @@ window.phoneRadarAuto = {
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-06",
-      "time": "13:27",
-      "publishedAt": "2026-12-06T13:27:56.340Z",
+      "time": "21:52",
+      "publishedAt": "2026-12-06T21:52:03.113Z",
       "url": "https://x.com/ApplesClubs/status/2100574601294348508",
       "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
       "summary": "Apple CEOs and their iconic iPhones",
@@ -19,6 +19,126 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "X"
+      ]
+    },
+    {
+      "id": "x-cd11f0fe5570",
+      "title": "Apple Club：iPhone 20 Pro Max could bring Appl…",
+      "source": "Apple Club",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-06",
+      "time": "18:42",
+      "publishedAt": "2026-12-06T18:42:20.000Z",
+      "url": "https://x.com/ApplesClubs/status/2129647648089264542",
+      "image": "https://pbs.twimg.com/media/HY4HM5qb0AEHd5I?format=jpg&name=orig",
+      "summary": "iPhone 20 Pro Max could bring Apple's biggest battery upgrade yet! 👀 iPhone 16 Pro Max: 4,685mAh iPhone 17 Pro Max: 5,088mAh iPhone 18 Pro Max: 5,567mAh iPhone 20 Pro Max: 6,000m…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "X"
+      ]
+    },
+    {
+      "id": "auto-7c5a825a46b0",
+      "title": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-06",
+      "time": "17:49",
+      "publishedAt": "2026-12-06T17:49:42.000Z",
+      "url": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/",
+      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-pro-max-techwoven.jpeg",
+      "summary": "In 2023, Apple stopped selling leather accessories and introduced a replacement material called \"FineWoven,\" but iPhone cases using this fabric were prone to scratches and stains…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "x-3eb06bb847d7",
+      "title": "Apple Club：iPhone 18 could bring some major u…",
+      "source": "Apple Club",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-06",
+      "time": "17:03",
+      "publishedAt": "2026-12-06T17:03:42.000Z",
+      "url": "https://x.com/ApplesClubs/status/2129622823505428934",
+      "image": "https://pbs.twimg.com/media/HY3wqm8bYAAfTxs?format=jpg&name=orig",
+      "summary": "iPhone 18 could bring some major upgrades over the iPhone 17!",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "X"
+      ]
+    },
+    {
+      "id": "auto-8cf4639962c1",
+      "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-06",
+      "time": "15:44",
+      "publishedAt": "2026-12-06T15:44:17.000Z",
+      "url": "https://www.ithome.com/1/037/793.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c0c3c80a-1b3e-408f-a6b8-5e662b9f0bf1.png",
+      "summary": "IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。 IT之家从文中获悉，古尔曼提到，与 2007 年苹果为…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-866d785c3f82",
+      "title": "Apple developing new fake leather material to replace TechWoven: report",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-06",
+      "time": "15:21",
+      "publishedAt": "2026-12-06T15:21:36.000Z",
+      "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Apple-TechWoven-iPhone-18-Pro.jpg?quality=82&strip=all&w=1600",
+      "summary": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories. The new fa…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-dab6c262ac75",
+      "title": "竹本青：【消息称SK海力士明年将暂停生产24GB LPDDR5X移动端内存】 12月6日，据韩媒《每日经济新闻》援引半导体…",
+      "source": "竹本青",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-06",
+      "time": "13:49",
+      "publishedAt": "2026-12-06T13:49:47.000Z",
+      "url": "https://www.coolapk.com/feed/75465344",
+      "image": "http://image.coolapk.com/feed/2026/1206/21/4248714_bbd86870_4985_9043_595@3492x2373.jpg",
+      "summary": "【消息称SK海力士明年将暂停生产24GB LPDDR5X移动端内存】 12月6日，据韩媒《每日经济新闻》援引半导体行业消息报道，SK海力士决定2027年暂停生产其于2023年率先实现量产的24GB LPDDR5X移动端内存（DRAM）。 随着DRAM价格上涨，智能手机搭载的LPDDR成本负担不断加重，公司客户普遍决定不再推出价格高昂的24GB内存手机，转向…",
+      "tags": [
+        "行业",
+        "爆料",
+        "酷安博主"
       ]
     },
     {
@@ -182,26 +302,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-02dcb8b8f87d",
-      "title": "想买一个苹果手机，想买个二手便宜的，兄弟们你们感觉苹果真的很好吗？他们都说什么软件适配好，看抖音这些清晰度都高很多，但是我感觉总是有点太贵了，有点不划算啊[笑哭]，也是自己没钱吧，要是有钱我真想把每个手机都买一个玩玩，看他们说苹果信号差会耗电快",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-06",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75442803",
-      "image": "",
-      "summary": "想买一个苹果手机，想买个二手便宜的，兄弟们你们感觉苹果真的很好吗？他们都说什么软件适配好，看抖音这些清晰度都高很多，但是我感觉总是有点太贵了，有点不划算啊[笑哭]，也是自己没钱吧，要是有钱我真想把每个手机都买一个玩玩，看他们说苹果信号差会耗电快",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-e3245521596b",
       "title": "有人洗衣服是这样洗的吗？我就随便问了一下，因为之前是分开洗的，最近想省点事，但是我感觉洗内裤和袜子手搓洗不干净啊，重庆这些天这个没太阳也是很糟糕了，很难晒#小米15# #酷安夜话# #OPPOFindX8Ultra#",
       "source": "酷安热榜",
@@ -222,21 +322,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-43bd7a7f4ca5",
-      "title": "#鸿蒙7# #华为鸿蒙# #华为Mate80ProMax#",
+      "id": "newsnow-0939c4383cfd",
+      "title": "绷不住了，这哥们儿舔了大半年，花了小一万，连手都没牵过，感觉比当年分期给女朋友买vivX200Promini，分期还没有还完， #vivoX200Promini# 结果女朋友提分手的力工还要惨[受虐滑稽]",
       "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-06",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75448889",
+      "url": "https://www.coolapk.com/feed/75428002",
       "image": "",
-      "summary": "#鸿蒙7# #华为鸿蒙# #华为Mate80ProMax#",
+      "summary": "绷不住了，这哥们儿舔了大半年，花了小一万，连手都没牵过，感觉比当年分期给女朋友买vivX200Promini，分期还没有还完， #vivoX200Promini# 结果女朋友提分手的力工还要惨[受虐滑稽]",
       "tags": [
-        "Huawei",
+        "vivo",
         "爆料",
         "NewsNow"
       ]
@@ -262,46 +362,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-b269f8fb1fa4",
-      "title": "58开头的pm，越来越香了，双十二2000块捡一个骁龙8e的手机打配合，算下来价格也还可以[受虐滑稽][受虐滑稽]",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-06",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75415727",
-      "image": "",
-      "summary": "58开头的pm，越来越香了，双十二2000块捡一个骁龙8e的手机打配合，算下来价格也还可以[受虐滑稽][受虐滑稽]",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-5d53894ab25c",
-      "title": "今年一共用了三部小屏手机（包括现在同期同持）按时间顺序从长到短分别是oppo find x9sp，荣耀magic 9，小米18PRO",
-      "source": "酷安热榜",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-06",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75449606",
-      "image": "",
-      "summary": "今年一共用了三部小屏手机（包括现在同期同持）按时间顺序从长到短分别是oppo find x9sp，荣耀magic 9，小米18PRO",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-11a61de7a096",
       "title": "不是，这是什么鬼，差点被外壳唬到，捡到的，收他200块保管费 #iPhone17#",
       "source": "酷安热榜",
@@ -322,22 +382,62 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-f59e7b1e0a6d",
-      "title": "男子与孩子约定「爸爸戒烟，孩子戒手机」，已坚持 142 天，计划省下烟钱带娃去北京，这样教育效果好吗？",
-      "source": "知乎热榜",
+      "id": "newsnow-3e80a9f4c064",
+      "title": "#初恋这件小事# 偶然在旧手机云备份里看到以前照片，从高二第一次恋爱然后一起拍证件照搞得好玩，然后高考后分手和朋友出去玩，很是感慨，物是人非，那时候自己好青涩，一眨眼就快五年了[流泪]#酷安夜话# #我在酷安晒女友#",
+      "source": "酷安热榜",
       "brand": "行业",
       "model": "智能手机市场",
-      "type": "市场报告",
-      "trust": "媒体汇总",
+      "type": "爆料",
+      "trust": "高关注爆料源",
       "date": "2026-12-06",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2111799127294087483",
+      "url": "https://www.coolapk.com/feed/75461246",
       "image": "",
-      "summary": "男子与孩子约定「爸爸戒烟，孩子戒手机」，已坚持 142 天，计划省下烟钱带娃去北京，这样教育效果好吗？",
+      "summary": "#初恋这件小事# 偶然在旧手机云备份里看到以前照片，从高二第一次恋爱然后一起拍证件照搞得好玩，然后高考后分手和朋友出去玩，很是感慨，物是人非，那时候自己好青涩，一眨眼就快五年了[流泪]#酷安夜话# #我在酷安晒女友#",
       "tags": [
         "行业",
-        "市场报告",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-92c3c83a565b",
+      "title": "iPhone 开启微信液态玻璃",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-06",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75456115",
+      "image": "",
+      "summary": "iPhone 开启微信液态玻璃",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-02dcb8b8f87d",
+      "title": "想买一个苹果手机，想买个二手便宜的，兄弟们你们感觉苹果真的很好吗？他们都说什么软件适配好，看抖音这些清晰度都高很多，但是我感觉总是有点太贵了，有点不划算啊[笑哭]，也是自己没钱吧，要是有钱我真想把每个手机都买一个玩玩，看他们说苹果信号差会耗电快",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-06",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75442803",
+      "image": "",
+      "summary": "想买一个苹果手机，想买个二手便宜的，兄弟们你们感觉苹果真的很好吗？他们都说什么软件适配好，看抖音这些清晰度都高很多，但是我感觉总是有点太贵了，有点不划算啊[笑哭]，也是自己没钱吧，要是有钱我真想把每个手机都买一个玩玩，看他们说苹果信号差会耗电快",
+      "tags": [
+        "iPhone",
+        "爆料",
         "NewsNow"
       ]
     },
