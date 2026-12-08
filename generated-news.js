@@ -1,5 +1,5 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-07T15:17:09.970Z",
+  "updatedAt": "2026-12-08T05:00:05.279Z",
   "news": [
     {
       "id": "x-73315225d9bd",
@@ -9,9 +9,9 @@ window.phoneRadarAuto = {
       "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
-      "date": "2026-12-07",
-      "time": "15:17",
-      "publishedAt": "2026-12-07T15:17:09.970Z",
+      "date": "2026-12-08",
+      "time": "05:00",
+      "publishedAt": "2026-12-08T05:00:05.279Z",
       "url": "https://x.com/ApplesClubs/status/2100574601294348508",
       "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
       "summary": "Apple CEOs and their iconic iPhones",
@@ -19,6 +19,686 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "X"
+      ]
+    },
+    {
+      "id": "auto-d33bff21ca5b",
+      "title": "Vivo S70 Flagship Edition tipped with Snapdragon 8s Gen 4 and 8,000mAh battery ahead of December 14 launch",
+      "source": "Gizmochina",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "04:58",
+      "publishedAt": "2026-12-08T04:58:44.000Z",
+      "url": "https://www.gizmochina.com/2026/12/08/vivo-s70-flagship-edition-leak-8000mah-battery-ultrasonic-fingerprint/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-ultra-s-camera-design-already-looks-familiar-on-this-upcoming-mid-300x169.jpg?x77172",
+      "summary": "Vivo’s S70 series, which pairs the standard S70 with a Flagship Edition, is headed for a China launch on December 14. A Weibo tipster has now shared a fresh spec rundown for the V…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-fbfa3c77de3c",
+      "title": "iQOO 16 and iQOO 16s get an official January 7 launch date",
+      "source": "Gizmochina",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "04:18",
+      "publishedAt": "2026-12-08T04:18:53.000Z",
+      "url": "https://www.gizmochina.com/2026/12/08/iqoo-16-16s-january-7-launch-teaser/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/iqoo-16-matrix-alpha-1200x675-1-300x169.jpg?x77172",
+      "summary": "iQOO India has now confirmed the India launch date for the iQOO 16 series. We previously reported that the iQOO 16 and iQOO 16s would launch in Malaysia on December 8, while iQOO…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-9a67be6ba22d",
+      "title": "发售 5 年后，谷歌正式终止 Pixel 6 / 6 Pro 手机软件更新支持",
+      "source": "IT之家",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "04:16",
+      "publishedAt": "2026-12-08T04:16:34.000Z",
+      "url": "https://www.ithome.com/1/038/487.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dc579028-a318-4dc9-9964-df62662f3a51.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 8 日消息，Pixel 6 和 Pixel 6 Pro 是谷歌首批搭载自研 Tensor 芯片的手机，也是最早承诺五年更新支持的机型，不过最初仅包含安全更新；2024 年，谷歌把它们连同 Pixel Fold、Pixel 7 系列的系统大版本更新期限一并延长到五年。 IT之家注意到，本周谷歌支持页面已经把这两款机型归入“不再接收 And…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-57f09ba40cb8",
+      "title": "Vivo X500s tipped with Dimensity 9600 Pro and 8,000mAh-class battery",
+      "source": "Gizmochina",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "04:14",
+      "publishedAt": "2026-12-08T04:14:13.000Z",
+      "url": "https://www.gizmochina.com/2026/12/08/vivo-x500s-leak-dimensity-9600-pro-8000mah-battery/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/body4-vivo-x500-series-300x169.jpg?x77172",
+      "summary": "Vivo recently launched the Vivo X500, X500 Pro, and X500 Pro Max in multiple markets, and rumors are rife that the brand may expand the lineup with the X500s and X500 Ultra. In th…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-6ad7bc6c1b94",
+      "title": "竹本青：【vivo X500s 核心配置曝光：2K 144Hz大直屏、天玑9600 Pro芯片】 ● 6.85\"2K 14…",
+      "source": "竹本青",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-08",
+      "time": "04:03",
+      "publishedAt": "2026-12-08T04:03:49.000Z",
+      "url": "https://www.coolapk.com/feed/75492090",
+      "image": "http://image.coolapk.com/feed/2026/1208/12/4248714_b536a880_2627_9143_337@1272x841.jpg",
+      "summary": "【vivo X500s 核心配置曝光：2K 144Hz大直屏、天玑9600 Pro芯片】 ● 6.85\"2K 144Hz LTPO直屏 ● 天玑9600 Pro芯片 ● 超8000mAh电池 ● 影像： 主摄｜50Mp超大底 潜望｜64Mp 外设｜增距镜 #今日热点# #OriginOS7# #vivoX500ProMax#",
+      "tags": [
+        "vivo",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-2a773834cafb",
+      "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
+      "source": "9to5Google",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "04:00",
+      "publishedAt": "2026-12-08T04:00:00.000Z",
+      "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/",
+      "image": "",
+      "summary": "A little over five years after their launch, Google has officially ended software updates for the Pixel 6 and Pixel 6 Pro. more…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "weibo-121b06b5ba19",
+      "title": "数码闲聊站：独家信息：S小迭代工程机，6.85\"2K+144Hz LTPO大直屏✓2nm天…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-08",
+      "time": "03:46",
+      "publishedAt": "2026-12-08T03:46:00.000Z",
+      "url": "https://weibo.com/6048569942/RuYlB0HSg",
+      "image": "",
+      "summary": "独家信息，S小迭代工程机，6.85\"2K+144Hz LTPO大直屏✓2nm天玑9600 Pro✓50Mp超大底全焦段影像✓64Mp潜望长焦+增距镜✓8开头大容量电池✓硬件基本满配了，希望可以顺利落地[笑哈哈]",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "auto-2b5e85a36490",
+      "title": "三星 Galaxy S27 Ultra 手机认证曝光，国际版恐无缘 5G 毫米波",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "03:43",
+      "publishedAt": "2026-12-08T03:43:03.000Z",
+      "url": "https://www.ithome.com/1/038/469.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c4564cb2-44db-4ae2-ba74-3dc0d48ccbc5.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 8 日消息，科技媒体 sammyguru 今天（12 月 8 日）发布博文，报道称三星 Galaxy S27 系列 4 款机型获得乌拉圭电信监管机构 URSEC 认证， 且美版 Galaxy S27 Ultra（型号 SM-S958U）通过美国联邦通信委员会（FCC）认证。 根据 URSEC 数据库信息，本次获得认证的机型包括 Gala…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-34181ee032ef",
+      "title": "摩托罗拉首款宽屏折叠屏手机 Razr Flex 27 渲染图再曝：外屏半开可当信息中心",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "03:26",
+      "publishedAt": "2026-12-08T03:26:47.000Z",
+      "url": "https://www.ithome.com/1/038/418.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/f1b54b51-7ede-4170-8e63-019dde442c8f.jpg",
+      "summary": "IT之家 12 月 8 日消息，消息源 Evan Blass 于 12 月 5 日在 X 平台发布推文，分享了一组渲染图，展示了摩托罗拉首款宽屏折叠屏手机 Razr Flex 27，共有白色和绿色两个版本。 在曝光的渲染图中，摩托罗拉 Razr Flex 27 在半开、平放于桌面后， 可通过横向外屏提供类似桌面信息中枢的体验。 渲染图显示，Razr Fle…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-0fe07dcf90ae",
+      "title": "竹本青：阶跃STEPX Neo正式支持微信A2A能力",
+      "source": "竹本青",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-08",
+      "time": "02:53",
+      "publishedAt": "2026-12-08T02:53:58.000Z",
+      "url": "https://www.coolapk.com/feed/75490775",
+      "image": "http://image.coolapk.com/feed/2026/1208/10/4248714_fdf5ab8a_8436_8607_961@1080x1440.jpg",
+      "summary": "【阶跃STEPX Neo正式支持微信 A2A 能力】 12月7日，阶跃终端宣布，STEPX Neo手机正式支持微信 A2A 能力，经用户授权并确认后，个人智能体阶跃Amoo 可实现一句话向微信联系人发送消息、发起语音或视频通话。 STEPX Neo是阶跃星辰旗下原生智能体手机，10月13日发布，16+256GB售价3999元，搭载Step AOS 1.0系…",
+      "tags": [
+        "行业",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-edc62e4a8c81",
+      "title": "JSCHEN小小狐：一加 Turbo 7续航曝光：10000mAh单电芯",
+      "source": "JSCHEN小小狐",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-08",
+      "time": "02:18",
+      "publishedAt": "2026-12-08T02:18:12.000Z",
+      "url": "https://www.coolapk.com/feed/75490167",
+      "image": "http://image.coolapk.com/feed/2026/1208/10/4702274_6ea44c23_6291_6139_646@1440x489.jpg",
+      "summary": "『一加 Turbo 7 续航曝光：10000mAh 单电芯』 ◇ 10000mAh 单电芯电池 ◇ OPPO 聚能芯片 ◇ 支持低压放电 #今日热点# #一加Turbo7Pro# #一加Turbo6#",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-b657d1bf3947",
+      "title": "CounterPoint 报告 2026Q3 全球手机芯片格局：联发科 28% 稳居第一，华为海思同比翻倍至 6%",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "01:33",
+      "publishedAt": "2026-12-08T01:33:58.000Z",
+      "url": "https://www.ithome.com/1/038/354.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/84d1b905-aa2d-45fd-9a0b-b5ba63cc3258.png",
+      "summary": "IT之家 12 月 8 日消息，市场调查机构 CounterPoint Research 昨日（12 月 7 日）更新季度追踪报告， 称 2026 年第三季度全球智能手机 AP-SoC 芯片市场明显承压。 报告指出由于存储芯片成本上升，以及手机厂商采取更谨慎的库存管理策略， 导致该季度全球智能手机出货量同比下降 22%。 受此影响， 联发科与高通当季芯片出…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-0653f0c9bf6f",
+      "title": "内存成本压力之下，Fairphone (Gen. 6+) 与 (Gen. 6) 智能手机各涨价 100 欧元",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "01:25",
+      "publishedAt": "2026-12-08T01:25:30.000Z",
+      "url": "https://www.ithome.com/1/038/351.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/7075df2c-a542-4a91-9f57-3a12668dae6a.jpg",
+      "summary": "IT之家 12 月 8 日消息，根据荷兰媒体 Tweakers 当地时间 7 日报道，该国模块化消费电子硬件品牌 Fairphone 宣布对 (Gen. 6+) 与 (Gen. 6) 两款智能手机 各涨价 100 欧元 。 Fairphone (Gen. 6) 基于高通骁龙 7s Gen 3，首发价格为 599 欧元，后续曾一度下调 50 欧元， 最新价格…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "weibo-d479e011ba63",
+      "title": "数码闲聊站：Xiaomi 18——2nm骁龙8E6处理器，6.4\"RGB OLED M11…",
+      "source": "数码闲聊站",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-08",
+      "time": "01:08",
+      "publishedAt": "2026-12-08T01:08:15.000Z",
+      "url": "https://weibo.com/6048569942/RuXjz5DIg",
+      "image": "https://tvax4.sinaimg.cn/mw2000/006BlblIgy1ijt6yriba6j30za0bsq4h.jpg",
+      "summary": "Xiaomi 18——2nm骁龙8E6处理器，6.4\"RGB OLED M11直屏，0.99mm LIPO四等边，无防窥显示技术，电池容量7250mAh，徕卡双2亿",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "auto-274b173c5808",
+      "title": "小米 18 标准版手机更多信息公开，号称性能、影像、屏幕、续航都是“Pro 级”",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "01:06",
+      "publishedAt": "2026-12-08T01:06:20.000Z",
+      "url": "https://www.ithome.com/1/038/343.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/61069911-3f6b-4803-980a-e205a8ed302c.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 8 日消息，今天（8 日）上午，小米手机官微发文披露了小米 18 标准版手机的主要参数信息，号称性能、影像、屏幕、续航都是“Pro 级”。 Pro 级性能｜第六代骁龙 8 至尊版，2nm 旗舰制程 Pro 级影像｜徕卡双 2 亿、双大底超清影像系统 Pro 级屏幕｜超级像素屏，新一代 M11 发光体系 Pro 级续航｜7250mAh 大…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-19801337469a",
+      "title": "竹本青：小米18标准版核心配置公布：第六代骁龙8至尊版",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-08",
+      "time": "01:01",
+      "publishedAt": "2026-12-08T01:01:24.000Z",
+      "url": "https://www.coolapk.com/feed/75489145",
+      "image": "http://image.coolapk.com/feed/2026/1208/09/4248714_34e86076_1683_5296_624@1600x5180.jpg",
+      "summary": "【小米18 标准版 核心公布：第六代骁龙8至尊版、M11 超级像素屏、7250mAh电池】 ● 第六代骁龙8至尊版处理器 ● 6.4英寸 M11直屏，0.99mm四等边 ● 2亿主摄 光影猎人960+2亿潜望 1/1.56\" ● 7250mAh电池，含硅量28% #今日热点# #HyperOS4# #小米18#",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-89243f570776",
+      "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+      "source": "少数派",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "00:15",
+      "publishedAt": "2026-12-08T00:15:21.000Z",
+      "url": "https://sspai.com/post/120177",
+      "image": "",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...",
+      "tags": [
+        "iPhone",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "newsnow-9fbbacd42b33",
+      "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+      "source": "少数派热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://sspai.com/post/119862",
+      "image": "",
+      "summary": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+      "tags": [
+        "iPhone",
+        "评测",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-f71eb129dd45",
+      "title": "酷友们，如果有这样一台手机：",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-08",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75481616",
+      "image": "",
+      "summary": "酷友们，如果有这样一台手机：",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-225e92da78ac",
+      "title": "卢伟冰：手机价格还会继续上涨，内存涨价远未结束",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-08",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75471688",
+      "image": "",
+      "summary": "卢伟冰：手机价格还会继续上涨，内存涨价远未结束",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-96ad9be19d1d",
+      "title": "前段时间，自如老师说 iPhone Duo 的社交属性顶天了，商务舱看到的基本上都在用 iPhone Duo，被许多人骂了。然后刚才看隔壁老谢 Mate X8 的评测，弹幕又让我看到有网友说身边的老板 Mate X 基本上逢新必换。我自己观察下来，身边的人，尤其是有一定头脸的人，学术派的用 iPhone 的居多，行政派的用 Mate 的多，反正都是高端，各取所需了，没有说谁有绝对的优势，谁绝对的碾压谁。",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-08",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75464180",
+      "image": "",
+      "summary": "前段时间，自如老师说 iPhone Duo 的社交属性顶天了，商务舱看到的基本上都在用 iPhone Duo，被许多人骂了。然后刚才看隔壁老谢 Mate X8 的评测，弹幕又让我看到有网友说身边的老板 Mate X 基本上逢新必换。我自己观察下来，身边的人，尤其是有一定头脸的人，学术派的用 iPhone 的居多，行政派的用 Mate 的多，反正都是高端，各…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-e5456e655d74",
+      "title": "博主称REDMI下代旗舰都是顶级直屏，不跟进阔形态等",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-08",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75478376",
+      "image": "",
+      "summary": "博主称REDMI下代旗舰都是顶级直屏，不跟进阔形态等",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-ea03bb1ce51a",
+      "title": "「南天门计划」亮相珠海航展，新机型「寒光」乙型首次亮相，有哪些值得期待的亮点？",
+      "source": "知乎热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "市场报告",
+      "trust": "媒体汇总",
+      "date": "2026-12-08",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.zhihu.com/question/2112973587250467682",
+      "image": "",
+      "summary": "「南天门计划」亮相珠海航展，新机型「寒光」乙型首次亮相，有哪些值得期待的亮点？",
+      "tags": [
+        "行业",
+        "市场报告",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "auto-b51b66b14a5b",
+      "title": "Galaxy S27 and S27+ may avoid price hikes, unlike the Ultra",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "22:24",
+      "publishedAt": "2026-12-07T22:24:04.000Z",
+      "url": "https://www.gizmochina.com/2026/12/07/galaxy-s27-and-s27-may-avoid-price-hikes-unlike-the-ultra/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-and-s27-may-avoid-price-hikes-but-the-ultra-won-t-be-so-lucky-2-300x169.jpg?x77172",
+      "summary": "Reliable leaker Lanzuk reports that Samsung plans to hold the line on pricing for the standard Galaxy S27 and Galaxy S27 Plus, matching the launch prices of their S26 predecessors…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-90af0d987da9",
+      "title": "iPhone Duo Six Weeks Later: Is It Worth $1,999?",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "20:18",
+      "publishedAt": "2026-12-07T20:18:27.000Z",
+      "url": "https://www.macrumors.com/2026/12/07/iphone-duo-six-weeks-later/",
+      "image": "",
+      "summary": "Now that it's been about six weeks since the iPhone Duo launched, MacRumors videographer Dan Barbera takes another look at the device and goes over how he's using it. Dan walks th…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-53ed3eb969e1",
+      "title": "Galaxy S27 Ultra might look like a twin of this Vivo mid-ranger launching December 14",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "20:12",
+      "publishedAt": "2026-12-07T20:12:18.000Z",
+      "url": "https://www.gizmochina.com/2026/12/07/galaxy-s27-ultra-might-look-like-a-twin-of-this-vivo-mid-ranger-launching-december-14/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-ultra-s-camera-design-already-looks-familiar-on-this-upcoming-mid-300x169.jpg?x77172",
+      "summary": "Two larger camera sensors sit in prominent rings, while two smaller openings house the LED flash and a third camera, creating a near-identical visual arrangement. The post Galaxy…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-52d1744b25a6",
+      "title": "iPhone 20 Pro’s 3D-printed titanium frame is claimed to be 80% more drop-resistant",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "19:10",
+      "publishedAt": "2026-12-07T19:10:18.000Z",
+      "url": "https://www.gizmochina.com/2026/12/07/iphone-20-pros-3d-printed-titanium-frame-is-claimed-to-be-80-more-drop-resistant/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/iphone-20-pro-leaks-hint-at-a-200mp-main-camera-with-quad-curved-display-also-2-300x169.jpg?x77172",
+      "summary": "Leaker Fixed Focus Digital has claimed that Apple plans to fabricate parts of the mid-frame from titanium powder using industrial laser 3D printing. The post iPhone 20 Pro’s 3D-pr…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-b875fa877767",
+      "title": "Nearly 79% of Samsung fans dislike the Galaxy S27 Ultra’s leaked camera redesign, poll suggests",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "18:14",
+      "publishedAt": "2026-12-07T18:14:48.000Z",
+      "url": "https://www.gizmochina.com/2026/12/07/nearly-79-of-samsung-fans-dislike-the-galaxy-s27-ultras-leaked-camera-redesign-poll-suggests/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/galaxy-s27-ultra-camera-leak-300x169.jpg?x77172",
+      "summary": "According to a survey run by prominent leaker Ice Universe on X, 78.7 percent of 9,162 respondents said they were “Dissatisfied” with the reported designs for the Galaxy S27 Ultra…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-8ffc43a9f2a9",
+      "title": "Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched",
+      "source": "9to5Google",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "18:13",
+      "publishedAt": "2026-12-07T18:13:49.000Z",
+      "url": "https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?w=1600",
+      "summary": "New leaks closer to the source claim that Samsung plans to increase the price of its Galaxy S27 Pro and Ultra models, but only minimally. more…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-f360cc70c352",
+      "title": "3 Samsung apps that work better on the Galaxy Z Fold 8’s big screen",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "17:00",
+      "publishedAt": "2026-12-07T17:00:00.000Z",
+      "url": "https://www.sammobile.com/news/3-samsung-apps-work-better-galaxy-z-fold-8-big-vs-cover-screen/",
+      "image": "https://www.sammobile.com/wp-content/uploads/2026/12/Screenshot_20261207_144759_Samsung-Health.jpg",
+      "summary": "On paper, if you boil mobile technology down to its essence, a rigid Galaxy phone can do everything a foldable one can, barring specialized features like Flex Mode. In the real wo…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-ae446074a6ea",
+      "title": "Google’s Pixel 11 is $200 off and close to its record low",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "16:06",
+      "publishedAt": "2026-12-07T16:06:13.000Z",
+      "url": "https://www.androidauthority.com/google-pixel-11-amazon-deal-3743562/",
+      "image": "",
+      "summary": "Google's Pixel 11 is down to $699 on Amazon, within a few dollars of its lowest price.",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-058bdf0322ef",
+      "title": "iPhone 20 Pro Rumored to Get Major Durability Improvements",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "15:43",
+      "publishedAt": "2026-12-07T15:43:01.000Z",
+      "url": "https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements/",
+      "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
+      "summary": "Apple's 20th-anniversary iPhone could be over 30% more rigid thanks to the use of 3D-printed titanium, according to a new rumor. In a post on Weibo shared on December 6, the leake…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-234da9359673",
+      "title": "Xiaomi 18’s new purple finish is all about light and texture",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "15:35",
+      "publishedAt": "2026-12-07T15:35:52.000Z",
+      "url": "https://www.gizmochina.com/2026/12/07/xiaomi-18-purple-color-design-reveal/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-18-Back-Design-Purple-300x200.jpg?x77172",
+      "summary": "Xiaomi is giving the Xiaomi 18 a new color treatment ahead of its December 10 launch in China. The company has shared photos of the phone in Crushed Ice Purple with a textured fin…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-23ab2b48c6ec",
+      "title": "Next year’s iPhone Pro adding titanium with two benefits, per leak",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "15:35",
+      "publishedAt": "2026-12-07T15:35:30.000Z",
+      "url": "https://9to5mac.com/2026/12/07/next-years-iphone-pro-adding-titanium-with-two-benefits-per-leak/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/09/Titanium-iPhone-15-Pro.jpg?quality=82&strip=all&w=1600",
+      "summary": "Rumors indicate next year’s iPhone Pro models will incorporate titanium into the special 20th anniversary design, and a new leak reveals two key benefits. more…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
       ]
     },
     {
@@ -37,6 +717,26 @@ window.phoneRadarAuto = {
       "summary": "The Pixel 11 Pro XL is now available at its lowest price to date on Amazon, with Google’s flagship phone well under $900 in a limited-time deal. more…",
       "tags": [
         "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-5d0980c45ffa",
+      "title": "Leaked Galaxy A58 renders show Samsung ditching the Key Island design",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "14:58",
+      "publishedAt": "2026-12-07T14:58:43.000Z",
+      "url": "https://www.sammobile.com/news/galaxy-a58-images-leak-ditch-key-island-design/",
+      "image": "https://www.sammobile.com/wp-content/uploads/2026/12/Samsung-Galaxy-A58-Metal-Chassis.jpg",
+      "summary": "Samsung will debut its smartphone lineup for next year with the Galaxy S27 series and follow up with mid-range phones like the Galaxy A38 and the Galaxy A58. The design of the Gal…",
+      "tags": [
+        "Samsung",
         "爆料",
         "自动抓取"
       ]
@@ -62,63 +762,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-d1e093e6cac1",
-      "title": "竹本青：【小米 18 标准版 真机亮相：2nm旗舰处理器，「碎冰紫」采用玻璃背板】 ● 2nm旗舰处理器，网传骁龙8E6…",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
+      "id": "auto-7ac52b1e39b7",
+      "title": "Only half the Galaxy S27 lineup will cost more, new rumor suggests",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
       "type": "爆料",
-      "trust": "高可信爆料",
+      "trust": "媒体汇总",
       "date": "2026-12-07",
-      "time": "14:13",
-      "publishedAt": "2026-12-07T14:13:10.000Z",
-      "url": "https://www.coolapk.com/feed/75484154",
-      "image": "http://image.coolapk.com/feed/2026/1207/22/4248714_d4fdc0ac_2719_7724_158-livepic@1080x1922.jpg",
-      "summary": "【小米 18 标准版 真机亮相：2nm旗舰处理器，「碎冰紫」采用玻璃背板】 ● 2nm旗舰处理器，网传骁龙8E6 ● 「碎冰紫」采用特殊工艺玻璃背板 ● 6.4英寸直屏，0.99mm四等边 12月7日，卢伟冰发布小米 18 标准版上手视频，介绍该机将搭载新一代2nm旗舰芯片、大底潜望长焦；屏幕、续航等综合体验超预期。 卢伟冰表示，当前用户对手机“好用、耐用…",
+      "time": "11:54",
+      "publishedAt": "2026-12-07T11:54:48.000Z",
+      "url": "https://www.sammobile.com/news/only-half-galaxy-s27-lineup-cost-more-rumor/",
+      "image": "",
+      "summary": "As we approach the end of 2026, rumors about Samsung's pricing strategy for the upcoming Galaxy S27 series are surfacing more frequently. The last time we heard anything on this t…",
       "tags": [
-        "Xiaomi",
+        "Samsung",
         "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-3125e8376118",
-      "title": "竹本青：华为星芒OSTA O1 Pro开启双12特惠，至高立减800元",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-07",
-      "time": "11:30",
-      "publishedAt": "2026-12-07T11:30:52.000Z",
-      "url": "https://www.coolapk.com/feed/75481321",
-      "image": "http://image.coolapk.com/feed/2026/1207/21/4248714_64cf7441_8592_9159_600@1273x2261.jpg",
-      "summary": "【华为星芒OSTA O1 Pro 开启双12特惠，至高立减800元】 12GB+256GB —— 5699元 → 5299元（学生可再减100元） 12GB+512GB —— 6699元 → 5999元（学生可再减100元） 16GB+512GB —— 7499元 → 7299元（首发价） 16GB+1TB —— 8999元 → 8799元（首发价） 12…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "x-1e9f3c950d0b",
-      "title": "Apple Club：iPhone 18 Camera Design Rumor 📸 A…",
-      "source": "Apple Club",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-07",
-      "time": "10:40",
-      "publishedAt": "2026-12-07T10:40:32.000Z",
-      "url": "https://x.com/ApplesClubs/status/2129888785857143256",
-      "image": "https://pbs.twimg.com/media/HY7ijsJbAAAEnEo?format=jpg&name=orig",
-      "summary": "iPhone 18 Camera Design Rumor 📸 Apple is reportedly expected to retain the same rear camera design as the iPhone 17.",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "X"
+        "自动抓取"
       ]
     },
     {
@@ -139,106 +799,6 @@ window.phoneRadarAuto = {
         "HONOR",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "coolapk-user-01ec3c2511e0",
-      "title": "竹本青：荣耀Magic9 Pro Max「幸运红」将于元旦前上架",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-07",
-      "time": "09:58",
-      "publishedAt": "2026-12-07T09:58:50.000Z",
-      "url": "https://www.coolapk.com/feed/75479743",
-      "image": "http://image.coolapk.com/feed/2026/1207/17/4248714_7246450d_7528_5949_205@2000x3556.jpg",
-      "summary": "【荣耀Magic9 Pro Max 全新配色「幸运红」外观揭晓，将于元旦前上架】 12月7日，荣耀全球首席营销官关海涛官宣Magic9 Pro Max全新配色\"幸运红\"，并确认该配色将于元旦前上架。 9月28日，荣耀Magic9 Pro Max发布，起售价6499元，搭载骁龙8EE6芯片、6.8英寸1.5K新一代黑钻屏、8800mAh电池，后置2亿主摄+2…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-6c740b80dd5a",
-      "title": "【视频】这台手机的颜值，「转」一下才更能 Get，vivo S70 旗舰版雪地精灵开箱",
-      "source": "IT之家",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-07",
-      "time": "09:53",
-      "publishedAt": "2026-12-07T09:53:24.000Z",
-      "url": "https://www.ithome.com/1/038/198.htm",
-      "image": "",
-      "summary": "这台手机的颜值，「转」一下才更能 Get。vivo S70 旗舰版雪地精灵开箱。 点击关注IT之家B站账号",
-      "tags": [
-        "vivo",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-55a80a865e25",
-      "title": "本月亮相：荣耀 Magic9 Pro Max 手机全新配色“幸运红”公布",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-07",
-      "time": "09:49",
-      "publishedAt": "2026-12-07T09:49:14.000Z",
-      "url": "https://www.ithome.com/1/038/196.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/768f8fac-6147-4887-b5c0-f2d3acaa8523.jpg",
-      "summary": "IT之家 12 月 7 日消息，荣耀全球首席营销官关海涛公布了 荣耀 Magic9 Pro Max 手机全新配色“幸运红”。 关海涛表示，感受到了大家的期待， 很快见 。他还在评论区确认， 元旦前这款手机将上架 。 据IT之家此前报道， 荣耀 Magic9 Pro Max 手机于 9 月 28 日发布 ，搭载高通第六代骁龙 8 超级至尊版芯片，售价 649…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-425ddfb2420b",
-      "title": "【IT之家开箱】vivo S70 旗舰版图赏：珍珠白机身搭配星光元素，颜值抢眼",
-      "source": "IT之家",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-07",
-      "time": "09:02",
-      "publishedAt": "2026-12-07T09:02:14.000Z",
-      "url": "https://www.ithome.com/1/038/103.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dbfbaf96-d4c5-4a69-8371-ac1f3e4177c5.jpg",
-      "summary": "IT之家 12 月 7 日消息，vivo S70 系列将于 12 月 14 日 19:00 正式 发布 ，系列包含 vivo S70、vivo S70 旗舰版两款机型。 IT之家今天带来 vivo S70 旗舰版的外观图赏，一起来看看这款新机的设计细节。 从外观来看，vivo S70 旗舰版采用浅色系机身设计，背板整体呈现出淡雅的珍珠白色调。在光线照射下，…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-914b9fac292a",
-      "title": "竹本青：博主称REDMI下代旗舰都是顶级直屏，不跟进阔形态等",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-07",
-      "time": "08:44",
-      "publishedAt": "2026-12-07T08:44:19.000Z",
-      "url": "https://www.coolapk.com/feed/75478376",
-      "image": "http://image.coolapk.com/feed/2026/1207/16/4248714_f17f4658_3057_9292_486@1270x834.jpg",
-      "summary": "【博主称REDMI下代旗舰都是顶级直屏，不会跟进曲屏、阔形态】 12月7日，据数码闲聊站爆料，REDMI下一代旗舰全系采用顶级直屏方案，不会跟进曲屏、阔形态设计。屏幕为常规19.5:9比例，物理尺寸约6.9英寸，大概率为LIPO四等边工艺。 针对网友提及的“超大底主摄+两亿大底潜望长焦，前置升级到50Mp，左上角简化 deco，100+12000”的影像配…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -282,43 +842,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-3594955ac14a",
-      "title": "竹本青：vivo S70旗舰版三色官图公布：白、蓝、黑",
-      "source": "竹本青",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
+      "id": "auto-3f567c825cbb",
+      "title": "Xiaomi 18 will cost more, says Lu Weibing as memory prices jump over 400%",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
       "type": "爆料",
-      "trust": "高可信爆料",
+      "trust": "媒体汇总",
       "date": "2026-12-07",
-      "time": "07:34",
-      "publishedAt": "2026-12-07T07:34:10.000Z",
-      "url": "https://www.coolapk.com/feed/75477095",
-      "image": "http://image.coolapk.com/feed/2026/1207/15/4248714_fe16652e_8848_3646_320@2000x2667.jpg",
-      "summary": "【vivo S70旗舰版 三色官图公布：白、蓝、黑】 「雪地精灵」—— 纯净梦幻，光影流转； 「晴空蓝」—— 雪后初晴，淡雅柔和； 「星空黑」—— 深邃黑底，静谧温润。 #今日热点# #vivoS70# #OriginOS7#",
+      "time": "07:02",
+      "publishedAt": "2026-12-07T07:02:37.000Z",
+      "url": "https://www.gizmochina.com/2026/12/07/xiaomi-18-standard-model-pro-price-hike/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/featured-1200x675-26-300x169.jpg?x77172",
+      "summary": "Earlier today, Xiaomi confirmed the Xiaomi 18 will be unveiled on December 10 in China. As the name suggests, it sits below the Xiaomi 18 Pro and 18 Pro Max, models that went offi…",
       "tags": [
-        "vivo",
+        "Xiaomi",
         "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "x-b280fde2f4fa",
-      "title": "Apple Club：Apple is reportedly exploring a ne…",
-      "source": "Apple Club",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-07",
-      "time": "06:29",
-      "publishedAt": "2026-12-07T06:29:45.000Z",
-      "url": "https://x.com/ApplesClubs/status/2129825673799999877",
-      "image": "https://pbs.twimg.com/media/HY6pJh1bwAABJ9f?format=jpg&name=orig",
-      "summary": "Apple is reportedly exploring a new mushroom-based, leather-like material that could replace its controversial FineWoven and TechWoven iPhone cases.",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "X"
+        "自动抓取"
       ]
     },
     {
@@ -422,6 +962,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "auto-1da5e5d9fbf3",
+      "title": "Xiaomi 18 confirmed to launch this week; official says phone prices will keep rising",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-07",
+      "time": "02:09",
+      "publishedAt": "2026-12-07T02:09:05.000Z",
+      "url": "https://www.gizmochina.com/2026/12/07/xiaomi-18-confirmed-to-launch-this-week-official-says-phone-prices-will-keep-rising/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Xiaomi-18-Design-Reveal-300x200.jpg?x77172",
+      "summary": "Xiaomi has confirmed that the standard Xiaomi 18 will launch in China on December 10 at 7 PM. The phone will follow the Xiaomi 18 Pro and Xiaomi 18 Pro Max, which arrived in Septe…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
       "id": "auto-63ab3692f495",
       "title": "iPhone 输入法的「恐怖谷」，其实一点不恐怖",
       "source": "爱范儿",
@@ -459,186 +1019,6 @@ window.phoneRadarAuto = {
         "Xiaomi",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "newsnow-28804b42fa9b",
-      "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-      "source": "少数派热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-07",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://sspai.com/post/119862",
-      "image": "",
-      "summary": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-      "tags": [
-        "iPhone",
-        "评测",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-1df6fa07b79b",
-      "title": "卢伟冰：手机价格还会继续上涨，内存涨价远未结束",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-07",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75471688",
-      "image": "",
-      "summary": "卢伟冰：手机价格还会继续上涨，内存涨价远未结束",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-269292a04f45",
-      "title": "有人洗衣服是这样洗的吗？我就随便问了一下，因为之前是分开洗的，最近想省点事，但是我感觉洗内裤和袜子手搓洗不干净啊，重庆这些天这个没太阳也是很糟糕了，很难晒#小米15# #酷安夜话# #OPPOFindX8Ultra#",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-07",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75453428",
-      "image": "",
-      "summary": "有人洗衣服是这样洗的吗？我就随便问了一下，因为之前是分开洗的，最近想省点事，但是我感觉洗内裤和袜子手搓洗不干净啊，重庆这些天这个没太阳也是很糟糕了，很难晒#小米15# #酷安夜话# #OPPOFindX8Ultra#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-74a5f9e2e7fa",
-      "title": "绷不住了，这哥们儿舔了大半年，花了小一万，连手都没牵过，感觉比当年分期给女朋友买vivX200Promini，分期还没有还完， #vivoX200Promini# 结果女朋友提分手的力工还要惨[受虐滑稽]",
-      "source": "酷安热榜",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-07",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75428002",
-      "image": "",
-      "summary": "绷不住了，这哥们儿舔了大半年，花了小一万，连手都没牵过，感觉比当年分期给女朋友买vivX200Promini，分期还没有还完， #vivoX200Promini# 结果女朋友提分手的力工还要惨[受虐滑稽]",
-      "tags": [
-        "vivo",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-2999081012f8",
-      "title": "wc莱卡这么牛逼的吗，哥几个我这真怕了[疑问]可能是我没怎么吃过拍照好的机，米17m这是真好看的个人感觉[坏笑]#手机摄影#",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-07",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75455379",
-      "image": "",
-      "summary": "wc莱卡这么牛逼的吗，哥几个我这真怕了[疑问]可能是我没怎么吃过拍照好的机，米17m这是真好看的个人感觉[坏笑]#手机摄影#",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-6bbe469230d3",
-      "title": "数码博主爆料 iPhone18 全球首发 9G 内存，苹果推出 9G 这种特殊内存规格有哪些考量？",
-      "source": "知乎热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "市场报告",
-      "trust": "媒体汇总",
-      "date": "2026-12-07",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2111015419473565381",
-      "image": "",
-      "summary": "数码博主爆料 iPhone18 全球首发 9G 内存，苹果推出 9G 这种特殊内存规格有哪些考量？",
-      "tags": [
-        "iPhone",
-        "市场报告",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "auto-7c5a825a46b0",
-      "title": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-06",
-      "time": "17:49",
-      "publishedAt": "2026-12-06T17:49:42.000Z",
-      "url": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/",
-      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-pro-max-techwoven.jpeg",
-      "summary": "In 2023, Apple stopped selling leather accessories and introduced a replacement material called \"FineWoven,\" but iPhone cases using this fabric were prone to scratches and stains…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-866d785c3f82",
-      "title": "Apple developing new fake leather material to replace TechWoven: report",
-      "source": "9to5Mac",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-06",
-      "time": "15:21",
-      "publishedAt": "2026-12-06T15:21:36.000Z",
-      "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Apple-TechWoven-iPhone-18-Pro.jpg?quality=82&strip=all&w=1600",
-      "summary": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories. The new fa…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-6f88575a0ddf",
-      "title": "I have a dozen Pixel 11 series cases, and these are the ones I ended up using",
-      "source": "Android Authority",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-06",
-      "time": "10:00",
-      "publishedAt": "2026-12-06T10:00:22.000Z",
-      "url": "https://www.androidauthority.com/pixel-11-series-cases-bellroy-3741756/",
-      "image": "",
-      "summary": "Bellroy's leather cases are among the best I've used, and they're ideal for the Pixel 11 series.",
-      "tags": [
-        "Pixel",
-        "爆料",
-        "自动抓取"
       ]
     }
   ]
