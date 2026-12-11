@@ -1,24 +1,644 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-11T05:50:45.104Z",
+  "updatedAt": "2026-12-11T23:26:14.233Z",
   "news": [
     {
-      "id": "x-73315225d9bd",
-      "title": "Apple Club：Apple CEOs and their iconic iPhones",
-      "source": "Apple Club",
+      "id": "auto-3635cd3f525a",
+      "title": "谷歌 Android Auto Beta 版获推全新界面：引入 Material 3 Expressive 设计语言、支持浅色主题",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "22:53",
+      "publishedAt": "2026-12-11T22:53:59.000Z",
+      "url": "https://www.ithome.com/1/040/788.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/2e31178b-37fc-454a-a8d2-0c0e28dc6f08.png",
+      "summary": "IT之家 12 月 12 日消息，据外媒 AndroidCentral 报道，谷歌现已开始向 Android Auto Beta 测试用户推送全新界面，相应界面将于 2027 年晚些时候向所有用户开放。 据介绍，主要引入了谷歌 Material 3 Expressive 设计语言，采用全新字体、更加圆润的界面元素和更流畅的动画效果，同时能够根据手机壁纸调整…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-91fe39e663dd",
+      "title": "Pixel 11 Pro 512GB is still $350 off at its Black Friday price",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "21:42",
+      "publishedAt": "2026-12-11T21:42:55.000Z",
+      "url": "https://www.androidauthority.com/pixel-11-pro-512gb-deal-3745837/",
+      "image": "",
+      "summary": "The 512GB Google Pixel 11 Pro is still 29% off on Amazon, holding its Black Friday price.",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-04f9cd833226",
+      "title": "Apple’s iPhone 21 Pro could get its own version of Samsung’s Privacy Display",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "21:16",
+      "publishedAt": "2026-12-11T21:16:57.000Z",
+      "url": "https://www.gizmochina.com/2026/12/11/apples-iphone-21-pro-could-get-its-own-version-of-samsungs-privacy-display/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-iphone-21-pro-could-get-its-own-version-of-samsung-s-privacy-display-300x169.jpg?x77172",
+      "summary": "A new report from a well-known leaker suggests the iPhone 21 Pro may arrive with a display feature that keeps sensitive on-screen information hidden from curious onlookers. The po…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-3df01e3cc39c",
+      "title": "Huawei just launched the world's first 'dual wide-screen' foldable globally — 3 reasons the Pura X Max should be on your radar",
+      "source": "Android Central",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "18:29",
+      "publishedAt": "2026-12-11T18:29:35.000Z",
+      "url": "https://www.androidcentral.com/phones/huawei/huawei-just-launched-the-worlds-first-dual-wide-screen-foldable-globally-3-reasons-the-pura-x-max-should-be-on-your-radar",
+      "image": "https://cdn.mos.cms.futurecdn.net/RfeLnnmG5buj9Wk3mBudSD-1920-80.webp",
+      "summary": "Huawei just launched its wide-screen foldable globally – here's why it's worth your attention.",
+      "tags": [
+        "Huawei",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6c896bca25a6",
+      "title": "The iPhone Duo may have fixed foldable cases, and I hope Android phones take note",
+      "source": "9to5Google",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "18:13",
+      "publishedAt": "2026-12-11T18:13:00.000Z",
+      "url": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/",
+      "image": "",
+      "summary": "A hidden setting on the iPhone Duo shifts the screen 1.4mm to the right, and that gives foldable cases the extra room they need to work right. more…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-09defbc7b37e",
+      "title": "Xiaomi just squeezed a mighty 7,250mAh battery into its new smartphone — and it's bigger than the one in the Xiaomi 18 Pro",
+      "source": "Android Central",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "17:05",
+      "publishedAt": "2026-12-11T17:05:53.000Z",
+      "url": "https://www.androidcentral.com/phones/xiaomi/xiaomi-just-squeezed-a-mighty-7-250mah-battery-into-its-new-smartphone-and-its-bigger-than-the-one-in-the-xiaomi-18-pro",
+      "image": "https://cdn.mos.cms.futurecdn.net/dyEcS8WR9cCXJMJw2MDuUJ-1920-80.png",
+      "summary": "The base Xiaomi 18 model is just 6.4 inches, but that didn't stop the company from upgrading its battery.",
+      "tags": [
+        "Xiaomi",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2f1dc4bec91e",
+      "title": "iPhone Duo Diary: This purchase decision is simple, but not easy",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "17:00",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "url": "https://9to5mac.com/2026/12/11/iphone-duo-diary-this-purchase-decision-is-simple-but-not-easy/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iPhone-Duo-Diary-–-This-purchase-decision-is-simple-but-not-easy.jpg?quality=82&strip=all&w=1600",
+      "summary": "Warren Buffett famously said that “investing is simple, but it’s not easy.” By this, he meant that his own personal rules were very simple to understand, but it isn’t always easy…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-9c97eceee307",
+      "title": "Apple’s new iPhone lineup next year is huge, here’s what’s coming",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "16:49",
+      "publishedAt": "2026-12-11T16:49:03.000Z",
+      "url": "https://9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-iphone-duo-introduction.jpg?quality=82&strip=all&w=1600",
+      "summary": "Apple is reportedly planning its biggest iPhone lineup ever for next year, with as many as eight new models set to launch throughout 2027. Here’s what’s coming. more…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-9266882b78ee",
+      "title": "Vivo S70 chipset, battery size confirmed ahead of December 14 launch",
+      "source": "Gizmochina",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "16:00",
+      "publishedAt": "2026-12-11T16:00:06.000Z",
+      "url": "https://www.gizmochina.com/2026/12/11/vivo-s70-confirmed-with-snapdragon-8s-gen-4-and-a-massive-8000mah-battery/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/vivo-s70-300x169.jpg?x77172",
+      "summary": "The Vivo S70 series launch event is scheduled for December 14. In a recent announcement, Vivo confirmed that the S70 flagship phone will be powered by the Snapdragon 8s Gen 4 proc…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-af93586c602d",
+      "title": "Pixel 11 Pro XL 1TB hits a record low with $450 off",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "15:36",
+      "publishedAt": "2026-12-11T15:36:15.000Z",
+      "url": "https://www.androidauthority.com/pixel-11-pro-xl-1tb-amazon-deal-3745706/",
+      "image": "",
+      "summary": "The 1TB Google Pixel 11 Pro XL is down to $1,199 on Amazon, a new record low.",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-1edf1d00f7dd",
+      "title": "Samsung Galaxy Z Fold 8 drops $400 back to its lowest price",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "15:24",
+      "publishedAt": "2026-12-11T15:24:49.000Z",
+      "url": "https://www.androidauthority.com/galaxy-z-fold-8-amazon-deal-3745705/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Samsung-Galaxy-Z-Fold-8-in-hand-showing-folding-screen-scaled-1.jpg",
+      "summary": "Samsung's lightest Fold yet is 21% off on Amazon, matching its lowest price so far.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-f4d6df2e417a",
+      "title": "高途教育：部分业务系统数据遭未授权获取，可能包括用户手机号等",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "14:50",
+      "publishedAt": "2026-12-11T14:50:57.000Z",
+      "url": "https://www.ithome.com/1/040/767.htm",
+      "image": "",
+      "summary": "IT之家 12 月 11 日消息，中国在线教育公司高途今日发布网络安全事件声明，公司部分业务系统发生网络安全事件。初步调查显示，未经授权的第三方获取了大量数据， 可能包括用户手机号、自选昵称、课程及订单信息 。 IT之家从声明获悉，该公司于 12 月 9 日发现部分业务系统出现异常活动，当天即阻断未授权访问、修复已发现的漏洞，并隔离和保护受影响系统；公司同…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-fd4557b02460",
+      "title": "Next year’s iPhone Pro models will have two unique designs, per leak",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "14:37",
+      "publishedAt": "2026-12-11T14:37:11.000Z",
+      "url": "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-18-pro-side-angle-burgundy.jpg?quality=82&strip=all&w=1600",
+      "summary": "Rumors indicate Apple has a special iPhone Pro design planned for next year’s 20th anniversary, but per multiple sources this week, it now sounds like two different Pro designs ar…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-c944b05d5dec",
+      "title": "iPhone Air 3 Reportedly Missing From Apple's 2028 Roadmap",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "14:02",
+      "publishedAt": "2026-12-11T14:02:53.000Z",
+      "url": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/",
+      "image": "https://images.macrumors.com/article-new/2025/02/iphone-air-camera.jpg",
+      "summary": "Apple currently has no third-generation iPhone Air on its 2027-2028 product roadmap, claims a Chinese leaker, raising the possibility that its ultra-thin smartphone will be discon…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-3620babf8a9a",
+      "title": "After 8 months with the Pixel 10a, I’m not sure I’ll ever buy a flagship again",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "14:00",
+      "publishedAt": "2026-12-11T14:00:12.000Z",
+      "url": "https://www.androidauthority.com/pixel-10a-features-eight-months-3744754/",
+      "image": "",
+      "summary": "It's no flagship, but the gap is small enough that I'm not sure I care anymore.",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-456758515df2",
+      "title": "vivo 声明：S70 系列新品发布会采用定向邀约制，未开放任何售票渠道",
+      "source": "IT之家",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "13:32",
+      "publishedAt": "2026-12-11T13:32:47.000Z",
+      "url": "https://www.ithome.com/1/040/759.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/cece2c83-7730-4704-9414-0233009d740b.png",
+      "summary": "IT之家 12 月 11 日消息，vivo 今晚发布官方声明：vivo S70 系列新品发布会采用 定向邀约制 ，未开放任何售票渠道，亦未授权任何第三方售卖入场资格。 声明提到，针对目前网络上出现的各类声称可 代购、转售发布会门票 的虚假信息，vivo 在此郑重提醒广大消费者与粉丝，请大家切勿轻信，谨防受骗。 vivo S70 系列手机定档 12 月 14…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-060eca1a2cbe",
+      "title": "Realme 17 Ultra could cost more than Galaxy S26 in India",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "13:20",
+      "publishedAt": "2026-12-11T13:20:48.000Z",
+      "url": "https://www.gizmochina.com/2026/12/11/realme-17-ultra-could-cost-more-than-galaxy-s26-in-india/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/featured-16x9-20-300x169.jpg?x77172",
+      "summary": "Realme‘s first Ultra phone could arrive in India with a price tag close to Samsung’s flagship territory. A new leak from tipster Abhishek Yadav suggests the Realme 17 Ultra could…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-f667e7ac1cd2",
+      "title": "iPhone 21 Could Feature a 'Privacy Island' to Hide On-Screen Content",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "12:56",
+      "publishedAt": "2026-12-11T12:56:53.000Z",
+      "url": "https://www.macrumors.com/2026/12/11/iphone-21-could-feature-privacy-island/",
+      "image": "https://images.macrumors.com/article-new/2026/06/siri-ai-dynamic-island.jpg",
+      "summary": "The iPhone 21 could feature a privacy area that hides information in the Dynamic Island from people viewing the screen at an angle, a new post from the leaker known as \" Ice Unive…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-df29117277fc",
+      "title": "Samsung could ditch Snapdragon in Galaxy S28 phones as chip costs climb",
+      "source": "Android Central",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "12:39",
+      "publishedAt": "2026-12-11T12:39:37.000Z",
+      "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-could-ditch-snapdragon-in-galaxy-s28-phones-as-chip-costs-climb",
+      "image": "https://cdn.mos.cms.futurecdn.net/EFPrx5XJwpgAUAevsfhqs6-1920-80.jpg",
+      "summary": "If Qualcomm keeps hiking flagship silicon prices, Samsung's once-mocked in-house Exynos might be the only thing standing between you and a pricier Galaxy S28.",
+      "tags": [
+        "Samsung",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-aac5bee6e477",
+      "title": "The OPPO Find X10 Pro Max is your Reader’s Choice for best phone of 2026",
+      "source": "Android Authority",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "12:03",
+      "publishedAt": "2026-12-11T12:03:48.000Z",
+      "url": "https://www.androidauthority.com/best-phone-2026-readers-choice-android-authority-3743859/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/AA-Best-Phone-2026-Readers-Choice-hero.jpg",
+      "summary": "Is this the biggest upset in Reader's Choice Award history?",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-04ebc58855ce",
+      "title": "The Pixel 11 Pro/Pro XL is the Android Authority Editor’s Choice winner for best phone of 2026",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "12:00",
+      "publishedAt": "2026-12-11T12:00:56.000Z",
+      "url": "https://www.androidauthority.com/best-phone-2026-editors-choice-android-authority-3743273/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/AA-Best-Phone-2026-Editors-Choice-hero.jpg",
+      "summary": "Google reclaims its lost crown!",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-8a8323edf014",
+      "title": "Galaxy Z Fold 9 could somehow fit a bigger battery while getting slimmer",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "11:27",
+      "publishedAt": "2026-12-11T11:27:08.000Z",
+      "url": "https://www.androidauthority.com/fold-9-battery-slim-rumor-3745568/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Samsung-Galaxy-Z-Fold-in-hand.jpg",
+      "summary": "The Galaxy Z Fold 9's battery could cross the 5,000mAh mark, leaker claims.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6729e134bbd7",
+      "title": "消息称苹果新测 4 款 Pro 机型，明年 iPhone 新机数量或刷记录",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "11:26",
+      "publishedAt": "2026-12-11T11:26:46.000Z",
+      "url": "https://www.ithome.com/1/040/733.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/2aeacb1c-082b-4a94-a4cc-9a2f6d52915e.png",
+      "summary": "IT之家 12 月 11 日消息，博主 @数码闲聊站 今日爆料，苹果新测了 4 款 Pro 机型， 除了已知的两个无边四曲屏，还会有两个直屏版 ，如果最终量产这个方案，明年 iPhone 新机型的数量有望刷新记录。 IT之家注意到，今日早些时候，据韩媒 ETNews 援引供应链消息人士称，苹果目前正在开发两种版本的 iPhone 20 Pro 机型，一种版…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-04de3d57b8cf",
+      "title": "20th Anniversary iPhone Among Four 2027 Pro Models, Says Leaker",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "10:45",
+      "publishedAt": "2026-12-11T10:45:29.000Z",
+      "url": "https://www.macrumors.com/2026/12/11/four-iphones-20th-anniversary-pro-models/",
+      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
+      "summary": "A second Chinese leaker with sources in Apple's supply chain has corroborated a rumor that Apple is developing four new iPhone Pro models for a fall 2027 launch. Weibo user \" Digi…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-d94a6afcbe99",
+      "title": "竹本青：曝苹果新测四款iPhone Pro机型：四曲屏与直屏并行",
+      "source": "竹本青",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-11",
+      "time": "10:33",
+      "publishedAt": "2026-12-11T10:33:38.000Z",
+      "url": "https://www.coolapk.com/feed/75554646",
+      "image": "http://image.coolapk.com/feed/2026/1211/18/4248714_0113631a_5217_0863_816@1270x845.jpg",
+      "summary": "【曝苹果新测四款iPhone Pro机型：无边四曲屏与直屏并行，或明年下半年发布】 近日，有韩媒援引供应链报道称，苹果正在开发四款iPhone Pro系列新机，计划于2027年下半年推出。四款机型覆盖6.27英寸Pro与6.86英寸Pro Max两种尺寸，每种尺寸均推出传统直屏与四边弯曲屏两个版本，其中四曲屏面板由三星显示和LG显示联合开发。 12月11日…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-f1fa38eaf5c2",
+      "title": "竹本青：曝iPhone 18 Pro系列激活销量破1000万，总用时81天",
+      "source": "竹本青",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-11",
+      "time": "10:26",
+      "publishedAt": "2026-12-11T10:26:34.000Z",
+      "url": "https://www.coolapk.com/feed/75554508",
+      "image": "http://image.coolapk.com/feed/2026/1211/18/4248714_a8eadd6c_4793_3981_787@1270x394.jpg",
+      "summary": "【曝iPhone 18 Pro系列激活销量破1000万，总用时81天】 截至W39累计销量 —— 超176万 截至W40累计销量 —— 超289万 截至W41累计销量 —— 超400万 截至12月7日累计销量 —— 超1000万 博主数码闲聊站今天爆料，截至12月7日，iPhone 18 Pro系列两款机型累计激活销量突破1000万，达成该成绩仅用时81天…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-536b9dddafb7",
+      "title": "华为智慧屏支持苹果 iOS 一键投屏，新增光影画框和艺术廊边框编辑、嵌入式专项调音等功能",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "10:13",
+      "publishedAt": "2026-12-11T10:13:28.000Z",
+      "url": "https://www.ithome.com/1/040/682.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e0f9e909-dce5-4c4b-8834-ac9366e74ca4.png",
+      "summary": "IT之家 12 月 11 日消息，华为官方今日发文，宣布近期针对多款智慧屏机型推送了包含 iOS 设备快捷投屏、光影画框和嵌入式专项调音等在内的多项新功能及体验优化。 在投屏方面，本次更新新增了对 iOS 设备的快捷投屏支持。用户安装“小柚投屏”应用后，可通过 iOS 设备控制中心里的“屏幕镜像”功能实现一键投屏。 照片墙新增光影画框，边框支持自定义为拍立…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "weibo-08bf5da25c97",
+      "title": "数码闲聊站：根据传闻摸了下供应链，苹果好像确实新测了4款Pro，除了已知的两个无边四曲屏，…",
+      "source": "数码闲聊站",
       "brand": "iPhone",
       "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-11",
-      "time": "05:50",
-      "publishedAt": "2026-12-11T05:50:45.104Z",
-      "url": "https://x.com/ApplesClubs/status/2100574601294348508",
-      "image": "https://pbs.twimg.com/media/HSa9dkBakAAqHnm?format=jpg&name=orig",
-      "summary": "Apple CEOs and their iconic iPhones",
+      "time": "09:50",
+      "publishedAt": "2026-12-11T09:50:34.000Z",
+      "url": "https://weibo.com/6048569942/Rvt145nVt",
+      "image": "",
+      "summary": "根据传闻摸了下供应链，苹果好像确实新测了4款Pro，除了已知的两个无边四曲屏，还有会有两个直屏版，如果最终量产这个方案，明年iPhone新机型的数量也是刷记录了……",
       "tags": [
         "iPhone",
         "爆料",
-        "X"
+        "微博"
+      ]
+    },
+    {
+      "id": "weibo-598629e3346d",
+      "title": "数码闲聊站：iPhone 18 Pro系列累计激活销量破1000W+ *两款机型于12.7…",
+      "source": "数码闲聊站",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-11",
+      "time": "07:50",
+      "publishedAt": "2026-12-11T07:50:00.000Z",
+      "url": "https://weibo.com/6048569942/Rvse7z8Ud",
+      "image": "",
+      "summary": "iPhone 18 Pro系列累计激活销量破1000W+ *两款机型于12.7完成激活千万，用时81天",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "auto-df3d8f0b49c8",
+      "title": "Xiaomi 18 packs a 7,250mAh battery and two 200MP cameras into a 6.4-inch phone",
+      "source": "Android Authority",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-11",
+      "time": "06:46",
+      "publishedAt": "2026-12-11T06:46:55.000Z",
+      "url": "https://www.androidauthority.com/xiaomi-18-launch-3745460/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/xiaomi-18-launched-china-featured-image.jpg",
+      "summary": "Who says small(ish) phones can't have big batteries?",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-efddce39ffe5",
+      "title": "JSCHEN小小狐：华为Mate X8 / 90 Air首销3天激活量曝光",
+      "source": "JSCHEN小小狐",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-11",
+      "time": "06:13",
+      "publishedAt": "2026-12-11T06:13:31.000Z",
+      "url": "https://www.coolapk.com/feed/75550127",
+      "image": "http://image.coolapk.com/feed/2026/1211/14/4702274_edf2b1f1_9610_4167_92@1440x594.jpg",
+      "summary": "『华为 Mate X8 / 90 Air 首销 3 天激活量曝光』 知名数码博主 数码闲聊站 今日在微博曝光了华为两款 Mate 新机首销 3 天的激活销量情况： 华为 Mate X8（含典藏版）—— 10 万台 华为 Mate 90 Air —— 3.3 万台 据悉，华为 Mate X8 全系标配 麒麟 9050 Pro 逻辑折叠 τ 芯片；外屏首次采用…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "weibo-830073e89ede",
+      "title": "数码闲聊站：某X8首销激活销量——10W 某Air首销激活销量——3.3W *统计周期为W…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-11",
+      "time": "06:06",
+      "publishedAt": "2026-12-11T06:06:00.000Z",
+      "url": "https://weibo.com/6048569942/RvrxUs8ih",
+      "image": "",
+      "summary": "某X8首销激活销量——10W 某Air首销激活销量——3.3W *统计周期为W49(11.30-12.6)，新机开售3天",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
       ]
     },
     {
@@ -42,26 +662,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "x-52803a417ece",
-      "title": "Apple Club：iPhone Camera Design vs. Other Bra…",
-      "source": "Apple Club",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-11",
-      "time": "04:30",
-      "publishedAt": "2026-12-11T04:30:00.000Z",
-      "url": "https://x.com/ApplesClubs/status/2131245088517054736",
-      "image": "https://pbs.twimg.com/media/HZOo8vYboAA-BwZ?format=jpg&name=orig",
-      "summary": "iPhone Camera Design vs. Other Brands Apple doesn't follow design trends. It creates its own. Three camera designs. Three different identities.",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "X"
-      ]
-    },
-    {
       "id": "auto-91cf2cc2a5a7",
       "title": "iPhone Duo survives one million folds in brutal stress test, but hinge took a toll",
       "source": "Gizmochina",
@@ -77,106 +677,6 @@ window.phoneRadarAuto = {
       "summary": "Apple‘s iPhone Duo has passed one million folds in a durability test, and spoiler: its inner display is still working. The hinge has taken a beating, though, as the phone no longe…",
       "tags": [
         "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-85c18315f334",
-      "title": "vivo S70 旗舰版手机官宣搭载第四代骁龙 8s、8000mAh 超薄蓝海电池、超声波指纹 2.0",
-      "source": "IT之家",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-11",
-      "time": "04:08",
-      "publishedAt": "2026-12-11T04:08:22.000Z",
-      "url": "https://www.ithome.com/1/040/367.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dbfbaf96-d4c5-4a69-8371-ac1f3e4177c5.jpg",
-      "summary": "IT之家 12 月 11 日消息，vivo S70 系列新品发布会将于 12 月 14 日 19:00 举行。 ▲ IT之家开箱：vivo S70 旗舰版图赏 vivo 官方今日宣布，vivo S70 旗舰版手机搭载第四代骁龙 8s、8000mAh 超薄蓝海电池、超声波指纹 2.0。 vivo 官方此前还宣布，vivo S70 系列手机的人像套装上线，宣称…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-1d064ac374c5",
-      "title": "竹本青：上周国内手机市场份额曝光：华为继续榜首",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-11",
-      "time": "03:59",
-      "publishedAt": "2026-12-11T03:59:00.000Z",
-      "url": "https://www.coolapk.com/feed/75547894",
-      "image": "http://image.coolapk.com/feed/2026/1211/11/4248714_9eb3e2c8_1539_3219_424@1272x894.jpg",
-      "summary": "【上周（W49）国内手机市场份额曝光：华为继续榜首，苹果、荣耀分列二三】 ● 2026 W49：大盘变化不大 1.华为 —— 26.4%（含OSTA 0.1%） 2.苹果 —— 21.1% 3.荣耀 —— 13.8% 4.OPPO —— 12.7%（含一加 2.2%，realme 0.2%） 5.小米 —— 11.8% 6.vivo —— 11.3%（含i…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-3216e59be057",
-      "title": "高德地图“分屏导航”功能官宣支持华为鸿蒙折叠屏手机：左看车道、右看前路",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-11",
-      "time": "03:15",
-      "publishedAt": "2026-12-11T03:15:48.000Z",
-      "url": "https://www.ithome.com/1/040/343.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/3787e174-498d-4cef-8332-f460cd9cb975.jpg",
-      "summary": "IT之家 12 月 11 日消息，高德地图官方今日宣布， 鸿蒙折叠屏，也能用高德分屏导航了 。 展开手机，横过来，两边的导航信息可以一起看： 左边看车道 ：快到高速出口，该提前走哪条道？看左边的车道级指引 右边看路况 ：出了匝道往哪儿走，前面哪段路在堵？右边的地图同步显示 据IT之家此前报道，12 月 7 日， 高德地图“分屏导航”功能率先官宣适配 iPh…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-e0eeaf0416d2",
-      "title": "竹本青：高德地图分屏导航正式适配鸿蒙折叠屏",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-11",
-      "time": "03:13",
-      "publishedAt": "2026-12-11T03:13:14.000Z",
-      "url": "https://www.coolapk.com/feed/75546941",
-      "image": "http://image.coolapk.com/feed/2026/1211/11/4248714_0d1947d5_8792_7572_380@1242x1656.jpg",
-      "summary": "【高德地图分屏导航正式适配鸿蒙折叠屏】 ● 左侧展示车道级导航，指引清晰直观 ● 右侧同步SD导航路况，便于提前预判 12月11日，高德地图宣布分屏导航功能正式适配鸿蒙折叠屏设备，通过左右分屏布局，同时呈现精细化车道指引与整体路况信息。 该功能此前已适配苹果iPhone Duo，安卓折叠屏版本也即将于近期上线。 #数码日常# #鸿蒙7# #今日热点#",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-632d95b20614",
-      "title": "小米 REDMI K100 Pro 系列手机与《三角洲行动》联合定制“分区触控”功能上线",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-11",
-      "time": "02:52",
-      "publishedAt": "2026-12-11T02:52:52.000Z",
-      "url": "https://www.ithome.com/1/040/333.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/2845fbb2-a211-48f3-b576-e3fc380a7907.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 11 日消息，小米 REDMI 官方今日宣布， REDMI K100 Pro 系列与《三角洲行动》联合定制「分区触控」功能 12 月 11 日正式上线。 轮盘区：优化防断触，灵活走位，微操更跟手 开镜区：提升灵敏度，开枪快人一步 小地图：优化首点识别准确性、稳定性 据IT之家此前报道，8 月 11 日， 小米 REDMI K100 Pr…",
-      "tags": [
-        "Xiaomi",
         "爆料",
         "自动抓取"
       ]
@@ -202,46 +702,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-c82f1e169a3b",
-      "title": "竹本青：红米K100 Pro系列联合《三角洲行动》上线分区触控",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-11",
-      "time": "02:01",
-      "publishedAt": "2026-12-11T02:01:53.000Z",
-      "url": "https://www.coolapk.com/feed/75545482",
-      "image": "http://image.coolapk.com/feed/2026/1211/10/4248714_c65fc5e2_4511_7467_878@2000x2667.jpg",
-      "summary": "【REDMI K100 Pro 系列联合《三角洲行动》，正式上线「分区触控」】 轮盘区｜优化防断触，灵活走位，微操更跟手 开镜区｜提升灵敏度，开枪快人一步 小地图｜优化首点识别准确性、稳定性 #今日热点# #REDMIK100ProMax# #HyperOS4#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-1140e45ea4f5",
-      "title": "竹本青：消息称华为新机评估双潜望影像方案",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-11",
-      "time": "01:12",
-      "publishedAt": "2026-12-11T01:12:22.000Z",
-      "url": "https://www.coolapk.com/feed/75544742",
-      "image": "http://image.coolapk.com/feed/2026/1211/09/4248714_ae731a27_1541_4595_668@1271x748.jpg",
-      "summary": "【消息称华为新机评估双潜望影像方案】 ● 200Mp 1/1.3\" RYYB 思特威 ● 50Mp 1/2\" RYYB 10倍光变 12月11日，据数码闲聊站爆料，华为一款新机正评估双潜望长焦影像方案，相关配置此前已进入影像实验室测试。 #今日热点# #数码日常# #鸿蒙7#",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-6640d113efd9",
       "title": "派早报：小米推出多款新品等",
       "source": "少数派",
@@ -259,26 +719,6 @@ window.phoneRadarAuto = {
         "Xiaomi",
         "评测",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "x-9726c4f09dd9",
-      "title": "Apple Club：iPhone Pro colors through the year…",
-      "source": "Apple Club",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-11",
-      "time": "00:00",
-      "publishedAt": "2026-12-11T00:00:31.000Z",
-      "url": "https://x.com/ApplesClubs/status/2131177269989437606",
-      "image": "https://pbs.twimg.com/media/HZN2bL9bYAAsaqH?format=jpg&name=orig",
-      "summary": "iPhone Pro colors through the years! Some iconic colors, some bold experiments, and a few unforgettable favorites. What's the best iPhone Pro color Apple has ever made?",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "X"
       ]
     },
     {
@@ -302,8 +742,8 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-dac7326e5a31",
-      "title": "红米k80至尊版的机主们，赶紧卖掉跑路吧🤮，我已经换成小米14Ultra了。（当然了如果是主力机就别卖掉，我是买14u当备用机的[受虐滑稽]）以下是论述为什么这手机是垃圾。",
+      "id": "newsnow-1147fd71c5df",
+      "title": "今天早上菜市场买菜，结账发现前面好几个阿姨（差不多五十多岁）都是iPhone，，一个好像是16pro，一个17pro，看了一圈还是用果子的人多，身边朋友一半左右也是。然后之前我也是一直用安卓，刚开始接触手机是用红米2a，小辣椒🌚，魅蓝note3，小米6，红米k20pro，小米9，真我gt大师探索版，iQOO10，iQOO10pro，一加11，一加ace2pro，真我gt5pro，应该还有一些忘了，后面换苹果13/14/15，现在用17，十年安卓老玩家转苹果后发现苹果的可玩性真的太高太多了，而且简单，安装第三方pj、去gg啥的快的一批，有很多精简软件也有，快准狠，更新也比安卓快，有什么新鲜玩意苹果第一更新。那些说充电慢的我要说一句，那个lightning接口确实慢（14以下），但是不至于太慢，主要是80以后充电才非常慢，然后现在换17充电真的好很多，苹果17的45w是一直跑满... 查看更多",
       "source": "酷安热榜",
       "brand": "Xiaomi",
       "model": "Xiaomi 相关机型",
@@ -312,9 +752,9 @@ window.phoneRadarAuto = {
       "date": "2026-12-11",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75526568",
+      "url": "https://www.coolapk.com/feed/75556682",
       "image": "",
-      "summary": "红米k80至尊版的机主们，赶紧卖掉跑路吧🤮，我已经换成小米14Ultra了。（当然了如果是主力机就别卖掉，我是买14u当备用机的[受虐滑稽]）以下是论述为什么这手机是垃圾。",
+      "summary": "今天早上菜市场买菜，结账发现前面好几个阿姨（差不多五十多岁）都是iPhone，，一个好像是16pro，一个17pro，看了一圈还是用果子的人多，身边朋友一半左右也是。然后之前我也是一直用安卓，刚开始接触手机是用红米2a，小辣椒🌚，魅蓝note3，小米6，红米k20pro，小米9，真我gt大师探索版，iQOO10，iQOO10pro，一加11，一加ace2…",
       "tags": [
         "Xiaomi",
         "爆料",
@@ -322,8 +762,8 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-a37067c319a9",
-      "title": "手机内存成本暴涨近4倍",
+      "id": "newsnow-bbea082320c4",
+      "title": "王子璇听到许飞要借手机的反应",
       "source": "微博热搜",
       "brand": "行业",
       "model": "智能手机市场",
@@ -332,9 +772,9 @@ window.phoneRadarAuto = {
       "date": "2026-12-11",
       "time": "",
       "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%E6%89%8B%E6%9C%BA%E5%86%85%E5%AD%98%E6%88%90%E6%9C%AC%E6%9A%B4%E6%B6%A8%E8%BF%914%E5%80%8D&t=31&band_rank=8&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E5%90%AC%E5%88%B0%E8%AE%B8%E9%A3%9E%E8%A6%81%E5%80%9F%E6%89%8B%E6%9C%BA%E7%9A%84%E5%8F%8D%E5%BA%94%23&t=31&band_rank=25&Refer=top",
       "image": "",
-      "summary": "手机内存成本暴涨近4倍",
+      "summary": "王子璇听到许飞要借手机的反应",
       "tags": [
         "行业",
         "爆料",
@@ -342,42 +782,22 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-553fcbcd85e5",
-      "title": "梁杰财案15岁嫌疑人玩手机进法院",
-      "source": "百度热搜",
+      "id": "newsnow-a75298840458",
+      "title": "男子离职时，手机突然被公司远程格式化，数据资料全部丢失，公司称员工应自行承担后果，这个说法站得住脚吗？",
+      "source": "知乎热榜",
       "brand": "行业",
       "model": "智能手机市场",
-      "type": "爆料",
+      "type": "市场报告",
       "trust": "媒体汇总",
       "date": "2026-12-11",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%8815%E5%B2%81%E5%AB%8C%E7%96%91%E4%BA%BA%E7%8E%A9%E6%89%8B%E6%9C%BA%E8%BF%9B%E6%B3%95%E9%99%A2",
+      "url": "https://www.zhihu.com/question/2114726022436463303",
       "image": "",
-      "summary": "梁杰财案15岁嫌疑人玩手机进法院",
+      "summary": "男子离职时，手机突然被公司远程格式化，数据资料全部丢失，公司称员工应自行承担后果，这个说法站得住脚吗？",
       "tags": [
         "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-d6748cb9fb3f",
-      "title": "刚宣布适配 iPhone Duo微信又翻车了",
-      "source": "百度热搜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-11",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.baidu.com/s?wd=%E5%88%9A%E5%AE%A3%E5%B8%83%E9%80%82%E9%85%8D+iPhone+Duo%E5%BE%AE%E4%BF%A1%E5%8F%88%E7%BF%BB%E8%BD%A6%E4%BA%86",
-      "image": "",
-      "summary": "刚宣布适配 iPhone Duo微信又翻车了",
-      "tags": [
-        "iPhone",
-        "爆料",
+        "市场报告",
         "NewsNow"
       ]
     },
@@ -502,26 +922,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-f039b751f725",
-      "title": "Galaxy Z Fold 9 may skip camera upgrades but gain a thinner body and bigger battery",
-      "source": "Android Police",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-10",
-      "time": "18:19",
-      "publishedAt": "2026-12-10T18:19:30.000Z",
-      "url": "https://www.androidpolice.com/samsungs-galaxy-z-fold-9-could-bring-two-changes/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/07/galaxy-z-fold-8-video-closed.JPG",
-      "summary": "Worthy changes for a successor",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-e129b08151c4",
       "title": "Apple ramps up iPhone Duo marketing as in-store stock arrives",
       "source": "9to5Mac",
@@ -543,7 +943,7 @@ window.phoneRadarAuto = {
     },
     {
       "id": "auto-a73f8e703602",
-      "title": "Galaxy Z Fold 9 upgrade? Rumors chat about thinner builds and a bigger battery",
+      "title": "The Galaxy Z Fold 9 is tipped to receive these two upgrades, and Samsung is thinking about doubling the number of foldables it will release in 2027",
       "source": "Android Central",
       "brand": "Samsung",
       "model": "Samsung 相关机型",
@@ -619,6 +1019,26 @@ window.phoneRadarAuto = {
         "Xiaomi",
         "爆料",
         "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-58aa240121f7",
+      "title": "JSCHEN小小狐：我果然还是对小屏机没什么兴趣吗……？ 客观来讲这玩意算很规矩的旗舰标准版。但配置跟大杯差的不多，价格也差的不多，实…",
+      "source": "JSCHEN小小狐",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-10",
+      "time": "14:02",
+      "publishedAt": "2026-12-10T14:02:12.000Z",
+      "url": "https://www.coolapk.com/feed/75538940",
+      "image": "http://image.coolapk.com/feed/2026/1211/00/4702274_4c44945d_0037_4986_910-uhdr@2366x3505.jpg",
+      "summary": "我果然还是对小屏机没什么兴趣吗……？ 客观来讲这玩意算很规矩的旗舰标准版。但配置跟大杯差的不多，价格也差的不多，实在没法给人什么惊喜的感觉。可能这也是个原因吧。 展示机的马达调的一般，不如同规格的 Pro。3.2X 长焦的 30cm 近摄用起来也比较尴尬。 同样 30cm 的 15 Pro 好歹还有 5X 焦段，这玩意拍微距估计得主用 6.4X ISZ 了…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
       ]
     },
     {
@@ -702,26 +1122,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-848bb86f6279",
-      "title": "Apple Could Sell Both Curved and Flat iPhone Pro Models in 2027",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-10",
-      "time": "11:55",
-      "publishedAt": "2026-12-10T11:55:12.000Z",
-      "url": "https://www.macrumors.com/2026/12/10/apple-both-curved-flat-iphone-pro-models-2027/",
-      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
-      "summary": "Apple is reportedly developing four high-end iPhone models for the second half of 2027, rather than simply replacing the existing iPhone Pro and Pro Max with radically redesigned…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-29bdea00bb2b",
       "title": "T-Mobile lets you upgrade to a new iPhone early – with some catches",
       "source": "9to5Mac",
@@ -739,66 +1139,6 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-77453611345a",
-      "title": "New Galaxy S27 leak hints at 128GB model making a return (Update: Maybe not?)",
-      "source": "Android Authority",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-10",
-      "time": "11:38",
-      "publishedAt": "2026-12-10T11:38:28.000Z",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s27-128gb-leak-3744952/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/03/samsung-galaxy-s26-base-review-display-on-scaled.jpg",
-      "summary": "Update: A leaker has now claimed that Samsung doesn't plan to offer a 128GB Galaxy S27.",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-71023a641ac4",
-      "title": "Pixel Camera’s customizable controls are now reaching older Pixel phones",
-      "source": "Android Authority",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-10",
-      "time": "10:16",
-      "publishedAt": "2026-12-10T10:16:06.000Z",
-      "url": "https://www.androidauthority.com/pixel-camera-11-3-stable-update-3745044/",
-      "image": "",
-      "summary": "Older Pixels are getting more of the Pixel 11 camera experience.",
-      "tags": [
-        "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "weibo-4fbc7450847d",
-      "title": "数码闲聊站：小米18配置大汇总，猜猜价格吧： 6.4\"120Hz LTPO RGB OLE…",
-      "source": "数码闲聊站",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-10",
-      "time": "06:12",
-      "publishedAt": "2026-12-10T06:12:26.000Z",
-      "url": "https://weibo.com/6048569942/Rvia1vNUd",
-      "image": "https://tvax1.sinaimg.cn/mw2000/006BlblIgy1ijuprx14bhj30zc50f7wi.jpg",
-      "summary": "小米18配置大汇总，猜猜价格吧： 6.4\"120Hz LTPO RGB OLED小直屏，M11发光材料，BT.2020色域，0.99mm四等边；2nm骁龙8E6，7250mAh+100W+50W；200Mp 1/1.28\"主摄+50Mp 17mm超广角+200Mp 1/1.56\" 3.2X潜望长焦，30cm长焦微距；7514 X轴马达，3D超声波指纹，IP…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "微博"
       ]
     },
     {
@@ -937,26 +1277,6 @@ window.phoneRadarAuto = {
       "summary": "After debuting on the Pixel 11 series in August, Pixel Camera 11.x is now coming to older Google phones with a handful of new features. more…",
       "tags": [
         "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-dfc9b5a9bd29",
-      "title": "Apple Gives Inside Look at French iPhone Camera Sensor Lab",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-10",
-      "time": "00:08",
-      "publishedAt": "2026-12-10T00:08:19.000Z",
-      "url": "https://www.macrumors.com/2026/12/09/apple-camera-sensor-lab/",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-france-image-sensor-lab.jpg",
-      "summary": "Apple today shared an inside look at its Grenoble Technology Center, a facility where Apple develops future iPhone camera sensors, lenses, and laser systems. Engineers at the site…",
-      "tags": [
-        "iPhone",
         "爆料",
         "自动抓取"
       ]
