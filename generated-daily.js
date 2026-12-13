@@ -1,15 +1,15 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-12T14:45:50.666Z",
-  "issueDate": "2026-12-12",
-  "issue": "VOL.261212",
+  "updatedAt": "2026-12-13T06:24:14.589Z",
+  "issueDate": "2026-12-13",
+  "issue": "VOL.261213",
   "title": "手机情报日报",
-  "intro": "今日筛出 14 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 12 条重点，其中 5 条是重点爆料，包含 3 条 iPhone 相关、0 条官方确认、1 条参数线索。",
   "stats": {
-    "total": 14,
-    "iphone": 8,
-    "leaks": 8,
+    "total": 12,
+    "iphone": 3,
+    "leaks": 5,
     "official": 0,
-    "specs": 0
+    "specs": 1
   },
   "sections": [
     {
@@ -18,165 +18,47 @@ window.phoneRadarDaily = {
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
         {
-          "id": "weibo-08bf5da25c97",
-          "title": "数码闲聊站：根据传闻摸了下供应链，苹果好像确实新测了4款Pro，除了已知的两个无边四曲屏，…",
-          "originalTitle": "",
-          "source": "数码闲聊站",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-11",
-          "time": "09:50",
-          "publishedAt": "2026-12-11T09:50:34.000Z",
-          "url": "https://weibo.com/6048569942/Rvt145nVt",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "根据传闻摸了下供应链，苹果好像确实新测了4款Pro，除了已知的两个无边四曲屏，还有会有两个直屏版，如果最终量产这个方案，明年iPhone新机型的数量也是刷记录了……",
-          "detail": "根据传闻摸了下供应链，苹果好像确实新测了4款Pro，除了已知的两个无边四曲屏，还有会有两个直屏版，如果最终量产这个方案，明年iPhone新机型的数量也是刷记录了……",
-          "keyPoints": [
-            "屏幕形态",
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "weibo-598629e3346d",
-          "title": "数码闲聊站：iPhone 18 Pro系列累计激活销量破1000W+ *两款机型于12.7…",
-          "originalTitle": "",
-          "source": "数码闲聊站",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-11",
-          "time": "07:50",
-          "publishedAt": "2026-12-11T07:50:00.000Z",
-          "url": "https://weibo.com/6048569942/Rvse7z8Ud",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "iPhone 18 Pro系列累计激活销量破1000W+ *两款机型于12.7完成激活千万，用时81天",
-          "detail": "iPhone 18 Pro系列累计激活销量破1000W+ *两款机型于12.7完成激活千万，用时81天",
-          "keyPoints": [
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-9c97eceee307",
-          "title": "iPhone 相关消息",
-          "originalTitle": "",
-          "source": "9to5Mac",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-11",
-          "time": "16:49",
-          "publishedAt": "2026-12-11T16:49:03.000Z",
-          "url": "https://9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming/",
-          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-iphone-duo-introduction.jpg?quality=82&strip=all&w=1600",
-          "verdict": "先看",
-          "takeaway": "iPhone 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "iPhone 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-fd4557b02460",
-          "title": "iPhone 外观设计线索曝光",
-          "originalTitle": "",
-          "source": "9to5Mac",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-11",
-          "time": "14:37",
-          "publishedAt": "2026-12-11T14:37:11.000Z",
-          "url": "https://9to5mac.com/2026/12/11/next-years-iphone-pro-models-will-have-two-unique-designs-per-leak/",
-          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-18-pro-side-angle-burgundy.jpg?quality=82&strip=all&w=1600",
-          "verdict": "先看",
-          "takeaway": "iPhone 外观设计线索曝光。重点看外观、颜色、尺寸是否和上一代有明显变化。",
-          "detail": "iPhone 外观设计线索曝光。这类内容主要看外观设计、按键布局、相机模组和尺寸变化，后续最好等更多渲染图或保护壳线索互相验证。",
-          "keyPoints": [
-            "外观 / 配色 / 尺寸",
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-c944b05d5dec",
-          "title": "iPhone 系统功能 / AI 体验相关消息",
-          "originalTitle": "",
-          "source": "MacRumors",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-11",
-          "time": "14:02",
-          "publishedAt": "2026-12-11T14:02:53.000Z",
-          "url": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/",
-          "image": "https://images.macrumors.com/article-new/2025/02/iphone-air-camera.jpg",
-          "verdict": "先看",
-          "takeaway": "iPhone 有系统功能或 AI 体验更新，适合关注后续是否影响日常使用。",
-          "detail": "iPhone 系统功能 / AI 体验相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-f667e7ac1cd2",
-          "title": "iPhone 21 屏幕规格相关消息",
-          "originalTitle": "",
-          "source": "MacRumors",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-11",
-          "time": "12:56",
-          "publishedAt": "2026-12-11T12:56:53.000Z",
-          "url": "https://www.macrumors.com/2026/12/11/iphone-21-could-feature-privacy-island/",
-          "image": "https://images.macrumors.com/article-new/2026/06/siri-ai-dynamic-island.jpg",
-          "verdict": "先看",
-          "takeaway": "iPhone 21 屏幕规格相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "iPhone 21 屏幕规格相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "屏幕形态",
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-1f4e453a178f",
-          "title": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%",
+          "id": "auto-8ff9a225e3f4",
+          "title": "消息称苹果 iPhone Duo 销量突破 57 万台，国行定价 15,999 元起",
           "originalTitle": "",
           "source": "IT之家",
-          "brand": "Samsung",
+          "brand": "iPhone",
           "type": "爆料",
           "trust": "媒体汇总",
-          "date": "2026-12-12",
-          "time": "13:07",
-          "publishedAt": "2026-12-12T13:07:08.000Z",
-          "url": "https://www.ithome.com/1/041/042.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/4f251b73-61b9-45f6-9d46-fb8590239eb5.png",
+          "date": "2026-12-13",
+          "time": "05:20",
+          "publishedAt": "2026-12-13T05:20:14.000Z",
+          "url": "https://www.ithome.com/1/041/151.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/59eb22f2-f44b-4235-a989-5b87eb83f97f.png",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0 &nbsp;将带来改善：开启防窥后，亮度比上代提高 40%。 IT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版 “隐私屏幕 2.0” ，而 Galaxy S27 Pro 或将仅配备小…",
-          "detail": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0 &nbsp;将带来改善：开启防窥后，亮度比上代提高 40%。 IT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版 “隐私屏幕 2.0” ，而 Galaxy S27 Pro 或将仅配备小…",
+          "takeaway": "IT之家 12 月 13 日消息，长期关注国内手机市场份额的数码博主 @RD观测 今日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 48 周（11 月 23 日-11 月 29 日）约 57.07 万台。 作为参考，苹果在 2026 年秋季发布会上 发布了旗下首款折叠屏手机 iPhone Duo ，10 月 23…",
+          "detail": "IT之家 12 月 13 日消息，长期关注国内手机市场份额的数码博主 @RD观测 今日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 48 周（11 月 23 日-11 月 29 日）约 57.07 万台。 作为参考，苹果在 2026 年秋季发布会上 发布了旗下首款折叠屏手机 iPhone Duo ，10 月 23…",
           "keyPoints": [
             "屏幕形态",
             "爆料来源"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "newsnow-1df79c56d52d",
+          "title": "小米18续航测试直播还在抖音直播，截止目前，iphone18pro测试到13小时30分，直接灭屏没电了，小米18目前已经坚持了14小时03分钟，多出一个小时，同时剩余电量还有16%的电量。",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-13",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75582708",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "小米18续航测试直播还在抖音直播，截止目前，iphone18pro测试到13小时30分，直接灭屏没电了，小米18目前已经坚持了14小时03分钟，多出一个小时，同时剩余电量还有16%的电量。",
+          "detail": "小米18续航测试直播还在抖音直播，截止目前，iphone18pro测试到13小时30分，直接灭屏没电了，小米18目前已经坚持了14小时03分钟，多出一个小时，同时剩余电量还有16%的电量。",
+          "keyPoints": [
+            "电池 / 充电"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
@@ -207,6 +89,53 @@ window.phoneRadarDaily = {
           "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-093984ecf4e8",
+          "title": "Doogee 预热 Pano X Max 阔直板手机：0.8 英寸点阵副屏、搭 50Mp 索尼 1 英寸主摄",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "行业",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-13",
+          "time": "01:06",
+          "publishedAt": "2026-12-13T01:06:08.000Z",
+          "url": "https://www.ithome.com/1/041/089.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/18785cd0-6e77-4ada-a2be-cacef6bf03d4.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 13 日消息，Doogee 在迪拜举行的 GITEX Global 2026 展会上公布了 Pano X Max 阔直板手机部分规格信息，该机主打摄影体验，将于近期在海外市场上市。 该机拥有 IP68 防尘防水认证，机身厚度 6.9mm，正面配备一块 6.35 英寸 2K 分辨率 16:10 比例四等边 AMOLED 打孔面板；手机背面…",
+          "detail": "IT之家 12 月 13 日消息，Doogee 在迪拜举行的 GITEX Global 2026 展会上公布了 Pano X Max 阔直板手机部分规格信息，该机主打摄影体验，将于近期在海外市场上市。 该机拥有 IP68 防尘防水认证，机身厚度 6.9mm，正面配备一块 6.35 英寸 2K 分辨率 16:10 比例四等边 AMOLED 打孔面板；手机背面…",
+          "keyPoints": [
+            "屏幕形态",
+            "芯片 / 性能"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "coolapk-user-5c1854eee678",
+          "title": "JSCHEN小小狐：『曝高通 SM8A75 内存独立封装：或挤占主板』 12 月 12 日消息，据科技媒体 Notebookcheck…",
+          "originalTitle": "",
+          "source": "JSCHEN小小狐",
+          "brand": "行业",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-12-12",
+          "time": "10:02",
+          "publishedAt": "2026-12-12T10:02:03.000Z",
+          "url": "https://www.coolapk.com/feed/75573162",
+          "image": "http://image.coolapk.com/feed/2026/1212/18/4702274_60779ffb_9698_6849_621@1440x810.jpg",
+          "verdict": "先看",
+          "takeaway": "『曝高通 SM8A75 内存独立封装：或挤占主板』 12 月 12 日消息，据科技媒体 Notebookcheck 报道，高通第七代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 7）芯片 SM8A75 将不再采用任何类 PoP 堆叠封装方案，而是将内存作为独立芯片置于主板上，而非堆叠在处理器上方。 Notebookch…",
+          "detail": "『曝高通 SM8A75 内存独立封装：或挤占主板』 12 月 12 日消息，据科技媒体 Notebookcheck 报道，高通第七代骁龙 8 超级至尊版（Snapdragon 8 Elite Extreme Gen 7）芯片 SM8A75 将不再采用任何类 PoP 堆叠封装方案，而是将内存作为独立芯片置于主板上，而非堆叠在处理器上方。 Notebookch…",
+          "keyPoints": [
+            "芯片 / 性能"
+          ],
+          "confidence": "可信度较高，但仍属于发布前线索。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
       ]
     },
@@ -216,14 +145,14 @@ window.phoneRadarDaily = {
       "hint": "不是硬件爆料，但和 iPhone 体验或路线有关。",
       "items": [
         {
-          "id": "newsnow-d3c229876909",
+          "id": "newsnow-7aa44d57a625",
           "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
           "originalTitle": "",
           "source": "少数派热榜",
           "brand": "iPhone",
           "type": "评测",
           "trust": "媒体汇总",
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "time": "",
           "publishedAt": "",
           "url": "https://sspai.com/post/119862",
@@ -239,26 +168,26 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "auto-6c896bca25a6",
-          "title": "iPhone 折叠屏相关消息",
+          "id": "auto-ed0be3dd6fe3",
+          "title": "iPhone 相关消息",
           "originalTitle": "",
-          "source": "9to5Google",
+          "source": "9to5Mac",
           "brand": "iPhone",
           "type": "爆料",
           "trust": "媒体汇总",
-          "date": "2026-12-11",
-          "time": "18:13",
-          "publishedAt": "2026-12-11T18:13:00.000Z",
-          "url": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/",
-          "image": "",
+          "date": "2026-12-12",
+          "time": "18:50",
+          "publishedAt": "2026-12-12T18:50:24.000Z",
+          "url": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/JPEG-image-3.jpeg?quality=82&strip=all&w=1600",
           "verdict": "扫一眼",
-          "takeaway": "iPhone 折叠屏相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "iPhone 折叠屏相关消息。重点看折痕、铰链、厚度、屏幕可靠性和重量是否有实质改善。",
+          "takeaway": "iPhone 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "iPhone 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
-            "屏幕形态"
+            "爆料"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响手感和显示体验，适合和其他机型对比。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
@@ -270,7 +199,7 @@ window.phoneRadarDaily = {
       "items": [
         {
           "id": "coolapk-user-b25def26f569",
-          "title": "竹本青：【天马天工屏用户突破1500万，覆盖OPPO、荣耀、vivo、小米等旗舰机型】 天马微电子今天宣布，截至2026年…",
+          "title": "竹本青：天马天工屏用户突破1500万，覆盖OPPO等旗舰机型",
           "originalTitle": "",
           "source": "竹本青",
           "brand": "HONOR",
@@ -290,29 +219,36 @@ window.phoneRadarDaily = {
           "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
+        }
+      ]
+    },
+    {
+      "id": "specs",
+      "title": "参数、跑分、认证",
+      "hint": "适合验证芯片、屏幕、影像和电池。",
+      "items": [
         {
-          "id": "auto-d8f6cca8f264",
-          "title": "男子被解雇时个人手机遭公司远程格式化，法院判决公司书面道歉并赔偿",
+          "id": "auto-7c039d4498b5",
+          "title": "Pixel 9 Pro XL pro 芯片 / 性能相关消息",
           "originalTitle": "",
-          "source": "IT之家",
-          "brand": "行业",
+          "source": "Android Police",
+          "brand": "Pixel",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-12",
-          "time": "08:08",
-          "publishedAt": "2026-12-12T08:08:25.000Z",
-          "url": "https://www.ithome.com/1/040/965.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ba17048b-aa57-44be-8456-d70963a9d934.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
-          "verdict": "扫一眼",
-          "takeaway": "IT之家 12 月 12 日消息，12 月 9 日，上海高院官方公众号发布一起个人信息权益纠纷案例。上海市黄浦区人民法院审理认定，公司在解除劳动合同会议期间远程将员工自购手机恢复出厂设置，侵害周先生个人信息权益，判决书面赔礼道歉并赔偿精神损害及维权合理开支。 周先生在某公司工作十余年，离职前担任分公司负责人。2023 年某工作日上午，公司以管理层会议名义通…",
-          "detail": "IT之家 12 月 12 日消息，12 月 9 日，上海高院官方公众号发布一起个人信息权益纠纷案例。上海市黄浦区人民法院审理认定，公司在解除劳动合同会议期间远程将员工自购手机恢复出厂设置，侵害周先生个人信息权益，判决书面赔礼道歉并赔偿精神损害及维权合理开支。 周先生在某公司工作十余年，离职前担任分公司负责人。2023 年某工作日上午，公司以管理层会议名义通…",
+          "time": "22:00",
+          "publishedAt": "2026-12-12T22:00:10.000Z",
+          "url": "https://www.androidpolice.com/i-stopped-chasing-snapdragon-benchmarks-after-a-year-with-my-pixel-9-pro-xl-proved-reliability-wins/",
+          "image": "",
+          "verdict": "可略过",
+          "takeaway": "Pixel 9 Pro XL pro 芯片 / 性能相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "Pixel 9 Pro XL pro 芯片 / 性能相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
-            "爆料"
+            "芯片 / 性能"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+          "impact": "影响性能和寿命判断，适合放进参数库。",
+          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     },
@@ -322,50 +258,73 @@ window.phoneRadarDaily = {
       "hint": "看方向，不急着当购买依据。",
       "items": [
         {
-          "id": "coolapk-user-98329ca51897",
-          "title": "竹本青：【徐直军：华为2026年营收有望首破万亿元】 12月12日，华为“心声社区”公布华为轮值董事长徐直军在“2026全…",
+          "id": "auto-88d18cd96b4e",
+          "title": "业内人士称魅族手机用 Flyme 系统一直需要交钱",
           "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Huawei",
+          "source": "IT之家",
+          "brand": "行业",
           "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-12",
-          "time": "05:42",
-          "publishedAt": "2026-12-12T05:42:20.000Z",
-          "url": "https://www.coolapk.com/feed/75568760",
-          "image": "http://image.coolapk.com/feed/2026/1212/13/4248714_9da1c3fa_4492_7605_729@1270x2037.jpg",
+          "trust": "媒体汇总",
+          "date": "2026-12-13",
+          "time": "03:35",
+          "publishedAt": "2026-12-13T03:35:13.000Z",
+          "url": "https://www.ithome.com/1/041/116.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/a357aab4-53ac-4cde-a156-d59a65ef96fb.png?x-bce-process=image/format,f_auto",
           "verdict": "扫一眼",
-          "takeaway": "【徐直军：华为2026年营收有望首破万亿元】 12月12日，华为“心声社区”公布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。 徐直军表示，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。 他还同时提到，2026年昇腾发货量突破百万，发货大幅增长，超出年初预期，未来5年昇腾有望取得10倍增…",
-          "detail": "【徐直军：华为2026年营收有望首破万亿元】 12月12日，华为“心声社区”公布华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。 徐直军表示，华为经受住了最严峻的考验，今年公司经营稳健，规模有望突破历史最高值，超过万亿人民币，整体好于预期。 他还同时提到，2026年昇腾发货量突破百万，发货大幅增长，超出年初预期，未来5年昇腾有望取得10倍增…",
+          "takeaway": "IT之家 12 月 13 日消息，博主 @一线机哥 昨日在微博抛出疑问“魅族和 Flyme 分家了，魅族如果出手机要用 Flyme 系统是不是还要交钱？” 业内人士 @甲叔是正经叔 发文透露：“ 一直是要交钱的 。记得以前买魅族手机开票都是两个产品的事情吗？” 值得一提的是， 魅族科技在 12 月 8 日正式官宣了魅蓝 30 新机 ，搭载 Helio G9…",
+          "detail": "IT之家 12 月 13 日消息，博主 @一线机哥 昨日在微博抛出疑问“魅族和 Flyme 分家了，魅族如果出手机要用 Flyme 系统是不是还要交钱？” 业内人士 @甲叔是正经叔 发文透露：“ 一直是要交钱的 。记得以前买魅族手机开票都是两个产品的事情吗？” 值得一提的是， 魅族科技在 12 月 8 日正式官宣了魅蓝 30 新机 ，搭载 Helio G9…",
           "keyPoints": [
             "爆料"
           ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+        },
+        {
+          "id": "newsnow-664ce3be3bf7",
+          "title": "兄弟们，我瘫了，不开玩笑，30岁我竟然得了面瘫！劝兄弟们少熬夜玩手机，冬天注意面部保暖。我对着镜子真是又好气又好笑[捂脸][捂脸]右半边脸不能动了，具体表现:笑的时候嘴巴歪，眉毛一高一低，右一边眼睛闭不上，一个鼻孔能动，一个鼻孔不能动，喝水刷牙嘴漏水，鼓腮的时候漏气[捂脸][捂脸][捂脸]紧急去医院开了药，好在医生说不是病毒性的，也不是脑梗，单纯的免疫力下降吹风引起的贝尔面瘫，72小时之内必须吃上激素药，避免后遗症，大概一周左右达到高峰，总病程持续1~3个月。如果是病毒性的亨特面瘫就麻烦了，得住院了，病毒性的后遗症概率很大，一定要及时治疗，重视一下，脑梗的话，一般年轻人不会得。兄弟们，一定要注意自己的身体健康啊！ #酷安夜话#",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "行业",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-13",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75565065",
+          "image": "",
+          "verdict": "扫一眼",
+          "takeaway": "兄弟们，我瘫了，不开玩笑，30岁我竟然得了面瘫！劝兄弟们少熬夜玩手机，冬天注意面部保暖。我对着镜子真是又好气又好笑[捂脸][捂脸]右半边脸不能动了，具体表现:笑的时候嘴巴歪，眉毛一高一低，右一边眼睛闭不上，一个鼻孔能动，一个鼻孔不能动，喝水刷牙嘴漏水，鼓腮的时候漏气[捂脸][捂脸][捂脸]紧急去医院开了药，好在医生说不是病毒性的，也不是脑梗，单纯的免疫力下…",
+          "detail": "兄弟们，我瘫了，不开玩笑，30岁我竟然得了面瘫！劝兄弟们少熬夜玩手机，冬天注意面部保暖。我对着镜子真是又好气又好笑[捂脸][捂脸]右半边脸不能动了，具体表现:笑的时候嘴巴歪，眉毛一高一低，右一边眼睛闭不上，一个鼻孔能动，一个鼻孔不能动，喝水刷牙嘴漏水，鼓腮的时候漏气[捂脸][捂脸][捂脸]紧急去医院开了药，好在医生说不是病毒性的，也不是脑梗，单纯的免疫力下…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "coolapk-user-fd194acb5ecc",
-          "title": "竹本青：【小米门店回应SU7 Max智驾实线变道撞货车：L2出事故是驾驶员全责，建议车主起诉】 今年10月，江苏赵先生购买…",
+          "id": "auto-ddb071cd47bc",
+          "title": "Samsung 相关消息",
           "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Xiaomi",
+          "source": "Android Authority",
+          "brand": "Samsung",
           "type": "爆料",
-          "trust": "高可信爆料",
+          "trust": "媒体汇总",
           "date": "2026-12-12",
-          "time": "04:28",
-          "publishedAt": "2026-12-12T04:28:38.000Z",
-          "url": "https://www.coolapk.com/feed/75566892",
-          "image": "http://image.coolapk.com/feed/2026/1212/11/4248714_544a2fd8_7416_3545_760-livepic@1280x720.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "【小米门店回应SU7 Max智驾实线变道撞货车：L2出事故是驾驶员全责，建议车主起诉】 今年10月，江苏赵先生购买了一辆小米SU7 Max。某日，其妻子王女士驾驶该车回家，开启小米HAD辅助驾驶。在道路标识线非常清晰的实线段，车辆突然自主发起变道，车尾碰到旁边大货车的车头，随后车辆横摆被推行数米。 王女士表示，碰撞发生前，车辆没有任何接管提醒、方向盘震动或…",
-          "detail": "【小米门店回应SU7 Max智驾实线变道撞货车：L2出事故是驾驶员全责，建议车主起诉】 今年10月，江苏赵先生购买了一辆小米SU7 Max。某日，其妻子王女士驾驶该车回家，开启小米HAD辅助驾驶。在道路标识线非常清晰的实线段，车辆突然自主发起变道，车尾碰到旁边大货车的车头，随后车辆横摆被推行数米。 王女士表示，碰撞发生前，车辆没有任何接管提醒、方向盘震动或…",
+          "time": "11:00",
+          "publishedAt": "2026-12-12T11:00:23.000Z",
+          "url": "https://www.androidauthority.com/iphone-galaxy-pixel-battery-test-3744670/",
+          "image": "",
+          "verdict": "可略过",
+          "takeaway": "Samsung 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "Samsung 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
-            "爆料"
+            "电池 / 充电"
           ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "影响日常体验，尤其是游戏、拍照和长时间使用。",
+          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     }
