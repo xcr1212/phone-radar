@@ -1,44 +1,244 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-16T05:55:50.862Z",
+  "updatedAt": "2026-12-16T17:12:31.020Z",
   "news": [
     {
-      "id": "auto-b8b49c6e7a79",
-      "title": "数据安全再敲警钟！国安部披露超 4000 万部日本手机定位信息泄露，位置授权不能大意",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
+      "id": "auto-dff2770b7ef3",
+      "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
+      "source": "The Verge",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-16",
-      "time": "05:08",
-      "publishedAt": "2026-12-16T05:08:19.000Z",
-      "url": "https://www.ithome.com/1/042/674.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/37d33dc4-6479-4c05-a56c-8a9fc599deb8.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_9,blr_50,bls_50,x_11,y_11",
-      "summary": "IT之家 12 月 16 日消息，《日经亚洲》一项调查披露：海量日本手机定位数据在海外数据市场上流通贩卖，涉及首相官邸、国会议事堂等 300 余处设施。据国家安全部公众号分享，相关数据时间跨度约一个月， 涵盖超过 4000 万条手机标识符记录 。 国家安全部提到，定位授权看似平常，背后却连着个人隐私、单位安全乃至国家安全， 需高度警惕、注意防范 。位置信息…",
+      "time": "14:30",
+      "publishedAt": "2026-12-16T14:30:39.000Z",
+      "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/razrflex.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "summary": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed…",
       "tags": [
-        "行业",
+        "iPhone",
         "爆料",
         "自动抓取"
       ]
     },
     {
-      "id": "coolapk-user-e52fd099f516",
-      "title": "竹本青：消息称iQOO开案阔直板、评估微阔屏手机",
+      "id": "auto-ac1d5ac2c93e",
+      "title": "1Root-S26 roots the Galaxy S26 Ultra without unlocking the bootloader",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-16",
+      "time": "12:57",
+      "publishedAt": "2026-12-16T12:57:00.000Z",
+      "url": "https://www.androidauthority.com/1root-s26-samsung-galaxy-temporary-root-exploit-3747185/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-Ultras-camera-module-zoomed-in.jpg",
+      "summary": "The free, open-source tool uses Shizuku and a kernel exploit, but root doesn't survive a reboot.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-637e94d90dbb",
+      "title": "竹本青：【小米18 第三方首销数据引争议，“约为上代90% ”原帖已无法查看】 12月16日，博主「RD观测」援引第三方数…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-16",
+      "time": "12:05",
+      "publishedAt": "2026-12-16T12:05:15.000Z",
+      "url": "https://www.coolapk.com/feed/75648714",
+      "image": "http://image.coolapk.com/feed/2026/1216/20/4248714_3329851b_2714_9638_853@1272x2183.jpg",
+      "summary": "【小米18 第三方首销数据引争议，“约为上代90% ”原帖已无法查看】 12月16日，博主「RD观测」援引第三方数据源称，以首销当天（约20:00开售）+后三天为标准，小米18同期销量约为上代小米17的90%。 随后，博主「智慧皮卡丘」针对上述数据辟谣，表示相关内容不实：“小米18同比销量增长不少，已经远超内部预期，现在排产已经拉满了。” 值得关注的是，1…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-67af34aaaeed",
+      "title": "I ran iOS on my Android phone, but I can’t see why anyone else should",
+      "source": "Android Authority",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-16",
+      "time": "11:30",
+      "publishedAt": "2026-12-16T11:30:10.000Z",
+      "url": "https://www.androidauthority.com/idroid-ios-hands-on-3746783/",
+      "image": "",
+      "summary": "iDroid makes running iOS super easy, but that doesn't mean you should.",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-7b949ef1348b",
+      "title": "竹本青：天马获vivo 2026最佳交付奖，双方合作已超14年",
       "source": "竹本青",
       "brand": "vivo",
       "model": "vivo 相关机型",
       "type": "爆料",
       "trust": "高可信爆料",
       "date": "2026-12-16",
-      "time": "04:26",
-      "publishedAt": "2026-12-16T04:26:30.000Z",
-      "url": "https://www.coolapk.com/feed/75641108",
-      "image": "http://image.coolapk.com/feed/2026/1216/12/4248714_888637c8_5189_1782_712@1271x796.jpg",
-      "summary": "【消息称iQOO开案阔直板、评估微阔屏手机】 12月16日，博主数码闲聊站爆料，iQOO阔直板机型已完成开案，18:9比例的微阔屏项目正处于评估阶段。 当前行业主流手机屏幕比例为19.5:9，18:9微阔屏显示面积与机身宽度均更宽。 #今日热点# #OriginOS7# #iQOO16#",
+      "time": "11:18",
+      "publishedAt": "2026-12-16T11:18:30.000Z",
+      "url": "https://www.coolapk.com/feed/75647933",
+      "image": "http://image.coolapk.com/feed/2026/1216/19/4248714_544f99c7_9909_472_378@1086x1448.jpg",
+      "summary": "【天马获vivo 2026 最佳交付奖，双方合作已超14年】 12月16日，天马微电子宣布，公司近日荣获vivo 2026 最佳交付奖。天马表示，该奖项是对其产品品质、交付能力及服务水平的认可，也是双方持续深化合作、协同创新的见证。 据悉，天马作为vivo重要的战略伙伴，合作已逾十四年，业务覆盖a-Si、LTPS、OLED等多条技术路线，在手机、IT等业务…",
       "tags": [
         "vivo",
         "爆料",
         "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-080236bc45df",
+      "title": "荣耀 Power3 手机高清外观图曝光：有望搭载 14000mAh 电池，1 月 14 日开启预约",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-16",
+      "time": "11:06",
+      "publishedAt": "2026-12-16T11:06:38.000Z",
+      "url": "https://www.ithome.com/1/043/081.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/19fbb423-cc74-4d83-b68e-7d563ae08fc7.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 16 日消息，在今日的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀 Power3 手机官宣将于 2027 年 1 月 14 日开启预约。新机宣传语为“最强户外轻旗舰”，是 Power 系列的最新一代。 IT之家注意到，博主 @数码闲聊站 刚刚曝光了荣耀 Power3 的高清外观图。从画面可以看到，该机延续了家族化外观设计，后置矩阵镜…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-f9e543c208d2",
+      "title": "荣耀官宣 X 系列手机累计用户突破 1.7 亿，全新 X90 Pro Max“年年有鱼”外观同步公开",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-16",
+      "time": "10:43",
+      "publishedAt": "2026-12-16T10:43:27.000Z",
+      "url": "https://www.ithome.com/1/043/072.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/89604365-5b69-42e7-a1bf-4b71bec944bd.jpg",
+      "summary": "IT之家 12 月 16 日消息，荣耀手机官方今日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。 荣耀官方还顺势公布了即将发布的荣耀 X90 Pro Max 的红色外观。可以看到，新机换用了星环设计， 镜组中心位置印有“X SERIES”的字样 ，机身则有“年年有鱼”的主题图案。 据IT之家今日早些时候报道，在…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-ccf38d475324",
+      "title": "竹本青：小米手机射频团队论文再次入选IEDM 2026",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-16",
+      "time": "10:07",
+      "publishedAt": "2026-12-16T10:07:54.000Z",
+      "url": "https://www.coolapk.com/feed/75646755",
+      "image": "http://image.coolapk.com/feed/2026/1216/18/4248714_5ec0c301_5672_4125_298@1080x1298.png",
+      "summary": "【小米在面向5G-A 及6G技术取得重要突破，手机射频团队论文入选 IEDM 2026】 近日，第72届国际电子器件大会 IEDM 2026（International Electron Devices Meeting，简称 IEDM）在美国旧金山召开。 在本届 IEDM 上，小米集团手机部与苏州能讯高能半导体有限公司、香港科技大学合作的论文成功入选。该论…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-5d90fa8c2231",
+      "title": "竹本青：荣耀CEO李健：今年内存疯涨，全行业都在硬扛成本",
+      "source": "竹本青",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-16",
+      "time": "10:00",
+      "publishedAt": "2026-12-16T10:00:52.000Z",
+      "url": "https://www.coolapk.com/feed/75646650",
+      "image": "http://image.coolapk.com/feed/2026/1216/18/4248714_761edf2a_5250_8164_888@2319x1741.jpg",
+      "summary": "【荣耀CEO李健：今年内存疯涨，全行业都在硬扛成本】 12月16日，荣耀CEO李健在首届荣耀全球创作者盛典上发表演讲。 他表示，今年内存疯涨、成本飙升，全行业都在硬扛；荣耀上半年在海外市场出货增速第一，也是中国头部厂商里唯一实现了销量正增长。 此前9月，荣耀CEO李健也曾谈到内存暴涨，称公司会尽最大努力，不去把所有的成本上涨压力完全传导给用户。 #数码日常…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-649df429f898",
+      "title": "Android fans won’t switch to iPhone, but they’re itching to try iOS",
+      "source": "Android Authority",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-16",
+      "time": "08:47",
+      "publishedAt": "2026-12-16T08:47:14.000Z",
+      "url": "https://www.androidauthority.com/run-ios-on-android-poll-results-3747056/",
+      "image": "",
+      "summary": "Android fans want a peek at iOS... from the safety of Android.",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "weibo-80012849d967",
+      "title": "数码闲聊站：27年的阔屏手机，希望能见到以下规格？[doge] 母系——6.4英寸16:9…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-16",
+      "time": "08:43",
+      "publishedAt": "2026-12-16T08:43:00.000Z",
+      "url": "https://weibo.com/6048569942/RwdI7pELP",
+      "image": "",
+      "summary": "27年的阔屏手机，希望能见到以下规格？[doge] 母系——6.4英寸16:9阔屏，双层OLED，极窄四等边，旗舰芯，8000-9000mAh，主摄/长焦高动态大底影像，大尺寸X轴马达，对称双扬 子系——7英寸18:9微阔屏，极致超高刷，极窄四等边，旗舰芯，10000mAh，全焦段影像，超大尺寸X轴马达，大尺寸对称双扬",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "weibo-b46d576b43ac",
+      "title": "数码闲聊站：独家信息：子系首个D8600新机摸到了，工程机最高16GB+512GB，100…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-16",
+      "time": "06:40",
+      "publishedAt": "2026-12-16T06:40:00.000Z",
+      "url": "https://weibo.com/6048569942/RwcUc91F8",
+      "image": "",
+      "summary": "独家信息，子系首个D8600新机摸到了，工程机最高16GB+512GB，10000mAh++大电池，定义7英寸大屏大电池3nm性能机，喜欢吗～",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
       ]
     },
     {
@@ -62,66 +262,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-913bb9085925",
-      "title": "竹本青：REDMI Note系列十二年累计销量超5.17亿台",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-16",
-      "time": "03:55",
-      "publishedAt": "2026-12-16T03:55:50.000Z",
-      "url": "https://www.coolapk.com/feed/75640690",
-      "image": "http://image.coolapk.com/feed/2026/1216/11/4248714_f9e16540_3348_1885_777@1271x1589.jpg",
-      "summary": "【卢伟冰：REDMI Note系列 十二年累计销量超5.17亿台】 12月16日，小米高管卢伟冰宣布，REDMI Note系列从2014年至今，十二年的累计销量已达517,518,528台，覆盖用户5亿人。 #今日热点# #HyperOS4# #红米note17Pro#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-de6907f210f4",
-      "title": "小米卢伟冰：REDMI Note 系列 12 年累计销量 517,518,528 台",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-16",
-      "time": "03:49",
-      "publishedAt": "2026-12-16T03:49:50.000Z",
-      "url": "https://www.ithome.com/1/042/653.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/757a1eb5-c63a-4c40-b7ac-955af683f005.png",
-      "summary": "IT之家 12 月 16 日消息，今天（16 日）上午，小米集团合伙人兼总裁、手机部总裁、小米品牌总经理卢伟冰在微博发文披露，REDMI Note 系列， 十二年累计销量 517,518,528 台 。 在今天早些时候宣布 Note 18 系列定档 12 月 22 日发布后，卢伟冰还带来了一组 REDMI Note 18 Pro Max“晴空暖霞”配色的预…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-d5bf4a59c6ba",
-      "title": "竹本青：博主称“小米18的SO同期约为小米17的90%”数据不实：同比销量增长不少",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-16",
-      "time": "03:34",
-      "publishedAt": "2026-12-16T03:34:41.000Z",
-      "url": "https://www.coolapk.com/feed/75640335",
-      "image": "http://image.coolapk.com/feed/2026/1216/11/4248714_d9184d65_2079_9331_406@1272x1744.jpg",
-      "summary": "【博主称“小米18的SO同期约为小米17的90%”数据不实：同比销量增长不少，远超内部预期】 12月16日，博主「智慧皮卡丘」针对网传小米18首销数据进行辟谣，称“小米18的SO同期约为小米17的90%”的说法不实。其表示，小米18同比销量增长不少，远超内部预期，目前排产已经拉满，以官方信息为准。 今天早些时候，博主「RD观测」援引第三方数据源公布小米18…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-9bdcc10cfea7",
       "title": "Redmi Note 18 series announced, with first Pro Max model in the line",
       "source": "Gizmochina",
@@ -142,66 +282,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-387e5bc24eb3",
-      "title": "竹本青：小米18首销情况曝光，同期销量约为小米17的90%",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-16",
-      "time": "02:58",
-      "publishedAt": "2026-12-16T02:58:51.000Z",
-      "url": "https://www.coolapk.com/feed/75639683",
-      "image": "http://image.coolapk.com/feed/2026/1216/10/4248714_b111d008_9930_7343_343@1270x508.jpg",
-      "summary": "【小米18手机首销情况曝光，同期销量约为小米17的90%】 12月16日，博主「RD观测」分享第三方统计的小米 18标准版首销情况：以首销当天（约20:00开售）+后三天为标准，同期累计销量约为上代小米17标准版的90%。 此前14日，小米总裁卢伟冰曾分享小米18标准版市场表现，称上市以来就非常火爆，开售4天内超八成用户选择512GB版本、超半数用户通过“…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-f3ee4df49158",
-      "title": "竹本青：OPPO成立智能影像产品线，首款云台相机即将亮相",
-      "source": "竹本青",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-16",
-      "time": "02:43",
-      "publishedAt": "2026-12-16T02:43:05.000Z",
-      "url": "https://www.coolapk.com/feed/75639458",
-      "image": "http://image.coolapk.com/feed/2026/1216/10/4248714_505c4279_8984_044_580@1271x1005.jpg",
-      "summary": "【OPPO成立智能影像产品线，旗下首款云台相机即将亮相】 12月16日，在OPPO INNO DAY未来科技大会上，OPPO首席产品官刘作虎宣布，公司正式成立智能影像产品线，旗下首款云台相机即将亮相。 据刘作虎此前披露，这款新品相机配备双摄系统，采用1英寸大底传感器，搭配超大光圈，并支持17档动态范围。 另据数码闲聊站爆料，OPPO该云台相机内部代号为“扶…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-fe460ead69d7",
-      "title": "竹本青：OPPO A系列首个Ultra机型曝光：12000mAh电池",
-      "source": "竹本青",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-16",
-      "time": "02:33",
-      "publishedAt": "2026-12-16T02:33:26.000Z",
-      "url": "https://www.coolapk.com/feed/75639292",
-      "image": "http://image.coolapk.com/feed/2026/1216/10/4248714_2102da47_8404_6875_119@1272x531.jpg",
-      "summary": "【OPPO A系列首个Ultra机型曝光：12000mAh电池，自研电池聚能芯片】 12月16日，博主数码闲聊站爆料A系列首款Ultra超大杯，称该机配备12000mAh电池与搭自研聚能芯片，电池几乎不锁容，日常续航可达两天，且低温环境下续航表现同样稳定。 爆料同时提到，新机外观ID与抗摔结构有所升级，主打抗摔与长续航。 #今日热点# #数码日常# #OP…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "weibo-c9f7b13ef51c",
       "title": "数码闲聊站：独家信息：A系列首个Ultra超大杯摸到了，12000mAh巨容量电池+自研冰…",
       "source": "数码闲聊站",
@@ -219,106 +299,6 @@ window.phoneRadarAuto = {
         "行业",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "coolapk-user-7c7007eb0e6e",
-      "title": "竹本青：小米米家强光手电筒发布：2300流明+Cree灯珠，众筹价139元",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-16",
-      "time": "02:17",
-      "publishedAt": "2026-12-16T02:17:05.000Z",
-      "url": "https://www.coolapk.com/feed/75639029",
-      "image": "http://image.coolapk.com/feed/2026/1216/10/4248714_1386405d_7422_3155_513@1080x1440.jpg",
-      "summary": "【小米米家强光手电筒 正式发布：2300流明+Cree灯珠，众筹价139元】 ● Cree XFLMNA系列灯珠 ● 最高输出2300流明、最长照射410米 ● 三挡调光+无级调焦 ● 5000mAh电池，续航最长40h／最短6h ● IP66级防尘防水｜支持SOS模式 #手电筒# #今日热点# #米家什么值得买#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-cbef261b79d4",
-      "title": "HMD Solo 2 手机曝光：后摄模组类似苹果 iPhone Air 设计",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-16",
-      "time": "01:42",
-      "publishedAt": "2026-12-16T01:42:17.000Z",
-      "url": "https://www.ithome.com/1/042/567.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e0d4fd66-6bec-40ab-a8be-1e35e35f06bc.png",
-      "summary": "IT之家 12 月 16 日消息，消息源 @_evanblass_ 今天（12 月 16 日）在 X 平台发布推文，分享了一组渲染图， 展示了 HMD Solo 2 智能手机。 外观方面，科技媒体 Notebookcheck 称机身背面采用类似 iPhone Air 的药丸状相机凸起设计，模组内有两颗镜头，其中一颗镜片极小，推测是 200 万像素的辅助镜头…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-cd1b53befd45",
-      "title": "摩托罗拉首款宽折叠手机 Razr Flex 27 再曝：内 6.92 / 外 4.97 英寸，5000mAh 电池",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-16",
-      "time": "01:33",
-      "publishedAt": "2026-12-16T01:33:25.000Z",
-      "url": "https://www.ithome.com/1/042/566.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/283eaa55-984b-491e-af65-30fe4c99361a.png?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 16 日消息，科技媒体 WinFuture 昨日（12 月 15 日）发布博文，分享了一组宣传图，展示了摩托罗拉首款宽折叠手机 Razr Flex 27，并曝光了完整规格。 屏幕方面，这款折叠手机内屏为 6.92 英寸 LTPO 折叠 AMOLED，最高刷新率 165Hz，分辨率 2364×1728。外屏为 4.97 英寸，分辨率 17…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-b3c8b090a813",
-      "title": "小米澎湃 OS 4 Beta 第二期招募开启：涵盖 Xiaomi 18 系列、REDMI K100 等机型",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-16",
-      "time": "01:30",
-      "publishedAt": "2026-12-16T01:30:31.000Z",
-      "url": "https://www.ithome.com/1/042/564.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/a5224d62-fe77-4760-9fe7-fa76e93387c1.png",
-      "summary": "IT之家 12 月 16 日消息，小米澎湃 OS 4 Beta 第二期招募计划现已公告，官方提供了适配机型列表、推送节奏以及常见问题解答 。 小米澎湃 OS 4 Beta 第二期于 12 月 16 日正式开启招募，用户可前往小米社区内测中心进行报名。需要注意的是，该版本属于 早期工程测试版本 ，可能存在不稳定或异常情况，体验与正式版存在差异， 不建议普通用…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-1121062e92ad",
-      "title": "小米 REDMI Note 18 系列发布定档 12 月 22 日，将首次带来 Pro Max 机型",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-16",
-      "time": "01:16",
-      "publishedAt": "2026-12-16T01:16:46.000Z",
-      "url": "https://www.ithome.com/1/042/560.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/331b0617-5cca-4a67-b388-87a6bb397900.png",
-      "summary": "IT之家 12 月 16 日消息，@REDMI红米手机 官微今天（16 日）上午宣布，REDMI Note 18 系列手机发布定档 12 月 22 日 ，号称将以“超国标品质”打造新一代国民手机，更抗摔、更防水、更长续航、更流畅体验。该系列机型将提供“三杯”不同配置，并首次提供 Pro Max 版本 。 预告图显示，该系列机型将提供 5000 万像素主摄（…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
       ]
     },
     {
@@ -362,26 +342,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-93eeb966cea3",
-      "title": "卖个手机 都发出去了问我要micare的发票 我认倒霉让他出个邮费拒收都不愿意 避雷吧 各位 已经走小法庭了",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-16",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75634259",
-      "image": "",
-      "summary": "卖个手机 都发出去了问我要micare的发票 我认倒霉让他出个邮费拒收都不愿意 避雷吧 各位 已经走小法庭了",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-52b084932576",
       "title": "这台小米18我这几天没事就拿起来盘一下，能够在小米的机器上体味到质感是不容易的，大R角虽然很多人不喜欢，但我个人觉得就是让整机更好看了，深色中框营造出来的一体感确实很好，和手头的小米17（图3）对比一下就立分高下了，尤其解锁进入系统的那一瞬间，竟然有一点iPhone的味道，可惜这后壳我总觉的还是差点意思；",
       "source": "酷安热榜",
@@ -402,6 +362,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-93eeb966cea3",
+      "title": "卖个手机 都发出去了问我要micare的发票 我认倒霉让他出个邮费拒收都不愿意 避雷吧 各位 已经走小法庭了",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-16",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75634259",
+      "image": "",
+      "summary": "卖个手机 都发出去了问我要micare的发票 我认倒霉让他出个邮费拒收都不愿意 避雷吧 各位 已经走小法庭了",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-d3c78b3ef19c",
       "title": "手机已到 今晚开刷ios",
       "source": "酷安热榜",
@@ -415,46 +395,6 @@ window.phoneRadarAuto = {
       "url": "https://www.coolapk.com/feed/75627238",
       "image": "",
       "summary": "手机已到 今晚开刷ios",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-e351d8e0ecd6",
-      "title": "新评科技小米18续航出来了，续航接近k90至尊版的8550mAh，有点猛呀 #REDMIK90至尊版#",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-16",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75629079",
-      "image": "",
-      "summary": "新评科技小米18续航出来了，续航接近k90至尊版的8550mAh，有点猛呀 #REDMIK90至尊版#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-52360b3a6892",
-      "title": "从各方消息看，iPhone 18 标准版基本上就是简单把数字+1。设计没变，常规处理器升级，就是灵动岛小一点和18Pro一样,这就是最大的升级，这还有必要上不",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-16",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75625331",
-      "image": "",
-      "summary": "从各方消息看，iPhone 18 标准版基本上就是简单把数字+1。设计没变，常规处理器升级，就是灵动岛小一点和18Pro一样,这就是最大的升级，这还有必要上不",
       "tags": [
         "iPhone",
         "爆料",
@@ -482,21 +422,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-cce818b97da4",
-      "title": "GPT6.3Astra猜手机密码",
-      "source": "微博热搜",
-      "brand": "行业",
-      "model": "智能手机市场",
+      "id": "newsnow-52360b3a6892",
+      "title": "从各方消息看，iPhone 18 标准版基本上就是简单把数字+1。设计没变，常规处理器升级，就是灵动岛小一点和18Pro一样,这就是最大的升级，这还有必要上不",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
-      "trust": "待验证",
+      "trust": "高关注爆料源",
       "date": "2026-12-16",
       "time": "",
       "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=GPT6.3Astra%E7%8C%9C%E6%89%8B%E6%9C%BA%E5%AF%86%E7%A0%81&t=31&band_rank=24&Refer=top",
+      "url": "https://www.coolapk.com/feed/75625331",
       "image": "",
-      "summary": "GPT6.3Astra猜手机密码",
+      "summary": "从各方消息看，iPhone 18 标准版基本上就是简单把数字+1。设计没变，常规处理器升级，就是灵动岛小一点和18Pro一样,这就是最大的升级，这还有必要上不",
       "tags": [
-        "行业",
+        "iPhone",
         "爆料",
         "NewsNow"
       ]
@@ -562,46 +502,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-5afe98c22a3b",
-      "title": "Apple Already Testing 20th-Anniversary iPhone With Ceramic Parts",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-15",
-      "time": "17:05",
-      "publishedAt": "2026-12-15T17:05:23.000Z",
-      "url": "https://www.macrumors.com/2026/12/15/apple-testing-anniversary-iphone-with-ceramic/",
-      "image": "https://images.macrumors.com/article-new/2023/09/iPhone-15-Pro-Internal-Chassis.jpg",
-      "summary": "Apple has already assembled test units of its 20th-anniversary iPhone featuring ceramic internal components, according to the Chinese leaker known as \" Fixed Focus Digital .\" In a…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-b80724b351e7",
-      "title": "iPhone 20 Pro Could Feature Titanium Camera Plateau",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-15",
-      "time": "16:26",
-      "publishedAt": "2026-12-15T16:26:33.000Z",
-      "url": "https://www.macrumors.com/2026/12/15/iphone-20-pro-titanium-camera-plateau/",
-      "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
-      "summary": "Apple is considering a titanium camera plateau for a special-edition version of the \"iPhone 20 Pro,\" in place of an all-glass rear design, according to the leaker known as \" Fixed…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-fc6ab1efa0a0",
       "title": "Here’s a potential way to make sense of the iPhone 20 Pro rumors",
       "source": "9to5Mac",
@@ -637,26 +537,6 @@ window.phoneRadarAuto = {
       "summary": "Samsung's newest clamshell foldable is down to $999.99 on Amazon, within $25 of its lowest price.",
       "tags": [
         "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-a4d5b2f8dba3",
-      "title": "iPhone 20 Rumored to Feature Virtually No Design Changes",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-15",
-      "time": "13:23",
-      "publishedAt": "2026-12-15T13:23:00.000Z",
-      "url": "https://www.macrumors.com/2026/12/15/iphone-20-rumored-to-feature-no-design-changes/",
-      "image": "https://images.macrumors.com/article-new/2025/09/iPhone-17-Colors.jpg",
-      "summary": "Apple's standard \"iPhone 20\" model could feature virtually no design changes beyond new color options, according to the Chinese leaker known as \"Fixed Focus Digital.\" In a post on…",
-      "tags": [
-        "iPhone",
         "爆料",
         "自动抓取"
       ]
@@ -797,26 +677,6 @@ window.phoneRadarAuto = {
       "summary": "A 10,000mAh battery is already a lot to squeeze into a smartphone. OnePlus apparently doesn’t think that’s enough. Its upcoming Turbo 7 series pairs huge batteries with gaming har…",
       "tags": [
         "OPPO",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-1e42d07caac7",
-      "title": "Motorola’s Razr Flex 2027 goes head-to-head with the iPhone Duo in leaked photos",
-      "source": "Android Authority",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-15",
-      "time": "03:12",
-      "publishedAt": "2026-12-15T03:12:17.000Z",
-      "url": "https://www.androidauthority.com/motorola-razr-flex-2027-vs-iphone-duo-images-3746402/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/moto-razr-flex-green-renders.jpg",
-      "summary": "Motorola's wide foldable looks impressively compact next to the iPhone Duo in these leaked images.",
-      "tags": [
-        "iPhone",
         "爆料",
         "自动抓取"
       ]
