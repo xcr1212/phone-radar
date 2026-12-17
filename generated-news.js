@@ -1,6 +1,126 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-17T18:59:37.674Z",
+  "updatedAt": "2026-12-17T23:37:35.001Z",
   "news": [
+    {
+      "id": "auto-8a4293975a81",
+      "title": "三星 Galaxy XCover 8 Pro Scan 三防手机渲染图首曝，自带激光扫码枪",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "23:08",
+      "publishedAt": "2026-12-17T23:08:54.000Z",
+      "url": "https://www.ithome.com/1/043/798.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ed40044a-6ae3-4803-bea8-21c37076046c.png",
+      "summary": "IT之家 12 月 18 日消息，科技媒体 SammyGuru 昨日（12 月 17 日）发布博文，分享了一组渲染图，展示了三星 Galaxy XCover 8 Pro Scan 三防手机。 定位方面，这款手机主要面向仓库、商店和配送场景。机身内置专用激光条码扫描器，同时支持 RFID 与 NFC，可用于库存管理、资产追踪和移动支付。摄像头扫描还能用于文档…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-0d7570798ccb",
+      "title": "摩托罗拉 Moto G Power 2027 手机渲染图曝光：5000 万主摄、天玑 7300e 芯片",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "22:45",
+      "publishedAt": "2026-12-17T22:45:14.000Z",
+      "url": "https://www.ithome.com/1/043/794.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/083f1974-bba8-43b9-84af-cdda0c730475.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 18 日消息，科技媒体 sammyguru 昨日（12 月 17 日）发布博文， 分享了一组渲染图，展示了摩托罗拉 Moto G Power 2027，该手机上市后可能会和三星的 Galaxy A28 竞争。 外观方面，新机延续了摩托罗拉标志性的织物质感后盖，曝光机型为深蓝配色。后置摄像头模组改为更方正的边框，内含四个圆环，其中一个内嵌…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-39af715d8f91",
+      "title": "iPhone 6s Plus / XS Max 两款手机被苹果列入“停产”产品",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "22:41",
+      "publishedAt": "2026-12-17T22:41:22.000Z",
+      "url": "https://www.ithome.com/1/043/793.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/49a6f2c4-8c49-4241-a6c6-315bda09d295.jpg",
+      "summary": "IT之家 12 月 18 日消息，根据最新更新的支持文档，苹果公司于昨日（12 月 17 日）正式将 iPhone 6s Plus 和 iPhone XS Max 两款机型正式列入其停产（Obsolete）产品列表。 根据苹果官网介绍，停产产品是指苹果停止发售之日起已超过 7 年的产品。苹果会停止为停产产品提供一切硬件服务，服务提供商也无法为停产产品订购部…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-da5780a7e993",
+      "title": "iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "20:46",
+      "publishedAt": "2026-12-17T20:46:05.000Z",
+      "url": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mkbhd-duo.jpg?quality=82&strip=all&w=1600",
+      "summary": "MKBHD’s annual Smartphone Awards video is up, and while Apple’s first foldable didn’t win the Best Foldable award, it did take home the biggest award of the year. Here are the det…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e8c21ca5c889",
+      "title": "Apple says iPhone XS Max is now obsolete",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "20:06",
+      "publishedAt": "2026-12-17T20:06:07.000Z",
+      "url": "https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2020/12/apple-iphone-xs-max.jpg?quality=82&strip=all&w=1200",
+      "summary": "Apple has updated its list of vintage and obsolete products today, with two iPhone models now deemed ‘obsolete’—most notably the popular iPhone XS Max. more…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-60689dae6d96",
+      "title": "iPhone 6s Plus and iPhone XS Max Now Obsolete",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "19:06",
+      "publishedAt": "2026-12-17T19:06:04.000Z",
+      "url": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/",
+      "image": "https://images.macrumors.com/article-new/2023/09/iPhone-XS-Max-Black-Background.jpeg",
+      "summary": "Apple today added two iPhones to its list of vintage and obsolete products . The iPhone 6s Plus and the iPhone XS Max are now considered obsolete and are no longer eligible for se…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-47f6a051df1b",
       "title": "A shorter, wider Galaxy Z TriFold 2 could be how Samsung spices up its next foldable",
@@ -82,26 +202,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-8a5eaf24feec",
-      "title": "竹本青：【多位网友质疑“小米18首周销量同比增长9%”：四天对比两天，销量才多9%】 12月17日，博主数码闲聊站发布数据…",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-17",
-      "time": "14:14",
-      "publishedAt": "2026-12-17T14:14:12.000Z",
-      "url": "https://www.coolapk.com/feed/75668483",
-      "image": "http://image.coolapk.com/feed/2026/1217/22/4248714_ba2877ea_6850_7786_131@1272x2045.jpg",
-      "summary": "【多位网友质疑“小米18首周销量同比增长9%”：四天对比两天，销量才多9%】 12月17日，博主数码闲聊站发布数据称，小米18标准版首周（2026年12月10日-12月13日）激活销量约为8.5万台，对比上代小米17标准版首周同期增长9%。 该内容引发评论区多位网友的质疑。 其中，网友“莫默陌寞墨”指出，小米17于2025年9月27日正式开售，博主标注的9…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-dfb713751690",
       "title": "OnePlus Turbo 7 is company’s first 10,000mAh battery smartphone",
       "source": "Gizmochina",
@@ -159,26 +259,6 @@ window.phoneRadarAuto = {
         "OPPO",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-d1c482881526",
-      "title": "JSCHEN小小狐：『博主曝光小米 18 首周激活销量：约 8.5 万台』 知名数码博主 数码闲聊站 今日爆料称，小米 18 标准版首…",
-      "source": "JSCHEN小小狐",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-17",
-      "time": "13:19",
-      "publishedAt": "2026-12-17T13:19:37.000Z",
-      "url": "https://www.coolapk.com/feed/75667526",
-      "image": "http://image.coolapk.com/feed/2026/1217/21/4702274_c2cd065a_3575_4299_968@1440x938.jpg",
-      "summary": "『博主曝光小米 18 首周激活销量：约 8.5 万台』 知名数码博主 数码闲聊站 今日爆料称，小米 18 标准版首周（12 月 10 日 — 12 月 13 日）激活销量（Sell out）约为 8.5 万台。对比小米 17 标准版同期（9 月 25 日 — 9 月 28 日）增长 9%。 其同时给出了首销周同期标准版的横向对比数据，以 vivo X500…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -257,26 +337,6 @@ window.phoneRadarAuto = {
       "summary": "【曝中兴终端重大调整：子公司申启纪元独立运营，统筹中兴、努比亚、红魔三品牌】 12月17日，据《每日经济新闻》从中兴通讯知情人士处获悉，近日，中兴通讯已启动终端业务架构调整，旗下子公司上海申启纪元智能终端有限责任公司（以下简称申启纪元）将实施独立经营、市场化运作，统筹中兴手机、努比亚、红魔三大品牌发展。此次调整涉及业务及人员的重新划分。 ● 面向B端市场的…",
       "tags": [
         "行业",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-e375073809a1",
-      "title": "JSCHEN小小狐：『一加 Turbo 7 系列发布：首销价 2649 元起』 Turbo 7（天玑 7550） 8GB + 256G…",
-      "source": "JSCHEN小小狐",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-17",
-      "time": "11:44",
-      "publishedAt": "2026-12-17T11:44:55.000Z",
-      "url": "https://www.coolapk.com/feed/75665659",
-      "image": "http://image.coolapk.com/feed/2026/1217/19/4702274_89b12e02_7889_6316_19@2160x2880.jpg",
-      "summary": "『一加 Turbo 7 系列发布：首销价 2649 元起』 Turbo 7（天玑 7550） 8GB + 256GB —— 2649 元（原价 2999） 12GB + 256GB —— 2799 元（原价 3299） 12GB + 512GB —— 3199 元（原价 3699） Turbo 7 Pro（骁龙 8 Gen5） 12GB + 256GB —…",
-      "tags": [
-        "OPPO",
         "爆料",
         "酷安博主"
       ]
@@ -542,26 +602,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-e94e17fe57e8",
-      "title": "这台小米18我这几天没事就拿起来盘一下，能够在小米的机器上体味到质感是不容易的，大R角虽然很多人不喜欢，但我个人觉得就是让整机更好看了，深色中框营造出来的一体感确实很好，和手头的小米17（图3）对比一下就立分高下了，尤其解锁进入系统的那一瞬间，竟然有一点iPhone的味道，可惜这后壳我总觉的还是差点意思；",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-17",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75637844",
-      "image": "",
-      "summary": "这台小米18我这几天没事就拿起来盘一下，能够在小米的机器上体味到质感是不容易的，大R角虽然很多人不喜欢，但我个人觉得就是让整机更好看了，深色中框营造出来的一体感确实很好，和手头的小米17（图3）对比一下就立分高下了，尤其解锁进入系统的那一瞬间，竟然有一点iPhone的味道，可惜这后壳我总觉的还是差点意思；",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-556f5c691297",
       "title": "足足硬控我五秒……都2062年了……还有厂家能抄的这么明目张胆啊？[惊讶][惊讶][惊讶]真是活久见了……#荣耀Power3# #华为Mate90ProMax# #iPhone18ProMax#",
       "source": "酷安热榜",
@@ -582,8 +622,28 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-d576bcd7da7e",
-      "title": "已刷iOS，目前基本功能差不多修完了[吃瓜]可以电话短信上网[流汗滑稽]#HyperOS4# #Hackios# #UniXNU#",
+      "id": "newsnow-1dfd14dd7c32",
+      "title": "最近对OPPO findx 10Pro max心痒痒，遂今天去线下店摸了一下最近感兴趣的手机，非常主观来说，质感的排名是荣耀magic9Pro max＞小米18＞小米18 Pro Max＞OPPO findx 10Pro max≈vivox 500Pro max。",
+      "source": "酷安热榜",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-17",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75667388",
+      "image": "",
+      "summary": "最近对OPPO findx 10Pro max心痒痒，遂今天去线下店摸了一下最近感兴趣的手机，非常主观来说，质感的排名是荣耀magic9Pro max＞小米18＞小米18 Pro Max＞OPPO findx 10Pro max≈vivox 500Pro max。",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-e94e17fe57e8",
+      "title": "这台小米18我这几天没事就拿起来盘一下，能够在小米的机器上体味到质感是不容易的，大R角虽然很多人不喜欢，但我个人觉得就是让整机更好看了，深色中框营造出来的一体感确实很好，和手头的小米17（图3）对比一下就立分高下了，尤其解锁进入系统的那一瞬间，竟然有一点iPhone的味道，可惜这后壳我总觉的还是差点意思；",
       "source": "酷安热榜",
       "brand": "Xiaomi",
       "model": "Xiaomi 相关机型",
@@ -592,9 +652,9 @@ window.phoneRadarAuto = {
       "date": "2026-12-17",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75623678",
+      "url": "https://www.coolapk.com/feed/75637844",
       "image": "",
-      "summary": "已刷iOS，目前基本功能差不多修完了[吃瓜]可以电话短信上网[流汗滑稽]#HyperOS4# #Hackios# #UniXNU#",
+      "summary": "这台小米18我这几天没事就拿起来盘一下，能够在小米的机器上体味到质感是不容易的，大R角虽然很多人不喜欢，但我个人觉得就是让整机更好看了，深色中框营造出来的一体感确实很好，和手头的小米17（图3）对比一下就立分高下了，尤其解锁进入系统的那一瞬间，竟然有一点iPhone的味道，可惜这后壳我总觉的还是差点意思；",
       "tags": [
         "Xiaomi",
         "爆料",
@@ -602,21 +662,41 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-17d6b2865573",
-      "title": "小米手机相机「传奇一瞬」、「调色盘」适配计划公布",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
+      "id": "newsnow-f08551efd148",
+      "title": "为什么 iPhone 使用的是最顶尖的屏幕，但一直没有高频 PWM 调光或 DC 调光？",
+      "source": "知乎热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "市场报告",
+      "trust": "媒体汇总",
       "date": "2026-12-17",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75660887",
+      "url": "https://www.zhihu.com/question/621848297",
       "image": "",
-      "summary": "小米手机相机「传奇一瞬」、「调色盘」适配计划公布",
+      "summary": "为什么 iPhone 使用的是最顶尖的屏幕，但一直没有高频 PWM 调光或 DC 调光？",
       "tags": [
-        "Xiaomi",
+        "iPhone",
+        "市场报告",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-24bfaa412aaf",
+      "title": "手机出现这行字 马上拔卡",
+      "source": "百度热搜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97+%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1",
+      "image": "",
+      "summary": "手机出现这行字 马上拔卡",
+      "tags": [
+        "行业",
         "爆料",
         "NewsNow"
       ]
@@ -657,46 +737,6 @@ window.phoneRadarAuto = {
       "summary": "Motorola Signature 27 and Google Pixel 11 Pro take different approaches to the premium smartphone experience. Motorola focuses on raw performance, faster charging and ambitious ca…",
       "tags": [
         "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-ac1d5ac2c93e",
-      "title": "1Root-S26 roots the Galaxy S26 Ultra without unlocking the bootloader",
-      "source": "Android Authority",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-16",
-      "time": "12:57",
-      "publishedAt": "2026-12-16T12:57:00.000Z",
-      "url": "https://www.androidauthority.com/1root-s26-samsung-galaxy-temporary-root-exploit-3747185/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-Galaxy-S26-Ultras-camera-module-zoomed-in.jpg",
-      "summary": "The free, open-source tool uses Shizuku and a kernel exploit, but root doesn't survive a reboot.",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-67af34aaaeed",
-      "title": "I ran iOS on my Android phone, but I can’t see why anyone else should",
-      "source": "Android Authority",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-16",
-      "time": "11:30",
-      "publishedAt": "2026-12-16T11:30:10.000Z",
-      "url": "https://www.androidauthority.com/idroid-ios-hands-on-3746783/",
-      "image": "",
-      "summary": "iDroid makes running iOS super easy, but that doesn't mean you should.",
-      "tags": [
-        "iPhone",
         "爆料",
         "自动抓取"
       ]
