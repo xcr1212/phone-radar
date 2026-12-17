@@ -1,6 +1,286 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-17T05:49:51.542Z",
+  "updatedAt": "2026-12-17T12:59:44.935Z",
   "news": [
+    {
+      "id": "newsnow-e286ddfd0245",
+      "title": "苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期",
+      "source": "IT之家热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "20:47",
+      "publishedAt": "2026-12-17T20:47:35.000Z",
+      "url": "https://www.ithome.com/1/043/734.htm",
+      "image": "",
+      "summary": "苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "coolapk-user-1ce2a0c17ca4",
+      "title": "竹本青：一开始规划的K也是🐉，现在属于是双胞胎都上市了……，当然K目前也在意料之中，要不然也和自家产品打架，还卖不出去…",
+      "source": "竹本青",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "12:35",
+      "publishedAt": "2026-12-17T12:35:19.000Z",
+      "url": "https://www.coolapk.com/feed/75666622",
+      "image": "",
+      "summary": "一开始规划的K也是🐉，现在属于是双胞胎都上市了……，当然K目前也在意料之中，要不然也和自家产品打架，还卖不出去 #OPPOK15Pro+# #一加Turbo7Pro#",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-d830ab9ceb7e",
+      "title": "大疆发布 Osmo Mobile 9 手机云台：舞台动态追踪、360° 水平自由旋转，699 元起",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "12:21",
+      "publishedAt": "2026-12-17T12:21:17.000Z",
+      "url": "https://www.ithome.com/1/043/727.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e953b3c6-0927-4734-a8ef-b7d54109c2f3.png",
+      "summary": "IT之家 12 月 17 日消息，大疆今晚发布 Osmo Mobile 9 手机云台，支持智能跟随 9.0、舞台动态追踪、多人跟拍、手机直连、360° 水平自由旋转等，售价 699 元起。 IT之家从官方介绍获悉，新品升级智能跟随 9.0， 可准确识别并持续跟随人物、物体与宠物。 新一代智能算法让镜头在人群穿梭、障碍物遮挡后迅速恢复跟随。双摄增强跟随，让广…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-d6a9b43386df",
+      "title": "竹本青：【曝中兴终端重大调整：子公司申启纪元独立运营，统筹中兴、努比亚、红魔三品牌】 12月17日，据《每日经济新闻》从中…",
+      "source": "竹本青",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "publishedAt": "2026-12-17T12:00:36.000Z",
+      "url": "https://www.coolapk.com/feed/75665992",
+      "image": "http://image.coolapk.com/feed/2026/1217/20/4248714_073842f0_9067_8579_72@2058x1156.jpg",
+      "summary": "【曝中兴终端重大调整：子公司申启纪元独立运营，统筹中兴、努比亚、红魔三品牌】 12月17日，据《每日经济新闻》从中兴通讯知情人士处获悉，近日，中兴通讯已启动终端业务架构调整，旗下子公司上海申启纪元智能终端有限责任公司（以下简称申启纪元）将实施独立经营、市场化运作，统筹中兴手机、努比亚、红魔三大品牌发展。此次调整涉及业务及人员的重新划分。 ● 面向B端市场的…",
+      "tags": [
+        "行业",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-e375073809a1",
+      "title": "JSCHEN小小狐：『一加 Turbo 7 系列发布：首销价 2649 元起』 Turbo 7（天玑 7550） 8GB + 256G…",
+      "source": "JSCHEN小小狐",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "11:44",
+      "publishedAt": "2026-12-17T11:44:55.000Z",
+      "url": "https://www.coolapk.com/feed/75665659",
+      "image": "http://image.coolapk.com/feed/2026/1217/19/4702274_89b12e02_7889_6316_19@2160x2880.jpg",
+      "summary": "『一加 Turbo 7 系列发布：首销价 2649 元起』 Turbo 7（天玑 7550） 8GB + 256GB —— 2649 元（原价 2999） 12GB + 256GB —— 2799 元（原价 3299） 12GB + 512GB —— 3199 元（原价 3699） Turbo 7 Pro（骁龙 8 Gen5） 12GB + 256GB —…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-1e12f2cb7847",
+      "title": "Caviar launches new luxury iPhone 18 Pro models with exotic leather and tougher metal finishes",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "11:07",
+      "publishedAt": "2026-12-17T11:07:52.000Z",
+      "url": "https://www.gizmochina.com/2026/12/17/caviar-iphone-18-pro-royal-colors-challenge-collection-launched/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/caviar-royal-colors-challenge-collection-300x169.png?x77172",
+      "summary": "Caviar, a company that regularly modifies Apple hardware with luxury materials, has announced a new line of custom iPhone 18 Pro and Pro Max phones. The new series, called the Cha…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-0139f4444162",
+      "title": "竹本青：一加中国区品牌总经理：一加手机销量增速全行业第一",
+      "source": "竹本青",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "11:06",
+      "publishedAt": "2026-12-17T11:06:30.000Z",
+      "url": "https://www.coolapk.com/feed/75665006",
+      "image": "http://image.coolapk.com/feed/2026/1217/19/4248714_70c33377_5588_6368_947@1488x838.jpg",
+      "summary": "【刘宝有：一加手机销量增速全行业第一】 12月17日，一加中国区品牌总经理刘宝有宣布：截至今年10月，一加手机累计销量增速达到19%，位列全行业第一。 #今日热点# #数码日常# #一加16#",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-63e1f489bfdd",
+      "title": "手机主频再破纪录：曝三星 Galaxy S27 系列将用 5.1GHz 骁龙芯片",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "10:42",
+      "publishedAt": "2026-12-17T10:42:15.000Z",
+      "url": "https://www.ithome.com/1/043/651.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/710238f6-58d4-43de-af4c-611642393d3e.png",
+      "summary": "IT之家 12 月 17 日消息，消息源 @i冰宇宙 今天（12 月 17 日）发布博文，爆料称在 Galaxy S27 系列旗舰手机上， 三星将为其装备高通第六代骁龙 8 超级至尊版 for Galaxy 芯片，主频达到 5.1GHz。 IT之家附上微博内容如下： 已独家确认，三星 Galaxy S27 系列搭载的骁龙 8 Elite Extreme G…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6201e5275c43",
+      "title": "小米推送澎湃 OS 4.0.100.1 Beta 测试版升级：录屏上岛、双卡信号堆叠等功能上线",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "10:10",
+      "publishedAt": "2026-12-17T10:10:00.000Z",
+      "url": "https://www.ithome.com/1/043/641.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/9/e1f61219-f658-4085-a67d-0baa49823a48.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 17 日消息，据用户反馈，小米澎湃 OS 4.0.100.1 Beta 测试版升级已推送，新增录屏上岛、信号堆叠、应用多音量改版、三方密码管理器、相册切换浏览顺序等，更新机型包括 Xiaomi 18 Fold 、 Xiaomi 18 Pro Max 、 REDMI K100 Pro Max 等。 ▲ IT之家开箱：小米 18 Pro M…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-4398d840997b",
+      "title": "Survey says readers want the Galaxy Z TriFold 2 far more than Samsung expects",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "10:00",
+      "publishedAt": "2026-12-17T10:00:33.000Z",
+      "url": "https://www.androidauthority.com/samsung-2027-foldables-galaxy-z-fold-9-poll-results-3747140/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Samsung-Galaxy-Z-Fold-8-in-hand-showing-folding-screen-scaled-1.jpg",
+      "summary": "Samsung's 2027 foldable bet gets a thumbs up from readers.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-df5c2ae2e29f",
+      "title": "消息称 OPPO Find 系列手机高端阔直板规划中",
+      "source": "IT之家",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "09:18",
+      "publishedAt": "2026-12-17T09:18:44.000Z",
+      "url": "https://www.ithome.com/1/043/572.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/8534d729-78e0-4377-9ef4-e29d4a3ce6c9.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 17 日消息，博主 @数码闲聊站 刚刚发布了一则超前瞻爆料 —— OPPO Find 系列高端阔直板规划中 。 据该博主此前报道， OPPO“阔家族”2027 年规划有 3 台直板新机 ，包括一台 6.35 英寸天玑 9 旗舰线阔直板、一台轻薄拍照线，同时年底大迭代线也规划了一杯阔直板。 据IT之家此前报道，还有爆料称 OPPO 阔直板…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-ee6314c5e43c",
+      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+      "source": "少数派",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "09:18",
+      "publishedAt": "2026-12-17T09:18:05.000Z",
+      "url": "https://sspai.com/post/99910",
+      "image": "",
+      "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。",
+      "tags": [
+        "iPhone",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-bf7dd841d5e4",
+      "title": "Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "08:07",
+      "publishedAt": "2026-12-17T08:07:05.000Z",
+      "url": "https://www.androidauthority.com/samsung-galaxy-z-trifold-2-inward-folding-wider-screen-leak-3747548/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/01/Samsung-Galaxy-Z-TriFold-at-CES-2026-1-of-6.jpg",
+      "summary": "Samsung seems to have kept the inward fold for its next tri-folding phone, citing durability concerns.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-82a8a01667be",
+      "title": "GrapheneOS gets a useful update with Bluetooth fixes and better privacy controls",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "05:52",
+      "publishedAt": "2026-12-17T05:52:43.000Z",
+      "url": "https://www.androidauthority.com/grapheneos-update-version-2026121600-3747487/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2023/02/grapheneos-boot-animation.jpg",
+      "summary": "GrapheneOS version 2026121600 is rolling out, but Pixel 11 users are still stuck with experimental builds.",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-ee217bb36dd4",
       "title": "Snapdragon 8 Elite Extreme Gen 6 for Galaxy could bring crazy 5.1GHz CPU to Galaxy S27 series",
@@ -22,46 +302,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-557cb1cef111",
-      "title": "竹本青：美的与华为、小米完成互通验证，产品有望明年上市",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-17",
-      "time": "03:40",
-      "publishedAt": "2026-12-17T03:40:27.000Z",
-      "url": "https://www.coolapk.com/feed/75657905",
-      "image": "http://image.coolapk.com/feed/2026/1217/11/4248714_2a86419b_8800_5999_568@3000x2000.jpg",
-      "summary": "【美的与华为、小米完成智能互通验证，首批产品有望明年上市】 近日，美的集团全屋智能总经理尚喆透露，美的与华为、小米、TCL、海信等已打通互联互通链路并完成互操作验证。 尚喆表示：“我们期待最快明年，首批符合国标的互联互通产品能与消费者见面。” #今日热点# #鸿蒙7# #小米#",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-18b49a9e353a",
-      "title": "竹本青：REDMI Note18 Pro系列搭载1.5K OLED屏",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-17",
-      "time": "03:04",
-      "publishedAt": "2026-12-17T03:04:32.000Z",
-      "url": "https://www.coolapk.com/feed/75657229",
-      "image": "http://image.coolapk.com/feed/2026/1217/11/4248714_b621a906_6671_7254_542@2000x2667.jpg",
-      "summary": "【REDMI Note18 Pro系列 宣布搭载1.5K OLED屏，3500nits峰值亮度】 ● 1.5K AMOLED屏，向旗舰看齐 ● 3500nits峰值亮度 ● 青山护眼、1nit极暗 #今日热点# #数码日常# #HyperOS4#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-ddaa8408dda9",
       "title": "Vivo X500s design leak reveals flat 2K display and new rear camera layout",
       "source": "Gizmochina",
@@ -79,46 +319,6 @@ window.phoneRadarAuto = {
         "vivo",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-2c2920caa0ff",
-      "title": "竹本青：一加Turbo 7首发自研独显A4芯片",
-      "source": "竹本青",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-17",
-      "time": "02:08",
-      "publishedAt": "2026-12-17T02:08:00.000Z",
-      "url": "https://www.coolapk.com/feed/75656359",
-      "image": "http://image.coolapk.com/feed/2026/1217/10/4248714_869c365a_3279_259_73@1080x1440.jpg",
-      "summary": "【一加Turbo 7 官宣首发自研独显A4芯片，支持1.5K+165帧超帧并发】 ● 165Hz 电竞东方屏 ● IP66/68/69/69K 防尘防水 ● 5000 万像素主摄影像 ● 10000mAh电池+聚能芯片 ● 电竞独显芯片 A4： 同档唯一165帧超帧 同档唯一 1.5K+165帧超帧并发 #今日热点# #ColorOS17# #一加Turb…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-90af22b1f87d",
-      "title": "竹本青：REDMI Note 18 Pro系列支持满级防水",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-17",
-      "time": "02:03",
-      "publishedAt": "2026-12-17T02:03:22.000Z",
-      "url": "https://www.coolapk.com/feed/75656300",
-      "image": "http://image.coolapk.com/feed/2026/1217/10/4248714_88411df5_3001_8044_812@1080x1440.jpg",
-      "summary": "【REDMI Note 18 Pro系列宣布支持满级防水，超国标要求】 IP66、IP68、IP69、 IP69K防水，同时通过2米5天防水测试、中国认证质量中心等机构认证。 #今日热点# #HyperOS4# #REDMINote18ProMax#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -162,26 +362,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-52742eb54200",
-      "title": "竹本青：REDMI Note 18 Pro系列预热：康宁大猩猩玻璃 Victus2",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-17",
-      "time": "01:01",
-      "publishedAt": "2026-12-17T01:01:20.000Z",
-      "url": "https://www.coolapk.com/feed/75655560",
-      "image": "http://image.coolapk.com/feed/2026/1217/09/4248714_f82274f7_9279_2773_705@1080x1440.jpg",
-      "summary": "【REDMI Note 18 Pro系列预热：康宁大猩猩玻璃 Victus2，抗摔超国标】 卢伟冰刚刚宣布，REDMI Note 18 Pro系列通过定向跌落、自由跌落、微跌等测试，搭载康宁大猩猩玻璃 Victus2，获得中国质量认证中心等三大权威机构认证，抗摔超国标。 #今日热点# #REDMINote18ProMax# #HyperOS4#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "newsnow-7ede3e917e63",
       "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
       "source": "少数派热榜",
@@ -202,21 +382,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-cfac74b04878",
-      "title": "今年双十一 双十二都过去了 各位都换手机了吗",
+      "id": "newsnow-881c18ab123b",
+      "title": "MKBHD公布2026智能手机奖：iPhone Duo获年度手机",
       "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-17",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75649183",
+      "url": "https://www.coolapk.com/feed/75660316",
       "image": "",
-      "summary": "今年双十一 双十二都过去了 各位都换手机了吗",
+      "summary": "MKBHD公布2026智能手机奖：iPhone Duo获年度手机",
       "tags": [
-        "行业",
+        "iPhone",
         "爆料",
         "NewsNow"
       ]
@@ -242,46 +422,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-d576bcd7da7e",
-      "title": "已刷iOS，目前基本功能差不多修完了[吃瓜]可以电话短信上网[流汗滑稽]#HyperOS4# #Hackios# #UniXNU#",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-17",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75623678",
-      "image": "",
-      "summary": "已刷iOS，目前基本功能差不多修完了[吃瓜]可以电话短信上网[流汗滑稽]#HyperOS4# #Hackios# #UniXNU#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-5fb33e1d68dd",
-      "title": "我说，酷安这评分和热度还有公信力吗？全站最火最热的手机，销量就这？这反差也太大了吧？这样下去，酷安公信力会全无！@酷安小编",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-17",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75640890",
-      "image": "",
-      "summary": "我说，酷安这评分和热度还有公信力吗？全站最火最热的手机，销量就这？这反差也太大了吧？这样下去，酷安公信力会全无！@酷安小编",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-556f5c691297",
       "title": "足足硬控我五秒……都2062年了……还有厂家能抄的这么明目张胆啊？[惊讶][惊讶][惊讶]真是活久见了……#荣耀Power3# #华为Mate90ProMax# #iPhone18ProMax#",
       "source": "酷安热榜",
@@ -297,6 +437,46 @@ window.phoneRadarAuto = {
       "summary": "足足硬控我五秒……都2062年了……还有厂家能抄的这么明目张胆啊？[惊讶][惊讶][惊讶]真是活久见了……#荣耀Power3# #华为Mate90ProMax# #iPhone18ProMax#",
       "tags": [
         "HONOR",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-db1f419dd523",
+      "title": "再发一遍，从哦泡findx10Promax换过来米18，真的给我流畅坏了，以后再也不碰天机处理器的手机了[流汗滑稽] #OPPOFindX10ProMax#",
+      "source": "酷安热榜",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-17",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75660949",
+      "image": "",
+      "summary": "再发一遍，从哦泡findx10Promax换过来米18，真的给我流畅坏了，以后再也不碰天机处理器的手机了[流汗滑稽] #OPPOFindX10ProMax#",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-d576bcd7da7e",
+      "title": "已刷iOS，目前基本功能差不多修完了[吃瓜]可以电话短信上网[流汗滑稽]#HyperOS4# #Hackios# #UniXNU#",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-17",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75623678",
+      "image": "",
+      "summary": "已刷iOS，目前基本功能差不多修完了[吃瓜]可以电话短信上网[流汗滑稽]#HyperOS4# #Hackios# #UniXNU#",
+      "tags": [
+        "Xiaomi",
         "爆料",
         "NewsNow"
       ]
@@ -479,26 +659,6 @@ window.phoneRadarAuto = {
         "Xiaomi",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "weibo-c9f7b13ef51c",
-      "title": "数码闲聊站：独家信息：A系列首个Ultra超大杯摸到了，12000mAh巨容量电池+自研冰…",
-      "source": "数码闲聊站",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-16",
-      "time": "02:30",
-      "publishedAt": "2026-12-16T02:30:00.000Z",
-      "url": "https://weibo.com/6048569942/RwbgIvRs8",
-      "image": "",
-      "summary": "独家信息，A系列首个Ultra超大杯摸到了，12000mAh巨容量电池+自研冰川电池聚能芯片，几乎不锁容，日常妥妥用两天，低温也能稳定长续航，ID设计也有进步，抗摔结构，主打一个均衡全能不偏科+超抗摔超超超长续航[偷乐] *听说友商也在评估电池聚能芯片，不止手机厂商，还有云台相机厂商，但落地得晚亿点",
-      "tags": [
-        "行业",
-        "爆料",
-        "微博"
       ]
     }
   ]
