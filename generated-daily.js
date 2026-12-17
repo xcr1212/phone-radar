@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-17T12:59:44.935Z",
+  "updatedAt": "2026-12-17T18:59:37.674Z",
   "issueDate": "2026-12-17",
   "issue": "VOL.261217",
   "title": "手机情报日报",
-  "intro": "今日筛出 20 条重点，其中 8 条是重点爆料，包含 5 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 18 条重点，其中 8 条是重点爆料，包含 4 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 20,
-    "iphone": 5,
+    "total": 18,
+    "iphone": 4,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -41,53 +41,6 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-63e1f489bfdd",
-          "title": "手机主频再破纪录：曝三星 Galaxy S27 系列将用 5.1GHz 骁龙芯片",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Samsung",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-17",
-          "time": "10:42",
-          "publishedAt": "2026-12-17T10:42:15.000Z",
-          "url": "https://www.ithome.com/1/043/651.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/710238f6-58d4-43de-af4c-611642393d3e.png",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 17 日消息，消息源 @i冰宇宙 今天（12 月 17 日）发布博文，爆料称在 Galaxy S27 系列旗舰手机上， 三星将为其装备高通第六代骁龙 8 超级至尊版 for Galaxy 芯片，主频达到 5.1GHz。 IT之家附上微博内容如下： 已独家确认，三星 Galaxy S27 系列搭载的骁龙 8 Elite Extreme G…",
-          "detail": "IT之家 12 月 17 日消息，消息源 @i冰宇宙 今天（12 月 17 日）发布博文，爆料称在 Galaxy S27 系列旗舰手机上， 三星将为其装备高通第六代骁龙 8 超级至尊版 for Galaxy 芯片，主频达到 5.1GHz。 IT之家附上微博内容如下： 已独家确认，三星 Galaxy S27 系列搭载的骁龙 8 Elite Extreme G…",
-          "keyPoints": [
-            "芯片 / 性能",
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-df5c2ae2e29f",
-          "title": "消息称 OPPO Find 系列手机高端阔直板规划中",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "OPPO",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-17",
-          "time": "09:18",
-          "publishedAt": "2026-12-17T09:18:44.000Z",
-          "url": "https://www.ithome.com/1/043/572.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/8534d729-78e0-4377-9ef4-e29d4a3ce6c9.png?x-bce-process=image/format,f_auto",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 17 日消息，博主 @数码闲聊站 刚刚发布了一则超前瞻爆料 —— OPPO Find 系列高端阔直板规划中 。 据该博主此前报道， OPPO“阔家族”2027 年规划有 3 台直板新机 ，包括一台 6.35 英寸天玑 9 旗舰线阔直板、一台轻薄拍照线，同时年底大迭代线也规划了一杯阔直板。 据IT之家此前报道，还有爆料称 OPPO 阔直板…",
-          "detail": "IT之家 12 月 17 日消息，博主 @数码闲聊站 刚刚发布了一则超前瞻爆料 —— OPPO Find 系列高端阔直板规划中 。 据该博主此前报道， OPPO“阔家族”2027 年规划有 3 台直板新机 ，包括一台 6.35 英寸天玑 9 旗舰线阔直板、一台轻薄拍照线，同时年底大迭代线也规划了一杯阔直板。 据IT之家此前报道，还有爆料称 OPPO 阔直板…",
-          "keyPoints": [
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
           "id": "newsnow-db1f419dd523",
           "title": "再发一遍，从哦泡findx10Promax换过来米18，真的给我流畅坏了，以后再也不碰天机处理器的手机了[流汗滑稽] #OPPOFindX10ProMax#",
           "originalTitle": "",
@@ -107,6 +60,75 @@ window.phoneRadarDaily = {
             "芯片 / 性能"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "newsnow-17d6b2865573",
+          "title": "小米手机相机「传奇一瞬」、「调色盘」适配计划公布",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-17",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75660887",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "小米手机相机「传奇一瞬」、「调色盘」适配计划公布",
+          "detail": "小米手机相机「传奇一瞬」、「调色盘」适配计划公布",
+          "keyPoints": [
+            "影像硬件"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "coolapk-user-8a5eaf24feec",
+          "title": "竹本青：【多位网友质疑“小米18首周销量同比增长9%”：四天对比两天，销量才多9%】 12月17日，博主数码闲聊站发布数据…",
+          "originalTitle": "",
+          "source": "竹本青",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-12-17",
+          "time": "14:14",
+          "publishedAt": "2026-12-17T14:14:12.000Z",
+          "url": "https://www.coolapk.com/feed/75668483",
+          "image": "http://image.coolapk.com/feed/2026/1217/22/4248714_ba2877ea_6850_7786_131@1272x2045.jpg",
+          "verdict": "先看",
+          "takeaway": "【多位网友质疑“小米18首周销量同比增长9%”：四天对比两天，销量才多9%】 12月17日，博主数码闲聊站发布数据称，小米18标准版首周（2026年12月10日-12月13日）激活销量约为8.5万台，对比上代小米17标准版首周同期增长9%。 该内容引发评论区多位网友的质疑。 其中，网友“莫默陌寞墨”指出，小米17于2025年9月27日正式开售，博主标注的9…",
+          "detail": "【多位网友质疑“小米18首周销量同比增长9%”：四天对比两天，销量才多9%】 12月17日，博主数码闲聊站发布数据称，小米18标准版首周（2026年12月10日-12月13日）激活销量约为8.5万台，对比上代小米17标准版首周同期增长9%。 该内容引发评论区多位网友的质疑。 其中，网友“莫默陌寞墨”指出，小米17于2025年9月27日正式开售，博主标注的9…",
+          "keyPoints": [
+            "爆料来源"
+          ],
+          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "coolapk-user-d1c482881526",
+          "title": "JSCHEN小小狐：『博主曝光小米 18 首周激活销量：约 8.5 万台』 知名数码博主 数码闲聊站 今日爆料称，小米 18 标准版首…",
+          "originalTitle": "",
+          "source": "JSCHEN小小狐",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-12-17",
+          "time": "13:19",
+          "publishedAt": "2026-12-17T13:19:37.000Z",
+          "url": "https://www.coolapk.com/feed/75667526",
+          "image": "http://image.coolapk.com/feed/2026/1217/21/4702274_c2cd065a_3575_4299_968@1440x938.jpg",
+          "verdict": "先看",
+          "takeaway": "『博主曝光小米 18 首周激活销量：约 8.5 万台』 知名数码博主 数码闲聊站 今日爆料称，小米 18 标准版首周（12 月 10 日 — 12 月 13 日）激活销量（Sell out）约为 8.5 万台。对比小米 17 标准版同期（9 月 25 日 — 9 月 28 日）增长 9%。 其同时给出了首销周同期标准版的横向对比数据，以 vivo X500…",
+          "detail": "『博主曝光小米 18 首周激活销量：约 8.5 万台』 知名数码博主 数码闲聊站 今日爆料称，小米 18 标准版首周（12 月 10 日 — 12 月 13 日）激活销量（Sell out）约为 8.5 万台。对比小米 17 标准版同期（9 月 25 日 — 9 月 28 日）增长 9%。 其同时给出了首销周同期标准版的横向对比数据，以 vivo X500…",
+          "keyPoints": [
+            "爆料来源"
+          ],
+          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
@@ -183,30 +205,6 @@ window.phoneRadarDaily = {
           "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "weibo-b46d576b43ac",
-          "title": "数码闲聊站：独家信息：子系首个D8600新机摸到了，工程机最高16GB+512GB，100…",
-          "originalTitle": "",
-          "source": "数码闲聊站",
-          "brand": "行业",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-16",
-          "time": "06:40",
-          "publishedAt": "2026-12-16T06:40:00.000Z",
-          "url": "https://weibo.com/6048569942/RwcUc91F8",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "独家信息，子系首个D8600新机摸到了，工程机最高16GB+512GB，10000mAh++大电池，定义7英寸大屏大电池3nm性能机，喜欢吗～",
-          "detail": "独家信息，子系首个D8600新机摸到了，工程机最高16GB+512GB，10000mAh++大电池，定义7英寸大屏大电池3nm性能机，喜欢吗～",
-          "keyPoints": [
-            "电池 / 充电",
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
       ]
     },
@@ -215,6 +213,29 @@ window.phoneRadarDaily = {
       "title": "iPhone 重点",
       "hint": "不是硬件爆料，但和 iPhone 体验或路线有关。",
       "items": [
+        {
+          "id": "auto-e3ddc1f11ab1",
+          "title": "苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-17",
+          "time": "12:47",
+          "publishedAt": "2026-12-17T12:47:35.000Z",
+          "url": "https://www.ithome.com/1/043/734.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/95c8f2ce-1fff-4377-8d95-788abc57e159.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 17 日消息，当地时间 12 月 17 日，苹果更新了 Apple 支持页面，其中 Apple 账户新增针对中国大陆地区的 90 天换区等待限制。 根据苹果官方支持页面，用户若要将 Apple 账户地区切换至中国大陆，需要绑定一个 +86 手机号码并通过短信验证码验证。成功切换后，必须等待 90 天才能再次更改账户所在地区（官方支持人员…",
+          "detail": "IT之家 12 月 17 日消息，当地时间 12 月 17 日，苹果更新了 Apple 支持页面，其中 Apple 账户新增针对中国大陆地区的 90 天换区等待限制。 根据苹果官方支持页面，用户若要将 Apple 账户地区切换至中国大陆，需要绑定一个 +86 手机号码并通过短信验证码验证。成功切换后，必须等待 90 天才能再次更改账户所在地区（官方支持人员…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+        },
         {
           "id": "auto-ee6314c5e43c",
           "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
@@ -262,72 +283,26 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "newsnow-e286ddfd0245",
-          "title": "苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期",
+          "id": "auto-a53e5afd2c33",
+          "title": "iPhone 影像能力相关消息",
           "originalTitle": "",
-          "source": "IT之家热榜",
+          "source": "Android Police",
           "brand": "iPhone",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-17",
-          "time": "20:47",
-          "publishedAt": "2026-12-17T20:47:35.000Z",
-          "url": "https://www.ithome.com/1/043/734.htm",
-          "image": "",
+          "time": "17:31",
+          "publishedAt": "2026-12-17T17:31:10.000Z",
+          "url": "https://www.androidpolice.com/video/iphone-clones-are-getting-insane-video/",
+          "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/12/iphone-clones-are-getting-insane.jpg",
           "verdict": "扫一眼",
-          "takeaway": "苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期",
-          "detail": "苹果收紧 Apple 账户限制：中国大陆需绑定 +86 手机号、新增 90 天换区等待期",
+          "takeaway": "iPhone 影像能力相关宣传或案例，主要看是否透露拍摄能力变化。",
+          "detail": "iPhone 影像能力相关消息。重点看影像功能是否和新机硬件有关，如果只是拍摄案例或营销内容，参考价值会低一些。",
           "keyPoints": [
-            "爆料"
+            "影像硬件"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-1e12f2cb7847",
-          "title": "iPhone 18 Pro 发布 / 上市相关消息",
-          "originalTitle": "",
-          "source": "Gizmochina",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-17",
-          "time": "11:07",
-          "publishedAt": "2026-12-17T11:07:52.000Z",
-          "url": "https://www.gizmochina.com/2026/12/17/caviar-iphone-18-pro-royal-colors-challenge-collection-launched/",
-          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/caviar-royal-colors-challenge-collection-300x169.png?x77172",
-          "verdict": "扫一眼",
-          "takeaway": "iPhone 有发布或新功能消息，适合确认是否和新机有关。",
-          "detail": "iPhone 18 Pro 发布 / 上市相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "newsnow-7ede3e917e63",
-          "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-          "originalTitle": "",
-          "source": "少数派热榜",
-          "brand": "iPhone",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-17",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://sspai.com/post/119862",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-          "detail": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
+          "impact": "影响拍照体验，买旗舰机时值得关注。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
@@ -456,29 +431,6 @@ window.phoneRadarDaily = {
             "爆料"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "coolapk-user-0139f4444162",
-          "title": "竹本青：一加中国区品牌总经理：一加手机销量增速全行业第一",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "OPPO",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-17",
-          "time": "11:06",
-          "publishedAt": "2026-12-17T11:06:30.000Z",
-          "url": "https://www.coolapk.com/feed/75665006",
-          "image": "http://image.coolapk.com/feed/2026/1217/19/4248714_70c33377_5588_6368_947@1488x838.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "【刘宝有：一加手机销量增速全行业第一】 12月17日，一加中国区品牌总经理刘宝有宣布：截至今年10月，一加手机累计销量增速达到19%，位列全行业第一。 #今日热点# #数码日常# #一加16#",
-          "detail": "【刘宝有：一加手机销量增速全行业第一】 12月17日，一加中国区品牌总经理刘宝有宣布：截至今年10月，一加手机累计销量增速达到19%，位列全行业第一。 #今日热点# #数码日常# #一加16#",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
