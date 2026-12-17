@@ -1,6 +1,186 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-17T00:02:49.129Z",
+  "updatedAt": "2026-12-17T05:49:51.542Z",
   "news": [
+    {
+      "id": "auto-ee217bb36dd4",
+      "title": "Snapdragon 8 Elite Extreme Gen 6 for Galaxy could bring crazy 5.1GHz CPU to Galaxy S27 series",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "05:45",
+      "publishedAt": "2026-12-17T05:45:23.000Z",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s27-snapdragon-8-elite-extreme-gen-6-for-galaxy-3747469/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-Ultra-white-stood-up-side-angle.jpg",
+      "summary": "Thought 5GHz was a crazy clock speed? The Samsung-exclusive Snapdragon chip could offer an even higher frequency.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-557cb1cef111",
+      "title": "竹本青：美的与华为、小米完成互通验证，产品有望明年上市",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "03:40",
+      "publishedAt": "2026-12-17T03:40:27.000Z",
+      "url": "https://www.coolapk.com/feed/75657905",
+      "image": "http://image.coolapk.com/feed/2026/1217/11/4248714_2a86419b_8800_5999_568@3000x2000.jpg",
+      "summary": "【美的与华为、小米完成智能互通验证，首批产品有望明年上市】 近日，美的集团全屋智能总经理尚喆透露，美的与华为、小米、TCL、海信等已打通互联互通链路并完成互操作验证。 尚喆表示：“我们期待最快明年，首批符合国标的互联互通产品能与消费者见面。” #今日热点# #鸿蒙7# #小米#",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-18b49a9e353a",
+      "title": "竹本青：REDMI Note18 Pro系列搭载1.5K OLED屏",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "03:04",
+      "publishedAt": "2026-12-17T03:04:32.000Z",
+      "url": "https://www.coolapk.com/feed/75657229",
+      "image": "http://image.coolapk.com/feed/2026/1217/11/4248714_b621a906_6671_7254_542@2000x2667.jpg",
+      "summary": "【REDMI Note18 Pro系列 宣布搭载1.5K OLED屏，3500nits峰值亮度】 ● 1.5K AMOLED屏，向旗舰看齐 ● 3500nits峰值亮度 ● 青山护眼、1nit极暗 #今日热点# #数码日常# #HyperOS4#",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-ddaa8408dda9",
+      "title": "Vivo X500s design leak reveals flat 2K display and new rear camera layout",
+      "source": "Gizmochina",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-17",
+      "time": "03:01",
+      "publishedAt": "2026-12-17T03:01:59.000Z",
+      "url": "https://www.gizmochina.com/2026/12/17/vivo-x500s-design-leak-reveals-flat-2k-display-and-new-rear-camera-layout/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/body4-vivo-x500-series-300x169.jpg?x77172",
+      "summary": "The Vivo X500s may look quite different from its Pro Max sibling, at least from the back. A new leak from Digital Chat Station claims the phone will have a circle-plus-matrix layo…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-2c2920caa0ff",
+      "title": "竹本青：一加Turbo 7首发自研独显A4芯片",
+      "source": "竹本青",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "02:08",
+      "publishedAt": "2026-12-17T02:08:00.000Z",
+      "url": "https://www.coolapk.com/feed/75656359",
+      "image": "http://image.coolapk.com/feed/2026/1217/10/4248714_869c365a_3279_259_73@1080x1440.jpg",
+      "summary": "【一加Turbo 7 官宣首发自研独显A4芯片，支持1.5K+165帧超帧并发】 ● 165Hz 电竞东方屏 ● IP66/68/69/69K 防尘防水 ● 5000 万像素主摄影像 ● 10000mAh电池+聚能芯片 ● 电竞独显芯片 A4： 同档唯一165帧超帧 同档唯一 1.5K+165帧超帧并发 #今日热点# #ColorOS17# #一加Turb…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-90af22b1f87d",
+      "title": "竹本青：REDMI Note 18 Pro系列支持满级防水",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "02:03",
+      "publishedAt": "2026-12-17T02:03:22.000Z",
+      "url": "https://www.coolapk.com/feed/75656300",
+      "image": "http://image.coolapk.com/feed/2026/1217/10/4248714_88411df5_3001_8044_812@1080x1440.jpg",
+      "summary": "【REDMI Note 18 Pro系列宣布支持满级防水，超国标要求】 IP66、IP68、IP69、 IP69K防水，同时通过2米5天防水测试、中国认证质量中心等机构认证。 #今日热点# #HyperOS4# #REDMINote18ProMax#",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-9ee2d42782a8",
+      "title": "JSCHEN小小狐：一加 Turbo 7 外观预热：极速黑、乘风蓝配色",
+      "source": "JSCHEN小小狐",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "01:33",
+      "publishedAt": "2026-12-17T01:33:49.000Z",
+      "url": "https://www.coolapk.com/feed/75655926",
+      "image": "http://image.coolapk.com/feed/2026/1217/09/4702274_c25ea09c_1227_8929_887@1080x1440.jpg",
+      "summary": "『一加 Turbo 7 外观预热：极速黑、乘风蓝配色』 ◇ 极速黑：雷厉风行，轻松驾驭全场 ◇ 乘风蓝：乘风而上，从容掌控全局 今晚 19:00，一加 Turbo 7 系列新品发布。 #今日热点# #一加Turbo7Pro# #一加Turbo6#",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "weibo-a3093685cf91",
+      "title": "数码闲聊站：独家信息：S小迭代工程机设计看过了，6.85\"2K+144Hz LTPO BO…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-17",
+      "time": "01:02",
+      "publishedAt": "2026-12-17T01:02:04.000Z",
+      "url": "https://weibo.com/6048569942/Rwk7wogVB",
+      "image": "",
+      "summary": "独家信息，S小迭代工程机设计看过了，6.85\"2K+144Hz LTPO BOE直屏，四等边形态参考PM，后置左上角圆+矩阵设计，50Mp超大底三摄影像基本也定了，主打一个均衡全能的天玑性能旗舰，预计3-4月与超大杯/云台相机一同登场[笑哈哈]",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "coolapk-user-52742eb54200",
+      "title": "竹本青：REDMI Note 18 Pro系列预热：康宁大猩猩玻璃 Victus2",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "01:01",
+      "publishedAt": "2026-12-17T01:01:20.000Z",
+      "url": "https://www.coolapk.com/feed/75655560",
+      "image": "http://image.coolapk.com/feed/2026/1217/09/4248714_f82274f7_9279_2773_705@1080x1440.jpg",
+      "summary": "【REDMI Note 18 Pro系列预热：康宁大猩猩玻璃 Victus2，抗摔超国标】 卢伟冰刚刚宣布，REDMI Note 18 Pro系列通过定向跌落、自由跌落、微跌等测试，搭载康宁大猩猩玻璃 Victus2，获得中国质量认证中心等三大权威机构认证，抗摔超国标。 #今日热点# #REDMINote18ProMax# #HyperOS4#",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
     {
       "id": "newsnow-7ede3e917e63",
       "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
@@ -42,46 +222,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-d576bcd7da7e",
-      "title": "已刷iOS，目前基本功能差不多修完了[吃瓜]可以电话短信上网[流汗滑稽]#HyperOS4# #Hackios# #UniXNU#",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-17",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75623678",
-      "image": "",
-      "summary": "已刷iOS，目前基本功能差不多修完了[吃瓜]可以电话短信上网[流汗滑稽]#HyperOS4# #Hackios# #UniXNU#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-5356dd13c405",
-      "title": "米系手机真的得root了，才玩的舒服，美化软件，包括全局刷新率165，185，不能浪费这个刷新率！#HyperOS4#",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-17",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75624983",
-      "image": "",
-      "summary": "米系手机真的得root了，才玩的舒服，美化软件，包括全局刷新率165，185，不能浪费这个刷新率！#HyperOS4#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-e94e17fe57e8",
       "title": "这台小米18我这几天没事就拿起来盘一下，能够在小米的机器上体味到质感是不容易的，大R角虽然很多人不喜欢，但我个人觉得就是让整机更好看了，深色中框营造出来的一体感确实很好，和手头的小米17（图3）对比一下就立分高下了，尤其解锁进入系统的那一瞬间，竟然有一点iPhone的味道，可惜这后壳我总觉的还是差点意思；",
       "source": "酷安热榜",
@@ -102,23 +242,63 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-5bce85ab76d9",
-      "title": "三星 Galaxy S27 Ultra 手机尺寸曝光：机身厚 7.97mm，相机总凸起 4.56mm",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
+      "id": "newsnow-d576bcd7da7e",
+      "title": "已刷iOS，目前基本功能差不多修完了[吃瓜]可以电话短信上网[流汗滑稽]#HyperOS4# #Hackios# #UniXNU#",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
       "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-16",
-      "time": "23:18",
-      "publishedAt": "2026-12-16T23:18:49.000Z",
-      "url": "https://www.ithome.com/1/043/193.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/33513775-078d-4b7c-bdf9-d89dbd091cc7.png",
-      "summary": "IT之家 12 月 17 日消息，消息源 @i冰宇宙 昨日（12 月 16 日）在 X 平台发布推文， 继 Galaxy S27 Pro 机型之后 ， 分享了三星 Galaxy S27 Ultra 旗舰手机的机身尺寸信息。 IT之家附上相关截图如下： 根据消息源分享的示意图，三星 Galaxy S27 Ultra 的机身厚度为 7.97 毫米，相机模组总厚…",
+      "trust": "高关注爆料源",
+      "date": "2026-12-17",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75623678",
+      "image": "",
+      "summary": "已刷iOS，目前基本功能差不多修完了[吃瓜]可以电话短信上网[流汗滑稽]#HyperOS4# #Hackios# #UniXNU#",
       "tags": [
-        "Samsung",
+        "Xiaomi",
         "爆料",
-        "自动抓取"
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-5fb33e1d68dd",
+      "title": "我说，酷安这评分和热度还有公信力吗？全站最火最热的手机，销量就这？这反差也太大了吧？这样下去，酷安公信力会全无！@酷安小编",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-17",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75640890",
+      "image": "",
+      "summary": "我说，酷安这评分和热度还有公信力吗？全站最火最热的手机，销量就这？这反差也太大了吧？这样下去，酷安公信力会全无！@酷安小编",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-556f5c691297",
+      "title": "足足硬控我五秒……都2062年了……还有厂家能抄的这么明目张胆啊？[惊讶][惊讶][惊讶]真是活久见了……#荣耀Power3# #华为Mate90ProMax# #iPhone18ProMax#",
+      "source": "酷安热榜",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-17",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75655551",
+      "image": "",
+      "summary": "足足硬控我五秒……都2062年了……还有厂家能抄的这么明目张胆啊？[惊讶][惊讶][惊讶]真是活久见了……#荣耀Power3# #华为Mate90ProMax# #iPhone18ProMax#",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "NewsNow"
       ]
     },
     {
@@ -219,46 +399,6 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-7b949ef1348b",
-      "title": "竹本青：天马获vivo 2026最佳交付奖，双方合作已超14年",
-      "source": "竹本青",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-16",
-      "time": "11:18",
-      "publishedAt": "2026-12-16T11:18:30.000Z",
-      "url": "https://www.coolapk.com/feed/75647933",
-      "image": "http://image.coolapk.com/feed/2026/1216/19/4248714_544f99c7_9909_472_378@1086x1448.jpg",
-      "summary": "【天马获vivo 2026 最佳交付奖，双方合作已超14年】 12月16日，天马微电子宣布，公司近日荣获vivo 2026 最佳交付奖。天马表示，该奖项是对其产品品质、交付能力及服务水平的认可，也是双方持续深化合作、协同创新的见证。 据悉，天马作为vivo重要的战略伙伴，合作已逾十四年，业务覆盖a-Si、LTPS、OLED等多条技术路线，在手机、IT等业务…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-ccf38d475324",
-      "title": "竹本青：小米手机射频团队论文再次入选IEDM 2026",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-16",
-      "time": "10:07",
-      "publishedAt": "2026-12-16T10:07:54.000Z",
-      "url": "https://www.coolapk.com/feed/75646755",
-      "image": "http://image.coolapk.com/feed/2026/1216/18/4248714_5ec0c301_5672_4125_298@1080x1298.png",
-      "summary": "【小米在面向5G-A 及6G技术取得重要突破，手机射频团队论文入选 IEDM 2026】 近日，第72届国际电子器件大会 IEDM 2026（International Electron Devices Meeting，简称 IEDM）在美国旧金山召开。 在本届 IEDM 上，小米集团手机部与苏州能讯高能半导体有限公司、香港科技大学合作的论文成功入选。该论…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
