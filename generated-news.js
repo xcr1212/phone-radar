@@ -1,6 +1,186 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-18T12:42:07.062Z",
+  "updatedAt": "2026-12-18T18:52:50.617Z",
   "news": [
+    {
+      "id": "auto-0096223eaca2",
+      "title": "Redmi Note 18 Pro Max gets a 10,080mAh battery, Xiaomi’s largest Jinshajiang cell yet",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "17:28",
+      "publishedAt": "2026-12-18T17:28:17.000Z",
+      "url": "https://www.gizmochina.com/2026/12/18/redmi-note-18-pro-max-gets-a-10080mah-battery-xiaomis-largest-jinshajiang-cell-yet/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Redmi-Note-18-Pro-Max-Design-300x200.jpg?x77172",
+      "summary": "Xiaomi has shared battery details for the Redmi Note 18 Pro Max ahead of next week’s launch. Earlier this week, Xiaomi confirmed the Redmi Note 18 series will launch in China on D…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e0cc10ec7c2a",
+      "title": "Galaxy S26 Ultra long-term look: The year Samsung settled [Video]",
+      "source": "9to5Google",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "17:00",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "url": "https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/Sky-blue-S26-Ultra-2.jpg?quality=82&strip=all&w=1600",
+      "summary": "The de facto flag bearer for Android is, and likely always will be, Samsung, but after almost a year, just how good has the Galaxy S26 Ultra really been? more…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-687d25f40f74",
+      "title": "After months of hands-on testing, I'm prepared to say the Honor Magic 9 Pro Max might be the ultimate flagship of 2027 — if it launches at the right price",
+      "source": "Android Central",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "15:42",
+      "publishedAt": "2026-12-18T15:42:17.000Z",
+      "url": "https://www.androidcentral.com/phones/honor-magic-9-pro-max-review",
+      "image": "https://cdn.mos.cms.futurecdn.net/dyV8n5xUczgAjUDvj9rSrW-1920-80.jpg",
+      "summary": "The Honor Magic 9 Pro Max is a superb flagship Android phone, but there's a big question regarding the price.",
+      "tags": [
+        "HONOR",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-ff24fafc5548",
+      "title": "Pixel 11a leak reveals Tensor G6 and a brighter screen",
+      "source": "Android Police",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "15:38",
+      "publishedAt": "2026-12-18T15:38:22.000Z",
+      "url": "https://www.androidpolice.com/pixel-11a-leaks-with-tensor-g6-and-3300-nit-screen/",
+      "image": "",
+      "summary": "This could be exciting depending the price",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-cabc518bc532",
+      "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that’s hilariously amazing",
+      "source": "9to5Google",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "publishedAt": "2026-12-18T15:00:32.000Z",
+      "url": "https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/torras-sunview-ar-tempred-glass-screen-protector-on-honor-magic-9-pro-max-01.jpg?quality=82&strip=all&w=1600",
+      "summary": "Accessories can be hard to find for some brands, but that’s no longer a problem for Honor’s latest flagship. more…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-f32d97a58e60",
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "source": "The Verge",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "14:18",
+      "publishedAt": "2026-12-18T14:18:28.000Z",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "image": "",
+      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing t…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2f4812ffafba",
+      "title": "Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "13:23",
+      "publishedAt": "2026-12-18T13:23:01.000Z",
+      "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?w=1600",
+      "summary": "Apple is expected to introduce three new iPhones in early 2027: the iPhone 18, iPhone 18e, and iPhone Air 2. New dummy unit leaks posted to social media this week reveal fresh det…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-73895b494dae",
+      "title": "竹本青：【小米18 Fold 最新销量曝光：周增约1800台，累计超13.2万台】 ● 截至 W49 —— 约13.23万…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-18",
+      "time": "13:02",
+      "publishedAt": "2026-12-18T13:02:27.000Z",
+      "url": "https://www.coolapk.com/feed/75684176",
+      "image": "http://image.coolapk.com/feed/2026/1218/21/4248714_94fe40fb_8946_0937_279@1272x1037.jpg",
+      "summary": "【小米18 Fold 最新销量曝光：周增约1800台，累计超13.2万台】 ● 截至 W49 —— 约13.23万（周增1800台） 截至 W48 —— 约13.05万（周增2000台） 截至 W47 —— 约12.85万（周增2400台） 截至 W46 —— 约12.61万（周增3300台） 截至 W45 —— 约12.28万（周增3500台） 截至 W…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-112826f13d95",
+      "title": "Pixel 11a may have just been leaked by an Australian electronics store",
+      "source": "9to5Google",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "12:49",
+      "publishedAt": "2026-12-18T12:49:19.000Z",
+      "url": "https://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/",
+      "image": "",
+      "summary": "The phone looks visually similar to the Pixel 10a, but it features a processor upgrade and a surprising change to the camera ring. more…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-b797c122b317",
       "title": "Galaxy S27 series tipped to miss out on next-gen LPDDR6 RAM and UFS 5.0 storage",
@@ -82,66 +262,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-1be43ed8ac7e",
-      "title": "迄今最大小米金沙江电池：REDMI Note 18 Pro Max 手机官宣搭载 10080mAh 电池",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-18",
-      "time": "09:00",
-      "publishedAt": "2026-12-18T09:00:50.000Z",
-      "url": "https://www.ithome.com/1/044/172.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/d69e2d02-6451-4e9f-8c95-e0315c19759b.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 18 日消息，小米 REDMI 官方今日宣布，REDMI Note 18 Pro Max 电池升档， 搭载 10080mAh 迄今最大小米金沙江电池 。 据介绍，REDMI Note 18 Pro Max 手机支持 67W 有线充电，22.5W 有线反充；采用旗舰级高硅含量，支持 1600 次长循环“五年耐用”。 官方表示，2026.1…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-40bca3b6f10c",
-      "title": "竹本青：6G网络或2029-2030上线，手机行业引来触底猛增",
-      "source": "竹本青",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-18",
-      "time": "08:56",
-      "publishedAt": "2026-12-18T08:56:48.000Z",
-      "url": "https://www.coolapk.com/feed/75679982",
-      "image": "http://image.coolapk.com/feed/2026/1218/17/4248714_f2622197_4893_0195_540@1272x1257.jpg",
-      "summary": "【博主预测6G网络2029-2030年上线，手机行业将引来触底猛增】 12月18日，数码闲聊站发文称，6G网络预计于2029-2030年上线、6G手机或标配卫星互联。届时，终端内存压力也将大幅缓解，有望带动大规模用户换机，手机行业迎来触底猛增长。 回顾此前爆料，该博主曾预测2027年内存价格将延续上涨态势，2028年上半年继续涨价，28下半年虽有望进入平稳…",
-      "tags": [
-        "行业",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-27b91a6a0499",
-      "title": "消息称 iQOO 阔直板将定位旗舰，评估 18:9 微阔比例、7 英寸 2K 大屏",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-18",
-      "time": "08:53",
-      "publishedAt": "2026-12-18T08:53:17.000Z",
-      "url": "https://www.ithome.com/1/044/168.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/09ab3f0b-72d9-4e9a-9295-aa3ed4592877.png",
-      "summary": "IT之家 12 月 18 日消息，博主 @数码闲聊站 今日曝光 iQOO 阔直板早期评估方案，新机采用 18:9 微阔比例、7 英寸大屏、2K 超高刷、Lipo 极窄四等边、旗舰定位。 结合博主此前爆料， 小米、vivo、OPPO、荣耀 等厂商都在规划阔直板手机。安卓阵营的阔直板手机中，OPPO 有望率先登场，荣耀紧随其后，剩下几家进度较缓慢。目前立项阶段…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-6bb174160ce9",
       "title": "Galaxy S27 Pro reportedly gets the same M16 OLED panel and thin bezels as the S27 Ultra",
       "source": "Android Authority",
@@ -157,46 +277,6 @@ window.phoneRadarAuto = {
       "summary": "A new leak says the Pro's display matches the Ultra's, though an earlier leak pointed to different Privacy Display versions.",
       "tags": [
         "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-b167ab57ade9",
-      "title": "消息称荣耀 700 系列累计销量 32.45 万台，今年为数不多完成逆势增长的新机",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-18",
-      "time": "08:33",
-      "publishedAt": "2026-12-18T08:33:12.000Z",
-      "url": "https://www.ithome.com/1/044/161.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/0040777f-2e23-43e5-9dd9-9e1821f60878.jpg",
-      "summary": "IT之家 12 月 18 日消息，博主 @数码闲聊站 今日分享数据，截至 12 月 15 日， 荣耀 700 系列 累计销量 32.45 万台 。该博主称该机为“同期表现最好的线下中端系列、近几代表现最好的荣耀数字系列、今年为数不多完成逆势增长的新机”。 IT之家注意到，全新荣耀 700 系列手机于 11 月 23 日发布， 提供荣耀 700 / 700S…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-a0daa0301ef1",
-      "title": "不再依赖手机投屏：深开鸿与绿源发布基于开源鸿蒙的 LuyuanOS，导航、音乐、语音交互等全部由车机原生运行",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-18",
-      "time": "08:11",
-      "publishedAt": "2026-12-18T08:11:56.000Z",
-      "url": "https://www.ithome.com/1/044/146.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/0d53305d-9628-4b76-9fd0-c68456860d88.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 18 日消息，深开鸿与绿源今日发布了基于开源鸿蒙联合打造的车机操作系统 LuyuanOS，随绿源高性能电摩 G 系列正式发布，搭载行业首个基于开源鸿蒙的原生车载智能体。 深开鸿 CEO 王成录表示， LuyuanOS 是原生独立车机 ，不是把应用装进车，而是让操作系统从底层长在整车上，为两轮车的算力、续航、场景与安全从底层重新设计，聚焦…",
-      "tags": [
-        "Huawei",
         "爆料",
         "自动抓取"
       ]
@@ -219,26 +299,6 @@ window.phoneRadarAuto = {
         "iPhone",
         "评测",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-bb17aa8193ed",
-      "title": "竹本青：华为阔家族最新出货量曝光：阔直板破200万台",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-18",
-      "time": "07:07",
-      "publishedAt": "2026-12-18T07:07:13.000Z",
-      "url": "https://www.coolapk.com/feed/75678042",
-      "image": "http://image.coolapk.com/feed/2026/1218/15/4248714_92795162_7632_2521_881@1270x471.jpg",
-      "summary": "【华为阔家族最新出货量曝光：阔直板破200万台、阔折叠系列约360万台】 12月18日，博主数码闲聊站更新华为阔家族系列的渠道出货量数据： 截止12月18日，华为Pura X View阔直板上市100天，出货量突破200万台；Pura X Max大阔折与Pura X小阔折两款折叠屏机型，累计出货量约360万台。 #今日热点# #鸿蒙7# #华为PuraXV…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -422,21 +482,141 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-7a99e37a1b9d",
-      "title": "三星卷轴屏手机预计明年发布",
-      "source": "抖音热点",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
+      "id": "newsnow-4ed7ffd58ada",
+      "title": "MKBHD公布2026智能手机奖：iPhone Duo获年度手机",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
-      "trust": "待验证",
+      "trust": "高关注爆料源",
       "date": "2026-12-18",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.douyin.com/hot/2815322",
+      "url": "https://www.coolapk.com/feed/75660316",
       "image": "",
-      "summary": "三星卷轴屏手机预计明年发布",
+      "summary": "MKBHD公布2026智能手机奖：iPhone Duo获年度手机",
       "tags": [
-        "Samsung",
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-664beedd77e2",
+      "title": "2026年临近尾声，回顾今年各家发布的旗舰手机，谁才是酷友们心中的年度旗舰？快来投出你宝贵的一票，也欢迎在评论区分享你的选择理由🌹🌹",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-18",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75677534",
+      "image": "",
+      "summary": "2026年临近尾声，回顾今年各家发布的旗舰手机，谁才是酷友们心中的年度旗舰？快来投出你宝贵的一票，也欢迎在评论区分享你的选择理由🌹🌹",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-129461bc1bd6",
+      "title": "足足硬控我五秒……都2062年了……还有厂家能抄的这么明目张胆啊？[惊讶][惊讶][惊讶]真是活久见了……#荣耀Power3# #华为Mate90ProMax# #iPhone18ProMax#",
+      "source": "酷安热榜",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-18",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75655551",
+      "image": "",
+      "summary": "足足硬控我五秒……都2062年了……还有厂家能抄的这么明目张胆啊？[惊讶][惊讶][惊讶]真是活久见了……#荣耀Power3# #华为Mate90ProMax# #iPhone18ProMax#",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-562170dadcf0",
+      "title": "再发一遍，从哦泡findx10Promax换过来米18，真的给我流畅坏了，以后再也不碰天机处理器的手机了[流汗滑稽] #OPPOFindX10ProMax#",
+      "source": "酷安热榜",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-18",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75660949",
+      "image": "",
+      "summary": "再发一遍，从哦泡findx10Promax换过来米18，真的给我流畅坏了，以后再也不碰天机处理器的手机了[流汗滑稽] #OPPOFindX10ProMax#",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-e6880a000f77",
+      "title": "最近对OPPO findx 10Pro max心痒痒，遂今天去线下店摸了一下最近感兴趣的手机，非常主观来说，质感的排名是荣耀magic9Pro max＞小米18＞小米18 Pro Max＞OPPO findx 10Pro max≈vivox 500Pro max。",
+      "source": "酷安热榜",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-18",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75667388",
+      "image": "",
+      "summary": "最近对OPPO findx 10Pro max心痒痒，遂今天去线下店摸了一下最近感兴趣的手机，非常主观来说，质感的排名是荣耀magic9Pro max＞小米18＞小米18 Pro Max＞OPPO findx 10Pro max≈vivox 500Pro max。",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-451a8f8a5d2a",
+      "title": "上周国内手机市场份额曝光：华为连续3周领跑",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-18",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75675070",
+      "image": "",
+      "summary": "上周国内手机市场份额曝光：华为连续3周领跑",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-ab30a8c20840",
+      "title": "明年5000万部新手机用二手内存",
+      "source": "百度热搜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.baidu.com/s?wd=%E6%98%8E%E5%B9%B45000%E4%B8%87%E9%83%A8%E6%96%B0%E6%89%8B%E6%9C%BA%E7%94%A8%E4%BA%8C%E6%89%8B%E5%86%85%E5%AD%98",
+      "image": "",
+      "summary": "明年5000万部新手机用二手内存",
+      "tags": [
+        "行业",
         "爆料",
         "NewsNow"
       ]
@@ -582,46 +762,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-d1c482881526",
-      "title": "JSCHEN小小狐：博主曝光小米18首周激活销量：约8.5万台",
-      "source": "JSCHEN小小狐",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-17",
-      "time": "13:19",
-      "publishedAt": "2026-12-17T13:19:37.000Z",
-      "url": "https://www.coolapk.com/feed/75667526",
-      "image": "http://image.coolapk.com/feed/2026/1217/21/4702274_c2cd065a_3575_4299_968@1440x938.jpg",
-      "summary": "『博主曝光小米 18 首周激活销量：约 8.5 万台』 知名数码博主 数码闲聊站 今日爆料称，小米 18 标准版首周（12 月 10 日 — 12 月 13 日）激活销量（Sell out）约为 8.5 万台。对比小米 17 标准版同期（9 月 25 日 — 9 月 28 日）增长 9%。 其同时给出了首销周同期标准版的横向对比数据，以 vivo X500…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-e375073809a1",
-      "title": "JSCHEN小小狐：『一加 Turbo 7 系列发布：首销价 2649 元起』 Turbo 7（天玑 7550） 8GB + 256G…",
-      "source": "JSCHEN小小狐",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-17",
-      "time": "11:44",
-      "publishedAt": "2026-12-17T11:44:55.000Z",
-      "url": "https://www.coolapk.com/feed/75665659",
-      "image": "http://image.coolapk.com/feed/2026/1217/19/4702274_89b12e02_7889_6316_19@2160x2880.jpg",
-      "summary": "『一加 Turbo 7 系列发布：首销价 2649 元起』 Turbo 7（天玑 7550） 8GB + 256GB —— 2649 元（原价 2999） 12GB + 256GB —— 2799 元（原价 3299） 12GB + 512GB —— 3199 元（原价 3699） Turbo 7 Pro（骁龙 8 Gen5） 12GB + 256GB —…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-1e12f2cb7847",
       "title": "Caviar launches new luxury iPhone 18 Pro models with exotic leather and tougher metal finishes",
       "source": "Gizmochina",
@@ -678,66 +818,6 @@ window.phoneRadarAuto = {
       "tags": [
         "iPhone",
         "评测",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-bf7dd841d5e4",
-      "title": "Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen",
-      "source": "Android Authority",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-17",
-      "time": "08:07",
-      "publishedAt": "2026-12-17T08:07:05.000Z",
-      "url": "https://www.androidauthority.com/samsung-galaxy-z-trifold-2-inward-folding-wider-screen-leak-3747548/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/01/Samsung-Galaxy-Z-TriFold-at-CES-2026-1-of-6.jpg",
-      "summary": "Samsung seems to have kept the inward fold for its next tri-folding phone, citing durability concerns.",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-82a8a01667be",
-      "title": "GrapheneOS gets a useful update with Bluetooth fixes and better privacy controls",
-      "source": "Android Authority",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-17",
-      "time": "05:52",
-      "publishedAt": "2026-12-17T05:52:43.000Z",
-      "url": "https://www.androidauthority.com/grapheneos-update-version-2026121600-3747487/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2023/02/grapheneos-boot-animation.jpg",
-      "summary": "GrapheneOS version 2026121600 is rolling out, but Pixel 11 users are still stuck with experimental builds.",
-      "tags": [
-        "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-ee217bb36dd4",
-      "title": "Snapdragon 8 Elite Extreme Gen 6 for Galaxy could bring crazy 5.1GHz CPU to Galaxy S27 series",
-      "source": "Android Authority",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-17",
-      "time": "05:45",
-      "publishedAt": "2026-12-17T05:45:23.000Z",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s27-snapdragon-8-elite-extreme-gen-6-for-galaxy-3747469/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-Ultra-white-stood-up-side-angle.jpg",
-      "summary": "Thought 5GHz was a crazy clock speed? The Samsung-exclusive Snapdragon chip could offer an even higher frequency.",
-      "tags": [
-        "Samsung",
-        "爆料",
         "自动抓取"
       ]
     },
