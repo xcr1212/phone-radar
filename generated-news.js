@@ -1,43 +1,283 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-18T05:19:14.701Z",
+  "updatedAt": "2026-12-18T12:42:07.062Z",
   "news": [
     {
-      "id": "coolapk-user-9fbb45851baf",
-      "title": "竹本青：【消息称明年TOP6 全员上阔直板，双层 OLED、原生背屏、双潜望长焦等有望登场】 12月18日，博主数码闲聊站…",
+      "id": "auto-b797c122b317",
+      "title": "Galaxy S27 series tipped to miss out on next-gen LPDDR6 RAM and UFS 5.0 storage",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "12:25",
+      "publishedAt": "2026-12-18T12:25:03.000Z",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s27-ram-storage-leak-3748135/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/08/Exclusive-Samsung-Galaxy-S27-Ultra-AH-3.jpg.webp",
+      "summary": "Familiar hardware could come with an unfamiliar price tag.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-8ff4e1f84f12",
+      "title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "11:22",
+      "publishedAt": "2026-12-18T11:22:26.000Z",
+      "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/",
+      "image": "",
+      "summary": "Google's next mid-ranger is shaping up to be a substantial upgrade.",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-f73cffd02879",
+      "title": "竹本青：iPhone Duo最新销量曝光：周增约6.38万台",
       "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "高可信爆料",
       "date": "2026-12-18",
-      "time": "04:27",
-      "publishedAt": "2026-12-18T04:27:46.000Z",
-      "url": "https://www.coolapk.com/feed/75675715",
-      "image": "http://image.coolapk.com/feed/2026/1218/12/4248714_48f97d2d_8065_7098_18@1272x425.jpg",
-      "summary": "【消息称明年TOP6 全员上阔直板，双层 OLED、原生背屏、双潜望长焦等有望登场】 12月18日，博主数码闲聊站爆料称，2027年手机市场TOP6品牌（预计为华为、苹果、OPPO、vivo、小米、荣耀）将全部发布阔直板新机。 据披露，目前测试阶段的硬件包含多个维度：16:9阔屏、18:9阔屏、2K超高刷、双层OLED、原生背屏、3D人脸识别、3D超声波指…",
+      "time": "10:39",
+      "publishedAt": "2026-12-18T10:39:26.000Z",
+      "url": "https://www.coolapk.com/feed/75681755",
+      "image": "http://image.coolapk.com/feed/2026/1218/18/4248714_51bf41e2_0593_0104_191@1270x1116.jpg",
+      "summary": "【iPhone Duo 最新销量曝光：周增约6.38万台，累计超63万台】 ● 截至2026.12.6 —— 约63.45万（增6.38万） 截至2026.11.29 —— 约57.07万（增6.34万） 截至2026.11.22 —— 约50.73万（增7.16万） 截至2026.11.15 —— 约43.57万（增8.70万） 截至2026.11.8…",
       "tags": [
-        "HONOR",
+        "iPhone",
         "爆料",
         "酷安博主"
       ]
     },
     {
-      "id": "auto-273504972411",
-      "title": "曝 2027 年 TOP6 全员上阔直板，有望带来双层 OLED、原生背屏、万级大电池等",
+      "id": "auto-c9853496b815",
+      "title": "Samsung Galaxy S27 Pro leak reveals just how close it could get to the Ultra",
+      "source": "Android Central",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "09:29",
+      "publishedAt": "2026-12-18T09:29:41.000Z",
+      "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-galaxy-s27-pro-leak-reveals-just-how-close-it-could-get-to-the-ultra",
+      "image": "https://cdn.mos.cms.futurecdn.net/GeALsqEUfXwLXisJokZSX9-1920-80.jpg",
+      "summary": "Samsung may be closing the display gap between its Pro and Ultra flagships, although one important Privacy Display upgrade could remain exclusive to the more expensive model.",
+      "tags": [
+        "Samsung",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-1be43ed8ac7e",
+      "title": "迄今最大小米金沙江电池：REDMI Note 18 Pro Max 手机官宣搭载 10080mAh 电池",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "publishedAt": "2026-12-18T09:00:50.000Z",
+      "url": "https://www.ithome.com/1/044/172.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/d69e2d02-6451-4e9f-8c95-e0315c19759b.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 18 日消息，小米 REDMI 官方今日宣布，REDMI Note 18 Pro Max 电池升档， 搭载 10080mAh 迄今最大小米金沙江电池 。 据介绍，REDMI Note 18 Pro Max 手机支持 67W 有线充电，22.5W 有线反充；采用旗舰级高硅含量，支持 1600 次长循环“五年耐用”。 官方表示，2026.1…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-40bca3b6f10c",
+      "title": "竹本青：6G网络或2029-2030上线，手机行业引来触底猛增",
+      "source": "竹本青",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-18",
+      "time": "08:56",
+      "publishedAt": "2026-12-18T08:56:48.000Z",
+      "url": "https://www.coolapk.com/feed/75679982",
+      "image": "http://image.coolapk.com/feed/2026/1218/17/4248714_f2622197_4893_0195_540@1272x1257.jpg",
+      "summary": "【博主预测6G网络2029-2030年上线，手机行业将引来触底猛增】 12月18日，数码闲聊站发文称，6G网络预计于2029-2030年上线、6G手机或标配卫星互联。届时，终端内存压力也将大幅缓解，有望带动大规模用户换机，手机行业迎来触底猛增长。 回顾此前爆料，该博主曾预测2027年内存价格将延续上涨态势，2028年上半年继续涨价，28下半年虽有望进入平稳…",
+      "tags": [
+        "行业",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-27b91a6a0499",
+      "title": "消息称 iQOO 阔直板将定位旗舰，评估 18:9 微阔比例、7 英寸 2K 大屏",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "08:53",
+      "publishedAt": "2026-12-18T08:53:17.000Z",
+      "url": "https://www.ithome.com/1/044/168.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/09ab3f0b-72d9-4e9a-9295-aa3ed4592877.png",
+      "summary": "IT之家 12 月 18 日消息，博主 @数码闲聊站 今日曝光 iQOO 阔直板早期评估方案，新机采用 18:9 微阔比例、7 英寸大屏、2K 超高刷、Lipo 极窄四等边、旗舰定位。 结合博主此前爆料， 小米、vivo、OPPO、荣耀 等厂商都在规划阔直板手机。安卓阵营的阔直板手机中，OPPO 有望率先登场，荣耀紧随其后，剩下几家进度较缓慢。目前立项阶段…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6bb174160ce9",
+      "title": "Galaxy S27 Pro reportedly gets the same M16 OLED panel and thin bezels as the S27 Ultra",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "08:37",
+      "publishedAt": "2026-12-18T08:37:02.000Z",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s27-pro-display-m16-oled-bezels-ultra-leak-3748044/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-S26-Plus-S26-Ultra-stood-up.jpg",
+      "summary": "A new leak says the Pro's display matches the Ultra's, though an earlier leak pointed to different Privacy Display versions.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-b167ab57ade9",
+      "title": "消息称荣耀 700 系列累计销量 32.45 万台，今年为数不多完成逆势增长的新机",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "08:33",
+      "publishedAt": "2026-12-18T08:33:12.000Z",
+      "url": "https://www.ithome.com/1/044/161.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/0040777f-2e23-43e5-9dd9-9e1821f60878.jpg",
+      "summary": "IT之家 12 月 18 日消息，博主 @数码闲聊站 今日分享数据，截至 12 月 15 日， 荣耀 700 系列 累计销量 32.45 万台 。该博主称该机为“同期表现最好的线下中端系列、近几代表现最好的荣耀数字系列、今年为数不多完成逆势增长的新机”。 IT之家注意到，全新荣耀 700 系列手机于 11 月 23 日发布， 提供荣耀 700 / 700S…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-a0daa0301ef1",
+      "title": "不再依赖手机投屏：深开鸿与绿源发布基于开源鸿蒙的 LuyuanOS，导航、音乐、语音交互等全部由车机原生运行",
       "source": "IT之家",
       "brand": "Huawei",
       "model": "Huawei 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-18",
-      "time": "04:24",
-      "publishedAt": "2026-12-18T04:24:45.000Z",
-      "url": "https://www.ithome.com/1/043/974.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/3ce098ae-82ff-4444-8dc9-6dc462026b7c.jpg",
-      "summary": "IT之家 12 月 18 日消息，自从阔直板这一手机形态被华为带火后，2027 年有望迎来全行业跟进。 博主 @数码闲聊站 今日爆料， 2027 年 TOP6 全员上阔直板 ，有望能见到一些新配置。 爆料称，目前工程机测试的硬件包括：16:9 阔屏、18:9 阔屏、2K 超高刷、双层 OLED、原生背屏、3D 人脸识别、3D 超声波指纹、1:1 方形前摄、…",
+      "time": "08:11",
+      "publishedAt": "2026-12-18T08:11:56.000Z",
+      "url": "https://www.ithome.com/1/044/146.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/0d53305d-9628-4b76-9fd0-c68456860d88.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 18 日消息，深开鸿与绿源今日发布了基于开源鸿蒙联合打造的车机操作系统 LuyuanOS，随绿源高性能电摩 G 系列正式发布，搭载行业首个基于开源鸿蒙的原生车载智能体。 深开鸿 CEO 王成录表示， LuyuanOS 是原生独立车机 ，不是把应用装进车，而是让操作系统从底层长在整车上，为两轮车的算力、续航、场景与安全从底层重新设计，聚焦…",
       "tags": [
         "Huawei",
         "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-820901662f62",
+      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+      "source": "少数派",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "08:08",
+      "publishedAt": "2026-12-18T08:08:34.000Z",
+      "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+      "image": "",
+      "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "tags": [
+        "iPhone",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-bb17aa8193ed",
+      "title": "竹本青：华为阔家族最新出货量曝光：阔直板破200万台",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-18",
+      "time": "07:07",
+      "publishedAt": "2026-12-18T07:07:13.000Z",
+      "url": "https://www.coolapk.com/feed/75678042",
+      "image": "http://image.coolapk.com/feed/2026/1218/15/4248714_92795162_7632_2521_881@1270x471.jpg",
+      "summary": "【华为阔家族最新出货量曝光：阔直板破200万台、阔折叠系列约360万台】 12月18日，博主数码闲聊站更新华为阔家族系列的渠道出货量数据： 截止12月18日，华为Pura X View阔直板上市100天，出货量突破200万台；Pura X Max大阔折与Pura X小阔折两款折叠屏机型，累计出货量约360万台。 #今日热点# #鸿蒙7# #华为PuraXV…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "weibo-2b14228cb14f",
+      "title": "数码闲聊站：更新一组华为阔家族的sell in出货量： Pura X View阔直板上市1…",
+      "source": "数码闲聊站",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-18",
+      "time": "07:02",
+      "publishedAt": "2026-12-18T07:02:00.000Z",
+      "url": "https://weibo.com/6048569942/RwvU7hd2d",
+      "image": "",
+      "summary": "更新一组华为阔家族的sell in出货量： Pura X View阔直板上市100天出货量200W+ Pura X Max大阔折+Pura X小阔折，累计出货量约360W （以上数据截至12.18）",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "auto-6fa364a0d6ab",
+      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "source": "少数派",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-18",
+      "time": "06:53",
+      "publishedAt": "2026-12-18T06:53:18.000Z",
+      "url": "https://sspai.com/post/119798",
+      "image": "",
+      "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。",
+      "tags": [
+        "iPhone",
+        "评测",
         "自动抓取"
       ]
     },
@@ -62,66 +302,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-484fa7a9446c",
-      "title": "竹本青：上周国内手机市场份额曝光：华为连续3周领跑",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-18",
-      "time": "03:41",
-      "publishedAt": "2026-12-18T03:41:29.000Z",
-      "url": "https://www.coolapk.com/feed/75675070",
-      "image": "http://image.coolapk.com/feed/2026/1218/11/4248714_32e5b0e3_5287_7341_636@1271x895.jpg",
-      "summary": "【上周（W50）国内手机市场份额曝光：华为连续3周领跑，小米升至榜三】 ● 2026 W50：大盘变化不大 1.华为—— 25.0%（含OSTA 0.2%） 2.苹果 —— 22.5% 3.小米 —— 14.3% 4.OPPO —— 12.3%（含一加 2.3%，realme 0.2%） 5.荣耀 —— 11.7% 6.vivo —— 11.3%（含iQO…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-be23b099736f",
-      "title": "竹本青：OPPO A7 Ultra将于12月24日发布，主打抗摔+万级续航",
-      "source": "竹本青",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-18",
-      "time": "03:34",
-      "publishedAt": "2026-12-18T03:34:33.000Z",
-      "url": "https://www.coolapk.com/feed/75674939",
-      "image": "http://image.coolapk.com/feed/2026/1218/11/4248714_baf51550_4871_784_653-livepic@720x960.jpg",
-      "summary": "【OPPO A7 Ultra官宣12月24日发布，主打抗摔+万级续航】 ● 万次超耐摔 ● 万米也抗摔 ● 万级大电池 据数码闲聊站爆料，OPPO A7 Ultra搭载12000mAh电池与聚能芯片，几乎不锁容，日常妥妥用两天。 #今日热点# #OPPOA7ultra# #数码日常#",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-16ca323ec926",
-      "title": "竹本青：消息称荣耀700系列销量突破32万台",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-18",
-      "time": "02:33",
-      "publishedAt": "2026-12-18T02:33:00.000Z",
-      "url": "https://www.coolapk.com/feed/75673989",
-      "image": "http://image.coolapk.com/feed/2026/1218/10/4248714_e47aef5c_1179_3741_962@1270x476.jpg",
-      "summary": "【消息称荣耀 700系列 销量突破32万台：表现最好+逆势增长】 12月18日，博主“数码闲聊站”披露：截至12月15日，荣耀 700系列累计销量达32.45万台。 该博主表示，荣耀 700系列是同期表现最好的线下中端机型系列，同时也是近几代表现最优的荣耀数字系列，为今年市场中为数不多实现逆势增长的新机。 回溯首销阶段，荣耀 700系列首销3天激活量达13…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "weibo-101d0fd09a91",
       "title": "数码闲聊站：截止12.15，荣耀700系列累计销量32.45W 同期表现最好的线下中端系列…",
       "source": "数码闲聊站",
@@ -139,86 +319,6 @@ window.phoneRadarAuto = {
         "HONOR",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "coolapk-user-288b41f2bb5b",
-      "title": "竹本青：华为麦芒50开售：麒麟8020，2599元起",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-18",
-      "time": "02:18",
-      "publishedAt": "2026-12-18T02:18:29.000Z",
-      "url": "https://www.coolapk.com/feed/75673769",
-      "image": "http://image.coolapk.com/feed/2026/1218/10/4248714_748fbbeb_0990_8369_333@2048x3072.jpg",
-      "summary": "【华为麦芒 50 今日开售：麒麟8020处理器，8800mAh电池，2599元起】 256GB —— 2599元 512GB —— 3099元 ● 麒麟8020处理器 ● 6.84\"1.5K 120Hz OLED屏，局部8000nits ● 8800mAh电池+40W有线 ● 星辰话中防诈检测模型 ● 双五星耐摔认证 ○ 后置50MP RYYB+前置8MP…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-09a56c1a29df",
-      "title": "竹本青：【极氪009光辉 敦煌限定版发布：139.9万元，全球限量99台】 焕新极氪009光辉 —— 79.9万元 焕新极…",
-      "source": "竹本青",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-18",
-      "time": "01:30",
-      "publishedAt": "2026-12-18T01:30:48.000Z",
-      "url": "https://www.coolapk.com/feed/75673118",
-      "image": "http://image.coolapk.com/feed/2026/1218/09/4248714_2102c742_7445_8676_627@2000x1125.jpg",
-      "summary": "【极氪009光辉 敦煌限定版发布：139.9万元，全球限量99台】 焕新极氪009光辉 —— 79.9万元 焕新极氪009光辉 典藏版 —— 89.9万元 极氪009光辉 敦煌限定版 —— 139.9万元 12月17日晚，极氪焕新极氪009光辉上市。新车定位四座超豪华旗舰MPV，共推出三款车型，其中敦煌限定版为品牌首款突破百万元的车型，全球限量99台，中国…",
-      "tags": [
-        "行业",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-c58cb87430e8",
-      "title": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-18",
-      "time": "01:27",
-      "publishedAt": "2026-12-18T01:27:54.000Z",
-      "url": "https://www.ithome.com/1/043/833.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/36316111-ffe8-497b-8ab9-b7314657eb6d.png?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组渲染图， 展示了苹果 iPhone 18e 和 iPhone 18 两款手机机模。 消息源透露相比较前代 iPhone 17e（6.1 英寸），苹果 iPhone 18e 屏幕尺寸扩大到 6.3 英寸，并以灵动岛取代刘海设计，以及配…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-95858b8068d3",
-      "title": "竹本青：REDMI Note18 Pro Max搭载10080mAh电池",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-18",
-      "time": "01:23",
-      "publishedAt": "2026-12-18T01:23:32.000Z",
-      "url": "https://www.coolapk.com/feed/75673032",
-      "image": "http://image.coolapk.com/feed/2026/1218/09/4248714_5f2b6934_7011_6605_842@2000x2667.jpg",
-      "summary": "【REDMI Note18 Pro Max 官宣搭载10080mAh电池：迄今小米最大，五年耐用】 ● 10080mAh迄今最大小米金沙江电池 ● 高硅含量｜1600次长循环｜五年耐用 ● 67W有线充电、22.5W有线反充 ● 至高五年免费换电池2次： 四年内容量低于80%，更换相同容量1次 第五年容量低于80%，更换更大电池1次 #今日热点# #RED…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -322,121 +422,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-4ed7ffd58ada",
-      "title": "MKBHD公布2026智能手机奖：iPhone Duo获年度手机",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
+      "id": "newsnow-7a99e37a1b9d",
+      "title": "三星卷轴屏手机预计明年发布",
+      "source": "抖音热点",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
       "type": "爆料",
-      "trust": "高关注爆料源",
+      "trust": "待验证",
       "date": "2026-12-18",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75660316",
+      "url": "https://www.douyin.com/hot/2815322",
       "image": "",
-      "summary": "MKBHD公布2026智能手机奖：iPhone Duo获年度手机",
+      "summary": "三星卷轴屏手机预计明年发布",
       "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-129461bc1bd6",
-      "title": "足足硬控我五秒……都2062年了……还有厂家能抄的这么明目张胆啊？[惊讶][惊讶][惊讶]真是活久见了……#荣耀Power3# #华为Mate90ProMax# #iPhone18ProMax#",
-      "source": "酷安热榜",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-18",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75655551",
-      "image": "",
-      "summary": "足足硬控我五秒……都2062年了……还有厂家能抄的这么明目张胆啊？[惊讶][惊讶][惊讶]真是活久见了……#荣耀Power3# #华为Mate90ProMax# #iPhone18ProMax#",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-562170dadcf0",
-      "title": "再发一遍，从哦泡findx10Promax换过来米18，真的给我流畅坏了，以后再也不碰天机处理器的手机了[流汗滑稽] #OPPOFindX10ProMax#",
-      "source": "酷安热榜",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-18",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75660949",
-      "image": "",
-      "summary": "再发一遍，从哦泡findx10Promax换过来米18，真的给我流畅坏了，以后再也不碰天机处理器的手机了[流汗滑稽] #OPPOFindX10ProMax#",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-e6880a000f77",
-      "title": "最近对OPPO findx 10Pro max心痒痒，遂今天去线下店摸了一下最近感兴趣的手机，非常主观来说，质感的排名是荣耀magic9Pro max＞小米18＞小米18 Pro Max＞OPPO findx 10Pro max≈vivox 500Pro max。",
-      "source": "酷安热榜",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-18",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75667388",
-      "image": "",
-      "summary": "最近对OPPO findx 10Pro max心痒痒，遂今天去线下店摸了一下最近感兴趣的手机，非常主观来说，质感的排名是荣耀magic9Pro max＞小米18＞小米18 Pro Max＞OPPO findx 10Pro max≈vivox 500Pro max。",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-f7bde36de6c5",
-      "title": "北方人是怎样判断陌生地方的东南西北方位的（不许掏手机，古代也没手机，不是人人都带着指南针在身上）？",
-      "source": "知乎热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "市场报告",
-      "trust": "媒体汇总",
-      "date": "2026-12-18",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2115994173757247581",
-      "image": "",
-      "summary": "北方人是怎样判断陌生地方的东南西北方位的（不许掏手机，古代也没手机，不是人人都带着指南针在身上）？",
-      "tags": [
-        "行业",
-        "市场报告",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-15262bc1e644",
-      "title": "手机出现这行字 马上拔卡",
-      "source": "百度热搜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-18",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97+%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1",
-      "image": "",
-      "summary": "手机出现这行字 马上拔卡",
-      "tags": [
-        "行业",
+        "Samsung",
         "爆料",
         "NewsNow"
       ]
@@ -522,26 +522,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-a53e5afd2c33",
-      "title": "iPhone clones are getting insane. [Video]",
-      "source": "Android Police",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-17",
-      "time": "17:31",
-      "publishedAt": "2026-12-17T17:31:10.000Z",
-      "url": "https://www.androidpolice.com/video/iphone-clones-are-getting-insane-video/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/12/iphone-clones-are-getting-insane.jpg",
-      "summary": "They're overtaking Apple's best.",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-39afb3f706dc",
       "title": "OnePlus’ new 140W charger lets you fast-charge from any of its three ports",
       "source": "Gizmochina",
@@ -599,6 +579,46 @@ window.phoneRadarAuto = {
         "OPPO",
         "爆料",
         "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-d1c482881526",
+      "title": "JSCHEN小小狐：博主曝光小米18首周激活销量：约8.5万台",
+      "source": "JSCHEN小小狐",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "13:19",
+      "publishedAt": "2026-12-17T13:19:37.000Z",
+      "url": "https://www.coolapk.com/feed/75667526",
+      "image": "http://image.coolapk.com/feed/2026/1217/21/4702274_c2cd065a_3575_4299_968@1440x938.jpg",
+      "summary": "『博主曝光小米 18 首周激活销量：约 8.5 万台』 知名数码博主 数码闲聊站 今日爆料称，小米 18 标准版首周（12 月 10 日 — 12 月 13 日）激活销量（Sell out）约为 8.5 万台。对比小米 17 标准版同期（9 月 25 日 — 9 月 28 日）增长 9%。 其同时给出了首销周同期标准版的横向对比数据，以 vivo X500…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-e375073809a1",
+      "title": "JSCHEN小小狐：『一加 Turbo 7 系列发布：首销价 2649 元起』 Turbo 7（天玑 7550） 8GB + 256G…",
+      "source": "JSCHEN小小狐",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-17",
+      "time": "11:44",
+      "publishedAt": "2026-12-17T11:44:55.000Z",
+      "url": "https://www.coolapk.com/feed/75665659",
+      "image": "http://image.coolapk.com/feed/2026/1217/19/4702274_89b12e02_7889_6316_19@2160x2880.jpg",
+      "summary": "『一加 Turbo 7 系列发布：首销价 2649 元起』 Turbo 7（天玑 7550） 8GB + 256GB —— 2649 元（原价 2999） 12GB + 256GB —— 2799 元（原价 3299） 12GB + 512GB —— 3199 元（原价 3699） Turbo 7 Pro（骁龙 8 Gen5） 12GB + 256GB —…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
       ]
     },
     {
