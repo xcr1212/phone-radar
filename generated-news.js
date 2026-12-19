@@ -1,6 +1,266 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-19T05:08:26.838Z",
+  "updatedAt": "2026-12-19T12:01:14.258Z",
   "news": [
+    {
+      "id": "coolapk-user-70b0f5508e86",
+      "title": "竹本青：【王自如寄贵重物品变电源线，顺丰同城回应：系骑手误取，物品已找到】 12月19日凌晨，Zealer创始人王自如发文…",
+      "source": "竹本青",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-19",
+      "time": "10:33",
+      "publishedAt": "2026-12-19T10:33:43.000Z",
+      "url": "https://www.coolapk.com/feed/75698613",
+      "image": "http://image.coolapk.com/feed/2026/1219/18/4248714_4b91b46d_6421_1156_508@1272x2332.jpg",
+      "summary": "【王自如寄贵重物品变电源线，顺丰同城回应：系骑手误取，物品已找到】 12月19日凌晨，Zealer创始人王自如发文称，其团队通过顺丰同城寄出两台云台相机、一部手机和一张车钥匙，可收到的却是一根台式机电源线。 王自如列出：收件人未提供收件码即订单完成、送达物品与寄出不符、取件人与送件人并非同一人等疑点，并称已报警拿到回执。 同日午间，顺丰同城回应：“经核实，…",
+      "tags": [
+        "行业",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-574c5cefa931",
+      "title": "Google Pixel 11a Is Getting a Major Upgrade, and Pixel 10a Users May Feel Jealous",
+      "source": "Gizmochina",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "10:20",
+      "publishedAt": "2026-12-19T10:20:45.000Z",
+      "url": "https://www.gizmochina.com/2026/12/19/google-pixel-11a-leak-tensor-g6-specs/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-38-228x300.png?x77172",
+      "summary": "Google’s next mid-range smartphone, the Pixel 11a, has surfaced in an unexpected retail leak ahead of its expected 2027 launch. Promotional material for the unannounced phone was…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-49e054ba9f8a",
+      "title": "Galaxy S27 could miss out on two massive upgrades, but there may be a good reason",
+      "source": "Android Police",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "09:26",
+      "publishedAt": "2026-12-19T09:26:12.000Z",
+      "url": "https://www.androidpolice.com/galaxy-s27-miss-out-on-two-massive-upgrades-samsung-may-have-good-reason/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/02/samsung-galaxy-s26-12.jpg",
+      "summary": "Samsung may stick with older memory to avoid a price hike",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-a7b48c6094d9",
+      "title": "某国产旗舰手机电池方案曝光：12000mAh 单电芯 + 100W 快充",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "09:14",
+      "publishedAt": "2026-12-19T09:14:26.000Z",
+      "url": "https://www.ithome.com/1/044/535.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/67dd228d-6d34-4bcd-bc3b-142b622b2c32.png",
+      "summary": "IT之家 12 月 19 日消息，数码博主 @数码闲聊站 今日发文，自称是替某厂商的产品经理发布需求调研。 据介绍，这家未具名厂商目前正在开发的一款旗舰手机主要有两套大容量电池方案正在考虑中，分别采用 10000mAh 双电芯和 12000mAh 单电芯设计。 据博主透露，方案 A 为 10000mAh 双电芯电池，支持 120W 快充，机身厚度为 8.5…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-d3c56ad72c80",
+      "title": "消息称荣耀 X90 Pro Max 采用“微阔屏”设计，暂定 12 月登场",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "08:54",
+      "publishedAt": "2026-12-19T08:54:58.000Z",
+      "url": "https://www.ithome.com/1/044/532.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dae49f56-0c7f-486b-8042-2367ca0ded4d.png",
+      "summary": "IT之家 12 月 19 日消息，据博主 @体验more 今日爆料，荣耀 X90 Pro Max 采用微阔屏设计，参考华为 Mate 90 Air，屏幕比例是 18.8:9，采用 6.96 英寸 2760*1320p 分辨率。 12 月 16 日，荣耀终端股份有限公司 CEO 李健宣布荣耀 X90 Pro Max 即刻开启预约，该机号称“史上最强荣耀 X…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-446c73a848bc",
+      "title": "“男孩店内烧坏苹果 iPhone Duo 逃跑”登上热搜，店方已报警",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "08:53",
+      "publishedAt": "2026-12-19T08:53:53.000Z",
+      "url": "https://www.ithome.com/1/044/531.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/6584ccb1-3405-40a0-8a1c-9c97046133e0.jpg",
+      "summary": "IT之家 12 月 19 日消息，据逐浪新闻、新闻晨报，12 月 14 日，上海一家手机店内，一名男孩用打火机烧坏一台 iPhone Duo 的屏幕后跑离现场。店方已报警，寻求警方协助查找涉事男孩及其监护人。 相关话题“男孩店内烧坏 iPhoneDuo 后逃跑”今日登上微博热搜。 店员表示，当时店内人员都在接待其他顾客，没有注意到该男孩，事后查看监控才发现…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "weibo-8aa9087fe21f",
+      "title": "数码闲聊站：刚刚摸到了一个旗舰机方案，你们喜欢哪个？ A，10000mAh双电芯+120W…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-19",
+      "time": "08:30",
+      "publishedAt": "2026-12-19T08:30:00.000Z",
+      "url": "https://weibo.com/6048569942/RwFUkw10o",
+      "image": "",
+      "summary": "刚刚摸到了一个旗舰机方案，你们喜欢哪个？ A，10000mAh双电芯+120W快充+8.5mm厚度 B，12000mAh单电芯+100W快充+8.8mm厚度 目前计划A国际版，B国行版，似乎国内用户对大电池需求更高，产品经理让我来问问[吃瓜]",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "auto-7a491cb14887",
+      "title": "欧加系 2027 年新机屏幕尺寸曝光：6.32 英寸小屏、6.35 英寸阔屏等",
+      "source": "IT之家",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "08:08",
+      "publishedAt": "2026-12-19T08:08:58.000Z",
+      "url": "https://www.ithome.com/1/044/523.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/325d0f67-d91c-470a-a4a8-18c8aca6abb6.png",
+      "summary": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光欧加系（OPPO、一加）2027 新机部分屏幕规格，包括小屏、阔屏等多种选择。 R 线测试 6.32 英寸 19.5:9 小屏 6.35 英寸 16:9 阔屏 旗舰线测试 6.35 英寸 16:9 阔屏 6.59 英寸中屏 6.89 英寸大屏 新尺寸阔屏 在此之前，该博主曾爆料欧加系明年新机尺寸…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-79313741f41c",
+      "title": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550-Ultra 处理器、10080mAh 大电池",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "07:01",
+      "publishedAt": "2026-12-19T07:01:04.000Z",
+      "url": "https://www.ithome.com/1/044/505.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/93a4456f-cd3e-471f-acae-d5f137704908.png",
+      "summary": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载 天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP6…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-ff8a0419c002",
+      "title": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "06:50",
+      "publishedAt": "2026-12-19T06:50:25.000Z",
+      "url": "https://www.ithome.com/1/044/503.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/493a4565-7545-4a11-bba1-07bf3c15ebe7.jpg",
+      "summary": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人 收到的却是一根台式机电源线 ，后续报警，相应消息引发网友讨论。 对此，顺丰集团在其博文评论区回应称“深表歉意”，要求其通过私信提供相关单号及联系方式。不过王自如直接公开回复了订单号，并询问…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-a9c634709792",
+      "title": "竹本青：REDMI Note18 Pro Max 处理器曝光：天玑7550-Ultra",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-19",
+      "time": "06:36",
+      "publishedAt": "2026-12-19T06:36:31.000Z",
+      "url": "https://www.coolapk.com/feed/75694863",
+      "image": "http://image.coolapk.com/feed/2026/1219/14/4248714_7287a973_2190_1886_296@1271x859.jpg",
+      "summary": "【REDMI Note18 Pro Max 处理器曝光：天玑7550-Ultra】 ● 6.83\"1.5K 120Hz OLED直屏 ● 天玑7550-Ultra处理器 ● 10080mAh电池+67W有线 ● IP66/68/69/69K防尘防水 12月19日，博主数码闲聊站曝光了REDMI Note18 Pro Max的核心硬件配置，并表示该机主打卖点…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-9b7e5c1af786",
+      "title": "Nothing 旗下神秘新机 A036 现身 Devcheck 平台：6.67 英寸 120Hz 面板、天玑 6300 Apex 处理器",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "06:19",
+      "publishedAt": "2026-12-19T06:19:35.000Z",
+      "url": "https://www.ithome.com/1/044/496.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e90db039-7589-47a9-93e0-c902fb85b836.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 19 日消息，Nothing 旗下一款神秘新机 A036 已现身 Devcheck 平台，揭示了该机完整规格信息。该机除了拥有常规 Nothing 版本外，还有一款 CMF 版本 (A035 / 代号“Clefairy”)。 该机配备一块 6.67 英寸 1600x720 分辨率 120Hz 面板（预计为 IPS LCD），匹配 8Mp…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "weibo-36634ee5dee8",
+      "title": "数码闲聊站：REDMI Note18 Pro Max，6.83\"1.5K+120Hz OL…",
+      "source": "数码闲聊站",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-19",
+      "time": "06:16",
+      "publishedAt": "2026-12-19T06:16:00.000Z",
+      "url": "https://weibo.com/6048569942/RwF1WnRQW",
+      "image": "",
+      "summary": "REDMI Note18 Pro Max，6.83\"1.5K+120Hz OLED直屏，天玑7550-Ultra处理器，10080mAh大电池+67W快充，IP66/IP68/IP69/IP69K，主打就是这个万级大电池[吃瓜]",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "微博"
+      ]
+    },
     {
       "id": "weibo-7e7bad189c6b",
       "title": "数码闲聊站：Magic9 PM红色真机，感受一下：",
@@ -19,46 +279,6 @@ window.phoneRadarAuto = {
         "HONOR",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "coolapk-user-9972a3f62a97",
-      "title": "竹本青：卢伟冰：小米18标准版持续热销中",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-19",
-      "time": "02:03",
-      "publishedAt": "2026-12-19T02:03:27.000Z",
-      "url": "https://www.coolapk.com/feed/75690707",
-      "image": "http://image.coolapk.com/feed/2026/1219/10/4248714_c8996080_5806_4125_717@1270x913.jpg",
-      "summary": "【卢伟冰：小米18 标准版持续热销中】 12月19日，小米集团总裁卢伟冰发文表示，小米18 标准版手机正在持续热销中。 据其本人此前披露，小米18标准版开售4小时销量便超过上代同期28小时总量；开售4天内，超八成用户选择512GB存储版本，部分版本已在加紧补货。 另据博主数码闲聊站爆料，小米18标准版首周（12.10-12.13）激活销量约为8.5万台，首…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-711f9096ff14",
-      "title": "HMD Solo 2 工程机外观谍照曝光：紫光展锐 T7250 + 8GB RAM",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-19",
-      "time": "01:45",
-      "publishedAt": "2026-12-19T01:45:15.000Z",
-      "url": "https://www.ithome.com/1/044/390.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/b085b58c-469a-41ce-8f45-e7cc3c5339be.png",
-      "summary": "IT之家 12 月 19 日消息，消息源 Evan Blass 现已曝光了 HMD Solo 2（HMD G55/TA-1771）手机工程机外观谍照，并展示了该机部分规格信息。 这款手机采用略带圆润的塑料边框，机身正面采用居中的挖孔屏设计，匹配 13Mp 自拍摄像头，屏幕下方的下巴相当宽，以 2026 年的标准来看十分明显。 该机背面采用类似 iPhone…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
       ]
     },
     {
@@ -122,6 +342,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-23d62313828c",
+      "title": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-19",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75691892",
+      "image": "",
+      "summary": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-02fb8086caca",
       "title": "我说白了，苹果手机对于大部分中国人来说，它就是一笔很高的消费",
       "source": "酷安热榜",
@@ -162,9 +402,49 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-e6f742628f68",
-      "title": "10岁女孩偷拿12700元买苹果手机",
-      "source": "今日头条热榜",
+      "id": "newsnow-de7a5e54d233",
+      "title": "REDMI Note 18 Pro Max：",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-19",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75689138",
+      "image": "",
+      "summary": "REDMI Note 18 Pro Max：",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-2d2d0117a8eb",
+      "title": "孩子偷拿12700元买手机家长退费遭拒",
+      "source": "微博热搜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "待验证",
+      "date": "2026-12-19",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E5%81%B7%E6%8B%BF12700%E5%85%83%E4%B9%B0%E6%89%8B%E6%9C%BA%E5%AE%B6%E9%95%BF%E9%80%80%E8%B4%B9%E9%81%AD%E6%8B%92%23&t=31&band_rank=1&Refer=top",
+      "image": "",
+      "summary": "孩子偷拿12700元买手机家长退费遭拒",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-6f3e3d9a1c04",
+      "title": "10岁女孩偷拿家里12700元买苹果手机",
+      "source": "百度热搜",
       "brand": "iPhone",
       "model": "iPhone 相关机型",
       "type": "爆料",
@@ -172,33 +452,13 @@ window.phoneRadarAuto = {
       "date": "2026-12-19",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.toutiao.com/trending/7717991260577464841/",
+      "url": "https://www.baidu.com/s?wd=10%E5%B2%81%E5%A5%B3%E5%AD%A9%E5%81%B7%E6%8B%BF%E5%AE%B6%E9%87%8C12700%E5%85%83%E4%B9%B0%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA",
       "image": "",
-      "summary": "10岁女孩偷拿12700元买苹果手机",
+      "summary": "10岁女孩偷拿家里12700元买苹果手机",
       "tags": [
         "iPhone",
         "爆料",
         "NewsNow"
-      ]
-    },
-    {
-      "id": "auto-b25165ae2b7f",
-      "title": "沿用 S26 方案：曝三星 Galaxy S27 全系手机无缘 LPDDR6 内存和 UFS 5.0 存储",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-18",
-      "time": "23:48",
-      "publishedAt": "2026-12-18T23:48:11.000Z",
-      "url": "https://www.ithome.com/1/044/363.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/22473b1d-0738-429c-970a-6a8602bfcd05.png?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 19 日消息，消息源 @i冰宇宙 昨日（12 月 18 日）发布微博，称包括 Galaxy S27 Ultra 旗舰手机在内， 三星 Galaxy S27 系列所有机型都将不会搭载 LPDDR6 内存和 UFS 5.0 存储。 根据微博配图，三星 Galaxy S27 系列将会沿用 Galaxy S26 系列方案，采用 LPDDR5X…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
       ]
     },
     {
@@ -219,26 +479,6 @@ window.phoneRadarAuto = {
         "OPPO",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-41cff560cf1f",
-      "title": "JSCHEN小小狐：REDMI Note 18 Pro Max： 天玑 7550-Ultra（D7500 改名） - 4 × 2.6G…",
-      "source": "JSCHEN小小狐",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-18",
-      "time": "22:13",
-      "publishedAt": "2026-12-18T22:13:43.000Z",
-      "url": "https://www.coolapk.com/feed/75689138",
-      "image": "http://image.coolapk.com/feed/2026/1219/06/4702274_adeb44b6_2126_8212_79@1440x1920.jpg",
-      "summary": "REDMI Note 18 Pro Max： 天玑 7550-Ultra（D7500 改名） - 4 × 2.6GHz C1 Pro + 4 × 2.0GHz C1 Nano - Mali-G625 MC2 GPU / 台积电 4nm REDMI Note 18 Pro： 天玑 7300e-Ultra（D7100 超频） - 4 × 2.5GHz A78…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -378,26 +618,6 @@ window.phoneRadarAuto = {
       "tags": [
         "HONOR",
         "评测",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-ff24fafc5548",
-      "title": "Pixel 11a leak reveals Tensor G6 and a brighter screen",
-      "source": "Android Police",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-18",
-      "time": "15:38",
-      "publishedAt": "2026-12-18T15:38:22.000Z",
-      "url": "https://www.androidpolice.com/pixel-11a-leaks-with-tensor-g6-and-3300-nit-screen/",
-      "image": "",
-      "summary": "This could be exciting depending the price",
-      "tags": [
-        "Pixel",
-        "爆料",
         "自动抓取"
       ]
     },
@@ -637,26 +857,6 @@ window.phoneRadarAuto = {
       "summary": "2027年TOP6全员上阔直板，有望能见到一些新配置，目前工程机测试的硬件： 16:9阔屏、18:9阔屏、2K超高刷、双层OLED、原生背屏、3D人脸识别、3D超声波指纹、1:1方形前摄、双潜望长焦、双2亿影像、万级大电池……",
       "tags": [
         "行业",
-        "爆料",
-        "微博"
-      ]
-    },
-    {
-      "id": "weibo-101d0fd09a91",
-      "title": "数码闲聊站：截止12.15，荣耀700系列累计销量32.45W 同期表现最好的线下中端系列…",
-      "source": "数码闲聊站",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-18",
-      "time": "02:21",
-      "publishedAt": "2026-12-18T02:21:16.000Z",
-      "url": "https://weibo.com/6048569942/Rwu4apkhk",
-      "image": "",
-      "summary": "截止12.15，荣耀700系列累计销量32.45W 同期表现最好的线下中端系列✓ 近几代表现最好的荣耀数字系列✓ 今年为数不多完成逆势增长的新机✓",
-      "tags": [
-        "HONOR",
         "爆料",
         "微博"
       ]

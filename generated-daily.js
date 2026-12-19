@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-19T05:08:26.838Z",
+  "updatedAt": "2026-12-19T12:01:14.258Z",
   "issueDate": "2026-12-19",
   "issue": "VOL.261219",
   "title": "手机情报日报",
-  "intro": "今日筛出 17 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 11 条重点，其中 8 条是重点爆料，包含 7 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 17,
-    "iphone": 8,
+    "total": 11,
+    "iphone": 7,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -17,6 +17,29 @@ window.phoneRadarDaily = {
       "title": "重点爆料",
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
+        {
+          "id": "auto-446c73a848bc",
+          "title": "“男孩店内烧坏苹果 iPhone Duo 逃跑”登上热搜，店方已报警",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-19",
+          "time": "08:53",
+          "publishedAt": "2026-12-19T08:53:53.000Z",
+          "url": "https://www.ithome.com/1/044/531.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/6584ccb1-3405-40a0-8a1c-9c97046133e0.jpg",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 19 日消息，据逐浪新闻、新闻晨报，12 月 14 日，上海一家手机店内，一名男孩用打火机烧坏一台 iPhone Duo 的屏幕后跑离现场。店方已报警，寻求警方协助查找涉事男孩及其监护人。 相关话题“男孩店内烧坏 iPhoneDuo 后逃跑”今日登上微博热搜。 店员表示，当时店内人员都在接待其他顾客，没有注意到该男孩，事后查看监控才发现…",
+          "detail": "IT之家 12 月 19 日消息，据逐浪新闻、新闻晨报，12 月 14 日，上海一家手机店内，一名男孩用打火机烧坏一台 iPhone Duo 的屏幕后跑离现场。店方已报警，寻求警方协助查找涉事男孩及其监护人。 相关话题“男孩店内烧坏 iPhoneDuo 后逃跑”今日登上微博热搜。 店员表示，当时店内人员都在接待其他顾客，没有注意到该男孩，事后查看监控才发现…",
+          "keyPoints": [
+            "屏幕形态"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
         {
           "id": "auto-2f4812ffafba",
           "title": "iPhone 18 机模 / 配色信息曝光",
@@ -90,22 +113,24 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "weibo-101d0fd09a91",
-          "title": "数码闲聊站：截止12.15，荣耀700系列累计销量32.45W 同期表现最好的线下中端系列…",
+          "id": "auto-7a491cb14887",
+          "title": "欧加系 2027 年新机屏幕尺寸曝光：6.32 英寸小屏、6.35 英寸阔屏等",
           "originalTitle": "",
-          "source": "数码闲聊站",
-          "brand": "HONOR",
+          "source": "IT之家",
+          "brand": "OPPO",
           "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-18",
-          "time": "02:21",
-          "publishedAt": "2026-12-18T02:21:16.000Z",
-          "url": "https://weibo.com/6048569942/Rwu4apkhk",
-          "image": "",
+          "trust": "媒体汇总",
+          "date": "2026-12-19",
+          "time": "08:08",
+          "publishedAt": "2026-12-19T08:08:58.000Z",
+          "url": "https://www.ithome.com/1/044/523.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/325d0f67-d91c-470a-a4a8-18c8aca6abb6.png",
           "verdict": "先看",
-          "takeaway": "截止12.15，荣耀700系列累计销量32.45W 同期表现最好的线下中端系列✓ 近几代表现最好的荣耀数字系列✓ 今年为数不多完成逆势增长的新机✓",
-          "detail": "截止12.15，荣耀700系列累计销量32.45W 同期表现最好的线下中端系列✓ 近几代表现最好的荣耀数字系列✓ 今年为数不多完成逆势增长的新机✓",
+          "takeaway": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光欧加系（OPPO、一加）2027 新机部分屏幕规格，包括小屏、阔屏等多种选择。 R 线测试 6.32 英寸 19.5:9 小屏 6.35 英寸 16:9 阔屏 旗舰线测试 6.35 英寸 16:9 阔屏 6.59 英寸中屏 6.89 英寸大屏 新尺寸阔屏 在此之前，该博主曾爆料欧加系明年新机尺寸…",
+          "detail": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光欧加系（OPPO、一加）2027 新机部分屏幕规格，包括小屏、阔屏等多种选择。 R 线测试 6.32 英寸 19.5:9 小屏 6.35 英寸 16:9 阔屏 旗舰线测试 6.35 英寸 16:9 阔屏 6.59 英寸中屏 6.89 英寸大屏 新尺寸阔屏 在此之前，该博主曾爆料欧加系明年新机尺寸…",
           "keyPoints": [
+            "外观 / 配色 / 尺寸",
+            "屏幕形态",
             "爆料来源"
           ],
           "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
@@ -113,22 +138,25 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "coolapk-user-9972a3f62a97",
-          "title": "竹本青：卢伟冰：小米18标准版持续热销中",
+          "id": "auto-79313741f41c",
+          "title": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550-Ultra 处理器、10080mAh 大电池",
           "originalTitle": "",
-          "source": "竹本青",
+          "source": "IT之家",
           "brand": "Xiaomi",
           "type": "爆料",
-          "trust": "高可信爆料",
+          "trust": "媒体汇总",
           "date": "2026-12-19",
-          "time": "02:03",
-          "publishedAt": "2026-12-19T02:03:27.000Z",
-          "url": "https://www.coolapk.com/feed/75690707",
-          "image": "http://image.coolapk.com/feed/2026/1219/10/4248714_c8996080_5806_4125_717@1270x913.jpg",
+          "time": "07:01",
+          "publishedAt": "2026-12-19T07:01:04.000Z",
+          "url": "https://www.ithome.com/1/044/505.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/93a4456f-cd3e-471f-acae-d5f137704908.png",
           "verdict": "先看",
-          "takeaway": "【卢伟冰：小米18 标准版持续热销中】 12月19日，小米集团总裁卢伟冰发文表示，小米18 标准版手机正在持续热销中。 据其本人此前披露，小米18标准版开售4小时销量便超过上代同期28小时总量；开售4天内，超八成用户选择512GB存储版本，部分版本已在加紧补货。 另据博主数码闲聊站爆料，小米18标准版首周（12.10-12.13）激活销量约为8.5万台，首…",
-          "detail": "【卢伟冰：小米18 标准版持续热销中】 12月19日，小米集团总裁卢伟冰发文表示，小米18 标准版手机正在持续热销中。 据其本人此前披露，小米18标准版开售4小时销量便超过上代同期28小时总量；开售4天内，超八成用户选择512GB存储版本，部分版本已在加紧补货。 另据博主数码闲聊站爆料，小米18标准版首周（12.10-12.13）激活销量约为8.5万台，首…",
+          "takeaway": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载 天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP6…",
+          "detail": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载 天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP6…",
           "keyPoints": [
+            "屏幕形态",
+            "电池 / 充电",
+            "芯片 / 性能",
             "爆料来源"
           ],
           "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
@@ -136,45 +164,25 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "weibo-7e7bad189c6b",
-          "title": "数码闲聊站：Magic9 PM红色真机，感受一下：",
+          "id": "weibo-36634ee5dee8",
+          "title": "数码闲聊站：REDMI Note18 Pro Max，6.83\"1.5K+120Hz OL…",
           "originalTitle": "",
           "source": "数码闲聊站",
-          "brand": "HONOR",
+          "brand": "Xiaomi",
           "type": "爆料",
           "trust": "高关注爆料源",
           "date": "2026-12-19",
-          "time": "04:32",
-          "publishedAt": "2026-12-19T04:32:00.000Z",
-          "url": "https://weibo.com/6048569942/RwElJdyFB",
-          "image": "https://tvax3.sinaimg.cn/mw2000/006BlblIgy1ik531j2g3fj63eo4jkhdw08.jpg",
-          "verdict": "先看",
-          "takeaway": "Magic9 PM红色真机，感受一下：",
-          "detail": "Magic9 PM红色真机，感受一下：",
-          "keyPoints": [
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "weibo-2b14228cb14f",
-          "title": "数码闲聊站：更新一组华为阔家族的sell in出货量： Pura X View阔直板上市1…",
-          "originalTitle": "",
-          "source": "数码闲聊站",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-18",
-          "time": "07:02",
-          "publishedAt": "2026-12-18T07:02:00.000Z",
-          "url": "https://weibo.com/6048569942/RwvU7hd2d",
+          "time": "06:16",
+          "publishedAt": "2026-12-19T06:16:00.000Z",
+          "url": "https://weibo.com/6048569942/RwF1WnRQW",
           "image": "",
           "verdict": "先看",
-          "takeaway": "更新一组华为阔家族的sell in出货量： Pura X View阔直板上市100天出货量200W+ Pura X Max大阔折+Pura X小阔折，累计出货量约360W （以上数据截至12.18）",
-          "detail": "更新一组华为阔家族的sell in出货量： Pura X View阔直板上市100天出货量200W+ Pura X Max大阔折+Pura X小阔折，累计出货量约360W （以上数据截至12.18）",
+          "takeaway": "REDMI Note18 Pro Max，6.83\"1.5K+120Hz OLED直屏，天玑7550-Ultra处理器，10080mAh大电池+67W快充，IP66/IP68/IP69/IP69K，主打就是这个万级大电池[吃瓜]",
+          "detail": "REDMI Note18 Pro Max，6.83\"1.5K+120Hz OLED直屏，天玑7550-Ultra处理器，10080mAh大电池+67W快充，IP66/IP68/IP69/IP69K，主打就是这个万级大电池[吃瓜]",
           "keyPoints": [
+            "屏幕形态",
+            "电池 / 充电",
+            "芯片 / 性能",
             "爆料来源"
           ],
           "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
@@ -182,24 +190,22 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "weibo-70f5ad89abf2",
-          "title": "数码闲聊站：2027年TOP6全员上阔直板，有望能见到一些新配置，目前工程机测试的硬件：…",
+          "id": "auto-a7b48c6094d9",
+          "title": "某国产旗舰手机电池方案曝光：12000mAh 单电芯 + 100W 快充",
           "originalTitle": "",
-          "source": "数码闲聊站",
+          "source": "IT之家",
           "brand": "行业",
           "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-18",
-          "time": "04:08",
-          "publishedAt": "2026-12-18T04:08:00.000Z",
-          "url": "https://weibo.com/6048569942/RwuLupyQv",
-          "image": "",
+          "trust": "媒体汇总",
+          "date": "2026-12-19",
+          "time": "09:14",
+          "publishedAt": "2026-12-19T09:14:26.000Z",
+          "url": "https://www.ithome.com/1/044/535.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/67dd228d-6d34-4bcd-bc3b-142b622b2c32.png",
           "verdict": "先看",
-          "takeaway": "2027年TOP6全员上阔直板，有望能见到一些新配置，目前工程机测试的硬件： 16:9阔屏、18:9阔屏、2K超高刷、双层OLED、原生背屏、3D人脸识别、3D超声波指纹、1:1方形前摄、双潜望长焦、双2亿影像、万级大电池……",
-          "detail": "2027年TOP6全员上阔直板，有望能见到一些新配置，目前工程机测试的硬件： 16:9阔屏、18:9阔屏、2K超高刷、双层OLED、原生背屏、3D人脸识别、3D超声波指纹、1:1方形前摄、双潜望长焦、双2亿影像、万级大电池……",
+          "takeaway": "IT之家 12 月 19 日消息，数码博主 @数码闲聊站 今日发文，自称是替某厂商的产品经理发布需求调研。 据介绍，这家未具名厂商目前正在开发的一款旗舰手机主要有两套大容量电池方案正在考虑中，分别采用 10000mAh 双电芯和 12000mAh 单电芯设计。 据博主透露，方案 A 为 10000mAh 双电芯电池，支持 120W 快充，机身厚度为 8.5…",
+          "detail": "IT之家 12 月 19 日消息，数码博主 @数码闲聊站 今日发文，自称是替某厂商的产品经理发布需求调研。 据介绍，这家未具名厂商目前正在开发的一款旗舰手机主要有两套大容量电池方案正在考虑中，分别采用 10000mAh 双电芯和 12000mAh 单电芯设计。 据博主透露，方案 A 为 10000mAh 双电芯电池，支持 120W 快充，机身厚度为 8.5…",
           "keyPoints": [
-            "影像硬件",
-            "屏幕形态",
             "电池 / 充电",
             "爆料来源"
           ],
@@ -280,165 +286,6 @@ window.phoneRadarDaily = {
             "爆料"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "newsnow-e66a6c74d307",
-          "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-          "originalTitle": "",
-          "source": "少数派热榜",
-          "brand": "iPhone",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-19",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://sspai.com/post/119862",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-          "detail": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "newsnow-e6f742628f68",
-          "title": "10岁女孩偷拿12700元买苹果手机",
-          "originalTitle": "",
-          "source": "今日头条热榜",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-19",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.toutiao.com/trending/7717991260577464841/",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "10岁女孩偷拿12700元买苹果手机",
-          "detail": "10岁女孩偷拿12700元买苹果手机",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        }
-      ]
-    },
-    {
-      "id": "launch",
-      "title": "新机与官方发布",
-      "hint": "能直接更新到参数库。",
-      "items": [
-        {
-          "id": "auto-b25165ae2b7f",
-          "title": "沿用 S26 方案：曝三星 Galaxy S27 全系手机无缘 LPDDR6 内存和 UFS 5.0 存储",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Samsung",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-18",
-          "time": "23:48",
-          "publishedAt": "2026-12-18T23:48:11.000Z",
-          "url": "https://www.ithome.com/1/044/363.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/22473b1d-0738-429c-970a-6a8602bfcd05.png?x-bce-process=image/format,f_auto",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 19 日消息，消息源 @i冰宇宙 昨日（12 月 18 日）发布微博，称包括 Galaxy S27 Ultra 旗舰手机在内， 三星 Galaxy S27 系列所有机型都将不会搭载 LPDDR6 内存和 UFS 5.0 存储。 根据微博配图，三星 Galaxy S27 系列将会沿用 Galaxy S26 系列方案，采用 LPDDR5X…",
-          "detail": "IT之家 12 月 19 日消息，消息源 @i冰宇宙 昨日（12 月 18 日）发布微博，称包括 Galaxy S27 Ultra 旗舰手机在内， 三星 Galaxy S27 系列所有机型都将不会搭载 LPDDR6 内存和 UFS 5.0 存储。 根据微博配图，三星 Galaxy S27 系列将会沿用 Galaxy S26 系列方案，采用 LPDDR5X…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        }
-      ]
-    },
-    {
-      "id": "review",
-      "title": "评测与体验",
-      "hint": "买前再细看，平时扫一眼即可。",
-      "items": [
-        {
-          "id": "newsnow-221a97b096c4",
-          "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "originalTitle": "",
-          "source": "少数派热榜",
-          "brand": "vivo",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-19",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://sspai.com/post/120610",
-          "image": "",
-          "verdict": "可略过",
-          "takeaway": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "detail": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        }
-      ]
-    },
-    {
-      "id": "market",
-      "title": "行业趋势",
-      "hint": "看方向，不急着当购买依据。",
-      "items": [
-        {
-          "id": "newsnow-1609cdb18838",
-          "title": "#数码日常# 谁懂每天都要洗完手，然后擦手机，然后再把玩，随身携带湿巾，一天不知道要擦多少次手机[受虐滑稽][受虐滑稽]",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "行业",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-19",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75681641",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "#数码日常# 谁懂每天都要洗完手，然后擦手机，然后再把玩，随身携带湿巾，一天不知道要擦多少次手机[受虐滑稽][受虐滑稽]",
-          "detail": "#数码日常# 谁懂每天都要洗完手，然后擦手机，然后再把玩，随身携带湿巾，一天不知道要擦多少次手机[受虐滑稽][受虐滑稽]",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "coolapk-user-41cff560cf1f",
-          "title": "JSCHEN小小狐：REDMI Note 18 Pro Max： 天玑 7550-Ultra（D7500 改名） - 4 × 2.6G…",
-          "originalTitle": "",
-          "source": "JSCHEN小小狐",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-18",
-          "time": "22:13",
-          "publishedAt": "2026-12-18T22:13:43.000Z",
-          "url": "https://www.coolapk.com/feed/75689138",
-          "image": "http://image.coolapk.com/feed/2026/1219/06/4702274_adeb44b6_2126_8212_79@1440x1920.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "REDMI Note 18 Pro Max： 天玑 7550-Ultra（D7500 改名） - 4 × 2.6GHz C1 Pro + 4 × 2.0GHz C1 Nano - Mali-G625 MC2 GPU / 台积电 4nm REDMI Note 18 Pro： 天玑 7300e-Ultra（D7100 超频） - 4 × 2.5GHz A78…",
-          "detail": "REDMI Note 18 Pro Max： 天玑 7550-Ultra（D7500 改名） - 4 × 2.6GHz C1 Pro + 4 × 2.0GHz C1 Nano - Mali-G625 MC2 GPU / 台积电 4nm REDMI Note 18 Pro： 天玑 7300e-Ultra（D7100 超频） - 4 × 2.5GHz A78…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
