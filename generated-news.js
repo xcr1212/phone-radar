@@ -1,6 +1,126 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-19T12:01:14.258Z",
+  "updatedAt": "2026-12-19T17:01:10.769Z",
   "news": [
+    {
+      "id": "auto-03370a0fbc8d",
+      "title": "Galaxy S26 Ultra vs Galaxy S24 Ultra: Upgrade Now or Wait for the S27?",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "16:51",
+      "publishedAt": "2026-12-19T16:51:07.000Z",
+      "url": "https://www.gizmochina.com/2026/12/19/galaxy-s26-ultra-vs-galaxy-s24-ultra/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-41-300x151.png?x77172",
+      "summary": "Galaxy S24 Ultra is still a capable flagship in 2026, but Samsung has introduced some meaningful changes with the Galaxy S26 Ultra. The question is whether those improvements just…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e66e30a2e7c6",
+      "title": "After months with the Samsung Galaxy Z Fold 8, I know how Moto's rival can beat it",
+      "source": "Android Police",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "14:30",
+      "publishedAt": "2026-12-19T14:30:10.000Z",
+      "url": "https://www.androidpolice.com/i-know-how-motos-rival-can-beat-galaxy-z-fold-8/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/samsung-galaxy-z-fold-8-moto-1.jpg",
+      "summary": "Moto has designs on Samsung",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-185081fce291",
+      "title": "Samsung Galaxy S27 Ultra Could Miss Two Major Hardware Upgrades Despite Earlier Rumours",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "14:05",
+      "publishedAt": "2026-12-19T14:05:11.000Z",
+      "url": "https://www.gizmochina.com/2026/12/19/samsung-galaxy-s27-lpddr6-ufs-5-storage-leak/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-40-298x300.png?x77172",
+      "summary": "Samsung’s next flagship smartphones may not receive the hardware upgrades many fans were expecting. According to a new leak, the Galaxy S27 series could skip LPDDR6 RAM and UFS 5.…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-42aaa48170ea",
+      "title": "小米 REDMI Note18 Pro 规格曝光：6.83 英寸 OLED 直屏，12 月 22 日发布",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "13:50",
+      "publishedAt": "2026-12-19T13:50:44.000Z",
+      "url": "https://www.ithome.com/1/044/607.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/9bc579b6-ee6b-404c-addd-f38c31678a3a.png",
+      "summary": "IT之家 12 月 19 日消息，博主 @熊猫很禿然 今日曝光 REDMI Note18 Pro 手机的部分规格，将于 12 月 22 日发布。 6.83 英寸 1.5K+120Hz OLED 直屏 天玑 7300e Ultra 处理器 9350mAh 电池 +45W 快充 IT之家注意到，REDMI Note 18 系列手机包含 Note 18、Note…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-11739c0269bd",
+      "title": "竹本青：【OPPO内存管理技术 获中国信通院权威认证】 近日，OPPO 获中国信息通信研究院泰尔终端实验室颁发的《智能终端…",
+      "source": "竹本青",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-19",
+      "time": "13:21",
+      "publishedAt": "2026-12-19T13:21:03.000Z",
+      "url": "https://www.coolapk.com/feed/75701353",
+      "image": "http://image.coolapk.com/feed/2026/1219/21/4248714_f4a8c425_6461_6993_537@1280x1810.jpg",
+      "summary": "【OPPO内存管理技术 获中国信通院权威认证】 近日，OPPO 获中国信息通信研究院泰尔终端实验室颁发的《智能终端内存公平运行机制与效能评测证书》。 这意味着 OPPO 终端搭载的公平运行内存机制，正式通过 T/TAF 358—2026《移动智能终端内存管理技术要求》全项符合性检测，标志着 OPPO 在终端内存管理标准化与公平调度方面迈出了关键一步，并为行…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-4d30ac95af07",
+      "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+      "source": "少数派",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "13:00",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "url": "https://sspai.com/post/121048",
+      "image": "",
+      "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...",
+      "tags": [
+        "Huawei",
+        "评测",
+        "自动抓取"
+      ]
+    },
     {
       "id": "coolapk-user-70b0f5508e86",
       "title": "竹本青：【王自如寄贵重物品变电源线，顺丰同城回应：系骑手误取，物品已找到】 12月19日凌晨，Zealer创始人王自如发文…",
@@ -162,46 +282,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-79313741f41c",
-      "title": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550-Ultra 处理器、10080mAh 大电池",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-19",
-      "time": "07:01",
-      "publishedAt": "2026-12-19T07:01:04.000Z",
-      "url": "https://www.ithome.com/1/044/505.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/93a4456f-cd3e-471f-acae-d5f137704908.png",
-      "summary": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载 天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP6…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-ff8a0419c002",
-      "title": "顺丰同城回应“王自如团队同城急送订单遭掉包”：同一地点两单同时取件导致错送、物品已找回",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-19",
-      "time": "06:50",
-      "publishedAt": "2026-12-19T06:50:25.000Z",
-      "url": "https://www.ithome.com/1/044/503.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/493a4565-7545-4a11-bba1-07bf3c15ebe7.jpg",
-      "summary": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人 收到的却是一根台式机电源线 ，后续报警，相应消息引发网友讨论。 对此，顺丰集团在其博文评论区回应称“深表歉意”，要求其通过私信提供相关单号及联系方式。不过王自如直接公开回复了订单号，并询问…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "coolapk-user-a9c634709792",
       "title": "竹本青：REDMI Note18 Pro Max 处理器曝光：天玑7550-Ultra",
       "source": "竹本青",
@@ -219,26 +299,6 @@ window.phoneRadarAuto = {
         "Xiaomi",
         "爆料",
         "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-9b7e5c1af786",
-      "title": "Nothing 旗下神秘新机 A036 现身 Devcheck 平台：6.67 英寸 120Hz 面板、天玑 6300 Apex 处理器",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-19",
-      "time": "06:19",
-      "publishedAt": "2026-12-19T06:19:35.000Z",
-      "url": "https://www.ithome.com/1/044/496.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e90db039-7589-47a9-93e0-c902fb85b836.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 19 日消息，Nothing 旗下一款神秘新机 A036 已现身 Devcheck 平台，揭示了该机完整规格信息。该机除了拥有常规 Nothing 版本外，还有一款 CMF 版本 (A035 / 代号“Clefairy”)。 该机配备一块 6.67 英寸 1600x720 分辨率 120Hz 面板（预计为 IPS LCD），匹配 8Mp…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
       ]
     },
     {
@@ -342,26 +402,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-23d62313828c",
-      "title": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
-      "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-19",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75691892",
-      "image": "",
-      "summary": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-02fb8086caca",
       "title": "我说白了，苹果手机对于大部分中国人来说，它就是一笔很高的消费",
       "source": "酷安热榜",
@@ -382,21 +422,41 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-89888804b8d7",
-      "title": "年度最夯机：iPhone 18 Pro Max",
+      "id": "newsnow-23d62313828c",
+      "title": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
       "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-19",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75675985",
+      "url": "https://www.coolapk.com/feed/75691892",
       "image": "",
-      "summary": "年度最夯机：iPhone 18 Pro Max",
+      "summary": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
       "tags": [
-        "iPhone",
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-3f789e6a900b",
+      "title": "6G网络或2029-2030上线，手机行业引来触底猛增",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-19",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75679982",
+      "image": "",
+      "summary": "6G网络或2029-2030上线，手机行业引来触底猛增",
+      "tags": [
+        "行业",
         "爆料",
         "NewsNow"
       ]
@@ -422,19 +482,19 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-2d2d0117a8eb",
-      "title": "孩子偷拿12700元买手机家长退费遭拒",
-      "source": "微博热搜",
+      "id": "newsnow-85aa23d7ded9",
+      "title": "注意！手机出现这行字马上拔卡",
+      "source": "百度热搜",
       "brand": "行业",
       "model": "智能手机市场",
       "type": "爆料",
-      "trust": "待验证",
+      "trust": "媒体汇总",
       "date": "2026-12-19",
       "time": "",
       "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%AD%A9%E5%AD%90%E5%81%B7%E6%8B%BF12700%E5%85%83%E4%B9%B0%E6%89%8B%E6%9C%BA%E5%AE%B6%E9%95%BF%E9%80%80%E8%B4%B9%E9%81%AD%E6%8B%92%23&t=31&band_rank=1&Refer=top",
+      "url": "https://www.baidu.com/s?wd=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1",
       "image": "",
-      "summary": "孩子偷拿12700元买手机家长退费遭拒",
+      "summary": "注意！手机出现这行字马上拔卡",
       "tags": [
         "行业",
         "爆料",
@@ -637,26 +697,6 @@ window.phoneRadarAuto = {
       "summary": "Accessories can be hard to find for some brands, but that’s no longer a problem for Honor’s latest flagship. more…",
       "tags": [
         "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-f32d97a58e60",
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "source": "The Verge",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-18",
-      "time": "14:18",
-      "publishedAt": "2026-12-18T14:18:28.000Z",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "image": "",
-      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing t…",
-      "tags": [
-        "Pixel",
         "爆料",
         "自动抓取"
       ]

@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-19T12:01:14.258Z",
+  "updatedAt": "2026-12-19T17:01:10.769Z",
   "issueDate": "2026-12-19",
   "issue": "VOL.261219",
   "title": "手机情报日报",
-  "intro": "今日筛出 11 条重点，其中 8 条是重点爆料，包含 7 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 11 条重点，其中 8 条是重点爆料，包含 6 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
     "total": 11,
-    "iphone": 7,
+    "iphone": 6,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -113,6 +113,31 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
+          "id": "auto-42aaa48170ea",
+          "title": "小米 REDMI Note18 Pro 规格曝光：6.83 英寸 OLED 直屏，12 月 22 日发布",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-19",
+          "time": "13:50",
+          "publishedAt": "2026-12-19T13:50:44.000Z",
+          "url": "https://www.ithome.com/1/044/607.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/9bc579b6-ee6b-404c-addd-f38c31678a3a.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 19 日消息，博主 @熊猫很禿然 今日曝光 REDMI Note18 Pro 手机的部分规格，将于 12 月 22 日发布。 6.83 英寸 1.5K+120Hz OLED 直屏 天玑 7300e Ultra 处理器 9350mAh 电池 +45W 快充 IT之家注意到，REDMI Note 18 系列手机包含 Note 18、Note…",
+          "detail": "IT之家 12 月 19 日消息，博主 @熊猫很禿然 今日曝光 REDMI Note18 Pro 手机的部分规格，将于 12 月 22 日发布。 6.83 英寸 1.5K+120Hz OLED 直屏 天玑 7300e Ultra 处理器 9350mAh 电池 +45W 快充 IT之家注意到，REDMI Note 18 系列手机包含 Note 18、Note…",
+          "keyPoints": [
+            "屏幕形态",
+            "电池 / 充电",
+            "芯片 / 性能"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
           "id": "auto-7a491cb14887",
           "title": "欧加系 2027 年新机屏幕尺寸曝光：6.32 英寸小屏、6.35 英寸阔屏等",
           "originalTitle": "",
@@ -131,32 +156,6 @@ window.phoneRadarDaily = {
           "keyPoints": [
             "外观 / 配色 / 尺寸",
             "屏幕形态",
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-79313741f41c",
-          "title": "小米 REDMI Note 18 Pro Max 规格曝光：天玑 7550-Ultra 处理器、10080mAh 大电池",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-19",
-          "time": "07:01",
-          "publishedAt": "2026-12-19T07:01:04.000Z",
-          "url": "https://www.ithome.com/1/044/505.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/93a4456f-cd3e-471f-acae-d5f137704908.png",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载 天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP6…",
-          "detail": "IT之家 12 月 19 日消息，博主 @数码闲聊站 今日曝光小米 REDMI Note 18 Pro Max 主要规格，主打万级大电池。 据其爆料，该机正面配备一块 6.83 英寸 1.5K+120Hz OLED 直屏，搭载 天玑 7550-Ultra 处理器，内置 10080mAh 大电池并支持 67W 快充，提供 IP66/IP68/IP69/IP6…",
-          "keyPoints": [
-            "屏幕形态",
-            "电池 / 充电",
-            "芯片 / 性能",
             "爆料来源"
           ],
           "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
@@ -190,26 +189,25 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-a7b48c6094d9",
-          "title": "某国产旗舰手机电池方案曝光：12000mAh 单电芯 + 100W 快充",
+          "id": "coolapk-user-11739c0269bd",
+          "title": "竹本青：【OPPO内存管理技术 获中国信通院权威认证】 近日，OPPO 获中国信息通信研究院泰尔终端实验室颁发的《智能终端…",
           "originalTitle": "",
-          "source": "IT之家",
-          "brand": "行业",
+          "source": "竹本青",
+          "brand": "OPPO",
           "type": "爆料",
-          "trust": "媒体汇总",
+          "trust": "高可信爆料",
           "date": "2026-12-19",
-          "time": "09:14",
-          "publishedAt": "2026-12-19T09:14:26.000Z",
-          "url": "https://www.ithome.com/1/044/535.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/67dd228d-6d34-4bcd-bc3b-142b622b2c32.png",
+          "time": "13:21",
+          "publishedAt": "2026-12-19T13:21:03.000Z",
+          "url": "https://www.coolapk.com/feed/75701353",
+          "image": "http://image.coolapk.com/feed/2026/1219/21/4248714_f4a8c425_6461_6993_537@1280x1810.jpg",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 19 日消息，数码博主 @数码闲聊站 今日发文，自称是替某厂商的产品经理发布需求调研。 据介绍，这家未具名厂商目前正在开发的一款旗舰手机主要有两套大容量电池方案正在考虑中，分别采用 10000mAh 双电芯和 12000mAh 单电芯设计。 据博主透露，方案 A 为 10000mAh 双电芯电池，支持 120W 快充，机身厚度为 8.5…",
-          "detail": "IT之家 12 月 19 日消息，数码博主 @数码闲聊站 今日发文，自称是替某厂商的产品经理发布需求调研。 据介绍，这家未具名厂商目前正在开发的一款旗舰手机主要有两套大容量电池方案正在考虑中，分别采用 10000mAh 双电芯和 12000mAh 单电芯设计。 据博主透露，方案 A 为 10000mAh 双电芯电池，支持 120W 快充，机身厚度为 8.5…",
+          "takeaway": "【OPPO内存管理技术 获中国信通院权威认证】 近日，OPPO 获中国信息通信研究院泰尔终端实验室颁发的《智能终端内存公平运行机制与效能评测证书》。 这意味着 OPPO 终端搭载的公平运行内存机制，正式通过 T/TAF 358—2026《移动智能终端内存管理技术要求》全项符合性检测，标志着 OPPO 在终端内存管理标准化与公平调度方面迈出了关键一步，并为行…",
+          "detail": "【OPPO内存管理技术 获中国信通院权威认证】 近日，OPPO 获中国信息通信研究院泰尔终端实验室颁发的《智能终端内存公平运行机制与效能评测证书》。 这意味着 OPPO 终端搭载的公平运行内存机制，正式通过 T/TAF 358—2026《移动智能终端内存管理技术要求》全项符合性检测，标志着 OPPO 在终端内存管理标准化与公平调度方面迈出了关键一步，并为行…",
           "keyPoints": [
-            "电池 / 充电",
-            "爆料来源"
+            "芯片 / 性能"
           ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
@@ -265,23 +263,30 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "行业趋势",
+      "hint": "看方向，不急着当购买依据。",
+      "items": [
         {
-          "id": "newsnow-89888804b8d7",
-          "title": "年度最夯机：iPhone 18 Pro Max",
+          "id": "newsnow-23d62313828c",
+          "title": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
           "originalTitle": "",
           "source": "酷安热榜",
-          "brand": "iPhone",
+          "brand": "Huawei",
           "type": "爆料",
           "trust": "高关注爆料源",
           "date": "2026-12-19",
           "time": "",
           "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75675985",
+          "url": "https://www.coolapk.com/feed/75691892",
           "image": "",
           "verdict": "先看",
-          "takeaway": "年度最夯机：iPhone 18 Pro Max",
-          "detail": "年度最夯机：iPhone 18 Pro Max",
+          "takeaway": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
+          "detail": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
           "keyPoints": [
             "爆料"
           ],
