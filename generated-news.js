@@ -1,6 +1,26 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-19T17:01:10.769Z",
+  "updatedAt": "2026-12-19T21:15:27.152Z",
   "news": [
+    {
+      "id": "auto-0f425984a8e5",
+      "title": "Google Pixel 11 vs Pixel 10: Should You Upgrade?",
+      "source": "Gizmochina",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "18:17",
+      "publishedAt": "2026-12-19T18:17:06.000Z",
+      "url": "https://www.gizmochina.com/2026/12/19/google-pixel-11-vs-pixel-10/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-43-300x156.png?x77172",
+      "summary": "The Google Pixel 11 arrives as the successor to a phone that still has plenty of life left in it. While both devices share several familiar features, the newer model brings some i…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-03370a0fbc8d",
       "title": "Galaxy S26 Ultra vs Galaxy S24 Ultra: Upgrade Now or Wait for the S27?",
@@ -157,26 +177,6 @@ window.phoneRadarAuto = {
       "summary": "Google’s next mid-range smartphone, the Pixel 11a, has surfaced in an unexpected retail leak ahead of its expected 2027 launch. Promotional material for the unannounced phone was…",
       "tags": [
         "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-49e054ba9f8a",
-      "title": "Galaxy S27 could miss out on two massive upgrades, but there may be a good reason",
-      "source": "Android Police",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-19",
-      "time": "09:26",
-      "publishedAt": "2026-12-19T09:26:12.000Z",
-      "url": "https://www.androidpolice.com/galaxy-s27-miss-out-on-two-massive-upgrades-samsung-may-have-good-reason/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/02/samsung-galaxy-s26-12.jpg",
-      "summary": "Samsung may stick with older memory to avoid a price hike",
-      "tags": [
-        "Samsung",
         "爆料",
         "自动抓取"
       ]
@@ -382,66 +382,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-1609cdb18838",
-      "title": "#数码日常# 谁懂每天都要洗完手，然后擦手机，然后再把玩，随身携带湿巾，一天不知道要擦多少次手机[受虐滑稽][受虐滑稽]",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-19",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75681641",
-      "image": "",
-      "summary": "#数码日常# 谁懂每天都要洗完手，然后擦手机，然后再把玩，随身携带湿巾，一天不知道要擦多少次手机[受虐滑稽][受虐滑稽]",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-02fb8086caca",
-      "title": "我说白了，苹果手机对于大部分中国人来说，它就是一笔很高的消费",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-19",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75677433",
-      "image": "",
-      "summary": "我说白了，苹果手机对于大部分中国人来说，它就是一笔很高的消费",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-23d62313828c",
-      "title": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
-      "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-19",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75691892",
-      "image": "",
-      "summary": "调查结果出来了，丢人现眼四个字，建国以来第一起全品牌所有车型全部召回改刹车的。一边是手机业务突飞猛进，一边是鸿蒙智行各种负面信息。华为真的别做车了，老老实实做个人消费者业务吧，还有倒腾你的计算卡赚钱吧，再做车整个口碑完全要崩塌完了。",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-3f789e6a900b",
       "title": "6G网络或2029-2030上线，手机行业引来触底猛增",
       "source": "酷安热榜",
@@ -482,6 +422,66 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-02fb8086caca",
+      "title": "我说白了，苹果手机对于大部分中国人来说，它就是一笔很高的消费",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-19",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75677433",
+      "image": "",
+      "summary": "我说白了，苹果手机对于大部分中国人来说，它就是一笔很高的消费",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-0251be81c915",
+      "title": "阔直板手机2027年或迎全行业跟进",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-19",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75686575",
+      "image": "",
+      "summary": "阔直板手机2027年或迎全行业跟进",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-e6f742628f68",
+      "title": "10岁女孩偷拿12700元买苹果手机",
+      "source": "今日头条热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-19",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.toutiao.com/trending/7717991260577464841/",
+      "image": "",
+      "summary": "10岁女孩偷拿12700元买苹果手机",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-85aa23d7ded9",
       "title": "注意！手机出现这行字马上拔卡",
       "source": "百度热搜",
@@ -497,26 +497,6 @@ window.phoneRadarAuto = {
       "summary": "注意！手机出现这行字马上拔卡",
       "tags": [
         "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-6f3e3d9a1c04",
-      "title": "10岁女孩偷拿家里12700元买苹果手机",
-      "source": "百度热搜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-19",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.baidu.com/s?wd=10%E5%B2%81%E5%A5%B3%E5%AD%A9%E5%81%B7%E6%8B%BF%E5%AE%B6%E9%87%8C12700%E5%85%83%E4%B9%B0%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA",
-      "image": "",
-      "summary": "10岁女孩偷拿家里12700元买苹果手机",
-      "tags": [
-        "iPhone",
         "爆料",
         "NewsNow"
       ]
