@@ -1,6 +1,26 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-20T14:31:31.334Z",
+  "updatedAt": "2026-12-20T20:03:10.345Z",
   "news": [
+    {
+      "id": "auto-aa9b1737981c",
+      "title": "Honor Play 11m launched with a 7,500mAh battery, Snapdragon 4 Gen 4 chip",
+      "source": "Gizmochina",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-20",
+      "time": "17:20",
+      "publishedAt": "2026-12-20T17:20:35.000Z",
+      "url": "https://www.gizmochina.com/2026/12/20/honor-play-11m-launched-with-a-7500mah-battery-snapdragon-4-gen-4-chip/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/honor-play-11m-300x169.jpg?x77172",
+      "summary": "The Play11m is powered by Qualcomm’s Snapdragon 4 Gen 4, an octa-core chip with cores clocked up to 2.3 GHz and an Adreno 613 GPU. The post Honor Play 11m launched with a 7,500mAh…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "coolapk-user-35f138c477bf",
       "title": "竹本青：【华为星芒刘赫谈小屏机规划：叫好不叫座，要买真不买】 12月20日，有网友询问华为OSTA星芒是否会推出小直屏手机…",
@@ -182,23 +202,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-c42f9082d49a",
-      "title": "Motorola's Razr Flex 27 just leaked its biggest advantage over the Galaxy Z Fold 8",
-      "source": "Android Police",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
+      "id": "coolapk-user-74d8a99b9ebf",
+      "title": "竹本青：华为何刚：消费者天天骂我们是好事，要更尊重这种人",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
       "type": "爆料",
-      "trust": "媒体汇总",
+      "trust": "高可信爆料",
       "date": "2026-12-20",
-      "time": "03:30",
-      "publishedAt": "2026-12-20T03:30:44.000Z",
-      "url": "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/07/motorola-razr-fold-in-hand-1.JPG",
-      "summary": "Tougher than the Fold 8, and cheaper too",
+      "time": "06:06",
+      "publishedAt": "2026-12-20T06:06:01.000Z",
+      "url": "https://www.coolapk.com/feed/75710771",
+      "image": "http://image.coolapk.com/feed/2026/1220/14/4248714_3e0d84aa_8372_424_353-livepic@1920x1080.jpg",
+      "summary": "【华为何刚：消费者天天骂我们是好事，对这种人要更加尊重】 12月20日资讯｜日前，华为终端BG CEO何刚在访谈中，聊到用户反馈与产品提升的关系。 据他介绍，华为手机早期主打运营商定制模式，2011年底正式转向ToC消费者市场。转型初期曾因成本控制出现质量波动，经此推动华为将质量列为业务第一优先级，并专门搭建VOC工具抓取消费者评价。 何刚表示，运营商合作…",
       "tags": [
-        "Samsung",
+        "Huawei",
         "爆料",
-        "自动抓取"
+        "酷安博主"
       ]
     },
     {
@@ -242,26 +262,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-cb034eb57cfd",
-      "title": "6G网络或2029-2030上线，手机行业引来触底猛增",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-20",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75679982",
-      "image": "",
-      "summary": "6G网络或2029-2030上线，手机行业引来触底猛增",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-2776897fa4bf",
       "title": "冷空气降温才是手机最好的散热方式[吃瓜]",
       "source": "酷安热榜",
@@ -282,8 +282,28 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-90cf814ef73d",
-      "title": "央视曝学生藏手机神器",
+      "id": "newsnow-508dfc172326",
+      "title": "关于储存速率那个事大结局了[流汗滑稽]官方给的回答是：折叠屏因为散热等原因速度确实会慢一点（那512怎么不慢[t耐克嘴]）实际结果就是为了成本使用了ufs3.0，至于是不是qlc不好说，各位选购的时候注意一下吧[流汗滑稽]我才发现x8的16+512跟16+1t差价是1000[流汗滑稽]可能这就是原因吧[流汗滑稽]90rs的16+512跟16+1t官方售价差了2000呢[流汗滑稽]",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-20",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75710747",
+      "image": "",
+      "summary": "关于储存速率那个事大结局了[流汗滑稽]官方给的回答是：折叠屏因为散热等原因速度确实会慢一点（那512怎么不慢[t耐克嘴]）实际结果就是为了成本使用了ufs3.0，至于是不是qlc不好说，各位选购的时候注意一下吧[流汗滑稽]我才发现x8的16+512跟16+1t差价是1000[流汗滑稽]可能这就是原因吧[流汗滑稽]90rs的16+512跟16+1t官方售价差…",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-fd518edf7887",
+      "title": "自闭症儿子偷玩手机看做饭修驴蹄",
       "source": "微博热搜",
       "brand": "行业",
       "model": "智能手机市场",
@@ -292,9 +312,9 @@ window.phoneRadarAuto = {
       "date": "2026-12-20",
       "time": "",
       "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%AD%A6%E7%94%9F%E8%97%8F%E6%89%8B%E6%9C%BA%E7%A5%9E%E5%99%A8%23&t=31&band_rank=29&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%87%AA%E9%97%AD%E7%97%87%E5%84%BF%E5%AD%90%E5%81%B7%E7%8E%A9%E6%89%8B%E6%9C%BA%E7%9C%8B%E5%81%9A%E9%A5%AD%E4%BF%AE%E9%A9%B4%E8%B9%84%23&t=31&band_rank=20&Refer=top",
       "image": "",
-      "summary": "央视曝学生藏手机神器",
+      "summary": "自闭症儿子偷玩手机看做饭修驴蹄",
       "tags": [
         "行业",
         "爆料",
