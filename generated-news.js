@@ -1,24 +1,184 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-20T00:55:31.553Z",
+  "updatedAt": "2026-12-20T08:07:30.944Z",
   "news": [
     {
-      "id": "newsnow-f6ee53301ca4",
-      "title": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器",
-      "source": "IT之家热榜",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
+      "id": "auto-7ac15c413b12",
+      "title": "OPPO 推出 Reno 17 F 5G 手机：5000 万像素潜望长焦、 7000mAh 电池",
+      "source": "IT之家",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-20",
-      "time": "08:32",
-      "publishedAt": "2026-12-20T08:32:51.000Z",
-      "url": "https://www.ithome.com/1/044/659.htm",
-      "image": "",
-      "summary": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器",
+      "time": "07:49",
+      "publishedAt": "2026-12-20T07:49:26.000Z",
+      "url": "https://www.ithome.com/1/044/733.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/a6b46910-c933-43f9-abe4-3634e8405f47.png",
+      "summary": "IT之家 12 月 20 日消息，OPPO 现已在印尼市场推出 Reno 17 F 5G 手机，新机拥有 5000 万像素三摄、7000mAh 电池，支持 80W 快充和 IP69K 级防尘防水， 售价暂未公布 。 据IT之家了解，这款手机的尺寸为 157.64 × 75.27 × 8.47mm，重量为 208g。官方暂未公布屏幕规格和处理器型号。 同时，…",
       "tags": [
-        "HONOR",
+        "OPPO",
         "爆料",
-        "NewsNow"
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-1ebbdb069c49",
+      "title": "竹本青：【OPPO 晕动舒缓白皮书发布，未来将重新定义屏幕舒适标准】 近日，OPPO 与上汽集团、浙江大学、同济大学联合发…",
+      "source": "竹本青",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-20",
+      "time": "06:51",
+      "publishedAt": "2026-12-20T06:51:03.000Z",
+      "url": "https://www.coolapk.com/feed/75711382",
+      "image": "http://image.coolapk.com/feed/2026/1220/14/4248714_9b328faf_9494_9821_260@1280x1811.png",
+      "summary": "【OPPO 晕动舒缓白皮书发布，未来将重新定义屏幕舒适标准】 近日，OPPO 与上汽集团、浙江大学、同济大学联合发布《晕动舒缓白皮书》，系统梳理晕动症的产生机理与相关核心技术，并将“屏幕要让人看得舒服”的理念从手机延伸至车载屏幕，把屏显舒适性带进车内。 白皮书指出，车内看屏易头晕，根源在于视觉与前庭系统的信号错位。眼睛盯着相对静止的屏幕，视觉系统传递“静止…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-74d8a99b9ebf",
+      "title": "竹本青：华为何刚：消费者天天骂我们是好事，要更尊重这种人",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-20",
+      "time": "06:06",
+      "publishedAt": "2026-12-20T06:06:01.000Z",
+      "url": "https://www.coolapk.com/feed/75710771",
+      "image": "http://image.coolapk.com/feed/2026/1220/14/4248714_3e0d84aa_8372_424_353-livepic@1920x1080.jpg",
+      "summary": "【华为何刚：消费者天天骂我们是好事，对这种人要更加尊重】 12月20日资讯｜日前，华为终端BG CEO何刚在访谈中，聊到用户反馈与产品提升的关系。 据他介绍，华为手机早期主打运营商定制模式，2011年底正式转向ToC消费者市场。转型初期曾因成本控制出现质量波动，经此推动华为将质量列为业务第一优先级，并专门搭建VOC工具抓取消费者评价。 何刚表示，运营商合作…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-c3be34167ba3",
+      "title": "还有新机：HTC 海外推出 Wildfire E9 手机，展锐 T7250 配 6GB RAM 售 160 美元",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-20",
+      "time": "04:03",
+      "publishedAt": "2026-12-20T04:03:50.000Z",
+      "url": "https://www.ithome.com/1/044/695.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/d5cedc75-834e-424a-b712-0ba24295f043.jpg",
+      "summary": "IT之家 12 月 20 日消息，HTC 自 2024 年 6 月推出 U24 pro 机型后，在智能手机市场整整缺席了 2 年。然而如今该公司悄悄在中东市场推出了一款 HTC Wildfire E9 新机，该机主打入门级市场，定价为 160 美元 （IT之家注：现汇率约合 1,074 元人民币） 。 该机提供黑 / 银双色可选，厚度 9.32mm，重量…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-34f93ff6f37a",
+      "title": "华为星芒刘赫：只要不攻击其他消费者，不违反平台要求，大家说啥我都会看",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-20",
+      "time": "03:50",
+      "publishedAt": "2026-12-20T03:50:17.000Z",
+      "url": "https://www.ithome.com/1/044/692.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/11/90b1b624-a575-4e95-b98c-0edca94674bc.jpg?x-bce-process=image/format,f_auto/auto-orient,o_1",
+      "summary": "IT之家 12 月 20 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。 ▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍 近日，有网友拿刘赫和卢伟冰做对比，并称：“比卢伟冰好一点，我经常来嘲讽，刘赫都没拉黑我，…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-84d55cd5d1f1",
+      "title": "竹本青：网传尚界退出鸿蒙智行，微博CEO参与讨论",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-20",
+      "time": "03:45",
+      "publishedAt": "2026-12-20T03:45:55.000Z",
+      "url": "https://www.coolapk.com/feed/75708861",
+      "image": "http://image.coolapk.com/feed/2026/1220/11/4248714_fa82fb65_8353_9748_202@1271x2138.jpg",
+      "summary": "【再传尚界退出鸿蒙智行，微博CEO参与讨论】 12月19日，网传上汽与华为合作的尚界品牌确认退出鸿蒙智行。 有博主认为，鸿蒙智行原有三个合作品牌已覆盖核心需求；上汽加入鸿蒙智行并非完全以销量为目标，核心是学习华为全链路体系；经过两年磨合已完成相关学习，已具备退出基础。 12月20日，微博CEO王高飞参与讨论，称该模式类似电商甄选：“大家对xx甄选的信任度高…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-c42f9082d49a",
+      "title": "Motorola's Razr Flex 27 just leaked its biggest advantage over the Galaxy Z Fold 8",
+      "source": "Android Police",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-20",
+      "time": "03:30",
+      "publishedAt": "2026-12-20T03:30:44.000Z",
+      "url": "https://www.androidpolice.com/motorola-razr-flex-27-leaked-its-biggest-advantage-over-samsung-galaxy-z-fold-8/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/07/motorola-razr-fold-in-hand-1.JPG",
+      "summary": "Tougher than the Fold 8, and cheaper too",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-1bca57ba6c2c",
+      "title": "失效逾 5 年无人发现，Linux 内核拟移除过时的 BIOS 内存损坏检测功能",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-20",
+      "time": "02:51",
+      "publishedAt": "2026-12-20T02:51:05.000Z",
+      "url": "https://www.ithome.com/1/044/685.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/beca37af-ba64-4120-817d-285b4d3fbb63.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 20 日消息，据外媒 Phoronix 今日报道， Linux 7.5 内核预计将移除 x86 平台上一项用于检测 BIOS 是否改写内存数据的功能 。 据提交补丁的红帽工程师路易斯・卡皮图利诺（Luiz Capitulino）介绍，在默认配置下， 这项功能早在 2021 年年中发布的 Linux 5.13 中就已失效 ，几年来一直没人…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-b95d0b6d0f71",
+      "title": "竹本青：星芒总经理回应“卢伟冰拉黑网友”：不应该那么脆弱",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-20",
+      "time": "02:41",
+      "publishedAt": "2026-12-20T02:41:22.000Z",
+      "url": "https://www.coolapk.com/feed/75707919",
+      "image": "http://image.coolapk.com/feed/2026/1220/10/4248714_e8f75da8_4481_1494_163@1270x1517.jpg",
+      "summary": "【华为星芒总经理回应“小米卢伟冰拉黑网友”：不应该那么脆弱】 12月20日，有网友在华为星芒品牌总经理刘赫的账号评论区留言，将刘赫与小米集团总裁卢伟冰直接对比。 该网友表示，自己常对刘赫嘲讽但未被拉黑，而对卢伟冰“嘲讽几句”便立马遭拉黑，认为其“非常玻璃心\"。 刘赫对此回应称，开门做生意，只要不涉及人身攻击、不违反平台规则，用户的评价他都会看。他认为，“我…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
       ]
     },
     {
@@ -82,21 +242,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-d24021fa6841",
-      "title": "REDMI Note 18 Pro Max：",
+      "id": "newsnow-2776897fa4bf",
+      "title": "冷空气降温才是手机最好的散热方式[吃瓜]",
       "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
+      "brand": "行业",
+      "model": "智能手机市场",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-20",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75689138",
+      "url": "https://www.coolapk.com/feed/75693068",
       "image": "",
-      "summary": "REDMI Note 18 Pro Max：",
+      "summary": "冷空气降温才是手机最好的散热方式[吃瓜]",
       "tags": [
-        "Xiaomi",
+        "行业",
         "爆料",
         "NewsNow"
       ]
@@ -142,49 +302,9 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-cbace9ad58ee",
-      "title": "阔直板手机2027年或迎全行业跟进",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-20",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75686575",
-      "image": "",
-      "summary": "阔直板手机2027年或迎全行业跟进",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-3cd4738b4b1b",
-      "title": "中国以自身发展为世界提供新机遇",
-      "source": "微博热搜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "待验证",
-      "date": "2026-12-20",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E4%B8%AD%E5%9B%BD%E4%BB%A5%E8%87%AA%E8%BA%AB%E5%8F%91%E5%B1%95%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E6%96%B0%E6%9C%BA%E9%81%87%23&t=31&band_rank=3&Refer=top",
-      "image": "",
-      "summary": "中国以自身发展为世界提供新机遇",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-cf43d6d16399",
-      "title": "注意！手机出现这行字马上拔卡",
-      "source": "百度热搜",
+      "id": "newsnow-263674df13bf",
+      "title": "央视曝光电商出售藏手机神器",
+      "source": "B站热搜",
       "brand": "行业",
       "model": "智能手机市场",
       "type": "爆料",
@@ -192,9 +312,9 @@ window.phoneRadarAuto = {
       "date": "2026-12-20",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.baidu.com/s?wd=%E6%B3%A8%E6%84%8F%EF%BC%81%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1",
+      "url": "https://search.bilibili.com/all?keyword=%E5%A4%AE%E8%A7%86%E6%9B%9D%E5%85%89%E7%94%B5%E5%95%86%E5%87%BA%E5%94%AE%E8%97%8F%E6%89%8B%E6%9C%BA%E7%A5%9E%E5%99%A8",
       "image": "",
-      "summary": "注意！手机出现这行字马上拔卡",
+      "summary": "央视曝光电商出售藏手机神器",
       "tags": [
         "行业",
         "爆料",
@@ -282,28 +402,8 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-42aaa48170ea",
-      "title": "小米 REDMI Note18 Pro 规格曝光：6.83 英寸 OLED 直屏，12 月 22 日发布",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-19",
-      "time": "13:50",
-      "publishedAt": "2026-12-19T13:50:44.000Z",
-      "url": "https://www.ithome.com/1/044/607.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/9bc579b6-ee6b-404c-addd-f38c31678a3a.png",
-      "summary": "IT之家 12 月 19 日消息，博主 @熊猫很禿然 今日曝光 REDMI Note18 Pro 手机的部分规格，将于 12 月 22 日发布。 6.83 英寸 1.5K+120Hz OLED 直屏 天玑 7300e Ultra 处理器 9350mAh 电池 +45W 快充 IT之家注意到，REDMI Note 18 系列手机包含 Note 18、Note…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "coolapk-user-11739c0269bd",
-      "title": "竹本青：【OPPO内存管理技术 获中国信通院权威认证】 近日，OPPO 获中国信息通信研究院泰尔终端实验室颁发的《智能终端…",
+      "title": "竹本青：OPPO内存管理技术获中国信通院权威认证",
       "source": "竹本青",
       "brand": "OPPO",
       "model": "OPPO 相关机型",
@@ -343,7 +443,7 @@ window.phoneRadarAuto = {
     },
     {
       "id": "coolapk-user-70b0f5508e86",
-      "title": "竹本青：【王自如寄贵重物品变电源线，顺丰同城回应：系骑手误取，物品已找到】 12月19日凌晨，Zealer创始人王自如发文…",
+      "title": "竹本青：顺丰同城回应「王自如寄贵重物品变电源线」：骑手误取",
       "source": "竹本青",
       "brand": "行业",
       "model": "智能手机市场",
@@ -399,26 +499,6 @@ window.phoneRadarAuto = {
         "行业",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "coolapk-user-a9c634709792",
-      "title": "竹本青：REDMI Note18 Pro Max 处理器曝光：天玑7550-Ultra",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-19",
-      "time": "06:36",
-      "publishedAt": "2026-12-19T06:36:31.000Z",
-      "url": "https://www.coolapk.com/feed/75694863",
-      "image": "http://image.coolapk.com/feed/2026/1219/14/4248714_7287a973_2190_1886_296@1271x859.jpg",
-      "summary": "【REDMI Note18 Pro Max 处理器曝光：天玑7550-Ultra】 ● 6.83\"1.5K 120Hz OLED直屏 ● 天玑7550-Ultra处理器 ● 10080mAh电池+67W有线 ● IP66/68/69/69K防尘防水 12月19日，博主数码闲聊站曝光了REDMI Note18 Pro Max的核心硬件配置，并表示该机主打卖点…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
