@@ -1,6 +1,66 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-20T20:03:10.345Z",
+  "updatedAt": "2026-12-20T23:32:33.526Z",
   "news": [
+    {
+      "id": "auto-deccd4fcf089",
+      "title": "日本全家便利店打印服务遭黑客非法访问，36 万余条信息泄露",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-20",
+      "time": "22:41",
+      "publishedAt": "2026-12-20T22:41:42.000Z",
+      "url": "https://www.ithome.com/1/044/842.htm",
+      "image": "",
+      "summary": "IT之家 12 月 21 日消息，日本全家便利店（FamilyMart）披露，旗下文件打印服务「FamilyMart Network Print」的手机应用相关服务器遭到非法访问，用户通过手机应用上传的部分打印信息可能已经泄露。 据 FamilyMart 披露，12 月 16 日凌晨 5 时左右，相关服务器检测到异常访问行为，并于当天 10 时 25 分实…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-450f20647bfc",
+      "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-20",
+      "time": "21:24",
+      "publishedAt": "2026-12-20T21:24:16.000Z",
+      "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/motorola-razr-flex-wf-leak-1.webp?w=1200",
+      "summary": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-b217ea7a042d",
+      "title": "Redmi Projector 5 Pro gets a Wide Color Gamut Edition with TCL CSOT’s 2LCD technology",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-20",
+      "time": "20:03",
+      "publishedAt": "2026-12-20T20:03:25.000Z",
+      "url": "https://www.gizmochina.com/2026/12/20/redmi-projector-5-pro-wide-color-gamut-edition-launched-specs-price/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-projector-5-pro-gets-a-wide-color-gamut-edition-with-tcl-csot-s-2lcd-300x169.jpg?x77172",
+      "summary": "Xiaomi has launched the Redmi Projector 5 Pro Wide Color Gamut Edition in China, following the debut of the original Redmi Projector 5 Pro back in August. The new edition features…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-aa9b1737981c",
       "title": "Honor Play 11m launched with a 7,500mAh battery, Snapdragon 4 Gen 4 chip",
@@ -162,26 +222,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-7ac15c413b12",
-      "title": "OPPO 推出 Reno 17 F 5G 手机：5000 万像素潜望长焦、 7000mAh 电池",
-      "source": "IT之家",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-20",
-      "time": "07:49",
-      "publishedAt": "2026-12-20T07:49:26.000Z",
-      "url": "https://www.ithome.com/1/044/733.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/a6b46910-c933-43f9-abe4-3634e8405f47.png",
-      "summary": "IT之家 12 月 20 日消息，OPPO 现已在印尼市场推出 Reno 17 F 5G 手机，新机拥有 5000 万像素三摄、7000mAh 电池，支持 80W 快充和 IP69K 级防尘防水， 售价暂未公布 。 据IT之家了解，这款手机的尺寸为 157.64 × 75.27 × 8.47mm，重量为 208g。官方暂未公布屏幕规格和处理器型号。 同时，…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "coolapk-user-1ebbdb069c49",
       "title": "竹本青：【OPPO 晕动舒缓白皮书发布，未来将重新定义屏幕舒适标准】 近日，OPPO 与上汽集团、浙江大学、同济大学联合发…",
       "source": "竹本青",
@@ -295,26 +335,6 @@ window.phoneRadarAuto = {
       "url": "https://www.coolapk.com/feed/75710747",
       "image": "",
       "summary": "关于储存速率那个事大结局了[流汗滑稽]官方给的回答是：折叠屏因为散热等原因速度确实会慢一点（那512怎么不慢[t耐克嘴]）实际结果就是为了成本使用了ufs3.0，至于是不是qlc不好说，各位选购的时候注意一下吧[流汗滑稽]我才发现x8的16+512跟16+1t差价是1000[流汗滑稽]可能这就是原因吧[流汗滑稽]90rs的16+512跟16+1t官方售价差…",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-fd518edf7887",
-      "title": "自闭症儿子偷玩手机看做饭修驴蹄",
-      "source": "微博热搜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "待验证",
-      "date": "2026-12-20",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%87%AA%E9%97%AD%E7%97%87%E5%84%BF%E5%AD%90%E5%81%B7%E7%8E%A9%E6%89%8B%E6%9C%BA%E7%9C%8B%E5%81%9A%E9%A5%AD%E4%BF%AE%E9%A9%B4%E8%B9%84%23&t=31&band_rank=20&Refer=top",
-      "image": "",
-      "summary": "自闭症儿子偷玩手机看做饭修驴蹄",
       "tags": [
         "行业",
         "爆料",

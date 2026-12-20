@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-20T20:03:10.345Z",
+  "updatedAt": "2026-12-20T23:32:33.526Z",
   "issueDate": "2026-12-20",
   "issue": "VOL.261220",
   "title": "手机情报日报",
-  "intro": "今日筛出 14 条重点，其中 8 条是重点爆料，包含 2 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 15 条重点，其中 8 条是重点爆料，包含 3 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 14,
-    "iphone": 2,
+    "total": 15,
+    "iphone": 3,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -17,6 +17,30 @@ window.phoneRadarDaily = {
       "title": "重点爆料",
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
+        {
+          "id": "auto-450f20647bfc",
+          "title": "iPhone 发布 / 上市相关消息",
+          "originalTitle": "",
+          "source": "9to5Mac",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-20",
+          "time": "21:24",
+          "publishedAt": "2026-12-20T21:24:16.000Z",
+          "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/motorola-razr-flex-wf-leak-1.webp?w=1200",
+          "verdict": "先看",
+          "takeaway": "iPhone 发布 / 上市相关消息。如果涉及订阅、售价或硬件成本，才需要进一步看细节。",
+          "detail": "iPhone 发布 / 上市相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "成本 / 价格",
+            "爆料来源"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
         {
           "id": "auto-b7bfe4cef4da",
           "title": "消息称小米明年新机有望搭载 3D 人脸识别，数字系列无缘首款",
@@ -35,32 +59,6 @@ window.phoneRadarDaily = {
           "detail": "IT之家 12 月 20 日消息，据微博博主“熊猫很秃然” 12 月 18 日发帖爆料，国内厂商小米将是下一个搭载 3D 人脸识别的厂商；博主同时称，首款机型不属于小米数字系列。 爆料细节方面，在回复网友“明年能见到吗”的提问时，博主回复“可以”；在另一则回复中表示“我只知道第一款 不是数字系列 ”。至于新机归属哪条产品线、3D 人脸采用屏下方案还是可见传…",
           "keyPoints": [
             "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-7ac15c413b12",
-          "title": "OPPO 推出 Reno 17 F 5G 手机：5000 万像素潜望长焦、 7000mAh 电池",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "OPPO",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-20",
-          "time": "07:49",
-          "publishedAt": "2026-12-20T07:49:26.000Z",
-          "url": "https://www.ithome.com/1/044/733.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/a6b46910-c933-43f9-abe4-3634e8405f47.png",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 20 日消息，OPPO 现已在印尼市场推出 Reno 17 F 5G 手机，新机拥有 5000 万像素三摄、7000mAh 电池，支持 80W 快充和 IP69K 级防尘防水， 售价暂未公布 。 据IT之家了解，这款手机的尺寸为 157.64 × 75.27 × 8.47mm，重量为 208g。官方暂未公布屏幕规格和处理器型号。 同时，…",
-          "detail": "IT之家 12 月 20 日消息，OPPO 现已在印尼市场推出 Reno 17 F 5G 手机，新机拥有 5000 万像素三摄、7000mAh 电池，支持 80W 快充和 IP69K 级防尘防水， 售价暂未公布 。 据IT之家了解，这款手机的尺寸为 157.64 × 75.27 × 8.47mm，重量为 208g。官方暂未公布屏幕规格和处理器型号。 同时，…",
-          "keyPoints": [
-            "外观 / 配色 / 尺寸",
-            "影像硬件",
-            "屏幕形态",
-            "电池 / 充电"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
@@ -256,6 +254,36 @@ window.phoneRadarDaily = {
           "detail": "女子买苹果18pm被强卖配件当场摔新机",
           "keyPoints": [
             "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "title": "新机与官方发布",
+      "hint": "能直接更新到参数库。",
+      "items": [
+        {
+          "id": "auto-b217ea7a042d",
+          "title": "Xiaomi 机模 / 配色信息曝光",
+          "originalTitle": "",
+          "source": "Gizmochina",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-20",
+          "time": "20:03",
+          "publishedAt": "2026-12-20T20:03:25.000Z",
+          "url": "https://www.gizmochina.com/2026/12/20/redmi-projector-5-pro-wide-color-gamut-edition-launched-specs-price/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-projector-5-pro-gets-a-wide-color-gamut-edition-with-tcl-csot-s-2lcd-300x169.jpg?x77172",
+          "verdict": "可略过",
+          "takeaway": "Xiaomi 机模 / 配色信息曝光。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "Xiaomi 机模 / 配色信息曝光。来源提到未发布机型的机模/配色图，适合先判断外观方向、颜色变化和机身轮廓，但最终量产版本仍可能调整。",
+          "keyPoints": [
+            "外观 / 配色 / 尺寸"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
