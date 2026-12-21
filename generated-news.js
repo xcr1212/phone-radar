@@ -1,104 +1,184 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-21T05:37:19.317Z",
+  "updatedAt": "2026-12-21T15:14:35.689Z",
   "news": [
     {
-      "id": "auto-61433da3e1e9",
-      "title": "王自如披露“顺丰同城急送订单遭掉包”后续：物品已全部找回，事件最终以警方调查结论为准",
+      "id": "coolapk-user-968669a73698",
+      "title": "竹本青：今年最喜欢的小米产品，去年也是 想入手的可以蹲一蹲大促。最近两个月大促前后，27英寸在2000以下，32（31.5…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-21",
+      "time": "13:52",
+      "publishedAt": "2026-12-21T13:52:27.000Z",
+      "url": "https://www.coolapk.com/feed/75733745",
+      "image": "",
+      "summary": "今年最喜欢的小米产品，去年也是 想入手的可以蹲一蹲大促。最近两个月大促前后，27英寸在2000以下，32（31.5）英寸是2300上下 按我个人，更推荐31.5，大看着就是爽，多几百还是有道理的 #REDMI显示器GPro27U# #REDMI显示器GPro27U2026#",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-fa1f88bb4fc3",
+      "title": "折叠屏预期降温：曝三星明年出货目标降至 820 万台，苹果 iPhone Duo 面板订单下调",
       "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-21",
+      "time": "13:17",
+      "publishedAt": "2026-12-21T13:17:43.000Z",
+      "url": "https://www.ithome.com/1/045/372.htm",
+      "image": "",
+      "summary": "IT之家 12 月 21 日消息，据韩媒 ZDNet Korea 今日报道，三星电子 MX 部门已将其 明年“Galaxy Z”系列折叠屏手机的出货目标设定为 820 万台 ，并将该数字告知了供应链合作伙伴。 这一总量包括 680 万台新机型和 140 万台（2026 年机型），尽管这一目标高于今年的目标出货量（约 600 万台），但仍低于此前讨论的规模。…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-d9564c040ca8",
+      "title": "三星移动业务新掌门崔元俊谈换机周期延长：要让老用户期待下一代 Galaxy 手机",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-21",
+      "time": "10:09",
+      "publishedAt": "2026-12-21T10:09:24.000Z",
+      "url": "https://www.ithome.com/1/045/262.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/7c084891-edd0-47ae-9d29-1fbf7580eb66.png",
+      "summary": "IT之家 12 月 21 日消息，据科技媒体 Android Authority 今天报道，三星 MX（移动体验）部门新负责人崔元俊近日向员工发出内部信，称如今智能手机的性能已经足够强大，消费者买一部手机通常会用三年或更长时间。因此每当厂商出新款时人们都会问，新机与自己手里已有的究竟有何不同。 崔元俊表示，他希望给现有用户更多理由，让他们能够在换机时继续选…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-1ee615709c3f",
+      "title": "关海涛：中国手机海外市场荣耀均价最高，400 美元以上出货增速第一",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-21",
+      "time": "09:41",
+      "publishedAt": "2026-12-21T09:41:53.000Z",
+      "url": "https://www.ithome.com/1/045/206.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/bf7e1173-7b6c-4627-9104-25bcde1beaca.png",
+      "summary": "IT之家 12 月 21 日消息，荣耀品牌营销部总裁、全球首席营销官、CMO 关海涛今天发表微博表示，根据 Omdia 数据，2026 年前三季度，在海外智能手机出货量排名前十的厂商中，荣耀是平均售价（ASP）最高的中国手机厂商，同时也是全球 400 美金以上出货增速第一的头部手机厂商（头部指 Top10）。 关海涛解释说：“翻译过来，我们希望荣耀在中国所…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-31d4d9bb97f0",
+      "title": "曝子系阔屏性能旗舰加速中：唯一 2K 超高刷 + 18:9 微阔比例，预计归属 iQOO 品牌",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-21",
+      "time": "09:35",
+      "publishedAt": "2026-12-21T09:35:18.000Z",
+      "url": "https://www.ithome.com/1/045/205.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/19498b49-8820-47cc-8067-251513e47041.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 21 日消息，博主 @数码闲聊站 刚刚发文透露， 子系（预计为 iQOO 品牌）阔屏性能旗舰加速中 ，是目前唯一差异化「高性能阔直板」， 拥有唯一 2K 超高刷 + 18:9 微阔比例屏幕 。 据IT之家此前报道， 小米 、 vivo 、 OPPO 、 荣耀 等厂商都在规划阔直板手机。安卓阵营的阔直板手机中，OPPO 有望率先登场，荣耀…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-90af1a80e829",
+      "title": "竹本青：消息称iQOO微阔屏手机定位性能旗舰，正在加速推进",
+      "source": "竹本青",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-21",
+      "time": "09:25",
+      "publishedAt": "2026-12-21T09:25:57.000Z",
+      "url": "https://www.coolapk.com/feed/75729617",
+      "image": "http://image.coolapk.com/feed/2026/1221/17/4248714_2ddf973c_5157_1833_754@1272x1308.jpg",
+      "summary": "【消息称iQOO 微阔屏手机定位性能旗舰，正在加速推进】 12月21日，据博主数码闲聊站爆料，iQOO微阔屏性能旗舰机 正在加速推进，主打「高性能阔直板」差异化路线，将搭载18:9比例的7英寸2K LIPO大屏。 该博主同时表示，微阔比例在FPS手游中具备视野优势，后续或有其他品牌跟进同类设计。 #今日热点# #数码日常# #OriginOS7#",
+      "tags": [
+        "vivo",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-4b97c1bbacdb",
+      "title": "5000 万新手机将装上「二手内存」，但你先别慌",
+      "source": "爱范儿",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-21",
+      "time": "07:32",
+      "publishedAt": "2026-12-21T07:32:00.000Z",
+      "url": "https://www.ifanr.com/1702947?utm_source=rss&utm_medium=rss&utm_campaign",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797836647333-1.png",
+      "summary": "新手机，二手内存？",
+      "tags": [
+        "行业",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-b5882e6503c7",
+      "title": "竹本青：iQOO Z12系列被曝春节后登场：最高万级电池",
+      "source": "竹本青",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-21",
+      "time": "05:47",
+      "publishedAt": "2026-12-21T05:47:30.000Z",
+      "url": "https://www.coolapk.com/feed/75726375",
+      "image": "http://image.coolapk.com/feed/2026/1221/13/4248714_07c498d9_2253_7661_833@3846x2156.jpg",
+      "summary": "【博主称iQOO Z12系列 春节后登场：全系1.5K OLED屏，最高万级电池】 ● 全系1.5K OLED屏，至高6.83\"超高刷 ● 骁龙8 Gen5+主动散热风扇（Z12 Turbo） ● 10000mAh级电池 ● 定位中端线性能机 #今日热点# #数码日常# #OriginOS7#",
+      "tags": [
+        "vivo",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "weibo-6f327a6da98f",
+      "title": "数码闲聊站：独家信息：Z系列新机春节后登场，目前看全系切1.5K OLED，最高骁龙8G5…",
+      "source": "数码闲聊站",
       "brand": "行业",
       "model": "智能手机市场",
       "type": "爆料",
-      "trust": "媒体汇总",
+      "trust": "高关注爆料源",
       "date": "2026-12-21",
-      "time": "04:57",
-      "publishedAt": "2026-12-21T04:57:10.000Z",
-      "url": "https://www.ithome.com/1/044/991.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/6d4d3b74-4a83-429b-9579-a6b5f8e91404.jpg",
-      "summary": "IT之家 12 月 21 日消息，针对此前通过同城急送寄出的相机、手机等物品未送达一事，博主王自如于昨日（12 月 20 日）在微博更新进展称，丢失的物品已全部取回。 王自如表示，他于 12 月 20 日下午返回深圳后，与顺丰同城相关负责人当面沟通，提出了此前的疑问。顺丰方面向其出示了系统内部记录及完整业务链路信息， 后续顺丰同城将向公安机关提交相关证据及…",
+      "time": "05:40",
+      "publishedAt": "2026-12-21T05:40:00.000Z",
+      "url": "https://weibo.com/6048569942/RwXEk7ebC",
+      "image": "",
+      "summary": "独家信息，Z系列新机春节后登场，目前看全系切1.5K OLED，最高骁龙8G5+内置主动散热风扇；新开有一块6.83\"1.5K超高刷新屏，最高有10000mAh级大电池，定位中端线性能机👖",
       "tags": [
         "行业",
         "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-7cc339233da1",
-      "title": "竹本青：OPPO A7 Ultra 三色官图公布：白/灰/红",
-      "source": "竹本青",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-21",
-      "time": "03:37",
-      "publishedAt": "2026-12-21T03:37:41.000Z",
-      "url": "https://www.coolapk.com/feed/75724571",
-      "image": "http://image.coolapk.com/feed/2026/1221/11/4248714_131d51b7_4257_9595_92@2000x2000.jpg",
-      "summary": "【OPPO A7 Ultra 三色官图公布：白/灰/红】 ● 瑞雪白、沙月灰、凝光红； ● 12000mAh电池+80W快充； ● 特定条件下，完成29,820.58米高空跌落无损测试， 相关挑战获吉尼斯世界纪录认证。 #今日热点# #ColorOS17# #OPPOA7ultra#",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-51c2dea7ab88",
-      "title": "荣耀推出 Play 11m 手机：骁龙 4 Gen 4 + 6G + 128G 售 2199 元",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "03:01",
-      "publishedAt": "2026-12-21T03:01:27.000Z",
-      "url": "https://www.ithome.com/1/044/926.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/9f642155-a8c4-4036-b1db-2d10ec3d4c8b.png",
-      "summary": "IT之家 12 月 21 日消息，荣耀现已在官网上架 Play 11m 手机（ 点此访问 ），该机采用高通骁龙 4 Gen 4 处理器，匹配 7500mAh 电池， 定价为 2199 元 。 该机整体厚度 8.29mm，重量 205g，提供水悠蓝、墨岩黑、浮光金三种配色可选，其正面配备一块 6.61 英寸 1604×720 分辨率 120Hz IPS LC…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-39465dbf16c3",
-      "title": "荣耀 X90 Pro Max 手机全新配色亮相：年年有鱼 / 月影白 / 幻夜黑，升级微透镜悬浮成像工艺",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "02:10",
-      "publishedAt": "2026-12-21T02:10:23.000Z",
-      "url": "https://www.ithome.com/1/044/897.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/7cb16b1b-e78a-4c9d-8fa2-a6c361ba09fd.jpg",
-      "summary": "IT之家 12 月 21 日消息，荣耀手机今日放出了 X90 Pro Max 手机三款全新配色的官图， 包括年年有鱼、月影白和幻夜黑 。官方表示， 新配色升级微透镜悬浮成像工艺 ，可以让掌中锦鲤光随影动，栩栩如生。 根据荣耀官方说法，这款新机号称“史上最强荣耀 X 系列”。 参考IT之家此前报道，博主 @体验more 爆料， 荣耀 X90 Pro Max…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-757bd33f21ad",
-      "title": "竹本青：【荣耀X90 Pro Max 三色官图公布：红/白/黑，微透镜悬浮成像工艺】 年年有鱼、月影白、幻夜黑； 升级微透…",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-21",
-      "time": "02:02",
-      "publishedAt": "2026-12-21T02:02:48.000Z",
-      "url": "https://www.coolapk.com/feed/75723170",
-      "image": "http://image.coolapk.com/feed/2026/1221/10/4248714_c09aefac_8565_6941_655@2000x3556.jpg",
-      "summary": "【荣耀X90 Pro Max 三色官图公布：红/白/黑，微透镜悬浮成像工艺】 年年有鱼、月影白、幻夜黑； 升级微透镜悬浮成像工艺，让掌中锦鲤光随影动，栩栩如生。 #今日热点# #荣耀X90ProMax# #MagicOS11#",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "酷安博主"
+        "微博"
       ]
     },
     {
@@ -122,46 +202,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-70ab8741292b",
-      "title": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU",
-      "source": "IT之家",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "01:26",
-      "publishedAt": "2026-12-21T01:26:50.000Z",
-      "url": "https://www.ithome.com/1/044/884.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/eb4f04ca-36f8-4827-9251-ba4da778747c.png",
-      "summary": "IT之家 12 月 21 日消息，博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行。 开发者表示，目前移植工作已经实现 GPU 驱动，能够正常调用 GPU，不过尚未针对图形性能进行专门优化，后续还需要进一步完善相关工作，待项目成熟后将向社区开源。 值得一提的是，该开发者此前还在今年 9…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-a22f6446f21f",
-      "title": "OPPO A7 Ultra 外观公布：12000mAh 级大电池，新机 12 月 24 日发布",
-      "source": "IT之家",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "01:14",
-      "publishedAt": "2026-12-21T01:14:49.000Z",
-      "url": "https://www.ithome.com/1/044/880.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/b2a053db-a448-41dd-b420-d7c8461cdf55.jpg",
-      "summary": "IT之家 12 月 21 日消息，OPPO 官方今日公开了新机 A7 Ultra 的外观。根据规划， 新机将于 12 月 24 日发布 。 视频显示，OPPO A7 Ultra 采用横向大矩阵摄像模组设计， 提供白、红、黑三款配色可选 。其中，白色款的背板印有雪花元素，预计是这次的主打色。 而在视频的结尾，OPPO 官方也正式宣布， OPPO A7 Ult…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "weibo-284fc48cadd5",
       "title": "数码闲聊站：独家信息：母系骁龙8E6大屏旗舰正常在做，2亿超大底三摄影像，50Mp超广角，…",
       "source": "数码闲聊站",
@@ -179,26 +219,6 @@ window.phoneRadarAuto = {
         "行业",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "auto-813555cc617f",
-      "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "00:54",
-      "publishedAt": "2026-12-21T00:54:36.000Z",
-      "url": "https://www.ithome.com/1/044/873.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/11/90b1b624-a575-4e95-b98c-0edca94674bc.jpg?x-bce-process=image/auto-orient,o_1",
-      "summary": "IT之家 12 月 21 日消息，华为全新子品牌星芒 OSTA 及品牌首款机型已于今年 11 月正式发布。华为星芒品牌总经理刘赫随后开通了微博，解答用户疑惑。而他也因不回避热议问题而被网友所熟知。 ▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍 IT之家注意到，在刘赫昨日的微博下，有网友询问星芒是否有考虑推出小直屏手机。对此，刘赫回…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
       ]
     },
     {
@@ -282,66 +302,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-8ebe1db40b48",
-      "title": "有没有比我更早的小米初代用户呀，最早买小米手机 1，给返还了 1999 元的红包，只能说雷总威武！#小米18# #小米#",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-21",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75715275",
-      "image": "",
-      "summary": "有没有比我更早的小米初代用户呀，最早买小米手机 1，给返还了 1999 元的红包，只能说雷总威武！#小米18# #小米#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-62d2e0d2f587",
-      "title": "女子买18pm被强卖配件当场摔新机",
-      "source": "微博热搜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "待验证",
-      "date": "2026-12-21",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E4%B9%B018pm%E8%A2%AB%E5%BC%BA%E5%8D%96%E9%85%8D%E4%BB%B6%E5%BD%93%E5%9C%BA%E6%91%94%E6%96%B0%E6%9C%BA%23&t=31&band_rank=5&Refer=top",
-      "image": "",
-      "summary": "女子买18pm被强卖配件当场摔新机",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-d862101a0bcf",
-      "title": "当一个城市中大量出现乘客拿着手机在出租车旁叫网约车的现象，说明了什么问题？",
-      "source": "知乎热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "市场报告",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2000382165662310988",
-      "image": "",
-      "summary": "当一个城市中大量出现乘客拿着手机在出租车旁叫网约车的现象，说明了什么问题？",
-      "tags": [
-        "行业",
-        "市场报告",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "auto-450f20647bfc",
       "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
       "source": "9to5Mac",
@@ -399,26 +359,6 @@ window.phoneRadarAuto = {
         "HONOR",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-cb6075dae05c",
-      "title": "竹本青：央视曝光“学生藏手机神器”：多个电商平台在售",
-      "source": "竹本青",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-20",
-      "time": "14:08",
-      "publishedAt": "2026-12-20T14:08:41.000Z",
-      "url": "https://www.coolapk.com/feed/75717328",
-      "image": "http://image.coolapk.com/feed/2026/1220/21/4248714_5c371065_3022_2551_965-livepic@1920x1080.jpg",
-      "summary": "【央视曝光“学生藏手机神器”：多个电商平台在售，可能构成教唆犯罪】 12月20日，据央视新闻报道，全国硕士研究生招生考试正在进行，教育部也反复强调手机等不得带入考点。但记者发现，在主要的几家网络电商平台，都有大量宣称可以屏蔽手机信号、逃避安检设备的产品，有的更是打出“学生藏手机神器”的广告词进行销售。 这类手机屏蔽袋从几十元到上百元不等，“防金属探测”“安…",
-      "tags": [
-        "行业",
-        "爆料",
-        "酷安博主"
       ]
     }
   ]
