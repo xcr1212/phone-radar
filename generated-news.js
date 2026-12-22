@@ -1,6 +1,326 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-21T22:59:59.200Z",
+  "updatedAt": "2026-12-22T06:41:48.005Z",
   "news": [
+    {
+      "id": "coolapk-user-fab8e581fb3e",
+      "title": "竹本青：荣耀首款阔折叠更多信息曝光：主打无感折痕",
+      "source": "竹本青",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-22",
+      "time": "06:16",
+      "publishedAt": "2026-12-22T06:16:13.000Z",
+      "url": "https://www.coolapk.com/feed/75742753",
+      "image": "http://image.coolapk.com/feed/2026/1222/14/4248714_750d1e54_0172_345_867@1272x845.jpg",
+      "summary": "【荣耀首款阔折叠更多信息曝光：7开头电池，主打无感折痕】 ● 骁龙8 Elite Gen6处理器 ● 5.5英寸外屏+7.6英寸内屏+无感折痕 ● 7K开头电池+80W有线+66W无线 ● 2亿全焦段影像 12月22日，博主数码闲聊站爆料称，荣耀首款阔折叠手机将于明年春节后发布，主打超平整无感折痕。 此前11月，荣耀CEO李健曾透露，荣耀首款阔折叠手机计划…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-397f48112d4b",
+      "title": "冰火两重天：三星存储部门下半年奖金拿满一个月基本工资，手机部门只有 25%",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "06:04",
+      "publishedAt": "2026-12-22T06:04:54.000Z",
+      "url": "https://www.ithome.com/1/045/571.htm",
+      "image": "",
+      "summary": "IT之家 12 月 22 日消息，据韩国《中央日报》今天（22 日）下午报道，三星电子下半年绩效奖金现已揭晓，半导体和手机业务一喜一忧。受益于存储芯片市场空前繁荣，存储事业部 再次拿满一个月基本工资的奖金 ，手机事业部则因芯片涨价、盈利能力下滑，奖金 较上半年减半 。 当地时间 22 日，三星电子在内网公布下半年目标达成奖励金发放比例，奖金定于 24 日发…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6d7fac5d4b06",
+      "title": "小米 18T 标准版手机入网，有望首发联发科天玑 8600 芯片",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "05:46",
+      "publishedAt": "2026-12-22T05:46:18.000Z",
+      "url": "https://www.ithome.com/1/045/565.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/35828816-90f5-47d0-9800-ea7091a477ce.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 22 日消息，数码博主 @数码闲聊站 今天（12 月 22 日）发布微博， 称小米 18T 标准版（型号 M299EA）手机入网，并表示海外备案新增了小米 18T Pro Max 手机。 IT之家查询公开资料，小米 18T 标准版内部代号为 Q22，共有 M299EA（国行）、27022PT99G（国际版）以及 27022PT99I（印…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-597f8ce2b583",
+      "title": "最高法：依法规制校园周边“隐形网吧”、练歌房",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "05:28",
+      "publishedAt": "2026-12-22T05:28:05.000Z",
+      "url": "https://www.ithome.com/1/045/563.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e14d4902-9a68-41b2-b6a7-ce4ea6a66a93.jpg",
+      "summary": "IT之家 12 月 22 日消息，据中国之声今日报道，最高人民法院近日发布典型案例，依法规制校园周边“隐形网吧”、练歌房，强调经营者未尽到保护未成年人的主体责任，要承担法律后果。 文具店向学生提供手机寄存及 WiFi 服务，被提起公益诉讼 最高法发布的典型案例中，某中学周边部分商户以“手机寄存”“按小时租机”为名，向在校学生提供手机保管及有偿 WiFi 上…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-81e199a67f23",
+      "title": "竹本青：消息称小米18T标准版入网：无N79频段",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-22",
+      "time": "04:24",
+      "publishedAt": "2026-12-22T04:24:55.000Z",
+      "url": "https://www.coolapk.com/feed/75741305",
+      "image": "http://image.coolapk.com/feed/2026/1222/12/4248714_3b1c2ddb_3492_4628_51@1271x1606.jpg",
+      "summary": "【消息称小米18T 标准版入网：无N79频段】 12月22日，博主数码闲聊站爆料，小米18T 标准版已完成入网，型号为M299EA，不支持N79 5G 频段。 今年6月，小米17T 系列发布，标准版（天玑8500 Ultra）首销2999元起，Pro版（天玑9500）首销3999元起，全系均搭载徕卡5X潜望长焦。 #今日热点# #数码日常# #HyperO…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-9307d1323eb5",
+      "title": "Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "04:03",
+      "publishedAt": "2026-12-22T04:03:52.000Z",
+      "url": "https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Exynos-2700-Samsung-edited.jpg",
+      "summary": "Samsung's latest flagship processor has a new plan to tackle the heat.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-058ecfed3998",
+      "title": "竹本青：IDC：2026 Q3全球手持智能相机出货量同比增长55%",
+      "source": "竹本青",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-22",
+      "time": "04:00",
+      "publishedAt": "2026-12-22T04:00:46.000Z",
+      "url": "https://www.coolapk.com/feed/75740960",
+      "image": "http://image.coolapk.com/feed/2026/1222/12/4248714_8c9247d7_2045_7532_367@995x399.png",
+      "summary": "【IDC：2026 Q3全球手持智能相机出货量同比增长55%，销售额同比增长71%】 12月22日，据IDC中国最新发布的报告显示，2026年第3季度全球手持智能相机市场出货量接近673万台，同比增长55%，销售额超过210亿元人民币，同比增长71%。 当前市场呈现三大特征：市场仍旧处于高速发展阶段，但不同子市场出现分化；国内厂商已经占据手持智能相机市场的…",
+      "tags": [
+        "行业",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-6f4f1858d35e",
+      "title": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "03:41",
+      "publishedAt": "2026-12-22T03:41:54.000Z",
+      "url": "https://www.ithome.com/1/045/542.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ad136a37-3201-4d95-a31e-e6db62f0489b.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。 作为三星第二代 2nm 移动处理器，Exynos 2700 相较于 Galaxy S26 搭载的 Exynos 2600，在 CPU、GPU 和 NPU 性能方面均有所提升，能效表现也有显著改善。 Exynos…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-de8c5cfce488",
+      "title": "基于 seL4 微内核与摩托罗拉硬件，99 美元 Violet phone 发布",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "03:37",
+      "publishedAt": "2026-12-22T03:37:24.000Z",
+      "url": "https://www.ithome.com/1/045/541.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/48222a21-82c9-482f-a7ae-4ad1bf3dc810.png",
+      "summary": "IT之家 12 月 22 日消息，Violet 近日发布了定价 99 美元 （IT之家注：现汇率约合 664.5 元人民币） 的 Violet phone 智能手机。该设备并未选择包括 Linux 在内的任何一种相对主流的移动端操作系统，而是 搭载了基于 seL4 微内核的自有 VioletOS 。 IT之家了解到， seL4 号称世界上全球安全性最高、运…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-27b3a9d3fc69",
+      "title": "竹本青：华为Pura X Max2 阔折叠曝光：N-0.5 Pro旗舰芯",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-22",
+      "time": "02:46",
+      "publishedAt": "2026-12-22T02:46:23.000Z",
+      "url": "https://www.coolapk.com/feed/75739874",
+      "image": "http://image.coolapk.com/feed/2026/1222/10/4248714_904ae350_7581_5517_728@1271x378.jpg",
+      "summary": "【华为Pura X Max2 阔折叠规格曝光：N-0.5 Pro旗舰芯，暂定明年Q2登场】 ▫️N-0.5 Pro旗舰芯 ▫️7.7英寸BOE内屏+5.4英寸外屏 ▫️超平整折痕铰链 ▫️6000mAh±电池 ▫️跑道Deco设计 12月22日，据数码闲聊站最新爆料，华为Pura X Max2 阔折叠手机正在积极测试中，目前暂定2027年第二季度登场。 #…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-5e539369415b",
+      "title": "小米 REDMI Note 18 将配“家族最大”7 英寸 OLED 屏，还有 8888mAh 电池",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "01:31",
+      "publishedAt": "2026-12-22T01:31:19.000Z",
+      "url": "https://www.ithome.com/1/045/460.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/6763e462-fc3e-4849-a4e9-950bd588bc4d.jpg",
+      "summary": "IT之家 12 月 22 日消息，@REDMI红米手机 今天（22 日）上午继续预热新品 REDMI Note 18，这次带来的主要特性是“大屏大电量”： REDMI 最大 7 英寸屏幕、AMOLED 材质 ，以及 同档罕有的 8888mAh 电池 。 预告图显示，这款手机支持 45W 有线快充、22.5W 有线反向充电 ，若四年内电池容量小于 80%，可…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-8735cbbbf61a",
+      "title": "JSCHEN小小狐：REDMI Note 18预热：8888mAh / 7英寸OLED",
+      "source": "JSCHEN小小狐",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-22",
+      "time": "01:01",
+      "publishedAt": "2026-12-22T01:01:26.000Z",
+      "url": "https://www.coolapk.com/feed/75738376",
+      "image": "http://image.coolapk.com/feed/2026/1222/09/4702274_088b869d_1283_324_379@1440x1920.jpg",
+      "summary": "『REDMI Note 18 预热：8888mAh / 7\" OLED』 黄金续航组合： ◇ 8888mAh 电池 ◇ 45W 有线快充 ◇ 22.5W 有线反充 ◇ 首销赠四年电池保 7 英寸超大屏： ◇ 同档罕有 AMOLED ◇ 120Hz 高刷新率 ◇ 1800nits 峰值亮度 ◇ 小米青山护眼 #今日热点# #REDMINote18# #红米N…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "newsnow-9dc0130b20f3",
+      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "source": "少数派热榜",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://sspai.com/post/120610",
+      "image": "",
+      "summary": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "tags": [
+        "vivo",
+        "评测",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-aa12c02a3522",
+      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "source": "少数派热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://sspai.com/post/119798",
+      "image": "",
+      "summary": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "tags": [
+        "iPhone",
+        "评测",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-a032df8dd9b9",
+      "title": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-22",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75733290",
+      "image": "",
+      "summary": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-06621e5c99cf",
+      "title": "刚收了个二手的iphone16promax",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-22",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75725168",
+      "image": "",
+      "summary": "刚收了个二手的iphone16promax",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
     {
       "id": "auto-51899092203b",
       "title": "Google Home now lets you create and refine automations by just describing what you want them to do",
@@ -62,26 +382,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-a92c83ef10e8",
-      "title": "I ran iOS on my Android phone; I still can't believe it worked",
-      "source": "Android Police",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "16:00",
-      "publishedAt": "2026-12-21T16:00:10.000Z",
-      "url": "https://www.androidpolice.com/i-ran-ios-on-my-android-phone-i-still-cant-believe-it-worked/",
-      "image": "",
-      "summary": "And all without root",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-11667d244f43",
       "title": "The hardware and software reasons for photographers to choose iPhone over Android",
       "source": "9to5Mac",
@@ -95,26 +395,6 @@ window.phoneRadarAuto = {
       "url": "https://9to5mac.com/2026/12/21/the-hardware-and-software-reasons-for-photographers-to-choose-iphone-over-android/",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/The-hardware-and-software-reasons-for-photographers-to-choose-iPhone-over-Android.jpeg?quality=82&strip=all&w=1400",
       "summary": "Anyone who is honest about their choice of smartphone will acknowledge that neither iPhone nor Android takes the lead in every respect. In very large part, the decision will come…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-f72f6ed068f2",
-      "title": "曝苹果重新设计 iOS“照片”应用：新照片移至屏幕顶部、筛选操作大幅简化",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "15:23",
-      "publishedAt": "2026-12-21T15:23:58.000Z",
-      "url": "https://www.ithome.com/1/045/411.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c2426c45-6ead-4f7e-9090-712073d1108b.jpg",
-      "summary": "IT之家 12 月 21 日消息，代码发掘者 pdfu 今日在 X 平台发文称，苹果正在测试 iOS 系统的新版“照片”应用程序，让用户更轻松地浏览成千上万张照片。 据介绍，新版“照片”应用首次将新旧照片的排序方式改为倒序， 新照片将显示在图库顶端 （IT之家注：此前是底端），从上到下排序，导航栏随之移动到屏幕顶部。 同时，新版“照片”将部分二级菜单的筛选…",
       "tags": [
         "iPhone",
         "爆料",
@@ -139,86 +419,6 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-695d3550a208",
-      "title": "消息称谷歌将为安卓系统新增 USB 打印功能，无需联网即可让手机直连打印机",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "15:01",
-      "publishedAt": "2026-12-21T15:01:36.000Z",
-      "url": "https://www.ithome.com/1/045/407.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/1609a79d-e5fe-49ea-88b5-d86f7052669c.png",
-      "summary": "IT之家 12 月 21 日消息，据科技媒体 Android Authority 今天报道，谷歌 Android Canary 2612 系统已经出现“集成打印服务”代码，预计将新增 USB 打印功能，让手机无需联网即可直连打印机。 IT之家从原报道获悉，谷歌已经在 Googlebook 上预装了“桌面打印服务”，提供 USB 打印支持。而 Android…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-968669a73698",
-      "title": "竹本青：今年最喜欢的小米产品，去年也是 想入手的可以蹲一蹲大促。最近两个月大促前后，27英寸在2000以下，32（31.5…",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-21",
-      "time": "13:52",
-      "publishedAt": "2026-12-21T13:52:27.000Z",
-      "url": "https://www.coolapk.com/feed/75733745",
-      "image": "",
-      "summary": "今年最喜欢的小米产品，去年也是 想入手的可以蹲一蹲大促。最近两个月大促前后，27英寸在2000以下，32（31.5）英寸是2300上下 按我个人，更推荐31.5，大看着就是爽，多几百还是有道理的 #REDMI显示器GPro27U# #REDMI显示器GPro27U2026#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-fa1f88bb4fc3",
-      "title": "折叠屏预期降温：曝三星明年出货目标降至 820 万台，苹果 iPhone Duo 面板订单下调",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "13:17",
-      "publishedAt": "2026-12-21T13:17:43.000Z",
-      "url": "https://www.ithome.com/1/045/372.htm",
-      "image": "",
-      "summary": "IT之家 12 月 21 日消息，据韩媒 ZDNet Korea 今日报道，三星电子 MX 部门已将其 明年“Galaxy Z”系列折叠屏手机的出货目标设定为 820 万台 ，并将该数字告知了供应链合作伙伴。 这一总量包括 680 万台新机型和 140 万台（2026 年机型），尽管这一目标高于今年的目标出货量（约 600 万台），但仍低于此前讨论的规模。…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-90af1a80e829",
-      "title": "竹本青：消息称iQOO微阔屏手机定位性能旗舰，正在加速推进",
-      "source": "竹本青",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-21",
-      "time": "09:25",
-      "publishedAt": "2026-12-21T09:25:57.000Z",
-      "url": "https://www.coolapk.com/feed/75729617",
-      "image": "http://image.coolapk.com/feed/2026/1221/17/4248714_2ddf973c_5157_1833_754@1272x1308.jpg",
-      "summary": "【消息称iQOO 微阔屏手机定位性能旗舰，正在加速推进】 12月21日，据博主数码闲聊站爆料，iQOO微阔屏性能旗舰机 正在加速推进，主打「高性能阔直板」差异化路线，将搭载18:9比例的7英寸2K LIPO大屏。 该博主同时表示，微阔比例在FPS手游中具备视野优势，后续或有其他品牌跟进同类设计。 #今日热点# #数码日常# #OriginOS7#",
-      "tags": [
-        "vivo",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -299,106 +499,6 @@ window.phoneRadarAuto = {
         "行业",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "newsnow-bd2f42045d86",
-      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-      "source": "少数派热榜",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-21",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://sspai.com/post/120610",
-      "image": "",
-      "summary": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-      "tags": [
-        "vivo",
-        "评测",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-ff0cf75747f4",
-      "title": "小米你出息了，这台手机存储寿命比我见过的任何一部手机都要低 这才用了两年不到，身边的同款15Pro和15没有任何一部是我这个德行。去售后也是爱搭不理，没有任何维修方案，告诉我是因为我刷了官改系统。我请问呢我刷个官改能把存储造成这样？",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-21",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75728362",
-      "image": "",
-      "summary": "小米你出息了，这台手机存储寿命比我见过的任何一部手机都要低 这才用了两年不到，身边的同款15Pro和15没有任何一部是我这个德行。去售后也是爱搭不理，没有任何维修方案，告诉我是因为我刷了官改系统。我请问呢我刷个官改能把存储造成这样？",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "auto-450f20647bfc",
-      "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
-      "source": "9to5Mac",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-20",
-      "time": "21:24",
-      "publishedAt": "2026-12-20T21:24:16.000Z",
-      "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/motorola-razr-flex-wf-leak-1.webp?w=1200",
-      "summary": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-b217ea7a042d",
-      "title": "Redmi Projector 5 Pro gets a Wide Color Gamut Edition with TCL CSOT’s 2LCD technology",
-      "source": "Gizmochina",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-20",
-      "time": "20:03",
-      "publishedAt": "2026-12-20T20:03:25.000Z",
-      "url": "https://www.gizmochina.com/2026/12/20/redmi-projector-5-pro-wide-color-gamut-edition-launched-specs-price/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-projector-5-pro-gets-a-wide-color-gamut-edition-with-tcl-csot-s-2lcd-300x169.jpg?x77172",
-      "summary": "Xiaomi has launched the Redmi Projector 5 Pro Wide Color Gamut Edition in China, following the debut of the original Redmi Projector 5 Pro back in August. The new edition features…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-aa9b1737981c",
-      "title": "Honor Play 11m launched with a 7,500mAh battery, Snapdragon 4 Gen 4 chip",
-      "source": "Gizmochina",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-20",
-      "time": "17:20",
-      "publishedAt": "2026-12-20T17:20:35.000Z",
-      "url": "https://www.gizmochina.com/2026/12/20/honor-play-11m-launched-with-a-7500mah-battery-snapdragon-4-gen-4-chip/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/honor-play-11m-300x169.jpg?x77172",
-      "summary": "The Play11m is powered by Qualcomm’s Snapdragon 4 Gen 4, an octa-core chip with cores clocked up to 2.3 GHz and an Adreno 613 GPU. The post Honor Play 11m launched with a 7,500mAh…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
       ]
     }
   ]
