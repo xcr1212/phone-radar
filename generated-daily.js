@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-22T15:51:51.621Z",
+  "updatedAt": "2026-12-22T21:26:54.907Z",
   "issueDate": "2026-12-22",
   "issue": "VOL.261222",
   "title": "手机情报日报",
-  "intro": "今日筛出 22 条重点，其中 8 条是重点爆料，包含 7 条 iPhone 相关、0 条官方确认、1 条参数线索。",
+  "intro": "今日筛出 23 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、1 条参数线索。",
   "stats": {
-    "total": 22,
-    "iphone": 7,
+    "total": 23,
+    "iphone": 8,
     "leaks": 8,
     "official": 0,
     "specs": 1
@@ -91,56 +91,6 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "coolapk-user-3e1b3ed47da3",
-          "title": "竹本青：华为nova首款阔直板真机曝光：横向跑道Deco设计",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-22",
-          "time": "09:50",
-          "publishedAt": "2026-12-22T09:50:04.000Z",
-          "url": "https://www.coolapk.com/feed/75746017",
-          "image": "http://image.coolapk.com/feed/2026/1222/18/4248714_bb50e280_3927_5562_391-livepic@720x720.jpg",
-          "verdict": "先看",
-          "takeaway": "【华为nova 首款阔直板真机曝光：横向跑道Deco设计】 12月22日，据时代少年团成员宋亚轩最新路透，nova首款阔直板真机正式曝光。该机外观疑似纯白，Deco延续家族式横向跑道设计，后置影像或采用三摄+长焦方案。 此前，博主数码闲聊站曾爆料，华为nova系列阔直板新机2027年1月初登场，提供黑、白、红三种配色，预计沿用Pura X View形态模板…",
-          "detail": "【华为nova 首款阔直板真机曝光：横向跑道Deco设计】 12月22日，据时代少年团成员宋亚轩最新路透，nova首款阔直板真机正式曝光。该机外观疑似纯白，Deco延续家族式横向跑道设计，后置影像或采用三摄+长焦方案。 此前，博主数码闲聊站曾爆料，华为nova系列阔直板新机2027年1月初登场，提供黑、白、红三种配色，预计沿用Pura X View形态模板…",
-          "keyPoints": [
-            "外观 / 配色 / 尺寸",
-            "影像硬件",
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-e1195f311156",
-          "title": "华为第三款阔直板手机来了，nova 17 View 命名确认",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-22",
-          "time": "10:39",
-          "publishedAt": "2026-12-22T10:39:42.000Z",
-          "url": "https://www.ithome.com/1/045/898.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/75c82c60-39f6-48a3-8c03-7e3cb39a23e1.png",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 22 日消息，今日，华为第三款阔直板手机外观泄露。爆料称新机有望采用三摄 + 长焦方案，并在 1 月上线。 IT之家注意到，时代少年团组合成员贺峻霖今日在微博分享了自己的自拍，直接曝光了新机小尾巴 —— nova 17 View 。 结合华为近期申请注册的“nova View”商标，以及首款阔直板手机 Pura X View 的命名来看…",
-          "detail": "IT之家 12 月 22 日消息，今日，华为第三款阔直板手机外观泄露。爆料称新机有望采用三摄 + 长焦方案，并在 1 月上线。 IT之家注意到，时代少年团组合成员贺峻霖今日在微博分享了自己的自拍，直接曝光了新机小尾巴 —— nova 17 View 。 结合华为近期申请注册的“nova View”商标，以及首款阔直板手机 Pura X View 的命名来看…",
-          "keyPoints": [
-            "外观 / 配色 / 尺寸",
-            "影像硬件",
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
           "id": "weibo-f29a1377aeaf",
           "title": "数码闲聊站：REDMI Note18 Pro Max： 省流——性能党可出门右转了，它的核…",
           "originalTitle": "",
@@ -189,6 +139,29 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
+          "id": "newsnow-3bcd5d1e46ed",
+          "title": "想换手机的心情达到顶峰，想要大续航拍照过得去，下面选哪个呀，求指点[酷币][酷币][酷币]#OPPOFindX8Ultra# #一加16# #iQOO16#",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "OPPO",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-22",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75744856",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "想换手机的心情达到顶峰，想要大续航拍照过得去，下面选哪个呀，求指点[酷币][酷币][酷币]#OPPOFindX8Ultra# #一加16# #iQOO16#",
+          "detail": "想换手机的心情达到顶峰，想要大续航拍照过得去，下面选哪个呀，求指点[酷币][酷币][酷币]#OPPOFindX8Ultra# #一加16# #iQOO16#",
+          "keyPoints": [
+            "电池 / 充电"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
           "id": "newsnow-a032df8dd9b9",
           "title": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
           "originalTitle": "",
@@ -208,6 +181,30 @@ window.phoneRadarDaily = {
             "屏幕形态"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "coolapk-user-8735cbbbf61a",
+          "title": "JSCHEN小小狐：REDMI Note 18预热：8888mAh / 7英寸OLED",
+          "originalTitle": "",
+          "source": "JSCHEN小小狐",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-12-22",
+          "time": "01:01",
+          "publishedAt": "2026-12-22T01:01:26.000Z",
+          "url": "https://www.coolapk.com/feed/75738376",
+          "image": "http://image.coolapk.com/feed/2026/1222/09/4702274_088b869d_1283_324_379@1440x1920.jpg",
+          "verdict": "先看",
+          "takeaway": "『REDMI Note 18 预热：8888mAh / 7\" OLED』 黄金续航组合： ◇ 8888mAh 电池 ◇ 45W 有线快充 ◇ 22.5W 有线反充 ◇ 首销赠四年电池保 7 英寸超大屏： ◇ 同档罕有 AMOLED ◇ 120Hz 高刷新率 ◇ 1800nits 峰值亮度 ◇ 小米青山护眼 #今日热点# #REDMINote18# #红米N…",
+          "detail": "『REDMI Note 18 预热：8888mAh / 7\" OLED』 黄金续航组合： ◇ 8888mAh 电池 ◇ 45W 有线快充 ◇ 22.5W 有线反充 ◇ 首销赠四年电池保 7 英寸超大屏： ◇ 同档罕有 AMOLED ◇ 120Hz 高刷新率 ◇ 1800nits 峰值亮度 ◇ 小米青山护眼 #今日热点# #REDMINote18# #红米N…",
+          "keyPoints": [
+            "屏幕形态",
+            "电池 / 充电"
+          ],
+          "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
@@ -240,6 +237,29 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
           "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+        },
+        {
+          "id": "auto-bb3e7a351360",
+          "title": "iPhone 系统功能 / AI 体验相关消息",
+          "originalTitle": "",
+          "source": "9to5Mac",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-22",
+          "time": "18:29",
+          "publishedAt": "2026-12-22T18:29:00.000Z",
+          "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-air0000.jpg?quality=82&strip=all&w=1600",
+          "verdict": "扫一眼",
+          "takeaway": "iPhone 有系统功能或 AI 体验更新，适合关注后续是否影响日常使用。",
+          "detail": "iPhone 系统功能 / AI 体验相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
           "id": "newsnow-aa12c02a3522",
@@ -318,29 +338,6 @@ window.phoneRadarDaily = {
       "hint": "能直接更新到参数库。",
       "items": [
         {
-          "id": "newsnow-0245e118168d",
-          "title": "REDMI Note 18发布：1499元起",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-22",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75747648",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "REDMI Note 18发布：1499元起",
-          "detail": "REDMI Note 18发布：1499元起",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
           "id": "newsnow-f250dbc4e305",
           "title": "REDMI Note 18 Pro系列发布：1799元起",
           "originalTitle": "",
@@ -356,6 +353,29 @@ window.phoneRadarDaily = {
           "verdict": "先看",
           "takeaway": "REDMI Note 18 Pro系列发布：1799元起",
           "detail": "REDMI Note 18 Pro系列发布：1799元起",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "newsnow-0245e118168d",
+          "title": "REDMI Note 18发布：1499元起",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-22",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75747648",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "REDMI Note 18发布：1499元起",
+          "detail": "REDMI Note 18发布：1499元起",
           "keyPoints": [
             "爆料"
           ],

@@ -1,6 +1,126 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-22T15:51:51.621Z",
+  "updatedAt": "2026-12-22T21:26:54.907Z",
   "news": [
+    {
+      "id": "auto-b0f836c62cbc",
+      "title": "Samsung's new Exynos Modem 2700 is good news for the Galaxy S27",
+      "source": "Android Central",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "20:34",
+      "publishedAt": "2026-12-22T20:34:47.000Z",
+      "url": "https://www.androidcentral.com/phones/samsung-galaxy/exynos-modem-2700-announced",
+      "image": "https://cdn.mos.cms.futurecdn.net/RXzJzRvRVNTDrB9JNhLMwL-1920-80.jpg",
+      "summary": "Samsung's new modem could make the Galaxy S27 better.",
+      "tags": [
+        "Samsung",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-1f37b7bed69f",
+      "title": "Xiaomi 18T lineup could expand to three models, including a Pro Max variant",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "20:14",
+      "publishedAt": "2026-12-22T20:14:21.000Z",
+      "url": "https://www.gizmochina.com/2026/12/22/xiaomi-18t-lineup-could-expand-to-three-models-including-a-pro-max-variant/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/xiaomi-s-next-t-series-lineup-reportedly-includes-three-models-instead-of-two-2-300x169.png?x77172",
+      "summary": "All three belong to the Q22 family and are expected to reach global markets, although India may continue to receive only the standard 18T and 18T Pro. The post Xiaomi 18T lineup c…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-76012e1041cd",
+      "title": "Samsung's new Exynos chip pairs faster performance with a cooler design — but its Galaxy S27 debut isn't confirmed",
+      "source": "Android Police",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "19:20",
+      "publishedAt": "2026-12-22T19:20:15.000Z",
+      "url": "https://www.androidpolice.com/samsung-exynos-2700-specs/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-rear-log.JPG",
+      "summary": "The Exynos 2700 might have you rethinking Snapdragons.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-8f21867103f0",
+      "title": "Samsung Galaxy S27 could expand underwater shooting from still photos to 4K video",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "18:58",
+      "publishedAt": "2026-12-22T18:58:45.000Z",
+      "url": "https://www.androidauthority.com/galaxy-s27-expert-raw-underwater-video-recording-3749364/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2018/12/mate-20-pro-underwater-mode-hadlee.jpg",
+      "summary": "The feature might eventually trickle down.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-bb3e7a351360",
+      "title": "iPhone Air 2 is coming, here’s everything we know so far",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "18:29",
+      "publishedAt": "2026-12-22T18:29:00.000Z",
+      "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-air0000.jpg?quality=82&strip=all&w=1600",
+      "summary": "Apple is working on a second-generation iPhone Air, and it could address several key limitations of the current model. Here’s everything we know about the iPhone Air 2, including…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-7e06488b2afc",
+      "title": "Redmi Note 18 Pro and Note 18 launch with up to 9,350mAh battery and 7-inch display",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "16:46",
+      "publishedAt": "2026-12-22T16:46:27.000Z",
+      "url": "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-and-note-18-launch-with-up-to-9350mah-battery-and-7-inch-display/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Redmi-Note-18-Pro-Launch-Specs-Price-300x200.jpg?x77172",
+      "summary": "Redmi is giving buyers two very different reasons to consider its new Note 18 series. The Redmi Note 18 Pro puts durability front and center, with a claimed ability to survive rep…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-2338ab877c7d",
       "title": "Google’s Pixel 11 series is getting a price hike in 2027, but not for everyone",
@@ -362,46 +482,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-e1195f311156",
-      "title": "华为第三款阔直板手机来了，nova 17 View 命名确认",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "10:39",
-      "publishedAt": "2026-12-22T10:39:42.000Z",
-      "url": "https://www.ithome.com/1/045/898.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/75c82c60-39f6-48a3-8c03-7e3cb39a23e1.png",
-      "summary": "IT之家 12 月 22 日消息，今日，华为第三款阔直板手机外观泄露。爆料称新机有望采用三摄 + 长焦方案，并在 1 月上线。 IT之家注意到，时代少年团组合成员贺峻霖今日在微博分享了自己的自拍，直接曝光了新机小尾巴 —— nova 17 View 。 结合华为近期申请注册的“nova View”商标，以及首款阔直板手机 Pura X View 的命名来看…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-3e1b3ed47da3",
-      "title": "竹本青：华为nova首款阔直板真机曝光：横向跑道Deco设计",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-22",
-      "time": "09:50",
-      "publishedAt": "2026-12-22T09:50:04.000Z",
-      "url": "https://www.coolapk.com/feed/75746017",
-      "image": "http://image.coolapk.com/feed/2026/1222/18/4248714_bb50e280_3927_5562_391-livepic@720x720.jpg",
-      "summary": "【华为nova 首款阔直板真机曝光：横向跑道Deco设计】 12月22日，据时代少年团成员宋亚轩最新路透，nova首款阔直板真机正式曝光。该机外观疑似纯白，Deco延续家族式横向跑道设计，后置影像或采用三摄+长焦方案。 此前，博主数码闲聊站曾爆料，华为nova系列阔直板新机2027年1月初登场，提供黑、白、红三种配色，预计沿用Pura X View形态模板…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-007dd78c5bbb",
       "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
       "source": "少数派",
@@ -542,6 +622,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-f250dbc4e305",
+      "title": "REDMI Note 18 Pro系列发布：1799元起",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-22",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75747541",
+      "image": "",
+      "summary": "REDMI Note 18 Pro系列发布：1799元起",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-0245e118168d",
       "title": "REDMI Note 18发布：1499元起",
       "source": "酷安热榜",
@@ -562,21 +662,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-f250dbc4e305",
-      "title": "REDMI Note 18 Pro系列发布：1799元起",
+      "id": "newsnow-3bcd5d1e46ed",
+      "title": "想换手机的心情达到顶峰，想要大续航拍照过得去，下面选哪个呀，求指点[酷币][酷币][酷币]#OPPOFindX8Ultra# #一加16# #iQOO16#",
       "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-22",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75747541",
+      "url": "https://www.coolapk.com/feed/75744856",
       "image": "",
-      "summary": "REDMI Note 18 Pro系列发布：1799元起",
+      "summary": "想换手机的心情达到顶峰，想要大续航拍照过得去，下面选哪个呀，求指点[酷币][酷币][酷币]#OPPOFindX8Ultra# #一加16# #iQOO16#",
       "tags": [
-        "Xiaomi",
+        "OPPO",
         "爆料",
         "NewsNow"
       ]
