@@ -1,60 +1,100 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-22T06:41:48.005Z",
+  "updatedAt": "2026-12-22T15:51:51.621Z",
   "news": [
     {
-      "id": "coolapk-user-fab8e581fb3e",
-      "title": "竹本青：荣耀首款阔折叠更多信息曝光：主打无感折痕",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-22",
-      "time": "06:16",
-      "publishedAt": "2026-12-22T06:16:13.000Z",
-      "url": "https://www.coolapk.com/feed/75742753",
-      "image": "http://image.coolapk.com/feed/2026/1222/14/4248714_750d1e54_0172_345_867@1272x845.jpg",
-      "summary": "【荣耀首款阔折叠更多信息曝光：7开头电池，主打无感折痕】 ● 骁龙8 Elite Gen6处理器 ● 5.5英寸外屏+7.6英寸内屏+无感折痕 ● 7K开头电池+80W有线+66W无线 ● 2亿全焦段影像 12月22日，博主数码闲聊站爆料称，荣耀首款阔折叠手机将于明年春节后发布，主打超平整无感折痕。 此前11月，荣耀CEO李健曾透露，荣耀首款阔折叠手机计划…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-397f48112d4b",
-      "title": "冰火两重天：三星存储部门下半年奖金拿满一个月基本工资，手机部门只有 25%",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
+      "id": "auto-2338ab877c7d",
+      "title": "Google’s Pixel 11 series is getting a price hike in 2027, but not for everyone",
+      "source": "9to5Google",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-22",
-      "time": "06:04",
-      "publishedAt": "2026-12-22T06:04:54.000Z",
-      "url": "https://www.ithome.com/1/045/571.htm",
+      "time": "15:45",
+      "publishedAt": "2026-12-22T15:45:00.000Z",
+      "url": "https://9to5google.com/2026/12/22/googles-pixel-11-series-is-getting-a-price-hike-in-2027-but-not-for-everyone/",
       "image": "",
-      "summary": "IT之家 12 月 22 日消息，据韩国《中央日报》今天（22 日）下午报道，三星电子下半年绩效奖金现已揭晓，半导体和手机业务一喜一忧。受益于存储芯片市场空前繁荣，存储事业部 再次拿满一个月基本工资的奖金 ，手机事业部则因芯片涨价、盈利能力下滑，奖金 较上半年减半 。 当地时间 22 日，三星电子在内网公布下半年目标达成奖励金发放比例，奖金定于 24 日发…",
+      "summary": "While it won’t be global, at least for now, Google’s Pixel 11 series will be getting a price hike to start the new year. more…",
       "tags": [
-        "Samsung",
+        "Pixel",
         "爆料",
         "自动抓取"
       ]
     },
     {
-      "id": "auto-6d7fac5d4b06",
-      "title": "小米 18T 标准版手机入网，有望首发联发科天玑 8600 芯片",
+      "id": "auto-1dc97b7ef91d",
+      "title": "苹果教你如何保养 iPhone Duo：别撕内屏自带膜",
       "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "15:27",
+      "publishedAt": "2026-12-22T15:27:38.000Z",
+      "url": "https://www.ithome.com/1/045/989.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/1fdd293d-c333-4d36-b35d-29581701eada.png",
+      "summary": "IT之家 12 月 22 日消息，苹果近日在官网更新支持文档，向用户介绍 iPhone Duo 折叠屏手机的保养方法，其中给了不少内屏和铰链的保养建议。 IT之家附该文档核心内容如下： 如何让 iPhone Duo 保持清洁 如果您的 iPhone Duo 沾上了液体或沙子、砂砾等颗粒物，请用柔软、不起毛的布（如干净的 Apple 抛光布）将其擦掉。尽可能…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-873d789d8f18",
+      "title": "Pixel 10 is down to its lowest price ever, $499 – even less than Pixel 10a",
+      "source": "9to5Google",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "15:15",
+      "publishedAt": "2026-12-22T15:15:00.000Z",
+      "url": "https://9to5google.com/2026/12/22/pixel-10-lowest-price-ever/",
+      "image": "",
+      "summary": "Last year’s phone is almost always a better deal, and a new discount on the base Pixel 10 brings the device down to just $499, beating out even the price of Pixel 10a. more…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-eea48a49a4e4",
+      "title": "HUAWEI Pura X Max hands-on: Have Samsung and Apple caught up?",
+      "source": "Android Authority",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "14:42",
+      "publishedAt": "2026-12-22T14:42:12.000Z",
+      "url": "https://www.androidauthority.com/huawei-pura-x-max-preview-hands-on-impressions-3747288/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Huawei-Pura-X-Max-stood-on-table.jpg",
+      "summary": "HUAWEI's wide foldable has a great hinge and a strong camera setup, but it might not be enough this time.",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-37b45a54adf2",
+      "title": "Redmi Note 18 Pro Max launches with 10,080mAh battery and Dimensity 7550-Ultra",
+      "source": "Gizmochina",
       "brand": "Xiaomi",
       "model": "Xiaomi 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-22",
-      "time": "05:46",
-      "publishedAt": "2026-12-22T05:46:18.000Z",
-      "url": "https://www.ithome.com/1/045/565.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/35828816-90f5-47d0-9800-ea7091a477ce.png?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 22 日消息，数码博主 @数码闲聊站 今天（12 月 22 日）发布微博， 称小米 18T 标准版（型号 M299EA）手机入网，并表示海外备案新增了小米 18T Pro Max 手机。 IT之家查询公开资料，小米 18T 标准版内部代号为 Q22，共有 M299EA（国行）、27022PT99G（国际版）以及 27022PT99I（印…",
+      "time": "14:35",
+      "publishedAt": "2026-12-22T14:35:30.000Z",
+      "url": "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-max-launches-with-10080mah-battery-and-dimensity-7550-ultra/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Redmi-Note-18-Pro-Max-Colors-300x200.jpg?x77172",
+      "summary": "The Redmi Note 18 Pro Max is the company’s first Pro Max in China, and it comes with a 10,080mAh battery to justify its name. The device also comes with a 6.83-inch AMOLED display…",
       "tags": [
         "Xiaomi",
         "爆料",
@@ -62,19 +102,259 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-597f8ce2b583",
-      "title": "最高法：依法规制校园周边“隐形网吧”、练歌房",
-      "source": "IT之家",
+      "id": "auto-d3fd675675ad",
+      "title": "Google Pixel 10 drops to a record-low $499 on Amazon",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "14:31",
+      "publishedAt": "2026-12-22T14:31:25.000Z",
+      "url": "https://www.androidauthority.com/google-pixel-10-amazon-deal-3749278/",
+      "image": "",
+      "summary": "The Pixel 10 is $300 off in Indigo, undercutting its Black Friday price by more than $90.",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-d715beda2c91",
+      "title": "Samsung's Exynos 2700 is official, and it's promising big upgrades for the Galaxy S27",
+      "source": "Android Central",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "14:27",
+      "publishedAt": "2026-12-22T14:27:54.000Z",
+      "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-exynos-2700-is-official",
+      "image": "https://cdn.mos.cms.futurecdn.net/DqrsnBEQYocnPdSRbPPBeH-1920-80.jpg",
+      "summary": "Samsung is getting serious about fixing Exynos thermal performance.",
+      "tags": [
+        "Samsung",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-ba9bbdad8ad7",
+      "title": "JSCHEN小小狐：我只想给 Turbo 7 标准版道歉[二哈] #一加Turbo7#",
+      "source": "JSCHEN小小狐",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-22",
+      "time": "13:32",
+      "publishedAt": "2026-12-22T13:32:49.000Z",
+      "url": "https://www.coolapk.com/feed/75749614",
+      "image": "",
+      "summary": "我只想给 Turbo 7 标准版道歉[二哈] #一加Turbo7#",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-64d69dfd36e9",
+      "title": "竹本青：我也听见老魏说的那一段了，我以为我听错了[受虐滑稽]，不过这机器确实堆了挺多耐摔属性的，定位已经完全变了，和OPP…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-22",
+      "time": "12:32",
+      "publishedAt": "2026-12-22T12:32:18.000Z",
+      "url": "https://www.coolapk.com/feed/75748557",
+      "image": "",
+      "summary": "我也听见老魏说的那一段了，我以为我听错了[受虐滑稽]，不过这机器确实堆了挺多耐摔属性的，定位已经完全变了，和OPPO的A、vivo Y一样了。之前Note可是「小金刚」，全能属性已经回不来了，哎 #REDMINote18ProMax# #数码日常# // @是橙子不是橘子cz :看了发布会，竟然说229g不重[笑哭]，你不贴膜，你不带壳，是吧？",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "weibo-f29a1377aeaf",
+      "title": "数码闲聊站：REDMI Note18 Pro Max： 省流——性能党可出门右转了，它的核…",
+      "source": "数码闲聊站",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-22",
+      "time": "12:25",
+      "publishedAt": "2026-12-22T12:25:00.000Z",
+      "url": "https://weibo.com/6048569942/Rx9Jd3PJm",
+      "image": "https://tvax2.sinaimg.cn/mw2000/006BlblIgy1ik9f8jykwjj33eo4jk1l1.jpg",
+      "summary": "REDMI Note18 Pro Max： 省流——性能党可出门右转了，它的核心亮点就是万级大电池+硬核抗摔，因此客群很明确，长辈/户外工作者/需要一台耐用备机的人。 一块10080mAh巨容量单电芯电池，5G网络环境+高亮度也能妥妥用一天，即便是冬天低温环境，续航达成率也很高；天玑7550-Ultra GB7单核1108多核3494，玩普通手游还OK。…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "coolapk-user-f4ce6bb47755",
+      "title": "竹本青：#HyperOS4# #REDMINote18ProMax# [呵呵]Pro都只有WiFi5……，全系ufs2.2…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-22",
+      "time": "12:16",
+      "publishedAt": "2026-12-22T12:16:10.000Z",
+      "url": "https://www.coolapk.com/feed/75748292",
+      "image": "",
+      "summary": "#HyperOS4# #REDMINote18ProMax# [呵呵]Pro都只有WiFi5……，全系ufs2.2，最高Z轴马达 另外我比较好奇，为什么标准版是单频GPS+双频北斗，Pro系列全变成单频GPS+单频北斗了，是官方参数写错了还是怎么回事",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-e010f117c34c",
+      "title": "iPhone 18 camera changes intended to cut costs, says leaker",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "12:15",
+      "publishedAt": "2026-12-22T12:15:11.000Z",
+      "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?w=1600",
+      "summary": "Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protruding directly from the back of the…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-4795570fa29f",
+      "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+      "source": "爱范儿",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "12:13",
+      "publishedAt": "2026-12-22T12:13:36.000Z",
+      "url": "https://www.ifanr.com/1703729?utm_source=rss&utm_medium=rss&utm_campaign",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/7M300842-scaled.jpg",
+      "summary": "在减法中做加法",
+      "tags": [
+        "Xiaomi",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2022b3041c3a",
+      "title": "Honor Magic9 Pro Max makes Middle East and Africa debut with dual 200MP cameras",
+      "source": "Gizmochina",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "11:56",
+      "publishedAt": "2026-12-22T11:56:32.000Z",
+      "url": "https://www.gizmochina.com/2026/12/22/honor-magic9-pro-max-middle-east-africa-launch/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/honor-magic9-pro-max-burj-khalifa-300x169.jpg?x77172",
+      "summary": "The flagship was unveiled in Abu Dhabi, with pre-orders opening in the UAE and regional markets starting at AED 4,499. Honor has given the Magic9 Pro Max its Middle East and Afric…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-84b135796266",
+      "title": "竹本青：REDMI推出「砸核桃」到店活动，免费领取三只松鼠坚果",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-22",
+      "time": "11:41",
+      "publishedAt": "2026-12-22T11:41:38.000Z",
+      "url": "https://www.coolapk.com/feed/75747717",
+      "image": "http://image.coolapk.com/feed/2026/1222/19/4248714_2b740059_9697_2673_389@3200x1800.jpg",
+      "summary": "【REDMI 推出「砸核桃」到店活动，可免费领取三只松鼠坚果】 12月22日，小米高管魏思琪宣布REDMI Note18系列推出“坚不可摧挑战”到店活动。 据她介绍，明日起至12月30日，用户前往全国4000家小米之家参与手机砸核桃，即可免费领取三只松鼠坚果。（限量12万份） #今日热点# #数码日常# #HyperOS4#",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "weibo-887c6b2987be",
+      "title": "数码闲聊站：REDMI Note18 Pro Max，这价格感觉怎么样？ 8GB+128G…",
+      "source": "数码闲聊站",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-22",
+      "time": "11:37",
+      "publishedAt": "2026-12-22T11:37:01.000Z",
+      "url": "https://weibo.com/6048569942/Rx9pJpks3",
+      "image": "",
+      "summary": "REDMI Note18 Pro Max，这价格感觉怎么样？ 8GB+128GB —— 2099元/补贴价1784元 8GB+256GB —— 2399元/补贴价1954元 8GB+512GB —— 2899元/补贴价2379元 REDMI Note18 Pro，这价格感觉怎么样？ 8GB+128GB —— 1799元/补贴价1529元 8GB+256GB…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "coolapk-user-b339d13d996b",
+      "title": "竹本青：【REDMI Note 18系列 正式发布：三杯可选，首销1499元起】 ● Note 18（骁龙4 Gen4）…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-22",
+      "time": "11:34",
+      "publishedAt": "2026-12-22T11:34:41.000Z",
+      "url": "https://www.coolapk.com/feed/75747611",
+      "image": "http://image.coolapk.com/feed/2026/1222/19/4248714_f9fb5d33_9315_5273_140@1819x4558.jpg",
+      "summary": "【REDMI Note 18系列 正式发布：三杯可选，首销1499元起】 ● Note 18（骁龙4 Gen4） 6GB+128GB —— 1499元 6GB+256GB —— 1699元 8GB+256GB —— 1899元 ● Note 18 Pro（天玑7300e-Ultra） 8GB+128GB —— 1799元 8GB+256GB —— 1999…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-a71d00dd3ddd",
+      "title": "New Motorola phone hits FCC, and it could pick up where Edge 2026 left off",
+      "source": "Android Authority",
       "brand": "行业",
       "model": "智能手机市场",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-22",
-      "time": "05:28",
-      "publishedAt": "2026-12-22T05:28:05.000Z",
-      "url": "https://www.ithome.com/1/045/563.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e14d4902-9a68-41b2-b6a7-ce4ea6a66a93.jpg",
-      "summary": "IT之家 12 月 22 日消息，据中国之声今日报道，最高人民法院近日发布典型案例，依法规制校园周边“隐形网吧”、练歌房，强调经营者未尽到保护未成年人的主体责任，要承担法律后果。 文具店向学生提供手机寄存及 WiFi 服务，被提起公益诉讼 最高法发布的典型案例中，某中学周边部分商户以“手机寄存”“按小时租机”为名，向在校学生提供手机保管及有偿 WiFi 上…",
+      "time": "11:23",
+      "publishedAt": "2026-12-22T11:23:08.000Z",
+      "url": "https://www.androidauthority.com/new-motorola-phone-fcc-edge-2027-3749143/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Motorola-Moto-Edge-2026-rear-angle.jpg",
+      "summary": "On the hunt for an upper mid-range Moto phone? This one might be for you.",
       "tags": [
         "行业",
         "爆料",
@@ -82,23 +362,103 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-81e199a67f23",
-      "title": "竹本青：消息称小米18T标准版入网：无N79频段",
+      "id": "auto-e1195f311156",
+      "title": "华为第三款阔直板手机来了，nova 17 View 命名确认",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "10:39",
+      "publishedAt": "2026-12-22T10:39:42.000Z",
+      "url": "https://www.ithome.com/1/045/898.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/75c82c60-39f6-48a3-8c03-7e3cb39a23e1.png",
+      "summary": "IT之家 12 月 22 日消息，今日，华为第三款阔直板手机外观泄露。爆料称新机有望采用三摄 + 长焦方案，并在 1 月上线。 IT之家注意到，时代少年团组合成员贺峻霖今日在微博分享了自己的自拍，直接曝光了新机小尾巴 —— nova 17 View 。 结合华为近期申请注册的“nova View”商标，以及首款阔直板手机 Pura X View 的命名来看…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-3e1b3ed47da3",
+      "title": "竹本青：华为nova首款阔直板真机曝光：横向跑道Deco设计",
       "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
       "type": "爆料",
       "trust": "高可信爆料",
       "date": "2026-12-22",
-      "time": "04:24",
-      "publishedAt": "2026-12-22T04:24:55.000Z",
-      "url": "https://www.coolapk.com/feed/75741305",
-      "image": "http://image.coolapk.com/feed/2026/1222/12/4248714_3b1c2ddb_3492_4628_51@1271x1606.jpg",
-      "summary": "【消息称小米18T 标准版入网：无N79频段】 12月22日，博主数码闲聊站爆料，小米18T 标准版已完成入网，型号为M299EA，不支持N79 5G 频段。 今年6月，小米17T 系列发布，标准版（天玑8500 Ultra）首销2999元起，Pro版（天玑9500）首销3999元起，全系均搭载徕卡5X潜望长焦。 #今日热点# #数码日常# #HyperO…",
+      "time": "09:50",
+      "publishedAt": "2026-12-22T09:50:04.000Z",
+      "url": "https://www.coolapk.com/feed/75746017",
+      "image": "http://image.coolapk.com/feed/2026/1222/18/4248714_bb50e280_3927_5562_391-livepic@720x720.jpg",
+      "summary": "【华为nova 首款阔直板真机曝光：横向跑道Deco设计】 12月22日，据时代少年团成员宋亚轩最新路透，nova首款阔直板真机正式曝光。该机外观疑似纯白，Deco延续家族式横向跑道设计，后置影像或采用三摄+长焦方案。 此前，博主数码闲聊站曾爆料，华为nova系列阔直板新机2027年1月初登场，提供黑、白、红三种配色，预计沿用Pura X View形态模板…",
       "tags": [
-        "Xiaomi",
+        "Huawei",
         "爆料",
         "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-007dd78c5bbb",
+      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+      "source": "少数派",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "09:03",
+      "publishedAt": "2026-12-22T09:03:00.000Z",
+      "url": "https://sspai.com/post/121233",
+      "image": "",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...",
+      "tags": [
+        "iPhone",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-a46100c82973",
+      "title": "Exynos Modem 2700 revealed, and it could bring big satellite upgrades for some Galaxy S27 phones",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-22",
+      "time": "08:31",
+      "publishedAt": "2026-12-22T08:31:10.000Z",
+      "url": "https://www.androidauthority.com/samsung-exynos-modem-2700-3749078/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Samsung-Exynos-Modem-2700-official.jpg",
+      "summary": "Expect 5G and LTE over satellite, as well as a smaller design that opens the door to larger batteries.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "weibo-484e8f49d0c7",
+      "title": "数码闲聊站：独家信息：7\"2K+185Hz LTPS大直屏，新一代旗舰级发光材料，全屏亮度…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-22",
+      "time": "07:42",
+      "publishedAt": "2026-12-22T07:42:00.000Z",
+      "url": "https://weibo.com/6048569942/Rx7Sl92LO",
+      "image": "",
+      "summary": "独家信息，7\"2K+185Hz LTPS大直屏，新一代旗舰级发光材料，全屏亮度貌似也干到了1000nit，支持1nit低亮度，支持全DC调光，子系性能线即将上线的新屏，除了没有LIPO四等边，其它规格还不错吧",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
       ]
     },
     {
@@ -117,106 +477,6 @@ window.phoneRadarAuto = {
       "summary": "Samsung's latest flagship processor has a new plan to tackle the heat.",
       "tags": [
         "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-058ecfed3998",
-      "title": "竹本青：IDC：2026 Q3全球手持智能相机出货量同比增长55%",
-      "source": "竹本青",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-22",
-      "time": "04:00",
-      "publishedAt": "2026-12-22T04:00:46.000Z",
-      "url": "https://www.coolapk.com/feed/75740960",
-      "image": "http://image.coolapk.com/feed/2026/1222/12/4248714_8c9247d7_2045_7532_367@995x399.png",
-      "summary": "【IDC：2026 Q3全球手持智能相机出货量同比增长55%，销售额同比增长71%】 12月22日，据IDC中国最新发布的报告显示，2026年第3季度全球手持智能相机市场出货量接近673万台，同比增长55%，销售额超过210亿元人民币，同比增长71%。 当前市场呈现三大特征：市场仍旧处于高速发展阶段，但不同子市场出现分化；国内厂商已经占据手持智能相机市场的…",
-      "tags": [
-        "行业",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-6f4f1858d35e",
-      "title": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "03:41",
-      "publishedAt": "2026-12-22T03:41:54.000Z",
-      "url": "https://www.ithome.com/1/045/542.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ad136a37-3201-4d95-a31e-e6db62f0489b.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。 作为三星第二代 2nm 移动处理器，Exynos 2700 相较于 Galaxy S26 搭载的 Exynos 2600，在 CPU、GPU 和 NPU 性能方面均有所提升，能效表现也有显著改善。 Exynos…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-de8c5cfce488",
-      "title": "基于 seL4 微内核与摩托罗拉硬件，99 美元 Violet phone 发布",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "03:37",
-      "publishedAt": "2026-12-22T03:37:24.000Z",
-      "url": "https://www.ithome.com/1/045/541.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/48222a21-82c9-482f-a7ae-4ad1bf3dc810.png",
-      "summary": "IT之家 12 月 22 日消息，Violet 近日发布了定价 99 美元 （IT之家注：现汇率约合 664.5 元人民币） 的 Violet phone 智能手机。该设备并未选择包括 Linux 在内的任何一种相对主流的移动端操作系统，而是 搭载了基于 seL4 微内核的自有 VioletOS 。 IT之家了解到， seL4 号称世界上全球安全性最高、运…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-27b3a9d3fc69",
-      "title": "竹本青：华为Pura X Max2 阔折叠曝光：N-0.5 Pro旗舰芯",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-22",
-      "time": "02:46",
-      "publishedAt": "2026-12-22T02:46:23.000Z",
-      "url": "https://www.coolapk.com/feed/75739874",
-      "image": "http://image.coolapk.com/feed/2026/1222/10/4248714_904ae350_7581_5517_728@1271x378.jpg",
-      "summary": "【华为Pura X Max2 阔折叠规格曝光：N-0.5 Pro旗舰芯，暂定明年Q2登场】 ▫️N-0.5 Pro旗舰芯 ▫️7.7英寸BOE内屏+5.4英寸外屏 ▫️超平整折痕铰链 ▫️6000mAh±电池 ▫️跑道Deco设计 12月22日，据数码闲聊站最新爆料，华为Pura X Max2 阔折叠手机正在积极测试中，目前暂定2027年第二季度登场。 #…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-5e539369415b",
-      "title": "小米 REDMI Note 18 将配“家族最大”7 英寸 OLED 屏，还有 8888mAh 电池",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "01:31",
-      "publishedAt": "2026-12-22T01:31:19.000Z",
-      "url": "https://www.ithome.com/1/045/460.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/6763e462-fc3e-4849-a4e9-950bd588bc4d.jpg",
-      "summary": "IT之家 12 月 22 日消息，@REDMI红米手机 今天（22 日）上午继续预热新品 REDMI Note 18，这次带来的主要特性是“大屏大电量”： REDMI 最大 7 英寸屏幕、AMOLED 材质 ，以及 同档罕有的 8888mAh 电池 。 预告图显示，这款手机支持 45W 有线快充、22.5W 有线反向充电 ，若四年内电池容量小于 80%，可…",
-      "tags": [
-        "Xiaomi",
         "爆料",
         "自动抓取"
       ]
@@ -282,6 +542,46 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-0245e118168d",
+      "title": "REDMI Note 18发布：1499元起",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-22",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75747648",
+      "image": "",
+      "summary": "REDMI Note 18发布：1499元起",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-f250dbc4e305",
+      "title": "REDMI Note 18 Pro系列发布：1799元起",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-22",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75747541",
+      "image": "",
+      "summary": "REDMI Note 18 Pro系列发布：1799元起",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-a032df8dd9b9",
       "title": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
       "source": "酷安热榜",
@@ -297,26 +597,6 @@ window.phoneRadarAuto = {
       "summary": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
       "tags": [
         "Huawei",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-06621e5c99cf",
-      "title": "刚收了个二手的iphone16promax",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-22",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75725168",
-      "image": "",
-      "summary": "刚收了个二手的iphone16promax",
-      "tags": [
-        "iPhone",
         "爆料",
         "NewsNow"
       ]
@@ -442,26 +722,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "weibo-6f327a6da98f",
-      "title": "数码闲聊站：独家信息：Z系列新机春节后登场，目前看全系切1.5K OLED，最高骁龙8G5…",
-      "source": "数码闲聊站",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-21",
-      "time": "05:40",
-      "publishedAt": "2026-12-21T05:40:00.000Z",
-      "url": "https://weibo.com/6048569942/RwXEk7ebC",
-      "image": "",
-      "summary": "独家信息，Z系列新机春节后登场，目前看全系切1.5K OLED，最高骁龙8G5+内置主动散热风扇；新开有一块6.83\"1.5K超高刷新屏，最高有10000mAh级大电池，定位中端线性能机👖",
-      "tags": [
-        "行业",
-        "爆料",
-        "微博"
-      ]
-    },
-    {
       "id": "auto-1f3ddf90aaa4",
       "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
       "source": "爱范儿",
@@ -479,26 +739,6 @@ window.phoneRadarAuto = {
         "vivo",
         "评测",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "weibo-284fc48cadd5",
-      "title": "数码闲聊站：独家信息：母系骁龙8E6大屏旗舰正常在做，2亿超大底三摄影像，50Mp超广角，…",
-      "source": "数码闲聊站",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-21",
-      "time": "01:05",
-      "publishedAt": "2026-12-21T01:05:33.000Z",
-      "url": "https://weibo.com/6048569942/RwVQVinDE",
-      "image": "",
-      "summary": "独家信息，母系骁龙8E6大屏旗舰正常在做，2亿超大底三摄影像，50Mp超广角，硬件级软硬联名影调，相对大尺寸马达，常规四等边直屏～",
-      "tags": [
-        "行业",
-        "爆料",
-        "微博"
       ]
     }
   ]
