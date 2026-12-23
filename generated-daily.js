@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-22T21:26:54.907Z",
-  "issueDate": "2026-12-22",
-  "issue": "VOL.261222",
+  "updatedAt": "2026-12-23T02:17:37.115Z",
+  "issueDate": "2026-12-23",
+  "issue": "VOL.261223",
   "title": "手机情报日报",
-  "intro": "今日筛出 23 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、1 条参数线索。",
+  "intro": "今日筛出 21 条重点，其中 8 条是重点爆料，包含 4 条 iPhone 相关、0 条官方确认、1 条参数线索。",
   "stats": {
-    "total": 23,
-    "iphone": 8,
+    "total": 21,
+    "iphone": 4,
     "leaks": 8,
     "official": 0,
     "specs": 1
@@ -17,29 +17,6 @@ window.phoneRadarDaily = {
       "title": "重点爆料",
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
-        {
-          "id": "auto-1dc97b7ef91d",
-          "title": "苹果教你如何保养 iPhone Duo：别撕内屏自带膜",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-22",
-          "time": "15:27",
-          "publishedAt": "2026-12-22T15:27:38.000Z",
-          "url": "https://www.ithome.com/1/045/989.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/1fdd293d-c333-4d36-b35d-29581701eada.png",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 22 日消息，苹果近日在官网更新支持文档，向用户介绍 iPhone Duo 折叠屏手机的保养方法，其中给了不少内屏和铰链的保养建议。 IT之家附该文档核心内容如下： 如何让 iPhone Duo 保持清洁 如果您的 iPhone Duo 沾上了液体或沙子、砂砾等颗粒物，请用柔软、不起毛的布（如干净的 Apple 抛光布）将其擦掉。尽可能…",
-          "detail": "IT之家 12 月 22 日消息，苹果近日在官网更新支持文档，向用户介绍 iPhone Duo 折叠屏手机的保养方法，其中给了不少内屏和铰链的保养建议。 IT之家附该文档核心内容如下： 如何让 iPhone Duo 保持清洁 如果您的 iPhone Duo 沾上了液体或沙子、砂砾等颗粒物，请用柔软、不起毛的布（如干净的 Apple 抛光布）将其擦掉。尽可能…",
-          "keyPoints": [
-            "屏幕形态"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
         {
           "id": "auto-e010f117c34c",
           "title": "iPhone 18 影像能力相关消息",
@@ -67,24 +44,93 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-b3389caed305",
-          "title": "iPhone 18 价格 / 成本相关消息",
+          "id": "auto-11095ed02be5",
+          "title": "【IT之家开箱】REDMI Note 18 Pro Max 手机实拍：深沉蓝打底，白渐变赋予灵气",
           "originalTitle": "",
-          "source": "MacRumors",
-          "brand": "iPhone",
+          "source": "IT之家",
+          "brand": "Xiaomi",
           "type": "爆料",
           "trust": "媒体汇总",
-          "date": "2026-12-21",
-          "time": "15:15",
-          "publishedAt": "2026-12-21T15:15:42.000Z",
-          "url": "https://www.macrumors.com/2026/12/21/iphone-18-to-drop-sculpted-glass-back/",
-          "image": "https://images.macrumors.com/article-new/2026/12/iphone-18-dummy-model.jpg",
+          "date": "2026-12-23",
+          "time": "01:35",
+          "publishedAt": "2026-12-23T01:35:04.000Z",
+          "url": "https://www.ithome.com/1/046/053.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/45a9c302-66cc-42b2-8fd5-e6977cd596ff.jpg?x-bce-process=image/resize,w_1200,h_801",
           "verdict": "先看",
-          "takeaway": "iPhone 18 价格 / 成本相关消息。如果涉及订阅、售价或硬件成本，才需要进一步看细节。",
-          "detail": "iPhone 18 价格 / 成本相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "takeaway": "12 月 22 日，主打抗摔长续航的 REDMI Note 系列终于在年底迎来更新，IT之家提前拿到了“超大杯”款 REDMI Note 18 Pro Max，其主打卖点便是搭载了 10000mAh 超大电池，继续发力长续航赛道，追求三天一充的持久体验。先给大家分享一波它的图赏吧。 REDMI Note 18 Pro Max 初上手比较朴素，大尺寸的直板…",
+          "detail": "12 月 22 日，主打抗摔长续航的 REDMI Note 系列终于在年底迎来更新，IT之家提前拿到了“超大杯”款 REDMI Note 18 Pro Max，其主打卖点便是搭载了 10000mAh 超大电池，继续发力长续航赛道，追求三天一充的持久体验。先给大家分享一波它的图赏吧。 REDMI Note 18 Pro Max 初上手比较朴素，大尺寸的直板…",
           "keyPoints": [
-            "成本 / 价格",
-            "爆料来源"
+            "外观 / 配色 / 尺寸",
+            "电池 / 充电"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-629f449ea3a6",
+          "title": "三星 Galaxy S27 系列手机壳渲染图曝光：Pro / Ultra 换用矩形镜头模组",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Samsung",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-23",
+          "time": "01:26",
+          "publishedAt": "2026-12-23T01:26:38.000Z",
+          "url": "https://www.ithome.com/1/046/047.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2c55c35b-cb86-4df4-87bd-01de12fbf21b.jpg?x-bce-process=image/format,f_auto",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 23 日消息，科技媒体 Android Headline 昨日（12 月 22 日）发布博文，分享了一组来自配件厂商 ARMOR-X 的图片， 展示了适用于三星 Galaxy S27 系列旗舰手机的坚固型手机壳产品。 本次曝光的手机壳适用于 Galaxy S27 标准版、Galaxy S27+、Galaxy S27 Pro 以及 Gal…",
+          "detail": "IT之家 12 月 23 日消息，科技媒体 Android Headline 昨日（12 月 22 日）发布博文，分享了一组来自配件厂商 ARMOR-X 的图片， 展示了适用于三星 Galaxy S27 系列旗舰手机的坚固型手机壳产品。 本次曝光的手机壳适用于 Galaxy S27 标准版、Galaxy S27+、Galaxy S27 Pro 以及 Gal…",
+          "keyPoints": [
+            "外观 / 配色 / 尺寸"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-74d882680452",
+          "title": "小米 18T Pro Max 手机曝光：第六代骁龙 8 至尊版芯片，支持 eSIM",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-23",
+          "time": "00:06",
+          "publishedAt": "2026-12-23T00:06:26.000Z",
+          "url": "https://www.ithome.com/1/046/029.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/7ca8356f-0077-4773-8b30-de39150276cb.jpg",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 23 日消息，科技媒体 XiaomiTime 于 12 月 21 日发布博文，报道称小米 18T 系列共有标准版、Pro 版本以及 Pro Max 三个版本， 其内部代号均以 Q22 为前缀，支持 eSIM，会在全球多个国家和地区上市。 IT之家附上原文列出的 3 款机型相关信息如下： 机型 代号 内部 ID 型号 eSIM 小米 18…",
+          "detail": "IT之家 12 月 23 日消息，科技媒体 XiaomiTime 于 12 月 21 日发布博文，报道称小米 18T 系列共有标准版、Pro 版本以及 Pro Max 三个版本， 其内部代号均以 Q22 为前缀，支持 eSIM，会在全球多个国家和地区上市。 IT之家附上原文列出的 3 款机型相关信息如下： 机型 代号 内部 ID 型号 eSIM 小米 18…",
+          "keyPoints": [
+            "芯片 / 性能"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "newsnow-9eacf1e91c1d",
+          "title": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-23",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75733290",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
+          "detail": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
+          "keyPoints": [
+            "屏幕形态"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
@@ -139,72 +185,25 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "newsnow-3bcd5d1e46ed",
-          "title": "想换手机的心情达到顶峰，想要大续航拍照过得去，下面选哪个呀，求指点[酷币][酷币][酷币]#OPPOFindX8Ultra# #一加16# #iQOO16#",
+          "id": "auto-743d12b5bc0e",
+          "title": "摩托罗拉 Moto G68 跑分曝光：高通骁龙 6 Gen 5 芯片，多核较 G67 手机高 60%",
           "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "OPPO",
+          "source": "IT之家",
+          "brand": "行业",
           "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-22",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75744856",
-          "image": "",
+          "trust": "媒体汇总",
+          "date": "2026-12-23",
+          "time": "00:49",
+          "publishedAt": "2026-12-23T00:49:08.000Z",
+          "url": "https://www.ithome.com/1/046/036.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/596fc1d8-bc20-4f9a-9de3-ecbfd606f051.jpg",
           "verdict": "先看",
-          "takeaway": "想换手机的心情达到顶峰，想要大续航拍照过得去，下面选哪个呀，求指点[酷币][酷币][酷币]#OPPOFindX8Ultra# #一加16# #iQOO16#",
-          "detail": "想换手机的心情达到顶峰，想要大续航拍照过得去，下面选哪个呀，求指点[酷币][酷币][酷币]#OPPOFindX8Ultra# #一加16# #iQOO16#",
+          "takeaway": "IT之家 12 月 23 日消息，科技媒体 GSMARENA 昨日（12 月 22 日）发布博文， 报道称摩托罗拉 Moto G68 手机现身 GeekBench 跑分库，6.7.1 单核成绩为 959 分，多核成绩为 2,449 分。 该媒体指出，虽然跑分库页面显示机型为 Moto G67，不过从跑分页面显示的芯片规格来看，应该是伪装后 Moto G68…",
+          "detail": "IT之家 12 月 23 日消息，科技媒体 GSMARENA 昨日（12 月 22 日）发布博文， 报道称摩托罗拉 Moto G68 手机现身 GeekBench 跑分库，6.7.1 单核成绩为 959 分，多核成绩为 2,449 分。 该媒体指出，虽然跑分库页面显示机型为 Moto G67，不过从跑分页面显示的芯片规格来看，应该是伪装后 Moto G68…",
           "keyPoints": [
-            "电池 / 充电"
+            "芯片 / 性能"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "newsnow-a032df8dd9b9",
-          "title": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-22",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75733290",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
-          "detail": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
-          "keyPoints": [
-            "屏幕形态"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "coolapk-user-8735cbbbf61a",
-          "title": "JSCHEN小小狐：REDMI Note 18预热：8888mAh / 7英寸OLED",
-          "originalTitle": "",
-          "source": "JSCHEN小小狐",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-22",
-          "time": "01:01",
-          "publishedAt": "2026-12-22T01:01:26.000Z",
-          "url": "https://www.coolapk.com/feed/75738376",
-          "image": "http://image.coolapk.com/feed/2026/1222/09/4702274_088b869d_1283_324_379@1440x1920.jpg",
-          "verdict": "先看",
-          "takeaway": "『REDMI Note 18 预热：8888mAh / 7\" OLED』 黄金续航组合： ◇ 8888mAh 电池 ◇ 45W 有线快充 ◇ 22.5W 有线反充 ◇ 首销赠四年电池保 7 英寸超大屏： ◇ 同档罕有 AMOLED ◇ 120Hz 高刷新率 ◇ 1800nits 峰值亮度 ◇ 小米青山护眼 #今日热点# #REDMINote18# #红米N…",
-          "detail": "『REDMI Note 18 预热：8888mAh / 7\" OLED』 黄金续航组合： ◇ 8888mAh 电池 ◇ 45W 有线快充 ◇ 22.5W 有线反充 ◇ 首销赠四年电池保 7 英寸超大屏： ◇ 同档罕有 AMOLED ◇ 120Hz 高刷新率 ◇ 1800nits 峰值亮度 ◇ 小米青山护眼 #今日热点# #REDMINote18# #红米N…",
-          "keyPoints": [
-            "屏幕形态",
-            "电池 / 充电"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
@@ -239,6 +238,29 @@ window.phoneRadarDaily = {
           "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
         },
         {
+          "id": "newsnow-803fb2a82ba7",
+          "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+          "originalTitle": "",
+          "source": "少数派热榜",
+          "brand": "iPhone",
+          "type": "评测",
+          "trust": "媒体汇总",
+          "date": "2026-12-23",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://sspai.com/post/119798",
+          "image": "",
+          "verdict": "扫一眼",
+          "takeaway": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+          "detail": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+          "keyPoints": [
+            "评测"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
           "id": "auto-bb3e7a351360",
           "title": "iPhone 系统功能 / AI 体验相关消息",
           "originalTitle": "",
@@ -260,75 +282,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "newsnow-aa12c02a3522",
-          "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-          "originalTitle": "",
-          "source": "少数派热榜",
-          "brand": "iPhone",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-22",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://sspai.com/post/119798",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-          "detail": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-c85b9bd2829a",
-          "title": "iPhone 外观设计线索曝光",
-          "originalTitle": "",
-          "source": "9to5Mac",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-21",
-          "time": "21:11",
-          "publishedAt": "2026-12-21T21:11:27.000Z",
-          "url": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/",
-          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/07/Twitter-X-App-Store.jpg?quality=82&strip=all&w=1600",
-          "verdict": "扫一眼",
-          "takeaway": "iPhone 外观设计线索曝光。重点看外观、颜色、尺寸是否和上一代有明显变化。",
-          "detail": "iPhone 外观设计线索曝光。这类内容主要看外观设计、按键布局、相机模组和尺寸变化，后续最好等更多渲染图或保护壳线索互相验证。",
-          "keyPoints": [
-            "外观 / 配色 / 尺寸"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-11667d244f43",
-          "title": "iPhone 影像能力相关消息",
-          "originalTitle": "",
-          "source": "9to5Mac",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-21",
-          "time": "15:25",
-          "publishedAt": "2026-12-21T15:25:54.000Z",
-          "url": "https://9to5mac.com/2026/12/21/the-hardware-and-software-reasons-for-photographers-to-choose-iphone-over-android/",
-          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/The-hardware-and-software-reasons-for-photographers-to-choose-iPhone-over-Android.jpeg?quality=82&strip=all&w=1400",
-          "verdict": "扫一眼",
-          "takeaway": "iPhone 影像能力相关宣传或案例，主要看是否透露拍摄能力变化。",
-          "detail": "iPhone 影像能力相关消息。重点看影像功能是否和新机硬件有关，如果只是拍摄案例或营销内容，参考价值会低一些。",
-          "keyPoints": [
-            "影像硬件"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响拍照体验，买旗舰机时值得关注。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -338,21 +291,44 @@ window.phoneRadarDaily = {
       "hint": "能直接更新到参数库。",
       "items": [
         {
-          "id": "newsnow-f250dbc4e305",
-          "title": "REDMI Note 18 Pro系列发布：1799元起",
+          "id": "auto-95ba0ee31b80",
+          "title": "Galaxy S27 系列手机首发：三星录音机应用再进化，可听懂“抢话”",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Samsung",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-22",
+          "time": "23:42",
+          "publishedAt": "2026-12-22T23:42:00.000Z",
+          "url": "https://www.ithome.com/1/046/021.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ddb4c339-c0c1-40cc-8aee-24de5625b3c7.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 23 日消息，科技媒体 SammyGuru 昨日（12 月 22 日）发布博文，分析最新版三星录音机（Voice Recorder）应用， 发现三星酝酿名为“重叠说话人分离”的转录功能，有望在 Galaxy S27 系列手机上首发。 IT之家援引博文介绍，多人同时说话场景下，转录文本常常混作一团。该功能针对两人同时发言的内容，分别记录为…",
+          "detail": "IT之家 12 月 23 日消息，科技媒体 SammyGuru 昨日（12 月 22 日）发布博文，分析最新版三星录音机（Voice Recorder）应用， 发现三星酝酿名为“重叠说话人分离”的转录功能，有望在 Galaxy S27 系列手机上首发。 IT之家援引博文介绍，多人同时说话场景下，转录文本常常混作一团。该功能针对两人同时发言的内容，分别记录为…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+        },
+        {
+          "id": "newsnow-f1f0820f94db",
+          "title": "REDMI Note 18发布：1499元起",
           "originalTitle": "",
           "source": "酷安热榜",
           "brand": "Xiaomi",
           "type": "爆料",
           "trust": "高关注爆料源",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "time": "",
           "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75747541",
+          "url": "https://www.coolapk.com/feed/75747648",
           "image": "",
           "verdict": "先看",
-          "takeaway": "REDMI Note 18 Pro系列发布：1799元起",
-          "detail": "REDMI Note 18 Pro系列发布：1799元起",
+          "takeaway": "REDMI Note 18发布：1499元起",
+          "detail": "REDMI Note 18发布：1499元起",
           "keyPoints": [
             "爆料"
           ],
@@ -361,21 +337,21 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "newsnow-0245e118168d",
-          "title": "REDMI Note 18发布：1499元起",
+          "id": "newsnow-c9ea7a0fa56e",
+          "title": "REDMI Note 18 Pro系列发布：1799元起",
           "originalTitle": "",
           "source": "酷安热榜",
           "brand": "Xiaomi",
           "type": "爆料",
           "trust": "高关注爆料源",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "time": "",
           "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75747648",
+          "url": "https://www.coolapk.com/feed/75747541",
           "image": "",
           "verdict": "先看",
-          "takeaway": "REDMI Note 18发布：1499元起",
-          "detail": "REDMI Note 18发布：1499元起",
+          "takeaway": "REDMI Note 18 Pro系列发布：1799元起",
+          "detail": "REDMI Note 18 Pro系列发布：1799元起",
           "keyPoints": [
             "爆料"
           ],
@@ -407,27 +383,27 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "coolapk-user-b339d13d996b",
-          "title": "竹本青：【REDMI Note 18系列 正式发布：三杯可选，首销1499元起】 ● Note 18（骁龙4 Gen4）…",
+          "id": "auto-e1ee72d872f6",
+          "title": "Xiaomi 屏幕规格相关消息",
           "originalTitle": "",
-          "source": "竹本青",
+          "source": "Gizmochina",
           "brand": "Xiaomi",
           "type": "爆料",
-          "trust": "高可信爆料",
+          "trust": "媒体汇总",
           "date": "2026-12-22",
-          "time": "11:34",
-          "publishedAt": "2026-12-22T11:34:41.000Z",
-          "url": "https://www.coolapk.com/feed/75747611",
-          "image": "http://image.coolapk.com/feed/2026/1222/19/4248714_f9fb5d33_9315_5273_140@1819x4558.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "【REDMI Note 18系列 正式发布：三杯可选，首销1499元起】 ● Note 18（骁龙4 Gen4） 6GB+128GB —— 1499元 6GB+256GB —— 1699元 8GB+256GB —— 1899元 ● Note 18 Pro（天玑7300e-Ultra） 8GB+128GB —— 1799元 8GB+256GB —— 1999…",
-          "detail": "【REDMI Note 18系列 正式发布：三杯可选，首销1499元起】 ● Note 18（骁龙4 Gen4） 6GB+128GB —— 1499元 6GB+256GB —— 1699元 8GB+256GB —— 1899元 ● Note 18 Pro（天玑7300e-Ultra） 8GB+128GB —— 1799元 8GB+256GB —— 1999…",
+          "time": "21:44",
+          "publishedAt": "2026-12-22T21:44:58.000Z",
+          "url": "https://www.gizmochina.com/2026/12/22/redmi-tv-a-pro-2027-launched-specs-price/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-tv-a-pro-2027-launch-3-300x224.png?x77172",
+          "verdict": "可略过",
+          "takeaway": "Xiaomi 屏幕规格相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "Xiaomi 屏幕规格相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
-            "爆料"
+            "屏幕形态"
           ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "影响手感和显示体验，适合和其他机型对比。",
+          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     },
@@ -467,29 +443,6 @@ window.phoneRadarDaily = {
       "hint": "买前再细看，平时扫一眼即可。",
       "items": [
         {
-          "id": "auto-1f3ddf90aaa4",
-          "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
-          "originalTitle": "",
-          "source": "爱范儿",
-          "brand": "vivo",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-21",
-          "time": "01:43",
-          "publishedAt": "2026-12-21T01:43:41.000Z",
-          "url": "https://www.ifanr.com/1702793?utm_source=rss&utm_medium=rss&utm_campaign",
-          "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-paste-1797817280196-1-scaled.jpg",
-          "verdict": "先看",
-          "takeaway": "给手机装上一盏闪光灯",
-          "detail": "给手机装上一盏闪光灯",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        },
-        {
           "id": "auto-4795570fa29f",
           "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
           "originalTitle": "",
@@ -513,27 +466,27 @@ window.phoneRadarDaily = {
           "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
         },
         {
-          "id": "auto-4b97c1bbacdb",
-          "title": "5000 万新手机将装上「二手内存」，但你先别慌",
+          "id": "newsnow-5fad45b27639",
+          "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
           "originalTitle": "",
-          "source": "爱范儿",
-          "brand": "行业",
+          "source": "少数派热榜",
+          "brand": "vivo",
           "type": "评测",
           "trust": "媒体汇总",
-          "date": "2026-12-21",
-          "time": "07:32",
-          "publishedAt": "2026-12-21T07:32:00.000Z",
-          "url": "https://www.ifanr.com/1702947?utm_source=rss&utm_medium=rss&utm_campaign",
-          "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797836647333-1.png",
-          "verdict": "扫一眼",
-          "takeaway": "新手机，二手内存？",
-          "detail": "新手机，二手内存？",
+          "date": "2026-12-23",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://sspai.com/post/120610",
+          "image": "",
+          "verdict": "可略过",
+          "takeaway": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+          "detail": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
           "keyPoints": [
             "评测"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -542,29 +495,6 @@ window.phoneRadarDaily = {
       "title": "行业趋势",
       "hint": "看方向，不急着当购买依据。",
       "items": [
-        {
-          "id": "coolapk-user-84b135796266",
-          "title": "竹本青：REDMI推出「砸核桃」到店活动，免费领取三只松鼠坚果",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-22",
-          "time": "11:41",
-          "publishedAt": "2026-12-22T11:41:38.000Z",
-          "url": "https://www.coolapk.com/feed/75747717",
-          "image": "http://image.coolapk.com/feed/2026/1222/19/4248714_2b740059_9697_2673_389@3200x1800.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "【REDMI 推出「砸核桃」到店活动，可免费领取三只松鼠坚果】 12月22日，小米高管魏思琪宣布REDMI Note18系列推出“坚不可摧挑战”到店活动。 据她介绍，明日起至12月30日，用户前往全国4000家小米之家参与手机砸核桃，即可免费领取三只松鼠坚果。（限量12万份） #今日热点# #数码日常# #HyperOS4#",
-          "detail": "【REDMI 推出「砸核桃」到店活动，可免费领取三只松鼠坚果】 12月22日，小米高管魏思琪宣布REDMI Note18系列推出“坚不可摧挑战”到店活动。 据她介绍，明日起至12月30日，用户前往全国4000家小米之家参与手机砸核桃，即可免费领取三只松鼠坚果。（限量12万份） #今日热点# #数码日常# #HyperOS4#",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
         {
           "id": "coolapk-user-ba9bbdad8ad7",
           "title": "JSCHEN小小狐：我只想给 Turbo 7 标准版道歉[二哈] #一加Turbo7#",
@@ -585,6 +515,29 @@ window.phoneRadarDaily = {
             "爆料"
           ],
           "confidence": "可信度较高，但仍属于发布前线索。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "auto-670f1eb420ea",
+          "title": "Samsung 相关消息",
+          "originalTitle": "",
+          "source": "Android Authority",
+          "brand": "Samsung",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-22",
+          "time": "21:42",
+          "publishedAt": "2026-12-22T21:42:20.000Z",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-rugged-case-mockups-3749441/",
+          "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-6-hero.jpg",
+          "verdict": "可略过",
+          "takeaway": "Samsung 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "Samsung 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
