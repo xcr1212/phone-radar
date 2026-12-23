@@ -1,15 +1,15 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-23T02:17:37.115Z",
+  "updatedAt": "2026-12-23T11:27:33.650Z",
   "issueDate": "2026-12-23",
   "issue": "VOL.261223",
   "title": "手机情报日报",
-  "intro": "今日筛出 21 条重点，其中 8 条是重点爆料，包含 4 条 iPhone 相关、0 条官方确认、1 条参数线索。",
+  "intro": "今日筛出 14 条重点，其中 8 条是重点爆料，包含 3 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 21,
-    "iphone": 4,
+    "total": 14,
+    "iphone": 3,
     "leaks": 8,
     "official": 0,
-    "specs": 1
+    "specs": 0
   },
   "sections": [
     {
@@ -44,70 +44,48 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-11095ed02be5",
-          "title": "【IT之家开箱】REDMI Note 18 Pro Max 手机实拍：深沉蓝打底，白渐变赋予灵气",
+          "id": "auto-04a521a1b00c",
+          "title": "消息称某厂万级大电池新机暂定 1 月发布：微晶玻璃、金属中框，预计归属 vivo Y 系列",
           "originalTitle": "",
           "source": "IT之家",
-          "brand": "Xiaomi",
+          "brand": "vivo",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-23",
-          "time": "01:35",
-          "publishedAt": "2026-12-23T01:35:04.000Z",
-          "url": "https://www.ithome.com/1/046/053.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/45a9c302-66cc-42b2-8fd5-e6977cd596ff.jpg?x-bce-process=image/resize,w_1200,h_801",
+          "time": "10:22",
+          "publishedAt": "2026-12-23T10:22:56.000Z",
+          "url": "https://www.ithome.com/1/046/459.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/54ec3e28-70d8-44dc-af0b-84dfc4900cf7.png",
           "verdict": "先看",
-          "takeaway": "12 月 22 日，主打抗摔长续航的 REDMI Note 系列终于在年底迎来更新，IT之家提前拿到了“超大杯”款 REDMI Note 18 Pro Max，其主打卖点便是搭载了 10000mAh 超大电池，继续发力长续航赛道，追求三天一充的持久体验。先给大家分享一波它的图赏吧。 REDMI Note 18 Pro Max 初上手比较朴素，大尺寸的直板…",
-          "detail": "12 月 22 日，主打抗摔长续航的 REDMI Note 系列终于在年底迎来更新，IT之家提前拿到了“超大杯”款 REDMI Note 18 Pro Max，其主打卖点便是搭载了 10000mAh 超大电池，继续发力长续航赛道，追求三天一充的持久体验。先给大家分享一波它的图赏吧。 REDMI Note 18 Pro Max 初上手比较朴素，大尺寸的直板…",
+          "takeaway": "IT之家 12 月 23 日消息，博主 @数码闲聊站 今日发文透露，某厂万级大电池新机暂定 1 月发布。该机主打抗摔耐用， 屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框 。 结合评论区讨论及博主的暗示表情来看，新机品牌为 vivo。有网友询问具体归属哪个系列，博主回复称：“如果我说是 Y 系列呢？” 暗示新机归属 vivo Y 序列 。 作为参考，目前…",
+          "detail": "IT之家 12 月 23 日消息，博主 @数码闲聊站 今日发文透露，某厂万级大电池新机暂定 1 月发布。该机主打抗摔耐用， 屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框 。 结合评论区讨论及博主的暗示表情来看，新机品牌为 vivo。有网友询问具体归属哪个系列，博主回复称：“如果我说是 Y 系列呢？” 暗示新机归属 vivo Y 序列 。 作为参考，目前…",
           "keyPoints": [
-            "外观 / 配色 / 尺寸",
-            "电池 / 充电"
+            "屏幕形态",
+            "电池 / 充电",
+            "爆料来源"
           ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-629f449ea3a6",
-          "title": "三星 Galaxy S27 系列手机壳渲染图曝光：Pro / Ultra 换用矩形镜头模组",
+          "id": "auto-cb6d23268c2a",
+          "title": "消息称荣耀 Robot Phone 手机二代也在做，暂定明年 Q2 登场",
           "originalTitle": "",
           "source": "IT之家",
-          "brand": "Samsung",
+          "brand": "HONOR",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-23",
-          "time": "01:26",
-          "publishedAt": "2026-12-23T01:26:38.000Z",
-          "url": "https://www.ithome.com/1/046/047.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2c55c35b-cb86-4df4-87bd-01de12fbf21b.jpg?x-bce-process=image/format,f_auto",
+          "time": "08:16",
+          "publishedAt": "2026-12-23T08:16:10.000Z",
+          "url": "https://www.ithome.com/1/046/353.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/7caf368a-a5db-425b-932a-8f76c7d31149.jpg?x-bce-process=image/format,f_auto",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 23 日消息，科技媒体 Android Headline 昨日（12 月 22 日）发布博文，分享了一组来自配件厂商 ARMOR-X 的图片， 展示了适用于三星 Galaxy S27 系列旗舰手机的坚固型手机壳产品。 本次曝光的手机壳适用于 Galaxy S27 标准版、Galaxy S27+、Galaxy S27 Pro 以及 Gal…",
-          "detail": "IT之家 12 月 23 日消息，科技媒体 Android Headline 昨日（12 月 22 日）发布博文，分享了一组来自配件厂商 ARMOR-X 的图片， 展示了适用于三星 Galaxy S27 系列旗舰手机的坚固型手机壳产品。 本次曝光的手机壳适用于 Galaxy S27 标准版、Galaxy S27+、Galaxy S27 Pro 以及 Gal…",
+          "takeaway": "IT之家 12 月 23 日消息，博主 @旺仔百事通 今日发文透露， 荣耀 Robot Phone 二代也在做 ，暂定明年 Q2 登场。他表示：“这个时间也算是个甜点时间，肯定没有一代那么迟了， 一代的很多痛点也会解决 。” 据IT之家此前报道，今年 8 月 12 日， 全球首款机器人手机 —— 荣耀 Robot Phone 正式发布 ，定价 9,999…",
+          "detail": "IT之家 12 月 23 日消息，博主 @旺仔百事通 今日发文透露， 荣耀 Robot Phone 二代也在做 ，暂定明年 Q2 登场。他表示：“这个时间也算是个甜点时间，肯定没有一代那么迟了， 一代的很多痛点也会解决 。” 据IT之家此前报道，今年 8 月 12 日， 全球首款机器人手机 —— 荣耀 Robot Phone 正式发布 ，定价 9,999…",
           "keyPoints": [
-            "外观 / 配色 / 尺寸"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-74d882680452",
-          "title": "小米 18T Pro Max 手机曝光：第六代骁龙 8 至尊版芯片，支持 eSIM",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-23",
-          "time": "00:06",
-          "publishedAt": "2026-12-23T00:06:26.000Z",
-          "url": "https://www.ithome.com/1/046/029.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/7ca8356f-0077-4773-8b30-de39150276cb.jpg",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 23 日消息，科技媒体 XiaomiTime 于 12 月 21 日发布博文，报道称小米 18T 系列共有标准版、Pro 版本以及 Pro Max 三个版本， 其内部代号均以 Q22 为前缀，支持 eSIM，会在全球多个国家和地区上市。 IT之家附上原文列出的 3 款机型相关信息如下： 机型 代号 内部 ID 型号 eSIM 小米 18…",
-          "detail": "IT之家 12 月 23 日消息，科技媒体 XiaomiTime 于 12 月 21 日发布博文，报道称小米 18T 系列共有标准版、Pro 版本以及 Pro Max 三个版本， 其内部代号均以 Q22 为前缀，支持 eSIM，会在全球多个国家和地区上市。 IT之家附上原文列出的 3 款机型相关信息如下： 机型 代号 内部 ID 型号 eSIM 小米 18…",
-          "keyPoints": [
-            "芯片 / 性能"
+            "爆料来源"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
@@ -185,21 +163,45 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-743d12b5bc0e",
-          "title": "摩托罗拉 Moto G68 跑分曝光：高通骁龙 6 Gen 5 芯片，多核较 G67 手机高 60%",
+          "id": "coolapk-user-4cac39e49a2a",
+          "title": "竹本青：华为星芒刘赫回应“贴镜头膜触发遮盖提示”：看了头疼",
+          "originalTitle": "",
+          "source": "竹本青",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-12-23",
+          "time": "11:23",
+          "publishedAt": "2026-12-23T11:23:51.000Z",
+          "url": "https://www.coolapk.com/feed/75764418",
+          "image": "http://image.coolapk.com/feed/2026/1223/19/4248714_4e846975_5029_2593_151@1272x759.jpg",
+          "verdict": "先看",
+          "takeaway": "【华为星芒刘赫回应“贴镜头膜触发遮盖提示”：看了头疼，不予置评】 12月22日，有用户在社交平台反馈称，华为星芒OSTA O1 Pro手机粘贴镜头膜后，系统持续弹出“遮盖摄像头红枫影像”提示。 对此，星芒品牌总经理刘赫回应：镜头膜...这玩意说真的看了头疼，我只能“不予置评”了。 据悉，手机镜头膜是贴覆在后置摄像头镜片表面的第三方防护配件，价格从几元到几十…",
+          "detail": "【华为星芒刘赫回应“贴镜头膜触发遮盖提示”：看了头疼，不予置评】 12月22日，有用户在社交平台反馈称，华为星芒OSTA O1 Pro手机粘贴镜头膜后，系统持续弹出“遮盖摄像头红枫影像”提示。 对此，星芒品牌总经理刘赫回应：镜头膜...这玩意说真的看了头疼，我只能“不予置评”了。 据悉，手机镜头膜是贴覆在后置摄像头镜片表面的第三方防护配件，价格从几元到几十…",
+          "keyPoints": [
+            "影像硬件",
+            "成本 / 价格"
+          ],
+          "confidence": "可信度较高，但仍属于发布前线索。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-dc7a7c535a3c",
+          "title": "米哈游《Varsapura》改用中文名《雨之城》，首支角色 Vlog“纱雪的一天”发布",
           "originalTitle": "",
           "source": "IT之家",
           "brand": "行业",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-23",
-          "time": "00:49",
-          "publishedAt": "2026-12-23T00:49:08.000Z",
-          "url": "https://www.ithome.com/1/046/036.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/596fc1d8-bc20-4f9a-9de3-ecbfd606f051.jpg",
+          "time": "11:00",
+          "publishedAt": "2026-12-23T11:00:37.000Z",
+          "url": "https://www.ithome.com/1/046/489.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/e3de413b-1f99-44ee-855b-b92ffa5dad88.jpg",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 23 日消息，科技媒体 GSMARENA 昨日（12 月 22 日）发布博文， 报道称摩托罗拉 Moto G68 手机现身 GeekBench 跑分库，6.7.1 单核成绩为 959 分，多核成绩为 2,449 分。 该媒体指出，虽然跑分库页面显示机型为 Moto G67，不过从跑分页面显示的芯片规格来看，应该是伪装后 Moto G68…",
-          "detail": "IT之家 12 月 23 日消息，科技媒体 GSMARENA 昨日（12 月 22 日）发布博文， 报道称摩托罗拉 Moto G68 手机现身 GeekBench 跑分库，6.7.1 单核成绩为 959 分，多核成绩为 2,449 分。 该媒体指出，虽然跑分库页面显示机型为 Moto G67，不过从跑分页面显示的芯片规格来看，应该是伪装后 Moto G68…",
+          "takeaway": "IT之家 12 月 23 日消息，米哈游与旗下 HoYoverse 联合开发的 UE5 都市开放世界预研产品《雨之城》（此前名称为《Varsapura》）官方账号今日发布了首支角色 Vlog“纱雪的一天”。 12 月 22 日前后，《Varsapura》在国内各平台官方认证账号已陆续更名为“雨之城”，宣告中文名正式确立。 IT之家注：“Varsapura”…",
+          "detail": "IT之家 12 月 23 日消息，米哈游与旗下 HoYoverse 联合开发的 UE5 都市开放世界预研产品《雨之城》（此前名称为《Varsapura》）官方账号今日发布了首支角色 Vlog“纱雪的一天”。 12 月 22 日前后，《Varsapura》在国内各平台官方认证账号已陆续更名为“雨之城”，宣告中文名正式确立。 IT之家注：“Varsapura”…",
           "keyPoints": [
             "芯片 / 性能"
           ],
@@ -214,6 +216,29 @@ window.phoneRadarDaily = {
       "title": "iPhone 重点",
       "hint": "不是硬件爆料，但和 iPhone 体验或路线有关。",
       "items": [
+        {
+          "id": "auto-a6bc2b2ed765",
+          "title": "豆包输入法 iOS 端更新 1.6.12 版，语音输入支持免跳转",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-23",
+          "time": "08:18",
+          "publishedAt": "2026-12-23T08:18:03.000Z",
+          "url": "https://www.ithome.com/1/046/354.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/e9ad6c58-7238-4cbd-ac56-fa1fa023b6a5.jpg?x-bce-process=image/format,f_auto",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 23 日消息，豆包输入法官方昨日宣布，豆包输入法 iOS 端更新， 语音输入支持免跳转 。 开启「免跳转」模式，一次也不用跳转，不用常驻后台，在当前界面就能直接说。 IT之家附使用方法： iPhone 15 及以上机型 ，更新到最新版豆包输入法（目前为 1.6.12），即可开启 开启方式 ：设置 → 语音转文字 → 语音输入模式 → 免…",
+          "detail": "IT之家 12 月 23 日消息，豆包输入法官方昨日宣布，豆包输入法 iOS 端更新， 语音输入支持免跳转 。 开启「免跳转」模式，一次也不用跳转，不用常驻后台，在当前界面就能直接说。 IT之家附使用方法： iPhone 15 及以上机型 ，更新到最新版豆包输入法（目前为 1.6.12），即可开启 开启方式 ：设置 → 语音转文字 → 语音输入模式 → 免…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+        },
         {
           "id": "auto-007dd78c5bbb",
           "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
@@ -236,52 +261,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
           "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        },
-        {
-          "id": "newsnow-803fb2a82ba7",
-          "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-          "originalTitle": "",
-          "source": "少数派热榜",
-          "brand": "iPhone",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-23",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://sspai.com/post/119798",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-          "detail": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-bb3e7a351360",
-          "title": "iPhone 系统功能 / AI 体验相关消息",
-          "originalTitle": "",
-          "source": "9to5Mac",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-22",
-          "time": "18:29",
-          "publishedAt": "2026-12-22T18:29:00.000Z",
-          "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
-          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-air0000.jpg?quality=82&strip=all&w=1600",
-          "verdict": "扫一眼",
-          "takeaway": "iPhone 有系统功能或 AI 体验更新，适合关注后续是否影响日常使用。",
-          "detail": "iPhone 系统功能 / AI 体验相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -290,29 +269,6 @@ window.phoneRadarDaily = {
       "title": "新机与官方发布",
       "hint": "能直接更新到参数库。",
       "items": [
-        {
-          "id": "auto-95ba0ee31b80",
-          "title": "Galaxy S27 系列手机首发：三星录音机应用再进化，可听懂“抢话”",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Samsung",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-22",
-          "time": "23:42",
-          "publishedAt": "2026-12-22T23:42:00.000Z",
-          "url": "https://www.ithome.com/1/046/021.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ddb4c339-c0c1-40cc-8aee-24de5625b3c7.png",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 23 日消息，科技媒体 SammyGuru 昨日（12 月 22 日）发布博文，分析最新版三星录音机（Voice Recorder）应用， 发现三星酝酿名为“重叠说话人分离”的转录功能，有望在 Galaxy S27 系列手机上首发。 IT之家援引博文介绍，多人同时说话场景下，转录文本常常混作一团。该功能针对两人同时发言的内容，分别记录为…",
-          "detail": "IT之家 12 月 23 日消息，科技媒体 SammyGuru 昨日（12 月 22 日）发布博文，分析最新版三星录音机（Voice Recorder）应用， 发现三星酝酿名为“重叠说话人分离”的转录功能，有望在 Galaxy S27 系列手机上首发。 IT之家援引博文介绍，多人同时说话场景下，转录文本常常混作一团。该功能针对两人同时发言的内容，分别记录为…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        },
         {
           "id": "newsnow-f1f0820f94db",
           "title": "REDMI Note 18发布：1499元起",
@@ -358,82 +314,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "coolapk-user-64d69dfd36e9",
-          "title": "竹本青：我也听见老魏说的那一段了，我以为我听错了[受虐滑稽]，不过这机器确实堆了挺多耐摔属性的，定位已经完全变了，和OPP…",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-22",
-          "time": "12:32",
-          "publishedAt": "2026-12-22T12:32:18.000Z",
-          "url": "https://www.coolapk.com/feed/75748557",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "我也听见老魏说的那一段了，我以为我听错了[受虐滑稽]，不过这机器确实堆了挺多耐摔属性的，定位已经完全变了，和OPPO的A、vivo Y一样了。之前Note可是「小金刚」，全能属性已经回不来了，哎 #REDMINote18ProMax# #数码日常# // @是橙子不是橘子cz :看了发布会，竟然说229g不重[笑哭]，你不贴膜，你不带壳，是吧？",
-          "detail": "我也听见老魏说的那一段了，我以为我听错了[受虐滑稽]，不过这机器确实堆了挺多耐摔属性的，定位已经完全变了，和OPPO的A、vivo Y一样了。之前Note可是「小金刚」，全能属性已经回不来了，哎 #REDMINote18ProMax# #数码日常# // @是橙子不是橘子cz :看了发布会，竟然说229g不重[笑哭]，你不贴膜，你不带壳，是吧？",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-e1ee72d872f6",
-          "title": "Xiaomi 屏幕规格相关消息",
-          "originalTitle": "",
-          "source": "Gizmochina",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-22",
-          "time": "21:44",
-          "publishedAt": "2026-12-22T21:44:58.000Z",
-          "url": "https://www.gizmochina.com/2026/12/22/redmi-tv-a-pro-2027-launched-specs-price/",
-          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-tv-a-pro-2027-launch-3-300x224.png?x77172",
-          "verdict": "可略过",
-          "takeaway": "Xiaomi 屏幕规格相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "Xiaomi 屏幕规格相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "屏幕形态"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响手感和显示体验，适合和其他机型对比。",
-          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
-        }
-      ]
-    },
-    {
-      "id": "specs",
-      "title": "参数、跑分、认证",
-      "hint": "适合验证芯片、屏幕、影像和电池。",
-      "items": [
-        {
-          "id": "coolapk-user-f4ce6bb47755",
-          "title": "竹本青：#HyperOS4# #REDMINote18ProMax# [呵呵]Pro都只有WiFi5……，全系ufs2.2…",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-22",
-          "time": "12:16",
-          "publishedAt": "2026-12-22T12:16:10.000Z",
-          "url": "https://www.coolapk.com/feed/75748292",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "#HyperOS4# #REDMINote18ProMax# [呵呵]Pro都只有WiFi5……，全系ufs2.2，最高Z轴马达 另外我比较好奇，为什么标准版是单频GPS+双频北斗，Pro系列全变成单频GPS+单频北斗了，是官方参数写错了还是怎么回事",
-          "detail": "#HyperOS4# #REDMINote18ProMax# [呵呵]Pro都只有WiFi5……，全系ufs2.2，最高Z轴马达 另外我比较好奇，为什么标准版是单频GPS+双频北斗，Pro系列全变成单频GPS+单频北斗了，是官方参数写错了还是怎么回事",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -464,29 +344,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
           "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        },
-        {
-          "id": "newsnow-5fad45b27639",
-          "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "originalTitle": "",
-          "source": "少数派热榜",
-          "brand": "vivo",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-23",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://sspai.com/post/120610",
-          "image": "",
-          "verdict": "可略过",
-          "takeaway": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "detail": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -496,44 +353,21 @@ window.phoneRadarDaily = {
       "hint": "看方向，不急着当购买依据。",
       "items": [
         {
-          "id": "coolapk-user-ba9bbdad8ad7",
-          "title": "JSCHEN小小狐：我只想给 Turbo 7 标准版道歉[二哈] #一加Turbo7#",
+          "id": "newsnow-6bcc0b93a74e",
+          "title": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
           "originalTitle": "",
-          "source": "JSCHEN小小狐",
+          "source": "酷安热榜",
           "brand": "OPPO",
           "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-22",
-          "time": "13:32",
-          "publishedAt": "2026-12-22T13:32:49.000Z",
-          "url": "https://www.coolapk.com/feed/75749614",
+          "trust": "高关注爆料源",
+          "date": "2026-12-23",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75754967",
           "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "我只想给 Turbo 7 标准版道歉[二哈] #一加Turbo7#",
-          "detail": "我只想给 Turbo 7 标准版道歉[二哈] #一加Turbo7#",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-670f1eb420ea",
-          "title": "Samsung 相关消息",
-          "originalTitle": "",
-          "source": "Android Authority",
-          "brand": "Samsung",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-22",
-          "time": "21:42",
-          "publishedAt": "2026-12-22T21:42:20.000Z",
-          "url": "https://www.androidauthority.com/samsung-galaxy-s27-rugged-case-mockups-3749441/",
-          "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-6-hero.jpg",
-          "verdict": "可略过",
-          "takeaway": "Samsung 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "Samsung 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "verdict": "先看",
+          "takeaway": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
+          "detail": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
           "keyPoints": [
             "爆料"
           ],
