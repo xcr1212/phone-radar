@@ -1,6 +1,306 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-23T11:27:33.650Z",
+  "updatedAt": "2026-12-23T18:58:31.154Z",
   "news": [
+    {
+      "id": "auto-cc33899afcb6",
+      "title": "Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape",
+      "source": "9to5Google",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "17:15",
+      "publishedAt": "2026-12-23T17:15:00.000Z",
+      "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/04/oppo-find-n6-2.jpg?quality=82&strip=all&w=1600",
+      "summary": "According to a new leak, Oppo’s Find N7 foldable will be launching globally early next year with its new design in tow. more…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-9adfc69ca6bc",
+      "title": "Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "17:00",
+      "publishedAt": "2026-12-23T17:00:10.000Z",
+      "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/",
+      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Open-large-scaled-feature.jpg",
+      "summary": "Apple has warned iPhone Duo owners that using a screen protector on the inside of the device could damage the folding display. Apple's iPhone User Guide already cautions that a sc…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2adcfddf4116",
+      "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
+      "source": "9to5Google",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "17:00",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
+      "image": "",
+      "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on? Well, after a few months, there’s good, there’s bad, and th…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-5887b57176ab",
+      "title": "Why Apple Scaled Back Its iPhone 20 Pro Redesign",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "16:27",
+      "publishedAt": "2026-12-23T16:27:46.000Z",
+      "url": "https://www.macrumors.com/2026/12/23/why-apple-scaled-back-its-iphone-20-pro-redesign/",
+      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
+      "summary": "Screws may have caused the glass on an early version of the iPhone 20 Pro to crack during assembly, Bloomberg 's Mark Gurman has suggested. On the latest episode of the \"Power On\"…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-3309f8e77f19",
+      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "16:13",
+      "publishedAt": "2026-12-23T16:13:41.000Z",
+      "url": "https://www.ithome.com/1/046/606.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/86c70f44-ae39-41bb-9fa2-54dc78b41935.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“ 听说上面的表情，只有鸿蒙手机才能看到。 ” IT之家注意到，从网页端查看博主的微博确实无法看见这一表情， 不过搭载鸿蒙系统的手机上却可以正常显示 （安卓 / iOS 端也无法正常显示，安卓显示为空白，iO…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e8fd0bea8edf",
+      "title": "Leaker Predicts Backlash Over iPhone 18 Downgrades",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "16:11",
+      "publishedAt": "2026-12-23T16:11:52.000Z",
+      "url": "https://www.macrumors.com/2026/12/23/leaker-predicts-iphone-18-downgrade-backlash/",
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18-dummy-model.jpg",
+      "summary": "Apple is likely to face criticism for several rumored downgrades to the standard iPhone 18 , according to the leaker known as \" Instant Digital .\" iPhone 17 and &zwnj;iPhone 18&zw…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-df56fab5283c",
+      "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "15:59",
+      "publishedAt": "2026-12-23T15:59:03.000Z",
+      "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-home-screen-us-hand.jpg?quality=82&strip=all&w=1600",
+      "summary": "As the year comes to a close, more details about next year’s flagship iPhones are starting to emerge. Here are the latest leaks about iPhone Duo 2 and iPhone 20 Pro. more…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-dd3b36d7b3de",
+      "title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "15:38",
+      "publishedAt": "2026-12-23T15:38:28.000Z",
+      "url": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Setting-the-iPhone-Duo-aside-to-see-how-much-I-miss-it.jpg?quality=82&strip=all&w=1600",
+      "summary": "I’ve said before that the true test of a technology’s value is to live without it for a while. My iPhone Duo isn’t going back to Apple for another couple of weeks, but I decided t…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6dd97f82aed7",
+      "title": "iPhone 20 Pro: Three new features coming next year",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "15:19",
+      "publishedAt": "2026-12-23T15:19:29.000Z",
+      "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&strip=all&w=1600",
+      "summary": "Apple has a big iPhone update reportedly coming next year for the product’s 20th anniversary. Here are three rumored features of the ‘iPhone 20 Pro.’ more…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-58e3127fa738",
+      "title": "iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "14:31",
+      "publishedAt": "2026-12-23T14:31:34.000Z",
+      "url": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/",
+      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-Duo-2-Feature-Mock.jpg",
+      "summary": "Apple is testing a redesigned camera bump for the second-generation iPhone Duo , according to the Chinese leaker known as \" Fixed Focus Digital .\" In a new post on Weibo , Fixed F…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6185ed470fca",
+      "title": "Save $400 on the Galaxy S26 Ultra as it dips below $1,000",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "14:20",
+      "publishedAt": "2026-12-23T14:20:49.000Z",
+      "url": "https://www.androidauthority.com/galaxy-s26-ultra-under-1000-deal-3749720/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/03/Samsung-Galaxy-S26-ultra-standing-hero.jpg",
+      "summary": "Samsung's top flagship phone is 29% off on Amazon, with a built-in Privacy Display and S Pen.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-9cba6e115769",
+      "title": "Nothing 首款 C 系列手机 Phone (4c) 曝光：采用聚碳酸酯机身与 LCD 屏",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "14:14",
+      "publishedAt": "2026-12-23T14:14:04.000Z",
+      "url": "https://www.ithome.com/1/046/585.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/832a05b7-7823-4416-bf0b-eaed9b7528e7.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 23 日消息，Android Headlines 于当地时间 12 月 23 日曝光了 Nothing 旗下首款 C 系列机型 Nothing Phone (4c)。 这是一款面向印度市场的入门级手机，预计于新年期间发布（预计在圣诞节后开启预热，正式发布则定于 12 月下旬至 1 月上旬之间）。 IT之家获悉，C 系列定位比今年推出的…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e6c4508afb81",
+      "title": "华为 nova 17 View 阔直板手机再曝：后置三摄，有望 1 月 5 日发布",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "13:43",
+      "publishedAt": "2026-12-23T13:43:33.000Z",
+      "url": "https://www.ithome.com/1/046/576.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/926f469e-49ff-45ab-9417-5682b6c71008.jpg",
+      "summary": "IT之家 12 月 23 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透视频今日在各大平台流出。视频中华为 nova 17 View 阔直板手机的更多细节曝光。 视频画面中，更多角度展示了这款新机的外观。虽然画质较为模糊， 但依旧可以看到 nova 17 View 采用了后置三摄的影像方案 ，闪光灯左侧疑似为红枫原色摄像头。 据博主 @鹏鹏君驾到 分…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-f5dc5643f02a",
+      "title": "天马微电子：LCD 不会完全退出手机市场，仍将在部分入门级产品中保有市场空间",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "13:41",
+      "publishedAt": "2026-12-23T13:41:30.000Z",
+      "url": "https://www.ithome.com/1/046/575.htm",
+      "image": "",
+      "summary": "IT之家 12 月 23 日消息，天马微电子负责人在接受证券时报记者采访时表示，随着存储等元器件价格上涨，手机整机成本结构发生变化， 屏幕价格差异对整机定价的影响相较过去有所减弱 ，终端厂商也更需要通过显示体验升级来支撑产品售价。 天马微电子判断， LCD 不会完全退出手机市场 ，随着行业回归理性， LCD 仍将在部分入门级产品中保有市场空间 。 关于 O…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2842c6cdf53e",
+      "title": "又一国产手机厂商推出输入法应用：荣耀灰度推送 YOYO 输入法，支持智感握姿功能",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "13:25",
+      "publishedAt": "2026-12-23T13:25:49.000Z",
+      "url": "https://www.ithome.com/1/046/572.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ea86109d-b863-41b2-a28f-c8ebf440fca8.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 23 日消息，继华为、vivo、小米后，又一国产手机厂商推出输入法应用。目前，荣耀已开启 YOYO 输入法的灰度推送。从图标来看， 这款输入法主打的是语音输入功能 。 IT之家也在第一时间上手实测了这款输入法，基础的打字功能完整， 并首发提供了 9 键、26 键、语音键盘三种布局 ，同时键盘底部也有抬高设计。 值得一提的是， 荣耀 YO…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "coolapk-user-4cac39e49a2a",
       "title": "竹本青：华为星芒刘赫回应“贴镜头膜触发遮盖提示”：看了头疼",
@@ -62,46 +362,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-04a521a1b00c",
-      "title": "消息称某厂万级大电池新机暂定 1 月发布：微晶玻璃、金属中框，预计归属 vivo Y 系列",
-      "source": "IT之家",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "10:22",
-      "publishedAt": "2026-12-23T10:22:56.000Z",
-      "url": "https://www.ithome.com/1/046/459.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/54ec3e28-70d8-44dc-af0b-84dfc4900cf7.png",
-      "summary": "IT之家 12 月 23 日消息，博主 @数码闲聊站 今日发文透露，某厂万级大电池新机暂定 1 月发布。该机主打抗摔耐用， 屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框 。 结合评论区讨论及博主的暗示表情来看，新机品牌为 vivo。有网友询问具体归属哪个系列，博主回复称：“如果我说是 Y 系列呢？” 暗示新机归属 vivo Y 序列 。 作为参考，目前…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-28cfd224e2ab",
-      "title": "CounterPoint：印度智能手机出货量将连续两年下滑，2026 年预计同比下降 17%",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "10:00",
-      "publishedAt": "2026-12-23T10:00:17.000Z",
-      "url": "https://www.ithome.com/1/046/444.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/78d7bef0-e474-4d29-bf80-6a10d3fec897.png",
-      "summary": "IT 之家 12 月 23 日消息，据 CounterPoint 今日发布的最新预测，印度智能手机出货量预计将在 2026 年同比下降 17%，并在 2027 年进一步同比下降 4% ，连续两年出现下滑。 报告认为， 内存成本上升将在 2027 年显著改变印度智能手机的价格结构 ，预计当年年初将再次出现涨价潮。 低于 10,000 印度卢比 （IT 之家注…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "weibo-47f0af282d1a",
       "title": "数码闲聊站：咳咳，刚刚又摸到一个万级大电池新机，同样主打抗摔耐用；但在硬件成本上涨的当下，…",
       "source": "数码闲聊站",
@@ -138,46 +398,6 @@ window.phoneRadarAuto = {
       "tags": [
         "Pixel",
         "评测",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-a6bc2b2ed765",
-      "title": "豆包输入法 iOS 端更新 1.6.12 版，语音输入支持免跳转",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "08:18",
-      "publishedAt": "2026-12-23T08:18:03.000Z",
-      "url": "https://www.ithome.com/1/046/354.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e9ad6c58-7238-4cbd-ac56-fa1fa023b6a5.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 23 日消息，豆包输入法官方昨日宣布，豆包输入法 iOS 端更新， 语音输入支持免跳转 。 开启「免跳转」模式，一次也不用跳转，不用常驻后台，在当前界面就能直接说。 IT之家附使用方法： iPhone 15 及以上机型 ，更新到最新版豆包输入法（目前为 1.6.12），即可开启 开启方式 ：设置 → 语音转文字 → 语音输入模式 → 免…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-cb6d23268c2a",
-      "title": "消息称荣耀 Robot Phone 手机二代也在做，暂定明年 Q2 登场",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "08:16",
-      "publishedAt": "2026-12-23T08:16:10.000Z",
-      "url": "https://www.ithome.com/1/046/353.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/7caf368a-a5db-425b-932a-8f76c7d31149.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 23 日消息，博主 @旺仔百事通 今日发文透露， 荣耀 Robot Phone 二代也在做 ，暂定明年 Q2 登场。他表示：“这个时间也算是个甜点时间，肯定没有一代那么迟了， 一代的很多痛点也会解决 。” 据IT之家此前报道，今年 8 月 12 日， 全球首款机器人手机 —— 荣耀 Robot Phone 正式发布 ，定价 9,999…",
-      "tags": [
-        "HONOR",
-        "爆料",
         "自动抓取"
       ]
     },
@@ -239,26 +459,6 @@ window.phoneRadarAuto = {
         "行业",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "coolapk-user-c74e615fee46",
-      "title": "竹本青：REDMI Turbo6 Pro Max 曝光参数汇总：天玑9系处理器",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-23",
-      "time": "03:03",
-      "publishedAt": "2026-12-23T03:03:20.000Z",
-      "url": "https://www.coolapk.com/feed/75756803",
-      "image": "http://image.coolapk.com/feed/2026/1223/11/4248714_abb8b3b8_4998_8177_702@1271x1433.jpg",
-      "summary": "【REDMI Turbo6 Pro Max 曝光参数汇总：天玑9系处理器、2K 185Hz大直屏、2亿双摄影像】 ○ 金属中框+玻纤后盖 ○ 运存8/12/16GB，顶配16+512GB ○ 黑/白/蓝/红色+简约设计 ● 7英寸2K 185Hz LTPS直屏： 新一代发光材料｜无LIPO四等边 全屏1000nits+最低1nit+全DC调光 ● 天玑9次…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -382,26 +582,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-9eacf1e91c1d",
-      "title": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
-      "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-23",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75733290",
-      "image": "",
-      "summary": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-6bcc0b93a74e",
       "title": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
       "source": "酷安热榜",
@@ -422,6 +602,46 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-9eacf1e91c1d",
+      "title": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-23",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75733290",
+      "image": "",
+      "summary": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-2899b09cb651",
+      "title": "大家感觉苹果和安卓，你们更喜欢哪个手机，为什么好多人都说苹果好啊，但是又有人说苹果不好，我主要是听说苹果看视频清晰，安卓很糊，所以想问问哪个好#小米15# #iPhone17ProMax# #酷安夜话#",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-23",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75743021",
+      "image": "",
+      "summary": "大家感觉苹果和安卓，你们更喜欢哪个手机，为什么好多人都说苹果好啊，但是又有人说苹果不好，我主要是听说苹果看视频清晰，安卓很糊，所以想问问哪个好#小米15# #iPhone17ProMax# #酷安夜话#",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-6281b0a29196",
       "title": "明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？",
       "source": "知乎热榜",
@@ -435,6 +655,26 @@ window.phoneRadarAuto = {
       "url": "https://www.zhihu.com/question/2117207175315579434",
       "image": "",
       "summary": "明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？",
+      "tags": [
+        "行业",
+        "市场报告",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-a3f9fd69765a",
+      "title": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
+      "source": "知乎热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "市场报告",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.zhihu.com/question/2118760250358621812",
+      "image": "",
+      "summary": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
       "tags": [
         "行业",
         "市场报告",
@@ -537,26 +777,6 @@ window.phoneRadarAuto = {
       "summary": "All three belong to the Q22 family and are expected to reach global markets, although India may continue to receive only the standard 18T and 18T Pro. The post Xiaomi 18T lineup c…",
       "tags": [
         "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-76012e1041cd",
-      "title": "Samsung's new Exynos chip pairs faster performance with a cooler design — but its Galaxy S27 debut isn't confirmed",
-      "source": "Android Police",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "19:20",
-      "publishedAt": "2026-12-22T19:20:15.000Z",
-      "url": "https://www.androidpolice.com/samsung-exynos-2700-specs/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-rear-log.JPG",
-      "summary": "The Exynos 2700 might have you rethinking Snapdragons.",
-      "tags": [
-        "Samsung",
         "爆料",
         "自动抓取"
       ]
@@ -915,26 +1135,6 @@ window.phoneRadarAuto = {
       "url": "https://www.androidauthority.com/samsung-exynos-modem-2700-3749078/",
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Samsung-Exynos-Modem-2700-official.jpg",
       "summary": "Expect 5G and LTE over satellite, as well as a smaller design that opens the door to larger batteries.",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-9307d1323eb5",
-      "title": "Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings",
-      "source": "Android Authority",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "04:03",
-      "publishedAt": "2026-12-22T04:03:52.000Z",
-      "url": "https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Exynos-2700-Samsung-edited.jpg",
-      "summary": "Samsung's latest flagship processor has a new plan to tackle the heat.",
       "tags": [
         "Samsung",
         "爆料",
