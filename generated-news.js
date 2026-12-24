@@ -1,6 +1,266 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-24T00:19:53.210Z",
+  "updatedAt": "2026-12-24T08:49:59.478Z",
   "news": [
+    {
+      "id": "auto-8ea94f3bb64a",
+      "title": "曝安卓某厂子系阔直板规划有 2K 高刷屏、万级大电池等配置，预计归属小米 REDMI 旗下",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "08:40",
+      "publishedAt": "2026-12-24T08:40:48.000Z",
+      "url": "https://www.ithome.com/1/047/001.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/b6146fa7-9097-43b8-8a0b-be6fd45d91a3.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日发文透露了安卓某厂子系阔直板新机的部分配置信息： 刚刚又摸了一下安卓子系阔直板，目前规划有 0916 系超大马达、1511/1115 系对称式双扬声器、2K 超高刷， 最早一批定版的有万级大电池 ，同时存在定位中端的阔直板， 多价位段安排阔 。 结合评论区讨论、博主暗示表情及过往爆料规律来看， 此次…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-47e10edc69bc",
+      "title": "竹本青：OPPO手机现已支持「支付宝NFC交通卡」",
+      "source": "竹本青",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "08:13",
+      "publishedAt": "2026-12-24T08:13:40.000Z",
+      "url": "https://www.coolapk.com/feed/75778174",
+      "image": "http://image.coolapk.com/feed/2026/1224/16/4248714_406bd228_0018_5384_650@551x1279.jpg",
+      "summary": "【OPPO手机现已支持「支付宝NFC交通卡」，首批覆盖北京、厦门、郑州】 12月24日，支付宝宣布，OPPO手机用户现已支持开通支付宝NFC交通卡，首批支持北京、厦门、郑州三座城市。 其中，北京地区OPPO用户无需开卡费与预充值，开通即可先乘车、后付费，还可领取蚂蚁森林能量；厦门、郑州用户则需开卡预充后随用随充。 开通方式上，用户可通过支付宝出行板块的公交…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-93a4eb5c6fc1",
+      "title": "华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "07:35",
+      "publishedAt": "2026-12-24T07:35:48.000Z",
+      "url": "https://www.ithome.com/1/046/940.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dfbf5d86-7b93-419a-81ba-ca8ab346909f.jpg",
+      "summary": "IT之家 12 月 24 日消息，华为 nova 17 View 已于今日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 IT之家注意到，目前这款新机已现身官网，披露了部分配置信息。页面显示，其将提供红、黑、白三色。其中，白色命名为零度白（其他配色暂不可选择）。 nova 17 View 还会提供 12GB+512GB 版本 （其他规格暂未显示）…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e1befe886217",
+      "title": "消息称某厂 Turbo 新机搭载同档唯一 2K 超大屏、价格或上探 4K 档，预计为小米 REDMI Turbo 6 系列",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "07:32",
+      "publishedAt": "2026-12-24T07:32:46.000Z",
+      "url": "https://www.ithome.com/1/046/938.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c928fee1-a684-4a62-b417-abc471c37064.png",
+      "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日爆料，某厂 Turbo 新机搭载同档唯一 2K 超大屏，内置超万级大电池 + 百瓦快充，后置 2 亿大底主摄，拥有旗舰性能。 该博主补充道：“新机卡在了新一波涨价潮中，成本感觉压不住， 价位段大概率会上探 4K 档 ，冲高预警”。 结合该博主此前的爆料习惯，预计新机为小米 REDMI Turbo 6…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-68ef4201bd59",
+      "title": "竹本青：【OPPO A7 Ultra 正式发布：天玑7400 Max处理器，首销2799元起】 6GB+256GB ——…",
+      "source": "竹本青",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "06:57",
+      "publishedAt": "2026-12-24T06:57:02.000Z",
+      "url": "https://www.coolapk.com/feed/75776975",
+      "image": "http://image.coolapk.com/feed/2026/1224/15/4248714_8423e069_6007_7896_100@2000x3966.jpg",
+      "summary": "【OPPO A7 Ultra 正式发布：天玑7400 Max处理器，首销2799元起】 6GB+256GB —— 2799元 8GB+256GB —— 2999元 12GB+256GB —— 3299元 8GB+512GB —— 3499元 12GB+512GB —— 3699元 核心： ● 6.78\"1.5K 120Hz OLED直屏 ● 天玑7400…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-8414f01e537f",
+      "title": "消息称华为 nova 17 系列杯型大换阵，取消 Ultra 超大杯",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "06:56",
+      "publishedAt": "2026-12-24T06:56:54.000Z",
+      "url": "https://www.ithome.com/1/046/860.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/fc98408b-5ec2-45fd-8eb3-edc7cb4056ef.png",
+      "summary": "IT之家 12 月 24 日消息，华为 nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30 举行，博主 @数码闲聊站 今日曝光新机的部分信息。 据其爆料，华为 nova 17 阔直板搭载 6.39 英寸 LTPS 16:9.5 阔屏 ，后置三摄红枫影像，提供黑、白、红配色，配备金属中框及跑道 Deco，搭载侧边指纹，据称“…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-3426fab39c3d",
+      "title": "JSCHEN小小狐：OPPO A7 Ultra正式发布：首销2799元起",
+      "source": "JSCHEN小小狐",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "06:56",
+      "publishedAt": "2026-12-24T06:56:10.000Z",
+      "url": "https://www.coolapk.com/feed/75776965",
+      "image": "http://image.coolapk.com/feed/2026/1224/15/4702274_562eda7b_6496_7231_680@1080x5875.jpg",
+      "summary": "『OPPO A7 Ultra 正式发布：首销 2799 元起』 6GB + 256GB —— 2799 元（原价 3099） 8GB + 256GB —— 2999 元（原价 3299） 12GB + 256GB —— 3299 元（原价 3599） 8GB + 512GB —— 3499 元（原价 3799） 12GB + 512GB —— 3699 元…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-dc36bdcc539f",
+      "title": "OPPO 用户可在支付宝开通 NFC 交通卡，北京、厦门、郑州首批支持",
+      "source": "IT之家",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "06:31",
+      "publishedAt": "2026-12-24T06:31:08.000Z",
+      "url": "https://www.ithome.com/1/046/820.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/335eb52c-61c1-4a64-969c-e070fe260211.png",
+      "summary": "IT之家 12 月 24 日消息，今天（24 日）下午，支付宝官微宣布：OPPO 用户能在支付宝开通 NFC 交通卡了，北京、厦门、郑州三地率先支持。 北京的 OPPO 手机用户，无需开卡费和预充，开通就能先乘车、后付费，还能领蚂蚁森林能量。 郑州、厦门的 OPPO 手机用户，则在开卡预充后，随用随充。 据IT之家了解，OPPO 用户前往支付宝点击“出行”…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-4f6716ccf67e",
+      "title": "竹本青：消息称华为星芒O1 Pro 销量破3万台，近两周增约1.9万台",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "05:49",
+      "publishedAt": "2026-12-24T05:49:40.000Z",
+      "url": "https://www.coolapk.com/feed/75775932",
+      "image": "http://image.coolapk.com/feed/2026/1224/13/4248714_dd43ca62_1378_9683_306@1272x1581.jpg",
+      "summary": "【消息称华为星芒O1 Pro 销量破3万台，近两周增约1.9万台】 截至2026 W50（12.13）—— 约3.14万 截至2026 W48（11.29） —— 约1.24万 截至2026 W47（11.22） —— 约0.47万 12月24日，据博主「RD观测」分享的数据显示，截至2026年第50周，华为星芒OSTA O1 Pro累计销量约3.14万台…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-60dd6945b7a8",
+      "title": "竹本青：消息称华为nova 17系列取消“Ultra”超大杯",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "05:46",
+      "publishedAt": "2026-12-24T05:46:03.000Z",
+      "url": "https://www.coolapk.com/feed/75775878",
+      "image": "http://image.coolapk.com/feed/2026/1224/13/4248714_9d749f71_1161_9598_28@1271x696.jpg",
+      "summary": "【消息称华为nova17系列取消“Ultra”超大杯】 12月24日，据数码闲聊站爆料，nova 17系列将取消原定位高端的“Ultra”超大杯版本，全新矩阵为：标准版、超能版、阔屏版三款机型，其中阔屏版nova17 View将沿用Pura X View模板。 爆料还显示，华为2027年经典产品线将全面主打“阔”设计语言，形态覆盖阔直板、微阔屏、小阔折、大…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-32e309c21eda",
+      "title": "竹本青：华为nova 17 View开启预约：红/黑/白三色",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "04:10",
+      "publishedAt": "2026-12-24T04:10:40.000Z",
+      "url": "https://www.coolapk.com/feed/75774562",
+      "image": "http://image.coolapk.com/feed/2026/1224/12/4248714_18beb433_5438_5686_525@1440x1440.png",
+      "summary": "【华为nova 17 View开启预约：红/黑/白三色，阔直板手机】 华为终端今天宣布，nova 17系列及全场景新品发布会2027年1月5日举行；nova 17 View开启预订。 官方海报显示，17 View为nova系列首款阔直板手机，共提供红、黑、白三色选择，采用单挖孔阔直屏与横向跑道式三摄模组。 另据数码博主爆料，该机有望首发搭载麒麟9015S芯…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-affc29873b27",
+      "title": "竹本青：【博主称REDMI Turbo6 Pro Max定位冲高，售价将上探至4K档】 12月24日，数码闲聊站再次爆料R…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "02:33",
+      "publishedAt": "2026-12-24T02:33:09.000Z",
+      "url": "https://www.coolapk.com/feed/75772997",
+      "image": "http://image.coolapk.com/feed/2026/1224/10/4248714_d7ef5d6e_9588_2552_102@1272x465.jpg",
+      "summary": "【博主称REDMI Turbo6 Pro Max定位冲高，售价将上探至4K档】 12月24日，数码闲聊站再次爆料REDMI Turbo6 Pro Max配置，并表示受涨价潮与成本压力影响，该机价位段大概率上探至4K元档。 以下为配置爆料汇总： ○ 金属中框+玻纤后盖 ○ 运存8/12/16GB，顶配16+512GB ○ 黑/白/蓝/红色+简约设计 ● 7英…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "weibo-afabd3b9fe81",
+      "title": "数码闲聊站：咳咳，子系Turbo安排同档唯一2K超大屏，超万级大电池+百瓦快充，2亿大底主…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-24",
+      "time": "02:30",
+      "publishedAt": "2026-12-24T02:30:00.000Z",
+      "url": "https://weibo.com/6048569942/RxoGGFXoK",
+      "image": "",
+      "summary": "咳咳，子系Turbo安排同档唯一2K超大屏，超万级大电池+百瓦快充，2亿大底主摄，旗舰性能，外围也没缩水，预定一个「行业最强Turbo」[兔子] 但是！新机卡在了新一波涨价潮中，成本感觉压不住，价位段大概率会上探4K档，冲高预警",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
+      ]
+    },
     {
       "id": "newsnow-1eda58f2d385",
       "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
@@ -42,6 +302,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-b217c8c411e7",
+      "title": "曝REDMI Turbo 6 Pro Max将上探4000元档",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75772961",
+      "image": "",
+      "summary": "曝REDMI Turbo 6 Pro Max将上探4000元档",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-787971ea8a65",
       "title": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
       "source": "酷安热榜",
@@ -62,48 +342,8 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-a71a15f32efa",
-      "title": "移动号码办理esim，领取一年碎屏保，时间截止31号，需要的抓紧。18系列跟duo都可以 #iPhone18Pro# #iPhoneDuo#",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-24",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75758932",
-      "image": "",
-      "summary": "移动号码办理esim，领取一年碎屏保，时间截止31号，需要的抓紧。18系列跟duo都可以 #iPhone18Pro# #iPhoneDuo#",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-a833d5a05ae6",
-      "title": "REDMI Turbo6 Pro Max 曝光参数汇总：天玑9系处理器",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-24",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75756803",
-      "image": "",
-      "summary": "REDMI Turbo6 Pro Max 曝光参数汇总：天玑9系处理器",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-36f692c4e60c",
-      "title": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
+      "id": "newsnow-e4e9b0ce23ce",
+      "title": "家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？",
       "source": "知乎热榜",
       "brand": "行业",
       "model": "智能手机市场",
@@ -112,9 +352,9 @@ window.phoneRadarAuto = {
       "date": "2026-12-24",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2118760250358621812",
+      "url": "https://www.zhihu.com/question/2118777265102251018",
       "image": "",
-      "summary": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
+      "summary": "家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？",
       "tags": [
         "行业",
         "市场报告",
@@ -122,63 +362,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-9b5f9bd48c89",
-      "title": "iPhone Duo 2 leak hints at wider iPhone 18 Pro-style camera deco",
-      "source": "Gizmochina",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
+      "id": "newsnow-667e194ef70a",
+      "title": "月薪 6000，花两个月工资买了一部新手机，没花父母一分钱，却被同事说「虚荣不会过日子」，我错了吗？",
+      "source": "知乎热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "市场报告",
       "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "20:11",
-      "publishedAt": "2026-12-23T20:11:24.000Z",
-      "url": "https://www.gizmochina.com/2026/12/23/iphone-duo-2-leak-hints-at-wider-iphone-18-pro-style-camera-deco/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/iphone-duo-2-camera-island-redesign-300x169.jpg?x77172",
-      "summary": "The larger plateau spans more of the device’s width, mirroring the approach Apple introduced with the iPhone 17 Pro and carried into the 18 Pro models. The post iPhone Duo 2 leak…",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.zhihu.com/question/2117535538064511111",
+      "image": "",
+      "summary": "月薪 6000，花两个月工资买了一部新手机，没花父母一分钱，却被同事说「虚荣不会过日子」，我错了吗？",
       "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-959264914283",
-      "title": "Galaxy S27 spotted on Geekbench with scores nearly matching the S27 Pro",
-      "source": "Gizmochina",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "19:28",
-      "publishedAt": "2026-12-23T19:28:05.000Z",
-      "url": "https://www.gizmochina.com/2026/12/23/galaxy-s27-spotted-on-geekbench-with-scores-nearly-matching-the-s27-pro/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-exynos-2700-geekbench-2-300x169.webp?x77172",
-      "summary": "The unit scored 2,885 points in single-core and 10,745 in multi-core tests. The post Galaxy S27 spotted on Geekbench with scores nearly matching the S27 Pro appeared first on Gizm…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-335395d77ae8",
-      "title": "If you’re recommending Galaxy Z Fold 8 tips to a friend, start with these 12",
-      "source": "SamMobile",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "18:53",
-      "publishedAt": "2026-12-23T18:53:53.000Z",
-      "url": "https://www.sammobile.com/news/samsung-galaxy-z-fold-8-12-tips-for-friends/",
-      "image": "https://www.sammobile.com/wp-content/uploads/2026/08/Screenshot_20260801_162141_One-UI-Home.jpg",
-      "summary": "We’ve published a lot of Galaxy Z Fold 8 tips since Samsung announced the phone in July, and there are now enough of them that the best ones are easy to miss. So we went back thro…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
+        "行业",
+        "市场报告",
+        "NewsNow"
       ]
     },
     {
@@ -257,26 +457,6 @@ window.phoneRadarAuto = {
       "summary": "Screws may have caused the glass on an early version of the iPhone 20 Pro to crack during assembly, Bloomberg 's Mark Gurman has suggested. On the latest episode of the \"Power On\"…",
       "tags": [
         "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-3309f8e77f19",
-      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "16:13",
-      "publishedAt": "2026-12-23T16:13:41.000Z",
-      "url": "https://www.ithome.com/1/046/606.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/86c70f44-ae39-41bb-9fa2-54dc78b41935.png?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“ 听说上面的表情，只有鸿蒙手机才能看到。 ” IT之家注意到，从网页端查看博主的微博确实无法看见这一表情， 不过搭载鸿蒙系统的手机上却可以正常显示 （安卓 / iOS 端也无法正常显示，安卓显示为空白，iO…",
-      "tags": [
-        "Huawei",
         "爆料",
         "自动抓取"
       ]
@@ -402,106 +582,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-9cba6e115769",
-      "title": "Nothing 首款 C 系列手机 Phone (4c) 曝光：采用聚碳酸酯机身与 LCD 屏",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "14:14",
-      "publishedAt": "2026-12-23T14:14:04.000Z",
-      "url": "https://www.ithome.com/1/046/585.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/832a05b7-7823-4416-bf0b-eaed9b7528e7.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 23 日消息，Android Headlines 于当地时间 12 月 23 日曝光了 Nothing 旗下首款 C 系列机型 Nothing Phone (4c)。 这是一款面向印度市场的入门级手机，预计于新年期间发布（预计在圣诞节后开启预热，正式发布则定于 12 月下旬至 1 月上旬之间）。 IT之家获悉，C 系列定位比今年推出的…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-e6c4508afb81",
-      "title": "华为 nova 17 View 阔直板手机再曝：后置三摄，有望 1 月 5 日发布",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "13:43",
-      "publishedAt": "2026-12-23T13:43:33.000Z",
-      "url": "https://www.ithome.com/1/046/576.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/926f469e-49ff-45ab-9417-5682b6c71008.jpg",
-      "summary": "IT之家 12 月 23 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透视频今日在各大平台流出。视频中华为 nova 17 View 阔直板手机的更多细节曝光。 视频画面中，更多角度展示了这款新机的外观。虽然画质较为模糊， 但依旧可以看到 nova 17 View 采用了后置三摄的影像方案 ，闪光灯左侧疑似为红枫原色摄像头。 据博主 @鹏鹏君驾到 分…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-f5dc5643f02a",
-      "title": "天马微电子：LCD 不会完全退出手机市场，仍将在部分入门级产品中保有市场空间",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "13:41",
-      "publishedAt": "2026-12-23T13:41:30.000Z",
-      "url": "https://www.ithome.com/1/046/575.htm",
-      "image": "",
-      "summary": "IT之家 12 月 23 日消息，天马微电子负责人在接受证券时报记者采访时表示，随着存储等元器件价格上涨，手机整机成本结构发生变化， 屏幕价格差异对整机定价的影响相较过去有所减弱 ，终端厂商也更需要通过显示体验升级来支撑产品售价。 天马微电子判断， LCD 不会完全退出手机市场 ，随着行业回归理性， LCD 仍将在部分入门级产品中保有市场空间 。 关于 O…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-2842c6cdf53e",
-      "title": "又一国产手机厂商推出输入法应用：荣耀灰度推送 YOYO 输入法，支持智感握姿功能",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "13:25",
-      "publishedAt": "2026-12-23T13:25:49.000Z",
-      "url": "https://www.ithome.com/1/046/572.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ea86109d-b863-41b2-a28f-c8ebf440fca8.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 23 日消息，继华为、vivo、小米后，又一国产手机厂商推出输入法应用。目前，荣耀已开启 YOYO 输入法的灰度推送。从图标来看， 这款输入法主打的是语音输入功能 。 IT之家也在第一时间上手实测了这款输入法，基础的打字功能完整， 并首发提供了 9 键、26 键、语音键盘三种布局 ，同时键盘底部也有抬高设计。 值得一提的是， 荣耀 YO…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-4cac39e49a2a",
-      "title": "竹本青：华为星芒刘赫回应“贴镜头膜触发遮盖提示”：看了头疼",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-23",
-      "time": "11:23",
-      "publishedAt": "2026-12-23T11:23:51.000Z",
-      "url": "https://www.coolapk.com/feed/75764418",
-      "image": "http://image.coolapk.com/feed/2026/1223/19/4248714_4e846975_5029_2593_151@1272x759.jpg",
-      "summary": "【华为星芒刘赫回应“贴镜头膜触发遮盖提示”：看了头疼，不予置评】 12月22日，有用户在社交平台反馈称，华为星芒OSTA O1 Pro手机粘贴镜头膜后，系统持续弹出“遮盖摄像头红枫影像”提示。 对此，星芒品牌总经理刘赫回应：镜头膜...这玩意说真的看了头疼，我只能“不予置评”了。 据悉，手机镜头膜是贴覆在后置摄像头镜片表面的第三方防护配件，价格从几元到几十…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-8c6209e019c3",
       "title": "vivo could be working on a phone with a massive 15,000mAh battery, 3x that of the Galaxy S26 Ultra",
       "source": "Android Authority",
@@ -515,26 +595,6 @@ window.phoneRadarAuto = {
       "url": "https://www.androidauthority.com/vivo-15000mah-battery-phone-leak-3749587/",
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/vivo-x-fold-6-galaxy-z-fold-8-11-e1791395492360-500w-260h.jpg",
       "summary": "Your power bank could soon have some serious competition.",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-18a4ceb3f1b3",
-      "title": "Samsung Exynos 2700: Everything you need to know",
-      "source": "SamMobile",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "10:05",
-      "publishedAt": "2026-12-23T10:05:11.000Z",
-      "url": "https://www.sammobile.com/news/samsung-exynos-2700-everything-to-know/",
-      "image": "",
-      "summary": "The Exynos 2700 is Samsung’s flagship smartphone system-on-chip (SoC) for 2027. The 2nm processor is expected to power the Galaxy S27, Galaxy S27+, and Galaxy S27 Pro in most coun…",
       "tags": [
         "Samsung",
         "爆料",
@@ -579,46 +639,6 @@ window.phoneRadarAuto = {
         "Pixel",
         "评测",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-9dc71a7fe3c5",
-      "title": "竹本青：vivo S70系列首销情况曝光，同期约S60系列的102%",
-      "source": "竹本青",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-23",
-      "time": "06:33",
-      "publishedAt": "2026-12-23T06:33:47.000Z",
-      "url": "https://www.coolapk.com/feed/75759921",
-      "image": "http://image.coolapk.com/feed/2026/1223/14/4248714_3fc316e1_7625_4533_974@1271x771.jpg",
-      "summary": "【vivo S70系列 首销情况曝光，同期约为S60系列的102%】 12月23日，博主「RD观测」分享第三方统计的vivo S70系列首销情况。以首销当天（约10:00开售）+后两天为标准，市场表现如下： 全系销量 —— 约为S60系列同期的102% S70 —— 内占约50% S70旗舰版 —— 内占约50%。 另据博主数码闲聊站披露，vivo S70…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-35f9ec253bf2",
-      "title": "竹本青：消息称OPPO Reno18系列评估阔直板",
-      "source": "竹本青",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-23",
-      "time": "05:39",
-      "publishedAt": "2026-12-23T05:39:32.000Z",
-      "url": "https://www.coolapk.com/feed/75759137",
-      "image": "http://image.coolapk.com/feed/2026/1223/13/4248714_044943e1_4371_4779_683@1272x325.jpg",
-      "summary": "【消息称OPPO Reno18系列评估阔直板：2亿主摄+潜望镜，前摄方形1:1】 ● 6.35\"16:9 LTPO阔直屏 ● 200Mp云台大底主摄+50Mp潜望长焦 ● 68Mp 1:1方形前摄 据此前爆料，OPPO在2027年规划三款阔直板新机，覆盖天玑9系旗舰、轻薄拍照、年底大迭代三条产品线。 #今日热点# #ColorOS17# #ColorOS1…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
