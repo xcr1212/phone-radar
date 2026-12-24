@@ -1,6 +1,186 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-23T18:58:31.154Z",
+  "updatedAt": "2026-12-24T00:19:53.210Z",
   "news": [
+    {
+      "id": "newsnow-1eda58f2d385",
+      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "source": "少数派热榜",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://sspai.com/post/120610",
+      "image": "",
+      "summary": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "tags": [
+        "vivo",
+        "评测",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-eb916f0b1409",
+      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "source": "少数派热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://sspai.com/post/119798",
+      "image": "",
+      "summary": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "tags": [
+        "iPhone",
+        "评测",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-787971ea8a65",
+      "title": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
+      "source": "酷安热榜",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75754967",
+      "image": "",
+      "summary": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-a71a15f32efa",
+      "title": "移动号码办理esim，领取一年碎屏保，时间截止31号，需要的抓紧。18系列跟duo都可以 #iPhone18Pro# #iPhoneDuo#",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75758932",
+      "image": "",
+      "summary": "移动号码办理esim，领取一年碎屏保，时间截止31号，需要的抓紧。18系列跟duo都可以 #iPhone18Pro# #iPhoneDuo#",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-a833d5a05ae6",
+      "title": "REDMI Turbo6 Pro Max 曝光参数汇总：天玑9系处理器",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75756803",
+      "image": "",
+      "summary": "REDMI Turbo6 Pro Max 曝光参数汇总：天玑9系处理器",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-36f692c4e60c",
+      "title": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
+      "source": "知乎热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "市场报告",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.zhihu.com/question/2118760250358621812",
+      "image": "",
+      "summary": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
+      "tags": [
+        "行业",
+        "市场报告",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "auto-9b5f9bd48c89",
+      "title": "iPhone Duo 2 leak hints at wider iPhone 18 Pro-style camera deco",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "20:11",
+      "publishedAt": "2026-12-23T20:11:24.000Z",
+      "url": "https://www.gizmochina.com/2026/12/23/iphone-duo-2-leak-hints-at-wider-iphone-18-pro-style-camera-deco/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/iphone-duo-2-camera-island-redesign-300x169.jpg?x77172",
+      "summary": "The larger plateau spans more of the device’s width, mirroring the approach Apple introduced with the iPhone 17 Pro and carried into the 18 Pro models. The post iPhone Duo 2 leak…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-959264914283",
+      "title": "Galaxy S27 spotted on Geekbench with scores nearly matching the S27 Pro",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "19:28",
+      "publishedAt": "2026-12-23T19:28:05.000Z",
+      "url": "https://www.gizmochina.com/2026/12/23/galaxy-s27-spotted-on-geekbench-with-scores-nearly-matching-the-s27-pro/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-exynos-2700-geekbench-2-300x169.webp?x77172",
+      "summary": "The unit scored 2,885 points in single-core and 10,745 in multi-core tests. The post Galaxy S27 spotted on Geekbench with scores nearly matching the S27 Pro appeared first on Gizm…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-335395d77ae8",
+      "title": "If you’re recommending Galaxy Z Fold 8 tips to a friend, start with these 12",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "18:53",
+      "publishedAt": "2026-12-23T18:53:53.000Z",
+      "url": "https://www.sammobile.com/news/samsung-galaxy-z-fold-8-12-tips-for-friends/",
+      "image": "https://www.sammobile.com/wp-content/uploads/2026/08/Screenshot_20260801_162141_One-UI-Home.jpg",
+      "summary": "We’ve published a lot of Galaxy Z Fold 8 tips since Samsung announced the phone in July, and there are now enough of them that the best ones are easy to miss. So we went back thro…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-cc33899afcb6",
       "title": "Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape",
@@ -83,7 +263,7 @@ window.phoneRadarAuto = {
     },
     {
       "id": "auto-3309f8e77f19",
-      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情",
+      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情",
       "source": "IT之家",
       "brand": "Huawei",
       "model": "Huawei 相关机型",
@@ -322,26 +502,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-dc7a7c535a3c",
-      "title": "米哈游《Varsapura》改用中文名《雨之城》，首支角色 Vlog“纱雪的一天”发布",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "11:00",
-      "publishedAt": "2026-12-23T11:00:37.000Z",
-      "url": "https://www.ithome.com/1/046/489.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e3de413b-1f99-44ee-855b-b92ffa5dad88.jpg",
-      "summary": "IT之家 12 月 23 日消息，米哈游与旗下 HoYoverse 联合开发的 UE5 都市开放世界预研产品《雨之城》（此前名称为《Varsapura》）官方账号今日发布了首支角色 Vlog“纱雪的一天”。 12 月 22 日前后，《Varsapura》在国内各平台官方认证账号已陆续更名为“雨之城”，宣告中文名正式确立。 IT之家注：“Varsapura”…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-8c6209e019c3",
       "title": "vivo could be working on a phone with a massive 15,000mAh battery, 3x that of the Galaxy S26 Ultra",
       "source": "Android Authority",
@@ -355,6 +515,26 @@ window.phoneRadarAuto = {
       "url": "https://www.androidauthority.com/vivo-15000mah-battery-phone-leak-3749587/",
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/vivo-x-fold-6-galaxy-z-fold-8-11-e1791395492360-500w-260h.jpg",
       "summary": "Your power bank could soon have some serious competition.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-18a4ceb3f1b3",
+      "title": "Samsung Exynos 2700: Everything you need to know",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-23",
+      "time": "10:05",
+      "publishedAt": "2026-12-23T10:05:11.000Z",
+      "url": "https://www.sammobile.com/news/samsung-exynos-2700-everything-to-know/",
+      "image": "",
+      "summary": "The Exynos 2700 is Samsung’s flagship smartphone system-on-chip (SoC) for 2027. The 2nm processor is expected to power the Galaxy S27, Galaxy S27+, and Galaxy S27 Pro in most coun…",
       "tags": [
         "Samsung",
         "爆料",
@@ -499,666 +679,6 @@ window.phoneRadarAuto = {
         "Xiaomi",
         "评测",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "newsnow-5fad45b27639",
-      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-      "source": "少数派热榜",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://sspai.com/post/120610",
-      "image": "",
-      "summary": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-      "tags": [
-        "vivo",
-        "评测",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-803fb2a82ba7",
-      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-      "source": "少数派热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://sspai.com/post/119798",
-      "image": "",
-      "summary": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-      "tags": [
-        "iPhone",
-        "评测",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-f1f0820f94db",
-      "title": "REDMI Note 18发布：1499元起",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-23",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75747648",
-      "image": "",
-      "summary": "REDMI Note 18发布：1499元起",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-c9ea7a0fa56e",
-      "title": "REDMI Note 18 Pro系列发布：1799元起",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-23",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75747541",
-      "image": "",
-      "summary": "REDMI Note 18 Pro系列发布：1799元起",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-6bcc0b93a74e",
-      "title": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
-      "source": "酷安热榜",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-23",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75754967",
-      "image": "",
-      "summary": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-9eacf1e91c1d",
-      "title": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
-      "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-23",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75733290",
-      "image": "",
-      "summary": "各位大佬，安卓阵营里面谁的屏幕看起来通透啊，苹果的信号不好，我卖了，但是感觉找不到和苹果一样通透的了#iPhone18ProMax# #华为Mate90ProMax# #小米18ProMax#",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-2899b09cb651",
-      "title": "大家感觉苹果和安卓，你们更喜欢哪个手机，为什么好多人都说苹果好啊，但是又有人说苹果不好，我主要是听说苹果看视频清晰，安卓很糊，所以想问问哪个好#小米15# #iPhone17ProMax# #酷安夜话#",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-23",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75743021",
-      "image": "",
-      "summary": "大家感觉苹果和安卓，你们更喜欢哪个手机，为什么好多人都说苹果好啊，但是又有人说苹果不好，我主要是听说苹果看视频清晰，安卓很糊，所以想问问哪个好#小米15# #iPhone17ProMax# #酷安夜话#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-6281b0a29196",
-      "title": "明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？",
-      "source": "知乎热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "市场报告",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2117207175315579434",
-      "image": "",
-      "summary": "明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？",
-      "tags": [
-        "行业",
-        "市场报告",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-a3f9fd69765a",
-      "title": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
-      "source": "知乎热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "市场报告",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2118760250358621812",
-      "image": "",
-      "summary": "八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？",
-      "tags": [
-        "行业",
-        "市场报告",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "auto-e1ee72d872f6",
-      "title": "Redmi TV A Pro 2027 series debuts with 4K displays, up to 300Hz refresh rate & HyperOS 4",
-      "source": "Gizmochina",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "21:44",
-      "publishedAt": "2026-12-22T21:44:58.000Z",
-      "url": "https://www.gizmochina.com/2026/12/22/redmi-tv-a-pro-2027-launched-specs-price/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-tv-a-pro-2027-launch-3-300x224.png?x77172",
-      "summary": "Xiaomi has launched the Redmi TV A Pro 2027 series in China. The new lineup comes in five screen sizes: 43, 50, 55, 65, and 75 inches. The TVs are now available through the Xiaomi…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-670f1eb420ea",
-      "title": "Galaxy S27 cases provide the latest piece to Samsung’s flagship puzzle",
-      "source": "Android Authority",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "21:42",
-      "publishedAt": "2026-12-22T21:42:20.000Z",
-      "url": "https://www.androidauthority.com/samsung-galaxy-s27-rugged-case-mockups-3749441/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Galaxy-S27-Ultra-case-ARMOR-X-6-hero.jpg",
-      "summary": "Accessory makers are already showing off their cases for the Galaxy S27 series.",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-c80eb7e1daba",
-      "title": "Apple News+ subscribers just got a new perk with macOS 27.3",
-      "source": "9to5Mac",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "21:39",
-      "publishedAt": "2026-12-22T21:39:27.000Z",
-      "url": "https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3/",
-      "image": "",
-      "summary": "With macOS 27.3 released last week, Apple News+ subscribers in select regions can finally enjoy a feature that has been available on the iPhone for years. Here’s what’s new. more…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-b0f836c62cbc",
-      "title": "Samsung's new Exynos Modem 2700 is good news for the Galaxy S27",
-      "source": "Android Central",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "20:34",
-      "publishedAt": "2026-12-22T20:34:47.000Z",
-      "url": "https://www.androidcentral.com/phones/samsung-galaxy/exynos-modem-2700-announced",
-      "image": "https://cdn.mos.cms.futurecdn.net/RXzJzRvRVNTDrB9JNhLMwL-1920-80.jpg",
-      "summary": "Samsung's new modem could make the Galaxy S27 better.",
-      "tags": [
-        "Samsung",
-        "评测",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-1f37b7bed69f",
-      "title": "Xiaomi 18T lineup could expand to three models, including a Pro Max variant",
-      "source": "Gizmochina",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "20:14",
-      "publishedAt": "2026-12-22T20:14:21.000Z",
-      "url": "https://www.gizmochina.com/2026/12/22/xiaomi-18t-lineup-could-expand-to-three-models-including-a-pro-max-variant/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/xiaomi-s-next-t-series-lineup-reportedly-includes-three-models-instead-of-two-2-300x169.png?x77172",
-      "summary": "All three belong to the Q22 family and are expected to reach global markets, although India may continue to receive only the standard 18T and 18T Pro. The post Xiaomi 18T lineup c…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-8f21867103f0",
-      "title": "Samsung Galaxy S27 could expand underwater shooting from still photos to 4K video",
-      "source": "Android Authority",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "18:58",
-      "publishedAt": "2026-12-22T18:58:45.000Z",
-      "url": "https://www.androidauthority.com/galaxy-s27-expert-raw-underwater-video-recording-3749364/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2018/12/mate-20-pro-underwater-mode-hadlee.jpg",
-      "summary": "The feature might eventually trickle down.",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-bb3e7a351360",
-      "title": "iPhone Air 2 is coming, here’s everything we know so far",
-      "source": "9to5Mac",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "18:29",
-      "publishedAt": "2026-12-22T18:29:00.000Z",
-      "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-air0000.jpg?quality=82&strip=all&w=1600",
-      "summary": "Apple is working on a second-generation iPhone Air, and it could address several key limitations of the current model. Here’s everything we know about the iPhone Air 2, including…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-7e06488b2afc",
-      "title": "Redmi Note 18 Pro and Note 18 launch with up to 9,350mAh battery and 7-inch display",
-      "source": "Gizmochina",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "16:46",
-      "publishedAt": "2026-12-22T16:46:27.000Z",
-      "url": "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-and-note-18-launch-with-up-to-9350mah-battery-and-7-inch-display/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Redmi-Note-18-Pro-Launch-Specs-Price-300x200.jpg?x77172",
-      "summary": "Redmi is giving buyers two very different reasons to consider its new Note 18 series. The Redmi Note 18 Pro puts durability front and center, with a claimed ability to survive rep…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-2338ab877c7d",
-      "title": "Google’s Pixel 11 series is getting a price hike in 2027, but not for everyone",
-      "source": "9to5Google",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "15:45",
-      "publishedAt": "2026-12-22T15:45:00.000Z",
-      "url": "https://9to5google.com/2026/12/22/googles-pixel-11-series-is-getting-a-price-hike-in-2027-but-not-for-everyone/",
-      "image": "",
-      "summary": "While it won’t be global, at least for now, Google’s Pixel 11 series will be getting a price hike to start the new year. more…",
-      "tags": [
-        "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-873d789d8f18",
-      "title": "Pixel 10 is down to its lowest price ever, $499 – even less than Pixel 10a",
-      "source": "9to5Google",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "15:15",
-      "publishedAt": "2026-12-22T15:15:00.000Z",
-      "url": "https://9to5google.com/2026/12/22/pixel-10-lowest-price-ever/",
-      "image": "",
-      "summary": "Last year’s phone is almost always a better deal, and a new discount on the base Pixel 10 brings the device down to just $499, beating out even the price of Pixel 10a. more…",
-      "tags": [
-        "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-eea48a49a4e4",
-      "title": "HUAWEI Pura X Max hands-on: Have Samsung and Apple caught up?",
-      "source": "Android Authority",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "14:42",
-      "publishedAt": "2026-12-22T14:42:12.000Z",
-      "url": "https://www.androidauthority.com/huawei-pura-x-max-preview-hands-on-impressions-3747288/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Huawei-Pura-X-Max-stood-on-table.jpg",
-      "summary": "HUAWEI's wide foldable has a great hinge and a strong camera setup, but it might not be enough this time.",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-37b45a54adf2",
-      "title": "Redmi Note 18 Pro Max launches with 10,080mAh battery and Dimensity 7550-Ultra",
-      "source": "Gizmochina",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "14:35",
-      "publishedAt": "2026-12-22T14:35:30.000Z",
-      "url": "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-max-launches-with-10080mah-battery-and-dimensity-7550-ultra/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Redmi-Note-18-Pro-Max-Colors-300x200.jpg?x77172",
-      "summary": "The Redmi Note 18 Pro Max is the company’s first Pro Max in China, and it comes with a 10,080mAh battery to justify its name. The device also comes with a 6.83-inch AMOLED display…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-d3fd675675ad",
-      "title": "Google Pixel 10 drops to a record-low $499 on Amazon",
-      "source": "Android Authority",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "14:31",
-      "publishedAt": "2026-12-22T14:31:25.000Z",
-      "url": "https://www.androidauthority.com/google-pixel-10-amazon-deal-3749278/",
-      "image": "",
-      "summary": "The Pixel 10 is $300 off in Indigo, undercutting its Black Friday price by more than $90.",
-      "tags": [
-        "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-d715beda2c91",
-      "title": "Samsung's Exynos 2700 is official, and it's promising big upgrades for the Galaxy S27",
-      "source": "Android Central",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "14:27",
-      "publishedAt": "2026-12-22T14:27:54.000Z",
-      "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-exynos-2700-is-official",
-      "image": "https://cdn.mos.cms.futurecdn.net/DqrsnBEQYocnPdSRbPPBeH-1920-80.jpg",
-      "summary": "Samsung is getting serious about fixing Exynos thermal performance.",
-      "tags": [
-        "Samsung",
-        "评测",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-ba9bbdad8ad7",
-      "title": "JSCHEN小小狐：我只想给 Turbo 7 标准版道歉[二哈] #一加Turbo7#",
-      "source": "JSCHEN小小狐",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-22",
-      "time": "13:32",
-      "publishedAt": "2026-12-22T13:32:49.000Z",
-      "url": "https://www.coolapk.com/feed/75749614",
-      "image": "",
-      "summary": "我只想给 Turbo 7 标准版道歉[二哈] #一加Turbo7#",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "weibo-f29a1377aeaf",
-      "title": "数码闲聊站：REDMI Note18 Pro Max： 省流——性能党可出门右转了，它的核…",
-      "source": "数码闲聊站",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-22",
-      "time": "12:25",
-      "publishedAt": "2026-12-22T12:25:00.000Z",
-      "url": "https://weibo.com/6048569942/Rx9Jd3PJm",
-      "image": "https://tvax2.sinaimg.cn/mw2000/006BlblIgy1ik9f8jykwjj33eo4jk1l1.jpg",
-      "summary": "REDMI Note18 Pro Max： 省流——性能党可出门右转了，它的核心亮点就是万级大电池+硬核抗摔，因此客群很明确，长辈/户外工作者/需要一台耐用备机的人。 一块10080mAh巨容量单电芯电池，5G网络环境+高亮度也能妥妥用一天，即便是冬天低温环境，续航达成率也很高；天玑7550-Ultra GB7单核1108多核3494，玩普通手游还OK。…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "微博"
-      ]
-    },
-    {
-      "id": "auto-e010f117c34c",
-      "title": "iPhone 18 camera changes intended to cut costs, says leaker",
-      "source": "9to5Mac",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "12:15",
-      "publishedAt": "2026-12-22T12:15:11.000Z",
-      "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?w=1600",
-      "summary": "Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protruding directly from the back of the…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-4795570fa29f",
-      "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
-      "source": "爱范儿",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "12:13",
-      "publishedAt": "2026-12-22T12:13:36.000Z",
-      "url": "https://www.ifanr.com/1703729?utm_source=rss&utm_medium=rss&utm_campaign",
-      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/7M300842-scaled.jpg",
-      "summary": "在减法中做加法",
-      "tags": [
-        "Xiaomi",
-        "评测",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-2022b3041c3a",
-      "title": "Honor Magic9 Pro Max makes Middle East and Africa debut with dual 200MP cameras",
-      "source": "Gizmochina",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "11:56",
-      "publishedAt": "2026-12-22T11:56:32.000Z",
-      "url": "https://www.gizmochina.com/2026/12/22/honor-magic9-pro-max-middle-east-africa-launch/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/honor-magic9-pro-max-burj-khalifa-300x169.jpg?x77172",
-      "summary": "The flagship was unveiled in Abu Dhabi, with pre-orders opening in the UAE and regional markets starting at AED 4,499. Honor has given the Magic9 Pro Max its Middle East and Afric…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "weibo-887c6b2987be",
-      "title": "数码闲聊站：REDMI Note18 Pro Max，这价格感觉怎么样？ 8GB+128G…",
-      "source": "数码闲聊站",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-22",
-      "time": "11:37",
-      "publishedAt": "2026-12-22T11:37:01.000Z",
-      "url": "https://weibo.com/6048569942/Rx9pJpks3",
-      "image": "",
-      "summary": "REDMI Note18 Pro Max，这价格感觉怎么样？ 8GB+128GB —— 2099元/补贴价1784元 8GB+256GB —— 2399元/补贴价1954元 8GB+512GB —— 2899元/补贴价2379元 REDMI Note18 Pro，这价格感觉怎么样？ 8GB+128GB —— 1799元/补贴价1529元 8GB+256GB…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "微博"
-      ]
-    },
-    {
-      "id": "auto-a71d00dd3ddd",
-      "title": "New Motorola phone hits FCC, and it could pick up where Edge 2026 left off",
-      "source": "Android Authority",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "11:23",
-      "publishedAt": "2026-12-22T11:23:08.000Z",
-      "url": "https://www.androidauthority.com/new-motorola-phone-fcc-edge-2027-3749143/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/Motorola-Moto-Edge-2026-rear-angle.jpg",
-      "summary": "On the hunt for an upper mid-range Moto phone? This one might be for you.",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-007dd78c5bbb",
-      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-      "source": "少数派",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "09:03",
-      "publishedAt": "2026-12-22T09:03:00.000Z",
-      "url": "https://sspai.com/post/121233",
-      "image": "",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...",
-      "tags": [
-        "iPhone",
-        "评测",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-a46100c82973",
-      "title": "Exynos Modem 2700 revealed, and it could bring big satellite upgrades for some Galaxy S27 phones",
-      "source": "Android Authority",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-22",
-      "time": "08:31",
-      "publishedAt": "2026-12-22T08:31:10.000Z",
-      "url": "https://www.androidauthority.com/samsung-exynos-modem-2700-3749078/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Samsung-Exynos-Modem-2700-official.jpg",
-      "summary": "Expect 5G and LTE over satellite, as well as a smaller design that opens the door to larger batteries.",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-8735cbbbf61a",
-      "title": "JSCHEN小小狐：REDMI Note 18预热：8888mAh / 7英寸OLED",
-      "source": "JSCHEN小小狐",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-22",
-      "time": "01:01",
-      "publishedAt": "2026-12-22T01:01:26.000Z",
-      "url": "https://www.coolapk.com/feed/75738376",
-      "image": "http://image.coolapk.com/feed/2026/1222/09/4702274_088b869d_1283_324_379@1440x1920.jpg",
-      "summary": "『REDMI Note 18 预热：8888mAh / 7\" OLED』 黄金续航组合： ◇ 8888mAh 电池 ◇ 45W 有线快充 ◇ 22.5W 有线反充 ◇ 首销赠四年电池保 7 英寸超大屏： ◇ 同档罕有 AMOLED ◇ 120Hz 高刷新率 ◇ 1800nits 峰值亮度 ◇ 小米青山护眼 #今日热点# #REDMINote18# #红米N…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     }
   ]
