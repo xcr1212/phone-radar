@@ -1,24 +1,344 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-24T08:49:59.478Z",
+  "updatedAt": "2026-12-24T17:15:18.878Z",
   "news": [
     {
-      "id": "auto-8ea94f3bb64a",
-      "title": "曝安卓某厂子系阔直板规划有 2K 高刷屏、万级大电池等配置，预计归属小米 REDMI 旗下",
+      "id": "auto-62dea733c9f1",
+      "title": "Pixel 11 series getting costlier by up to Rs 15,000 from January 1",
+      "source": "Gizmochina",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "16:12",
+      "publishedAt": "2026-12-24T16:12:24.000Z",
+      "url": "https://www.gizmochina.com/2026/12/24/pixel-11-series-getting-costlier-by-up-to-rs-15000-from-january-1/",
+      "image": "",
+      "summary": "Google's Pixel 11 series is getting a price hike of up to Rs 15,000 in India from Jan 1. See the new vs. old prices for every model. The post Pixel 11 series getting costlier by u…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-0ea28d14c9d9",
+      "title": "摩托罗拉 Moto G88 手机曝光：骁龙 6 Gen 5 芯片、6.8 寸 144Hz 屏幕",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "15:27",
+      "publishedAt": "2026-12-24T15:27:37.000Z",
+      "url": "https://www.ithome.com/1/047/233.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/f38ed876-08f7-48cb-a44c-9635c4044ae8.png",
+      "summary": "IT之家 12 月 24 日消息，消息人士 Evan Blass 昨日在 X 平台发文，曝光摩托罗拉即将推出的 Moto G88 手机。 IT之家注意到，这款手机预计将提供深橄榄色、北极冰色两种配色，正面配备 6.8 英寸 AMOLED 屏幕，分辨率为 2800 × 1260，支持 144Hz 高刷。 该机将搭载高通骁龙 6 Gen 5 处理器 ，采用 4…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-f7d0eb6a37af",
+      "title": "消息称小米 18 系列手机超大杯目前“没动作”，项目有可能从此开始停了",
       "source": "IT之家",
       "brand": "Xiaomi",
       "model": "Xiaomi 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-24",
-      "time": "08:40",
-      "publishedAt": "2026-12-24T08:40:48.000Z",
-      "url": "https://www.ithome.com/1/047/001.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/b6146fa7-9097-43b8-8a0b-be6fd45d91a3.png?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日发文透露了安卓某厂子系阔直板新机的部分配置信息： 刚刚又摸了一下安卓子系阔直板，目前规划有 0916 系超大马达、1511/1115 系对称式双扬声器、2K 超高刷， 最早一批定版的有万级大电池 ，同时存在定位中端的阔直板， 多价位段安排阔 。 结合评论区讨论、博主暗示表情及过往爆料规律来看， 此次…",
+      "time": "15:14",
+      "publishedAt": "2026-12-24T15:14:57.000Z",
+      "url": "https://www.ithome.com/1/047/229.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e997ca0b-826a-4705-bcd6-0c7ad9e7dee3.jpg",
+      "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日在评论区回复了网友关于小米手机下一代超大杯（预计指小米 18 Ultra）的进展： 没动作，超大杯项目有可能从此开始停了。 据IT之家此前报道，该博主在今年 11 月曾爆料， vivo 或是安卓阵营的超大杯独苗 ，X500 Ultra 已定版，X600 Ultra 立项规划中。他还表示，内存价格彻底…",
       "tags": [
         "Xiaomi",
         "爆料",
         "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2644064c073f",
+      "title": "WhatsApp Rolls Out Quantum-Resistant Encryption",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "14:56",
+      "publishedAt": "2026-12-24T14:56:39.000Z",
+      "url": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/",
+      "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg",
+      "summary": "WhatsApp announced this week it's adding quantum-resistant encryption to one-to-one chats on iPhone, Android, and the web. Parent company Meta said the rollout began on Monday, an…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-bb46bd1b8bd7",
+      "title": "竹本青：【天马宣布独供OPPO A7 Ultra屏幕】 12月24日，天马微电子官宣为OPPO A7 Ultra独家供应显…",
+      "source": "竹本青",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "13:28",
+      "publishedAt": "2026-12-24T13:28:24.000Z",
+      "url": "https://www.coolapk.com/feed/75783179",
+      "image": "http://image.coolapk.com/feed/2026/1224/21/4248714_48f2f33a_8902_9907_469@1088x1445.jpg",
+      "summary": "【天马宣布独供OPPO A7 Ultra屏幕】 12月24日，天马微电子官宣为OPPO A7 Ultra独家供应显示屏幕。 据悉，这块6.78英寸1.5K OLED屏幕刷新率120Hz、局部峰值亮度3600nits，同时支持3840Hz高频PWM调光。 #今日热点# #ColorOS17# #OPPOA7ultra#",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-3cfd7e2d54b9",
+      "title": "消息称某新机测试 6.35 英寸阔直板、2 亿云台大底影像。预计为 OPPO Reno 18 系列",
+      "source": "IT之家",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "13:24",
+      "publishedAt": "2026-12-24T13:24:50.000Z",
+      "url": "https://www.ithome.com/1/047/198.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/be7160d7-c01c-4da8-86c1-5bd1d2fa5b1c.png",
+      "summary": "IT之家 12 月 24 日消息，据博主 @数码闲聊站 12 月 23 日爆料，某厂迭代机型正在测试一块 6.35 英寸 LTPO 直屏，屏幕比例为 16:9。结合该博主以往爆料，新机可能命名为 Reno 18 系列。 影像方面，新机正在测试 2 亿像素大底云台主摄和 5000 万像素潜望式长焦；前置摄像头则在评估一颗 6800 万像素的 1:1 方形传感…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-fffd10e482fd",
+      "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "12:53",
+      "publishedAt": "2026-12-24T12:53:40.000Z",
+      "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/iphone-17-black.jpg?quality=82&strip=all&w=1600",
+      "summary": "We got a look at some dummy units of the iPhone 18 and iPhone 18e last week, and one of the key differences is the lack of a camera plateau. A leaker has now posted a photo of som…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e2e4d8eadae1",
+      "title": "Apple Issued Weather Forecasts in Japan Without a License",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "12:52",
+      "publishedAt": "2026-12-24T12:52:44.000Z",
+      "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/",
+      "image": "",
+      "summary": "Apple provided weather forecasts to iPhone users in Japan without the required license, according to Kyodo News . Apple's Japanese subsidiary iTunes K.K. obtained permit No. 258 t…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-3461ff3f0511",
+      "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "12:32",
+      "publishedAt": "2026-12-24T12:32:38.000Z",
+      "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-01.jpg?quality=82&strip=all&w=1600",
+      "summary": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone . This echoed a somewhat confusing report back in August that sugg…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-3df8c0e62862",
+      "title": "竹本青：【王腾：中国手机市场绝对是“地狱级难度”，苹果、华为两座大山】 12月24日，今日宜休创始人王腾发文，明确表示暂不…",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "12:28",
+      "publishedAt": "2026-12-24T12:28:17.000Z",
+      "url": "https://www.coolapk.com/feed/75782194",
+      "image": "http://image.coolapk.com/feed/2026/1224/21/4248714_56e2b458_9564_4201_238@1271x1813.jpg",
+      "summary": "【王腾：中国手机市场绝对是“地狱级难度”，苹果、华为两座大山】 12月24日，今日宜休创始人王腾发文，明确表示暂不会涉足手机赛道。 王腾称，中国的手机市场绝对是“地狱级难度”，特别是高端市场：苹果、华为两座大山在那里，其他几家能一路拼到今天，都已经非常牛了。 在他看来，苹果凭自研芯片、iOS生态与品牌认知形成稳固优势；华为自研芯片在2018年、2019年就…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-29c0ed40cd48",
+      "title": "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "12:07",
+      "publishedAt": "2026-12-24T12:07:12.000Z",
+      "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/",
+      "image": "https://images.macrumors.com/article-new/2026/12/sonny-dickson-iphone-18-18e-air-2-dummy-models.jpg",
+      "summary": "A new image of iPhone 18 , iPhone 18e, and iPhone Air 2 dummy models offers another look at their anticipated designs, lending further weight to rumors that the two lower-cost mod…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2fc94ccd6c83",
+      "title": "王腾称中国手机市场“绝对是地狱级难度”：高端有苹果、华为两座大山，其他几家能拼到今天非常牛",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "11:39",
+      "publishedAt": "2026-12-24T11:39:13.000Z",
+      "url": "https://www.ithome.com/1/047/181.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/5d56c90f-b2d5-4255-8c4d-308d5d2b35e9.png",
+      "summary": "IT之家 12 月 24 日消息，今日宜休科技公司创始人王腾今日发文，详细剖析了手机市场的现状，并直言：“ 手机市场，尤其是中国的手机市场，绝对是地狱级难度。 ” 王腾认为，特别是高端市场， 苹果、华为两座大山在那里，其他几家能一路拼到今天，都已经非常牛了 。而科技行业不论赛道大小，最后拼的都是核心竞争力。 苹果有自研芯片 + iOS 生态 + 强大的品牌…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-99a883cddd1d",
+      "title": "iPhone 20 May Be Thinner With Bigger Battery and Redesigned MagSafe",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "11:02",
+      "publishedAt": "2026-12-24T11:02:31.000Z",
+      "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/",
+      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-ceramic-shield.jpg",
+      "summary": "Apple's standard iPhone 20 could be thinner and lighter than the iPhone 18 while featuring a higher-capacity battery and a redesigned MagSafe system, according to the Chinese leak…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-7db6e0dc6cc7",
+      "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "source": "爱范儿",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "10:02",
+      "publishedAt": "2026-12-24T10:02:43.000Z",
+      "url": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1798106396229-3.jpg",
+      "summary": "睡前戒不掉手机、出差在飞机上睡不着？这款带呼吸灯的眼罩给出了新解法",
+      "tags": [
+        "行业",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-9d23d85af2ed",
+      "title": "JSCHEN小小狐：天马认领OPPO A7 Ultra屏幕：超清护眼屏",
+      "source": "JSCHEN小小狐",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "09:38",
+      "publishedAt": "2026-12-24T09:38:12.000Z",
+      "url": "https://www.coolapk.com/feed/75779615",
+      "image": "http://image.coolapk.com/feed/2026/1224/17/4702274_add4eb44_5091_1119_484@1088x1445.jpg",
+      "summary": "『天马认领 OPPO A7 Ultra 屏幕：超清护眼屏』 ◇ 6.78 英寸 1.5K 超清屏幕 ◇ 3600nits 局部峰值亮度 ◇ 3840Hz 高频 PWM 调光 天马携手 OPPO，以可靠显示，持续打造出众的视觉体验。OPPO A7 Ultra 搭载天马独供「超清护眼屏」，耐用传奇，出众视界。 #今日热点# #OPPOA7ProMax# #OP…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-0f03f185dfe4",
+      "title": "竹本青：刘赫回应星芒直板机传闻：不知道，从来没说过",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "09:18",
+      "publishedAt": "2026-12-24T09:18:36.000Z",
+      "url": "https://www.coolapk.com/feed/75779304",
+      "image": "http://image.coolapk.com/feed/2026/1224/17/4248714_c36152f2_3915_0016_601@1625x1800.jpg",
+      "summary": "【华为刘赫回应星芒直板机传闻：不知道，我从来没说过】 近日，华为OSTA星芒品牌总经理刘赫回应网友提问，针对星芒直板机何时推出问题，他表示自己“不知道，我从来没说过有这个产品”。 不过，此前刘赫曾透露星芒未来会布局其他手机产品线，还提醒消费者：“不负责任的‘预言’不信也罢”。 #今日热点# #鸿蒙7# #星芒OSTAO1pro#",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-d40738e16d31",
+      "title": "JSCHEN小小狐：vivo S70系列首周出货量情况曝光：同档第一",
+      "source": "JSCHEN小小狐",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "09:02",
+      "publishedAt": "2026-12-24T09:02:59.000Z",
+      "url": "https://www.coolapk.com/feed/75779015",
+      "image": "http://image.coolapk.com/feed/2026/1224/17/4702274_ae522637_2977_4561_586@1440x1176.jpg",
+      "summary": "『vivo S70 系列首周出货量情况曝光: 同档第一』 知名数码博主 数码闲聊站 今日发博曝光 vivo S70 系列线上三大电商平台首销周（12 月 18 日 — 12 月 23 日）的出货量情况：其出货总量及均价均处第一位置，其中“旗舰版占比超 60%”。 若以 OPPO Reno17 系列为基准，三家线下新机首销周同期出货量水平如下： OPPO R…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
       ]
     },
     {
@@ -34,51 +354,11 @@ window.phoneRadarAuto = {
       "publishedAt": "2026-12-24T08:13:40.000Z",
       "url": "https://www.coolapk.com/feed/75778174",
       "image": "http://image.coolapk.com/feed/2026/1224/16/4248714_406bd228_0018_5384_650@551x1279.jpg",
-      "summary": "【OPPO手机现已支持「支付宝NFC交通卡」，首批覆盖北京、厦门、郑州】 12月24日，支付宝宣布，OPPO手机用户现已支持开通支付宝NFC交通卡，首批支持北京、厦门、郑州三座城市。 其中，北京地区OPPO用户无需开卡费与预充值，开通即可先乘车、后付费，还可领取蚂蚁森林能量；厦门、郑州用户则需开卡预充后随用随充。 开通方式上，用户可通过支付宝出行板块的公交…",
+      "summary": "【OPPO手机现已支持「支付宝NFC交通卡」，首批覆盖北京、厦门、郑州】 12月24日，支付宝宣布，OPPO手机用户现已支持开通支付宝NFC交通卡，首批覆盖北京、厦门、郑州三座城市。 其中，北京地区OPPO用户无需开卡费与预充值，开通即可先乘车、后付费，还可领取蚂蚁森林能量；厦门、郑州用户则需开卡预充后随用随充。 开通方式上，用户可通过支付宝出行板块的公交…",
       "tags": [
         "OPPO",
         "爆料",
         "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-93a4eb5c6fc1",
-      "title": "华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-24",
-      "time": "07:35",
-      "publishedAt": "2026-12-24T07:35:48.000Z",
-      "url": "https://www.ithome.com/1/046/940.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dfbf5d86-7b93-419a-81ba-ca8ab346909f.jpg",
-      "summary": "IT之家 12 月 24 日消息，华为 nova 17 View 已于今日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 IT之家注意到，目前这款新机已现身官网，披露了部分配置信息。页面显示，其将提供红、黑、白三色。其中，白色命名为零度白（其他配色暂不可选择）。 nova 17 View 还会提供 12GB+512GB 版本 （其他规格暂未显示）…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-e1befe886217",
-      "title": "消息称某厂 Turbo 新机搭载同档唯一 2K 超大屏、价格或上探 4K 档，预计为小米 REDMI Turbo 6 系列",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-24",
-      "time": "07:32",
-      "publishedAt": "2026-12-24T07:32:46.000Z",
-      "url": "https://www.ithome.com/1/046/938.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c928fee1-a684-4a62-b417-abc471c37064.png",
-      "summary": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日爆料，某厂 Turbo 新机搭载同档唯一 2K 超大屏，内置超万级大电池 + 百瓦快充，后置 2 亿大底主摄，拥有旗舰性能。 该博主补充道：“新机卡在了新一波涨价潮中，成本感觉压不住， 价位段大概率会上探 4K 档 ，冲高预警”。 结合该博主此前的爆料习惯，预计新机为小米 REDMI Turbo 6…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
       ]
     },
     {
@@ -102,26 +382,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-8414f01e537f",
-      "title": "消息称华为 nova 17 系列杯型大换阵，取消 Ultra 超大杯",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-24",
-      "time": "06:56",
-      "publishedAt": "2026-12-24T06:56:54.000Z",
-      "url": "https://www.ithome.com/1/046/860.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/fc98408b-5ec2-45fd-8eb3-edc7cb4056ef.png",
-      "summary": "IT之家 12 月 24 日消息，华为 nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30 举行，博主 @数码闲聊站 今日曝光新机的部分信息。 据其爆料，华为 nova 17 阔直板搭载 6.39 英寸 LTPS 16:9.5 阔屏 ，后置三摄红枫影像，提供黑、白、红配色，配备金属中框及跑道 Deco，搭载侧边指纹，据称“…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "coolapk-user-3426fab39c3d",
       "title": "JSCHEN小小狐：OPPO A7 Ultra正式发布：首销2799元起",
       "source": "JSCHEN小小狐",
@@ -142,103 +402,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-dc36bdcc539f",
-      "title": "OPPO 用户可在支付宝开通 NFC 交通卡，北京、厦门、郑州首批支持",
-      "source": "IT之家",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-24",
-      "time": "06:31",
-      "publishedAt": "2026-12-24T06:31:08.000Z",
-      "url": "https://www.ithome.com/1/046/820.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/335eb52c-61c1-4a64-969c-e070fe260211.png",
-      "summary": "IT之家 12 月 24 日消息，今天（24 日）下午，支付宝官微宣布：OPPO 用户能在支付宝开通 NFC 交通卡了，北京、厦门、郑州三地率先支持。 北京的 OPPO 手机用户，无需开卡费和预充，开通就能先乘车、后付费，还能领蚂蚁森林能量。 郑州、厦门的 OPPO 手机用户，则在开卡预充后，随用随充。 据IT之家了解，OPPO 用户前往支付宝点击“出行”…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-4f6716ccf67e",
-      "title": "竹本青：消息称华为星芒O1 Pro 销量破3万台，近两周增约1.9万台",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-24",
-      "time": "05:49",
-      "publishedAt": "2026-12-24T05:49:40.000Z",
-      "url": "https://www.coolapk.com/feed/75775932",
-      "image": "http://image.coolapk.com/feed/2026/1224/13/4248714_dd43ca62_1378_9683_306@1272x1581.jpg",
-      "summary": "【消息称华为星芒O1 Pro 销量破3万台，近两周增约1.9万台】 截至2026 W50（12.13）—— 约3.14万 截至2026 W48（11.29） —— 约1.24万 截至2026 W47（11.22） —— 约0.47万 12月24日，据博主「RD观测」分享的数据显示，截至2026年第50周，华为星芒OSTA O1 Pro累计销量约3.14万台…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-60dd6945b7a8",
-      "title": "竹本青：消息称华为nova 17系列取消“Ultra”超大杯",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-24",
-      "time": "05:46",
-      "publishedAt": "2026-12-24T05:46:03.000Z",
-      "url": "https://www.coolapk.com/feed/75775878",
-      "image": "http://image.coolapk.com/feed/2026/1224/13/4248714_9d749f71_1161_9598_28@1271x696.jpg",
-      "summary": "【消息称华为nova17系列取消“Ultra”超大杯】 12月24日，据数码闲聊站爆料，nova 17系列将取消原定位高端的“Ultra”超大杯版本，全新矩阵为：标准版、超能版、阔屏版三款机型，其中阔屏版nova17 View将沿用Pura X View模板。 爆料还显示，华为2027年经典产品线将全面主打“阔”设计语言，形态覆盖阔直板、微阔屏、小阔折、大…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-32e309c21eda",
-      "title": "竹本青：华为nova 17 View开启预约：红/黑/白三色",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-24",
-      "time": "04:10",
-      "publishedAt": "2026-12-24T04:10:40.000Z",
-      "url": "https://www.coolapk.com/feed/75774562",
-      "image": "http://image.coolapk.com/feed/2026/1224/12/4248714_18beb433_5438_5686_525@1440x1440.png",
-      "summary": "【华为nova 17 View开启预约：红/黑/白三色，阔直板手机】 华为终端今天宣布，nova 17系列及全场景新品发布会2027年1月5日举行；nova 17 View开启预订。 官方海报显示，17 View为nova系列首款阔直板手机，共提供红、黑、白三色选择，采用单挖孔阔直屏与横向跑道式三摄模组。 另据数码博主爆料，该机有望首发搭载麒麟9015S芯…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-affc29873b27",
-      "title": "竹本青：【博主称REDMI Turbo6 Pro Max定位冲高，售价将上探至4K档】 12月24日，数码闲聊站再次爆料R…",
-      "source": "竹本青",
+      "id": "auto-5fddacce3a78",
+      "title": "REDMI Note 17 Aura Edition gets January 5 launch date with vegan leather design and 108 MP camera",
+      "source": "Gizmochina",
       "brand": "Xiaomi",
       "model": "Xiaomi 相关机型",
       "type": "爆料",
-      "trust": "高可信爆料",
+      "trust": "媒体汇总",
       "date": "2026-12-24",
-      "time": "02:33",
-      "publishedAt": "2026-12-24T02:33:09.000Z",
-      "url": "https://www.coolapk.com/feed/75772997",
-      "image": "http://image.coolapk.com/feed/2026/1224/10/4248714_d7ef5d6e_9588_2552_102@1272x465.jpg",
-      "summary": "【博主称REDMI Turbo6 Pro Max定位冲高，售价将上探至4K档】 12月24日，数码闲聊站再次爆料REDMI Turbo6 Pro Max配置，并表示受涨价潮与成本压力影响，该机价位段大概率上探至4K元档。 以下为配置爆料汇总： ○ 金属中框+玻纤后盖 ○ 运存8/12/16GB，顶配16+512GB ○ 黑/白/蓝/红色+简约设计 ● 7英…",
+      "time": "05:14",
+      "publishedAt": "2026-12-24T05:14:56.000Z",
+      "url": "https://www.gizmochina.com/2026/12/24/redmi-note-17-aura-edition-gets-january-5-launch-date-with-vegan-leather-design-and-108-mp-camera/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-note-17-aura-edition-gets-january-5-launch-date-with-vegan-leather-design-300x169.webp?x77172",
+      "summary": "The phone also features a curved display with a centered punch-hole for the front camera, creating a more premium silhouette than the flat-panel standard REDMI Note 17 5G. The pos…",
       "tags": [
         "Xiaomi",
         "爆料",
-        "酷安博主"
+        "自动抓取"
       ]
     },
     {
@@ -342,43 +522,43 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-e4e9b0ce23ce",
-      "title": "家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？",
-      "source": "知乎热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "市场报告",
+      "id": "auto-9b5f9bd48c89",
+      "title": "iPhone Duo 2 leak hints at wider iPhone 18 Pro-style camera deco",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
       "trust": "媒体汇总",
-      "date": "2026-12-24",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2118777265102251018",
-      "image": "",
-      "summary": "家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？",
+      "date": "2026-12-23",
+      "time": "20:11",
+      "publishedAt": "2026-12-23T20:11:24.000Z",
+      "url": "https://www.gizmochina.com/2026/12/23/iphone-duo-2-leak-hints-at-wider-iphone-18-pro-style-camera-deco/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/iphone-duo-2-camera-island-redesign-300x169.jpg?x77172",
+      "summary": "The larger plateau spans more of the device’s width, mirroring the approach Apple introduced with the iPhone 17 Pro and carried into the 18 Pro models. The post iPhone Duo 2 leak…",
       "tags": [
-        "行业",
-        "市场报告",
-        "NewsNow"
+        "iPhone",
+        "爆料",
+        "自动抓取"
       ]
     },
     {
-      "id": "newsnow-667e194ef70a",
-      "title": "月薪 6000，花两个月工资买了一部新手机，没花父母一分钱，却被同事说「虚荣不会过日子」，我错了吗？",
-      "source": "知乎热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "市场报告",
+      "id": "auto-959264914283",
+      "title": "Galaxy S27 spotted on Geekbench with scores nearly matching the S27 Pro",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
       "trust": "媒体汇总",
-      "date": "2026-12-24",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2117535538064511111",
-      "image": "",
-      "summary": "月薪 6000，花两个月工资买了一部新手机，没花父母一分钱，却被同事说「虚荣不会过日子」，我错了吗？",
+      "date": "2026-12-23",
+      "time": "19:28",
+      "publishedAt": "2026-12-23T19:28:05.000Z",
+      "url": "https://www.gizmochina.com/2026/12/23/galaxy-s27-spotted-on-geekbench-with-scores-nearly-matching-the-s27-pro/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-exynos-2700-geekbench-2-300x169.webp?x77172",
+      "summary": "The unit scored 2,885 points in single-core and 10,745 in multi-core tests. The post Galaxy S27 spotted on Geekbench with scores nearly matching the S27 Pro appeared first on Gizm…",
       "tags": [
-        "行业",
-        "市场报告",
-        "NewsNow"
+        "Samsung",
+        "爆料",
+        "自动抓取"
       ]
     },
     {
@@ -442,46 +622,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-5887b57176ab",
-      "title": "Why Apple Scaled Back Its iPhone 20 Pro Redesign",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "16:27",
-      "publishedAt": "2026-12-23T16:27:46.000Z",
-      "url": "https://www.macrumors.com/2026/12/23/why-apple-scaled-back-its-iphone-20-pro-redesign/",
-      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
-      "summary": "Screws may have caused the glass on an early version of the iPhone 20 Pro to crack during assembly, Bloomberg 's Mark Gurman has suggested. On the latest episode of the \"Power On\"…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-e8fd0bea8edf",
-      "title": "Leaker Predicts Backlash Over iPhone 18 Downgrades",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "16:11",
-      "publishedAt": "2026-12-23T16:11:52.000Z",
-      "url": "https://www.macrumors.com/2026/12/23/leaker-predicts-iphone-18-downgrade-backlash/",
-      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18-dummy-model.jpg",
-      "summary": "Apple is likely to face criticism for several rumored downgrades to the standard iPhone 18 , according to the leaker known as \" Instant Digital .\" iPhone 17 and &zwnj;iPhone 18&zw…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-df56fab5283c",
       "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
       "source": "9to5Mac",
@@ -535,26 +675,6 @@ window.phoneRadarAuto = {
       "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&strip=all&w=1600",
       "summary": "Apple has a big iPhone update reportedly coming next year for the product’s 20th anniversary. Here are three rumored features of the ‘iPhone 20 Pro.’ more…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-58e3127fa738",
-      "title": "iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "14:31",
-      "publishedAt": "2026-12-23T14:31:34.000Z",
-      "url": "https://www.macrumors.com/2026/12/23/iphone-duo-2-rumored-to-get-new-camera-plateau/",
-      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-Duo-2-Feature-Mock.jpg",
-      "summary": "Apple is testing a redesigned camera bump for the second-generation iPhone Duo , according to the Chinese leaker known as \" Fixed Focus Digital .\" In a new post on Weibo , Fixed F…",
       "tags": [
         "iPhone",
         "爆料",
