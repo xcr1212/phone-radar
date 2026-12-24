@@ -1,5 +1,5 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-24T17:15:18.878Z",
+  "updatedAt": "2026-12-24T22:51:42.286Z",
   "news": [
     {
       "id": "auto-62dea733c9f1",
@@ -362,46 +362,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-68ef4201bd59",
-      "title": "竹本青：【OPPO A7 Ultra 正式发布：天玑7400 Max处理器，首销2799元起】 6GB+256GB ——…",
-      "source": "竹本青",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-24",
-      "time": "06:57",
-      "publishedAt": "2026-12-24T06:57:02.000Z",
-      "url": "https://www.coolapk.com/feed/75776975",
-      "image": "http://image.coolapk.com/feed/2026/1224/15/4248714_8423e069_6007_7896_100@2000x3966.jpg",
-      "summary": "【OPPO A7 Ultra 正式发布：天玑7400 Max处理器，首销2799元起】 6GB+256GB —— 2799元 8GB+256GB —— 2999元 12GB+256GB —— 3299元 8GB+512GB —— 3499元 12GB+512GB —— 3699元 核心： ● 6.78\"1.5K 120Hz OLED直屏 ● 天玑7400…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-3426fab39c3d",
-      "title": "JSCHEN小小狐：OPPO A7 Ultra正式发布：首销2799元起",
-      "source": "JSCHEN小小狐",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-24",
-      "time": "06:56",
-      "publishedAt": "2026-12-24T06:56:10.000Z",
-      "url": "https://www.coolapk.com/feed/75776965",
-      "image": "http://image.coolapk.com/feed/2026/1224/15/4702274_562eda7b_6496_7231_680@1080x5875.jpg",
-      "summary": "『OPPO A7 Ultra 正式发布：首销 2799 元起』 6GB + 256GB —— 2799 元（原价 3099） 8GB + 256GB —— 2999 元（原价 3299） 12GB + 256GB —— 3299 元（原价 3599） 8GB + 512GB —— 3499 元（原价 3799） 12GB + 512GB —— 3699 元…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-5fddacce3a78",
       "title": "REDMI Note 17 Aura Edition gets January 5 launch date with vegan leather design and 108 MP camera",
       "source": "Gizmochina",
@@ -482,6 +442,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-ab943bb9c8c2",
+      "title": "如果阔直屏都长一个样，那整个品类很难壮大起来，可能还不如安卓小屏来的猛",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75775518",
+      "image": "",
+      "summary": "如果阔直屏都长一个样，那整个品类很难壮大起来，可能还不如安卓小屏来的猛",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-b217c8c411e7",
       "title": "曝REDMI Turbo 6 Pro Max将上探4000元档",
       "source": "酷安热榜",
@@ -502,22 +482,62 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-787971ea8a65",
-      "title": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
+      "id": "newsnow-6a6ef6860593",
+      "title": "新机落地，顺顺利利",
       "source": "酷安热榜",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
+      "brand": "行业",
+      "model": "智能手机市场",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-24",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75754967",
+      "url": "https://www.coolapk.com/feed/75774345",
       "image": "",
-      "summary": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
+      "summary": "新机落地，顺顺利利",
       "tags": [
-        "OPPO",
+        "行业",
         "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-b08202875972",
+      "title": "#鸿蒙7# #华为Mate70Air# 喜欢折腾的，去学会鸿蒙侧载，很简单，B站就有教程。学会后你会发现鸿蒙的新世界[呲牙]，这些开发者比那些垃圾大厂的员工用心多了，应用动画和美观度还是要比国内安卓生态要好不少。",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75778776",
+      "image": "",
+      "summary": "#鸿蒙7# #华为Mate70Air# 喜欢折腾的，去学会鸿蒙侧载，很简单，B站就有教程。学会后你会发现鸿蒙的新世界[呲牙]，这些开发者比那些垃圾大厂的员工用心多了，应用动画和美观度还是要比国内安卓生态要好不少。",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-e4e9b0ce23ce",
+      "title": "家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？",
+      "source": "知乎热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "市场报告",
+      "trust": "媒体汇总",
+      "date": "2026-12-24",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.zhihu.com/question/2118777265102251018",
+      "image": "",
+      "summary": "家长自责称孩子四个月大开始看手机，到四岁仍不会说话，已花 43 万干预治疗，真的是看手机太早导致的吗？",
+      "tags": [
+        "行业",
+        "市场报告",
         "NewsNow"
       ]
     },
@@ -577,26 +597,6 @@ window.phoneRadarAuto = {
       "summary": "According to a new leak, Oppo’s Find N7 foldable will be launching globally early next year with its new design in tow. more…",
       "tags": [
         "OPPO",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-9adfc69ca6bc",
-      "title": "Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-23",
-      "time": "17:00",
-      "publishedAt": "2026-12-23T17:00:10.000Z",
-      "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/",
-      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Open-large-scaled-feature.jpg",
-      "summary": "Apple has warned iPhone Duo owners that using a screen protector on the inside of the device could damage the folding display. Apple's iPhone User Guide already cautions that a sc…",
-      "tags": [
-        "iPhone",
         "爆料",
         "自动抓取"
       ]

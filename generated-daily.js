@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-24T17:15:18.878Z",
+  "updatedAt": "2026-12-24T22:51:42.286Z",
   "issueDate": "2026-12-24",
   "issue": "VOL.261224",
   "title": "手机情报日报",
-  "intro": "今日筛出 11 条重点，其中 8 条是重点爆料，包含 5 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 12 条重点，其中 8 条是重点爆料，包含 4 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 11,
-    "iphone": 5,
+    "total": 12,
+    "iphone": 4,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -115,29 +115,6 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-9adfc69ca6bc",
-          "title": "iPhone 屏幕规格相关消息",
-          "originalTitle": "",
-          "source": "MacRumors",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-23",
-          "time": "17:00",
-          "publishedAt": "2026-12-23T17:00:10.000Z",
-          "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/",
-          "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Open-large-scaled-feature.jpg",
-          "verdict": "先看",
-          "takeaway": "iPhone 屏幕规格相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "iPhone 屏幕规格相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "屏幕形态"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
           "id": "auto-0ea28d14c9d9",
           "title": "摩托罗拉 Moto G88 手机曝光：骁龙 6 Gen 5 芯片、6.8 寸 144Hz 屏幕",
           "originalTitle": "",
@@ -210,36 +187,29 @@ window.phoneRadarDaily = {
           "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        }
-      ]
-    },
-    {
-      "id": "launch",
-      "title": "新机与官方发布",
-      "hint": "能直接更新到参数库。",
-      "items": [
+        },
         {
-          "id": "coolapk-user-3426fab39c3d",
-          "title": "JSCHEN小小狐：OPPO A7 Ultra正式发布：首销2799元起",
+          "id": "auto-2fc94ccd6c83",
+          "title": "王腾称中国手机市场“绝对是地狱级难度”：高端有苹果、华为两座大山，其他几家能拼到今天非常牛",
           "originalTitle": "",
-          "source": "JSCHEN小小狐",
-          "brand": "OPPO",
+          "source": "IT之家",
+          "brand": "Huawei",
           "type": "爆料",
-          "trust": "高可信爆料",
+          "trust": "媒体汇总",
           "date": "2026-12-24",
-          "time": "06:56",
-          "publishedAt": "2026-12-24T06:56:10.000Z",
-          "url": "https://www.coolapk.com/feed/75776965",
-          "image": "http://image.coolapk.com/feed/2026/1224/15/4702274_562eda7b_6496_7231_680@1080x5875.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "『OPPO A7 Ultra 正式发布：首销 2799 元起』 6GB + 256GB —— 2799 元（原价 3099） 8GB + 256GB —— 2999 元（原价 3299） 12GB + 256GB —— 3299 元（原价 3599） 8GB + 512GB —— 3499 元（原价 3799） 12GB + 512GB —— 3699 元…",
-          "detail": "『OPPO A7 Ultra 正式发布：首销 2799 元起』 6GB + 256GB —— 2799 元（原价 3099） 8GB + 256GB —— 2999 元（原价 3299） 12GB + 256GB —— 3299 元（原价 3599） 8GB + 512GB —— 3499 元（原价 3799） 12GB + 512GB —— 3699 元…",
+          "time": "11:39",
+          "publishedAt": "2026-12-24T11:39:13.000Z",
+          "url": "https://www.ithome.com/1/047/181.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/5d56c90f-b2d5-4255-8c4d-308d5d2b35e9.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 24 日消息，今日宜休科技公司创始人王腾今日发文，详细剖析了手机市场的现状，并直言：“ 手机市场，尤其是中国的手机市场，绝对是地狱级难度。 ” 王腾认为，特别是高端市场， 苹果、华为两座大山在那里，其他几家能一路拼到今天，都已经非常牛了 。而科技行业不论赛道大小，最后拼的都是核心竞争力。 苹果有自研芯片 + iOS 生态 + 强大的品牌…",
+          "detail": "IT之家 12 月 24 日消息，今日宜休科技公司创始人王腾今日发文，详细剖析了手机市场的现状，并直言：“ 手机市场，尤其是中国的手机市场，绝对是地狱级难度。 ” 王腾认为，特别是高端市场， 苹果、华为两座大山在那里，其他几家能一路拼到今天，都已经非常牛了 。而科技行业不论赛道大小，最后拼的都是核心竞争力。 苹果有自研芯片 + iOS 生态 + 强大的品牌…",
           "keyPoints": [
-            "爆料"
+            "芯片 / 性能"
           ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
       ]
     },
@@ -248,29 +218,6 @@ window.phoneRadarDaily = {
       "title": "行业趋势",
       "hint": "看方向，不急着当购买依据。",
       "items": [
-        {
-          "id": "newsnow-787971ea8a65",
-          "title": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "OPPO",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-24",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75754967",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
-          "detail": "xdm，你们的手机套餐是多少？一个月多少钱？我这个联通一个月 38，通话 800，流量 120g（全国流量才 30g 不到），感觉流量不够用啊，你们有没有推荐的套餐？#OPPOFindX9Ultra# #vivoX300Pro#",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
         {
           "id": "coolapk-user-47e10edc69bc",
           "title": "竹本青：OPPO手机现已支持「支付宝NFC交通卡」",
@@ -291,6 +238,75 @@ window.phoneRadarDaily = {
             "爆料"
           ],
           "confidence": "可信度较高，但仍属于发布前线索。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "newsnow-b217c8c411e7",
+          "title": "曝REDMI Turbo 6 Pro Max将上探4000元档",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-24",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75772961",
+          "image": "",
+          "verdict": "扫一眼",
+          "takeaway": "曝REDMI Turbo 6 Pro Max将上探4000元档",
+          "detail": "曝REDMI Turbo 6 Pro Max将上探4000元档",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "newsnow-6a6ef6860593",
+          "title": "新机落地，顺顺利利",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "行业",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-24",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75774345",
+          "image": "",
+          "verdict": "扫一眼",
+          "takeaway": "新机落地，顺顺利利",
+          "detail": "新机落地，顺顺利利",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "newsnow-b08202875972",
+          "title": "#鸿蒙7# #华为Mate70Air# 喜欢折腾的，去学会鸿蒙侧载，很简单，B站就有教程。学会后你会发现鸿蒙的新世界[呲牙]，这些开发者比那些垃圾大厂的员工用心多了，应用动画和美观度还是要比国内安卓生态要好不少。",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-24",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75778776",
+          "image": "",
+          "verdict": "扫一眼",
+          "takeaway": "#鸿蒙7# #华为Mate70Air# 喜欢折腾的，去学会鸿蒙侧载，很简单，B站就有教程。学会后你会发现鸿蒙的新世界[呲牙]，这些开发者比那些垃圾大厂的员工用心多了，应用动画和美观度还是要比国内安卓生态要好不少。",
+          "detail": "#鸿蒙7# #华为Mate70Air# 喜欢折腾的，去学会鸿蒙侧载，很简单，B站就有教程。学会后你会发现鸿蒙的新世界[呲牙]，这些开发者比那些垃圾大厂的员工用心多了，应用动画和美观度还是要比国内安卓生态要好不少。",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
