@@ -1,6 +1,86 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-25T13:43:29.682Z",
+  "updatedAt": "2026-12-25T19:49:19.612Z",
   "news": [
+    {
+      "id": "auto-117a13fe2a0d",
+      "title": "Galaxy S27 series leak hints at underwater video recording in Samsung’s Ocean Mode",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-25",
+      "time": "19:13",
+      "publishedAt": "2026-12-25T19:13:26.000Z",
+      "url": "https://www.gizmochina.com/2026/12/25/galaxy-s27-series-leak-hints-at-underwater-video-recording-in-samsungs-ocean-mode/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-leak-hints-at-a-dedicated-ocean-mode-for-underwater-video-300x169.jpg?x77172",
+      "summary": "Until now limited to still photos, the mode gains a dedicated recording engine in this build. The post Galaxy S27 series leak hints at underwater video recording in Samsung’s Ocea…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-130d3046369c",
+      "title": "Just unwrapped a Galaxy Z Fold 8? Here's our definitive beginner's guide to Samsung's hottest foldable",
+      "source": "Android Central",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-25",
+      "time": "18:00",
+      "publishedAt": "2026-12-25T18:00:00.000Z",
+      "url": "https://www.androidcentral.com/phones/samsung-galaxy/just-unwrapped-a-galaxy-z-fold-8-heres-our-definitive-beginners-guide-to-samsungs-hottest-foldable",
+      "image": "https://cdn.mos.cms.futurecdn.net/DN4wbxjtLtHpvd3yyi2xU9-1920-80.jpg",
+      "summary": "Everything that new owners need to know about the Samsung Galaxy Z Fold 8.",
+      "tags": [
+        "Samsung",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-264c0e02f9d0",
+      "title": "竹本青：【曝iQOO 16R 1月发布：天玑9600M竞速版，185Hz中屏，2亿主摄+潜望】 ● 天玑9600M竞速版+…",
+      "source": "竹本青",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-25",
+      "time": "15:17",
+      "publishedAt": "2026-12-25T15:17:26.000Z",
+      "url": "https://www.coolapk.com/feed/75801858",
+      "image": "http://image.coolapk.com/feed/2026/1225/23/4248714_96f6484c_1845_698_406@1271x1033.jpg",
+      "summary": "【曝iQOO 16R 1月发布：天玑9600M竞速版，185Hz中屏，2亿主摄+潜望】 ● 天玑9600M竞速版+独显芯 ● 6.59\" 185Hz OLED中屏 ● 9100mAh电池，同尺寸最大 ● 200Mp主摄+50Mp索尼潜望 博主数码闲聊站今晚爆料称，iQOO 16R定位中屏性能旗舰，将在1月节后登场发布。 #iQOO16# #今日热点# #O…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-6eacda4e784e",
+      "title": "REDMI Turbo 6 Pro Max leak hints at over 10,000mAh battery and 7-inch display",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-25",
+      "time": "14:56",
+      "publishedAt": "2026-12-25T14:56:20.000Z",
+      "url": "https://www.gizmochina.com/2026/12/25/redmi-turbo-6-pro-max-leak-hints-at-over-10000mah-battery-and-7-inch-display/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-turbo-6-pro-max-leak-hints-at-over-10-000mah-battery-and-7-inch-display-300x169.jpg?x77172",
+      "summary": "According to the latest report, the phone will be powered by a MediaTek Dimensity 9-series chipset. The post REDMI Turbo 6 Pro Max leak hints at over 10,000mAh battery and 7-inch…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-9989744864eb",
       "title": "王腾谈国产品牌弃用四曲屏：成本太贵，除了视觉收益其他体验上的提升不大",
@@ -79,26 +159,6 @@ window.phoneRadarAuto = {
         "行业",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-1bf6ceb17a34",
-      "title": "竹本青：上周国内手机市场份额曝光：华为连续4周榜首",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-25",
-      "time": "06:51",
-      "publishedAt": "2026-12-25T06:51:43.000Z",
-      "url": "https://www.coolapk.com/feed/75793570",
-      "image": "http://image.coolapk.com/feed/2026/1225/14/4248714_694b4961_1502_9405_381@1271x923.jpg",
-      "summary": "【上周（W51）国内手机市场份额曝光：华为连续4周榜首，vivo升至第三】 ● 2026 W51：大盘变化不大 1.华为 —— 25.0%（含OSTA 0.1%） 2.苹果 —— 21.8% 3.vivo —— 14.2%（含iQOO 3.2%） 4.小米 —— 13.1% 5.OPPO —— 12.3%（含一加 2.6%，realme 0.2%） 6.荣…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -182,6 +242,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-3dd0427ec21e",
+      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+      "source": "少数派热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-25",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://sspai.com/post/121233",
+      "image": "",
+      "summary": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+      "tags": [
+        "iPhone",
+        "评测",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-d9c30e241d3a",
       "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
       "source": "少数派热榜",
@@ -222,28 +302,28 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-18fd021648d8",
-      "title": "如果阔直屏都长一个样，那整个品类很难壮大起来，可能还不如安卓小屏来的猛",
+      "id": "newsnow-f4cfe4457efd",
+      "title": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
       "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-25",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75775518",
+      "url": "https://www.coolapk.com/feed/75802370",
       "image": "",
-      "summary": "如果阔直屏都长一个样，那整个品类很难壮大起来，可能还不如安卓小屏来的猛",
+      "summary": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
       "tags": [
-        "行业",
+        "OPPO",
         "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "newsnow-99aeafbfe5f2",
-      "title": "曝REDMI Turbo 6 Pro Max将上探4000元档",
+      "id": "newsnow-564ac295192c",
+      "title": "我说大部分人买苹果手机都是有虚荣心的 ，我说我自己想买苹果手机就是为了面子和虚荣心，其实我用过好多苹果手机，从6sp，xr，se3，13pm，14pm，16pm，现在的苹果手机根本不如安卓手机好用，如果你认为安卓手机差请说出来，你觉得苹果好也可以说出来，我是感觉没什么差别，而且苹果缺少一大堆功能，真心难用，录音都没有#iPhone17ProMax# #酷安夜话# #小米15#",
       "source": "酷安热榜",
       "brand": "Xiaomi",
       "model": "Xiaomi 相关机型",
@@ -252,9 +332,9 @@ window.phoneRadarAuto = {
       "date": "2026-12-25",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75772961",
+      "url": "https://www.coolapk.com/feed/75800182",
       "image": "",
-      "summary": "曝REDMI Turbo 6 Pro Max将上探4000元档",
+      "summary": "我说大部分人买苹果手机都是有虚荣心的 ，我说我自己想买苹果手机就是为了面子和虚荣心，其实我用过好多苹果手机，从6sp，xr，se3，13pm，14pm，16pm，现在的苹果手机根本不如安卓手机好用，如果你认为安卓手机差请说出来，你觉得苹果好也可以说出来，我是感觉没什么差别，而且苹果缺少一大堆功能，真心难用，录音都没有#iPhone17ProMax# #酷安…",
       "tags": [
         "Xiaomi",
         "爆料",
@@ -262,21 +342,61 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-625605c67828",
-      "title": "所有8e6和8ee6我都不相信了，不管是荣耀还是小米都一言难尽。。。部分厂商可能调的稍微好一点但底子就有问题，不是厂家的问题是骁龙有问题。9600m又实在咽不下去，所以玄戒O3有计划上直板机吗，实在不行阔直板也能接受[爆怒]#玄戒O3# #REDMIK100ProMax# #荣耀Magic9ProMax#",
+      "id": "newsnow-942a2714c78a",
+      "title": "【os7最新信号堆叠真的好看吗】#OriginOS7# #iQOO15# 请问这个信号堆叠是谁审核的？真的觉得好看吗这个5GA那么大啥阴[笑哭]要做好能不能一次性做好 为啥非要骂了才会改",
       "source": "酷安热榜",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-25",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75780502",
+      "url": "https://www.coolapk.com/feed/75801692",
       "image": "",
-      "summary": "所有8e6和8ee6我都不相信了，不管是荣耀还是小米都一言难尽。。。部分厂商可能调的稍微好一点但底子就有问题，不是厂家的问题是骁龙有问题。9600m又实在咽不下去，所以玄戒O3有计划上直板机吗，实在不行阔直板也能接受[爆怒]#玄戒O3# #REDMIK100ProMax# #荣耀Magic9ProMax#",
+      "summary": "【os7最新信号堆叠真的好看吗】#OriginOS7# #iQOO15# 请问这个信号堆叠是谁审核的？真的觉得好看吗这个5GA那么大啥阴[笑哭]要做好能不能一次性做好 为啥非要骂了才会改",
       "tags": [
-        "HONOR",
+        "vivo",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-ec5e03801bb8",
+      "title": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-25",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75796634",
+      "image": "",
+      "summary": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-8e6221a39741",
+      "title": "这个状况栏，真的是丑麻了 我不明白，你老老实实抄别人家作业不好吗？ 这个5g显得特别突兀 而且这个5g图标也不好优化吧 老老实实 把5g图标放信号上面不好吗 吃力不讨好[喷血] #vivoX300Pro# #vivoX300s#",
+      "source": "酷安热榜",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-25",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75800539",
+      "image": "",
+      "summary": "这个状况栏，真的是丑麻了 我不明白，你老老实实抄别人家作业不好吗？ 这个5g显得特别突兀 而且这个5g图标也不好优化吧 老老实实 把5g图标放信号上面不好吗 吃力不讨好[喷血] #vivoX300Pro# #vivoX300s#",
+      "tags": [
+        "vivo",
         "爆料",
         "NewsNow"
       ]
@@ -482,6 +602,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "coolapk-user-3426fab39c3d",
+      "title": "JSCHEN小小狐：OPPO A7 Ultra正式发布：首销2799元起",
+      "source": "JSCHEN小小狐",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-24",
+      "time": "06:56",
+      "publishedAt": "2026-12-24T06:56:10.000Z",
+      "url": "https://www.coolapk.com/feed/75776965",
+      "image": "http://image.coolapk.com/feed/2026/1224/15/4702274_562eda7b_6496_7231_680@1080x5875.jpg",
+      "summary": "『OPPO A7 Ultra 正式发布：首销 2799 元起』 6GB + 256GB —— 2799 元（原价 3099） 8GB + 256GB —— 2999 元（原价 3299） 12GB + 256GB —— 3299 元（原价 3599） 8GB + 512GB —— 3499 元（原价 3799） 12GB + 512GB —— 3699 元…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
       "id": "auto-5fddacce3a78",
       "title": "REDMI Note 17 Aura Edition gets January 5 launch date with vegan leather design and 108 MP camera",
       "source": "Gizmochina",
@@ -502,23 +642,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "weibo-afabd3b9fe81",
-      "title": "数码闲聊站：咳咳，子系Turbo安排同档唯一2K超大屏，超万级大电池+百瓦快充，2亿大底主…",
-      "source": "数码闲聊站",
-      "brand": "行业",
-      "model": "智能手机市场",
+      "id": "coolapk-user-fc5f49f9dc7e",
+      "title": "JSCHEN小小狐：曝REDMI Turbo 6 Pro Max将上探4000元档",
+      "source": "JSCHEN小小狐",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
       "type": "爆料",
-      "trust": "高关注爆料源",
+      "trust": "高可信爆料",
       "date": "2026-12-24",
-      "time": "02:30",
-      "publishedAt": "2026-12-24T02:30:00.000Z",
-      "url": "https://weibo.com/6048569942/RxoGGFXoK",
-      "image": "",
-      "summary": "咳咳，子系Turbo安排同档唯一2K超大屏，超万级大电池+百瓦快充，2亿大底主摄，旗舰性能，外围也没缩水，预定一个「行业最强Turbo」[兔子] 但是！新机卡在了新一波涨价潮中，成本感觉压不住，价位段大概率会上探4K档，冲高预警",
+      "time": "02:31",
+      "publishedAt": "2026-12-24T02:31:10.000Z",
+      "url": "https://www.coolapk.com/feed/75772961",
+      "image": "http://image.coolapk.com/feed/2026/1224/10/4702274_87e77b69_9469_6858_992@1440x746.jpg",
+      "summary": "『曝 REDMI Turbo 6 Pro Max 上探 4000 元档』 知名数码博主 数码闲聊站 今日表示，此前曝光的REDMI Turbo 6 Pro Max 由于“卡在了新一波涨价潮中”，价位段或最高上探 4000 元档。 值得一提的是，该机曾被曝将搭载同档唯一 2K 超大屏，性能、续航、影像、外围“均未缩水”，或成为「行业最强 Turbo」。爆料信…",
       "tags": [
-        "行业",
+        "Xiaomi",
         "爆料",
-        "微博"
+        "酷安博主"
       ]
     }
   ]
