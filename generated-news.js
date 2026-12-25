@@ -1,6 +1,26 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-25T19:49:19.612Z",
+  "updatedAt": "2026-12-25T23:58:18.254Z",
   "news": [
+    {
+      "id": "auto-607265797649",
+      "title": "iPhone 20 tipped to pack a larger battery than iPhone 18 despite being thinner and lighter",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-25",
+      "time": "20:03",
+      "publishedAt": "2026-12-25T20:03:15.000Z",
+      "url": "https://www.gizmochina.com/2026/12/25/iphone-20-tipped-to-pack-a-larger-battery-than-iphone-18-despite-being-thinner-and-lighter/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/iphone-20-tipped-to-pack-a-larger-battery-than-iphone-18-despite-being-thinner-300x169.jpg?x77172",
+      "summary": "The design remains under engineering validation, so changes are still possible. The post iPhone 20 tipped to pack a larger battery than iPhone 18 despite being thinner and lighter…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-117a13fe2a0d",
       "title": "Galaxy S27 series leak hints at underwater video recording in Samsung’s Ocean Mode",
@@ -142,26 +162,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-2a2b00048439",
-      "title": "高通骁龙 7 Gen 6 芯片曝光：8 核方案、3.0GHz 主频",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-25",
-      "time": "09:05",
-      "publishedAt": "2026-12-25T09:05:40.000Z",
-      "url": "https://www.ithome.com/1/047/606.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/12fd2b15-4e2a-4b1a-b811-046db84df038.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 25 日消息，科技媒体 Notebookcheck 今天（12 月 25 日）发布博文， 称在一台高通参考手机上发现了新款中端骁龙 7 Gen 6 芯片的踪迹 ，预估接棒骁龙 7 Gen 4 芯片（2025 年发布，Gen 5 未发布）。 一款搭载骁龙 7 Gen 6 处理器的高通参考手机 IT之家援引博文介绍，参考手机即高通参考设计（…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-0a474a44fed6",
       "title": "Oppo Find N7 leak with bigger battery, higher price",
       "source": "Gizmochina",
@@ -219,26 +219,6 @@ window.phoneRadarAuto = {
         "Xiaomi",
         "爆料",
         "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-aef4cc2db8fd",
-      "title": "Score an Galaxy S25 Ultra for just $850",
-      "source": "Android Police",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-25",
-      "time": "00:13",
-      "publishedAt": "2026-12-25T00:13:39.000Z",
-      "url": "https://www.androidpolice.com/score-an-galaxy-s25-ultra-for-just-850/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2025/03/galaxy-s25-ultra-display-2.jpg",
-      "summary": "Beats paying full price for a newer phone",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
       ]
     },
     {
@@ -322,21 +302,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-564ac295192c",
-      "title": "我说大部分人买苹果手机都是有虚荣心的 ，我说我自己想买苹果手机就是为了面子和虚荣心，其实我用过好多苹果手机，从6sp，xr，se3，13pm，14pm，16pm，现在的苹果手机根本不如安卓手机好用，如果你认为安卓手机差请说出来，你觉得苹果好也可以说出来，我是感觉没什么差别，而且苹果缺少一大堆功能，真心难用，录音都没有#iPhone17ProMax# #酷安夜话# #小米15#",
+      "id": "newsnow-ec5e03801bb8",
+      "title": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
       "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-25",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75800182",
+      "url": "https://www.coolapk.com/feed/75796634",
       "image": "",
-      "summary": "我说大部分人买苹果手机都是有虚荣心的 ，我说我自己想买苹果手机就是为了面子和虚荣心，其实我用过好多苹果手机，从6sp，xr，se3，13pm，14pm，16pm，现在的苹果手机根本不如安卓手机好用，如果你认为安卓手机差请说出来，你觉得苹果好也可以说出来，我是感觉没什么差别，而且苹果缺少一大堆功能，真心难用，录音都没有#iPhone17ProMax# #酷安…",
+      "summary": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
       "tags": [
-        "Xiaomi",
+        "iPhone",
         "爆料",
         "NewsNow"
       ]
@@ -362,26 +342,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-ec5e03801bb8",
-      "title": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-25",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75796634",
-      "image": "",
-      "summary": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-8e6221a39741",
       "title": "这个状况栏，真的是丑麻了 我不明白，你老老实实抄别人家作业不好吗？ 这个5g显得特别突兀 而且这个5g图标也不好优化吧 老老实实 把5g图标放信号上面不好吗 吃力不讨好[喷血] #vivoX300Pro# #vivoX300s#",
       "source": "酷安热榜",
@@ -397,6 +357,26 @@ window.phoneRadarAuto = {
       "summary": "这个状况栏，真的是丑麻了 我不明白，你老老实实抄别人家作业不好吗？ 这个5g显得特别突兀 而且这个5g图标也不好优化吧 老老实实 把5g图标放信号上面不好吗 吃力不讨好[喷血] #vivoX300Pro# #vivoX300s#",
       "tags": [
         "vivo",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-02436f21f6fd",
+      "title": "2026我的年度手机推荐",
+      "source": "抖音热点",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "待验证",
+      "date": "2026-12-25",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.douyin.com/hot/2834672",
+      "image": "",
+      "summary": "2026我的年度手机推荐",
+      "tags": [
+        "行业",
         "爆料",
         "NewsNow"
       ]

@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-25T19:49:19.612Z",
+  "updatedAt": "2026-12-25T23:58:18.254Z",
   "issueDate": "2026-12-25",
   "issue": "VOL.261225",
   "title": "手机情报日报",
-  "intro": "今日筛出 17 条重点，其中 8 条是重点爆料，包含 7 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 17 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
     "total": 17,
-    "iphone": 7,
+    "iphone": 8,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -220,6 +220,30 @@ window.phoneRadarDaily = {
       "hint": "不是硬件爆料，但和 iPhone 体验或路线有关。",
       "items": [
         {
+          "id": "auto-607265797649",
+          "title": "iPhone 20 电池 / 充电相关消息",
+          "originalTitle": "",
+          "source": "Gizmochina",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-25",
+          "time": "20:03",
+          "publishedAt": "2026-12-25T20:03:15.000Z",
+          "url": "https://www.gizmochina.com/2026/12/25/iphone-20-tipped-to-pack-a-larger-battery-than-iphone-18-despite-being-thinner-and-lighter/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/iphone-20-tipped-to-pack-a-larger-battery-than-iphone-18-despite-being-thinner-300x169.jpg?x77172",
+          "verdict": "扫一眼",
+          "takeaway": "iPhone 20 电池 / 充电相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "iPhone 20 电池 / 充电相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "外观 / 配色 / 尺寸",
+            "电池 / 充电"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "影响日常体验，尤其是游戏、拍照和长时间使用。",
+          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
+        },
+        {
           "id": "newsnow-3dd0427ec21e",
           "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
           "originalTitle": "",
@@ -324,6 +348,29 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "newsnow-d9c30e241d3a",
+          "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+          "originalTitle": "",
+          "source": "少数派热榜",
+          "brand": "vivo",
+          "type": "评测",
+          "trust": "媒体汇总",
+          "date": "2026-12-25",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://sspai.com/post/120610",
+          "image": "",
+          "verdict": "可略过",
+          "takeaway": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+          "detail": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+          "keyPoints": [
+            "评测"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -348,29 +395,6 @@ window.phoneRadarDaily = {
           "verdict": "先看",
           "takeaway": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
           "detail": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "newsnow-564ac295192c",
-          "title": "我说大部分人买苹果手机都是有虚荣心的 ，我说我自己想买苹果手机就是为了面子和虚荣心，其实我用过好多苹果手机，从6sp，xr，se3，13pm，14pm，16pm，现在的苹果手机根本不如安卓手机好用，如果你认为安卓手机差请说出来，你觉得苹果好也可以说出来，我是感觉没什么差别，而且苹果缺少一大堆功能，真心难用，录音都没有#iPhone17ProMax# #酷安夜话# #小米15#",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "Xiaomi",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-25",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75800182",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "我说大部分人买苹果手机都是有虚荣心的 ，我说我自己想买苹果手机就是为了面子和虚荣心，其实我用过好多苹果手机，从6sp，xr，se3，13pm，14pm，16pm，现在的苹果手机根本不如安卓手机好用，如果你认为安卓手机差请说出来，你觉得苹果好也可以说出来，我是感觉没什么差别，而且苹果缺少一大堆功能，真心难用，录音都没有#iPhone17ProMax# #酷安…",
-          "detail": "我说大部分人买苹果手机都是有虚荣心的 ，我说我自己想买苹果手机就是为了面子和虚荣心，其实我用过好多苹果手机，从6sp，xr，se3，13pm，14pm，16pm，现在的苹果手机根本不如安卓手机好用，如果你认为安卓手机差请说出来，你觉得苹果好也可以说出来，我是感觉没什么差别，而且苹果缺少一大堆功能，真心难用，录音都没有#iPhone17ProMax# #酷安…",
           "keyPoints": [
             "爆料"
           ],
@@ -423,29 +447,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-aef4cc2db8fd",
-          "title": "Samsung 相关消息",
-          "originalTitle": "",
-          "source": "Android Police",
-          "brand": "Samsung",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-25",
-          "time": "00:13",
-          "publishedAt": "2026-12-25T00:13:39.000Z",
-          "url": "https://www.androidpolice.com/score-an-galaxy-s25-ultra-for-just-850/",
-          "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2025/03/galaxy-s25-ultra-display-2.jpg",
-          "verdict": "可略过",
-          "takeaway": "Samsung 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "Samsung 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "成本 / 价格"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响购买预算，值得先看。",
-          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     }
