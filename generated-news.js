@@ -1,20 +1,20 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-25T05:57:28.962Z",
+  "updatedAt": "2026-12-25T13:43:29.682Z",
   "news": [
     {
-      "id": "auto-34d2d1f8c7fe",
-      "title": "对标苹果 iPhone Handoff：谷歌安卓 18 版“双机共号”细节曝光",
+      "id": "auto-9989744864eb",
+      "title": "王腾谈国产品牌弃用四曲屏：成本太贵，除了视觉收益其他体验上的提升不大",
       "source": "IT之家",
       "brand": "iPhone",
       "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-25",
-      "time": "05:33",
-      "publishedAt": "2026-12-25T05:33:25.000Z",
-      "url": "https://www.ithome.com/1/047/419.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/9/173b2d89-7fec-4026-9169-e1f2e49f1f0d.jpg",
-      "summary": "IT之家 12 月 25 日消息，科技媒体 Android Authority 于 12 月 23 日发布博文，在分析安卓 18 系统后， 发现了“双机共号”功能 Fast Switch 的更多细节。 针对苹果的 iPhone Handoff 功能，谷歌也在为自家安卓系统开发“双机共号”功能，上线后预估名为 Android Fast Switch，目标让用…",
+      "time": "11:35",
+      "publishedAt": "2026-12-25T11:35:51.000Z",
+      "url": "https://www.ithome.com/1/047/726.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c6f74f7b-fe93-4241-a6c1-0c2bbaa75a12.png",
+      "summary": "IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。对此，今日宜休科技公司创始人王腾发表了自己的看法。 他表示，苹果可能能做四面曲，但很难做到完全无边框，还是挺期待四面曲的 iPhone 的，如果出了一定买一台。 谈及国产手机为何逐…",
       "tags": [
         "iPhone",
         "爆料",
@@ -22,79 +22,59 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-c015d60b2d87",
-      "title": "竹本青：消息称华为nova 17 View由龙旗科技代工、天马供屏",
+      "id": "coolapk-user-958cbddbb349",
+      "title": "竹本青：【移动智能终端生态联盟：11月Top1000应用金标认证通过率77%】 12月25日，移动智能终端生态联盟（金标联…",
       "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
       "type": "爆料",
       "trust": "高可信爆料",
       "date": "2026-12-25",
-      "time": "04:55",
-      "publishedAt": "2026-12-25T04:55:45.000Z",
-      "url": "https://www.coolapk.com/feed/75791864",
-      "image": "http://image.coolapk.com/feed/2026/1225/12/4248714_ddb28ac3_4543_2135_855@1280x1939.jpg",
-      "summary": "【消息称华为nova 17 View由龙旗科技代工、天马供屏】 12月24日，华为nova 17系列及全场景新品发布会定档2027年1月5日举行，nova系列首款阔直板17 View于当日12:08开启预订。 12月25日，据蓝鲸新闻援引供应链人士称，该机由龙旗科技独家代工，屏幕由深天马供应，首批规模预计100万至200万台。此前，华为nova数字系列由中…",
+      "time": "11:31",
+      "publishedAt": "2026-12-25T11:31:46.000Z",
+      "url": "https://www.coolapk.com/feed/75797934",
+      "image": "http://image.coolapk.com/feed/2026/1225/19/4248714_d3a68d28_8302_9608_893@719x489.png",
+      "summary": "【移动智能终端生态联盟：11月Top1000应用金标认证通过率77%】 12月25日，移动智能终端生态联盟（金标联盟）发布最新行业报告： “Top1000应用11月的金标认证通过率77%，环比上升2个百分点；兼容性、稳定性、安全、性能、功耗及大屏各项通过率均高于80%。” 据悉，Top1000应用是同时在OPPO、vivo、小米、荣耀四家应用商店上线，按照…",
       "tags": [
-        "Huawei",
+        "HONOR",
         "爆料",
         "酷安博主"
       ]
     },
     {
-      "id": "auto-550703700e42",
-      "title": "vivo 公布“耐用科技旗舰”Pro Max 新机外观细节，号称 5 大耐用科技加持",
+      "id": "auto-00a857f407bb",
+      "title": "REDMI Note 18 Pro Max 体验：“小金刚”再临，续航表现强劲",
       "source": "IT之家",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-25",
-      "time": "04:04",
-      "publishedAt": "2026-12-25T04:04:29.000Z",
-      "url": "https://www.ithome.com/1/047/392.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c48628b1-29d5-4772-b5a4-cba144810bbd.jpg",
-      "summary": "IT之家 12 月 25 日消息，在今天（25 日）早些时候预告了一款“耐用科技旗舰”Pro Max 新机之后，vivo 随后又通过预告视频展示了这款新机的外观细节，并宣布其将拥有“5 大耐用科技”，硬核拉满。 这款手机有望用上金属中框，配有凸起的圆形双摄模组，闪光灯下方还可以看到一个橙色圆点，不排除是控制灯光按键的可能。除此之外，这款手机的其他信息暂时不…",
+      "time": "10:46",
+      "publishedAt": "2026-12-25T10:46:12.000Z",
+      "url": "https://www.ithome.com/1/047/668.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/74f2c79c-2886-4e1d-9d6d-d4ef3d896a6b.jpg?x-bce-process=image/resize,w_1200,h_801",
+      "summary": "12 月 22 日晚的 REDMI 新品发布会上，全新 REDMI Note 18 系列新机正式亮相。这次的新品延续了国民小金刚的定位，号称“金刚品质之上，体验比肩旗舰”，并拥有 REDMI 史上最大电池和旗舰级护眼大屏。 IT之家拿到了其中的超大杯 REDMI Note 18 Pro Max，继续冲击更高规格的防尘防水和抗摔能力，还配备了 10080mA…",
       "tags": [
-        "vivo",
+        "Xiaomi",
         "爆料",
         "自动抓取"
       ]
     },
     {
-      "id": "coolapk-user-46fc90027ad2",
-      "title": "竹本青：【vivo全新 Pro Max手机亮相：左上圆形双摄+大矩阵设计】 12月25日，vivo全新Pro Max手机正…",
-      "source": "竹本青",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-25",
-      "time": "04:02",
-      "publishedAt": "2026-12-25T04:02:21.000Z",
-      "url": "https://www.coolapk.com/feed/75791035",
-      "image": "http://image.coolapk.com/feed/2026/1225/12/4248714_a48f649e_1339_7752_312-livepic@1440x2560.jpg",
-      "summary": "【vivo全新 Pro Max手机亮相：左上圆形双摄+大矩阵设计】 12月25日，vivo全新Pro Max手机正式亮相，定位“耐用科技旗舰”。 该机采用横向大矩阵Deco，左侧布置圆形双摄，右侧配备超亮闪光灯，模组带有横纹细节与橙色标识。 此前博主数码闲聊站曾爆料，vivo一款主打抗摔耐用的新机暂定1月发布，配备万级大电池、微晶玻璃，还有同档少见的金属中…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-097c8d29e920",
-      "title": "消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同",
+      "id": "auto-2a2b00048439",
+      "title": "高通骁龙 7 Gen 6 芯片曝光：8 核方案、3.0GHz 主频",
       "source": "IT之家",
       "brand": "行业",
       "model": "智能手机市场",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-25",
-      "time": "02:45",
-      "publishedAt": "2026-12-25T02:45:52.000Z",
-      "url": "https://www.ithome.com/1/047/325.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/2ba8de00-0ae2-48b0-be9f-c4107279ea7a.png",
-      "summary": "IT之家 12 月 25 日消息，Nothing 昨晚官宣了 Nothing Phone (4c) 手机，该机将于 12 月 28 日在印度发布， 定位入门市场 。 对此，外媒 Teknovist 指出该机实为 TCL 60R 5G 手机“换壳机”，双方共享同一套硬件配置，仅充电功率有所差异，其中 Nothing Phone (4c) 支持 33W 有线充…",
+      "time": "09:05",
+      "publishedAt": "2026-12-25T09:05:40.000Z",
+      "url": "https://www.ithome.com/1/047/606.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/12fd2b15-4e2a-4b1a-b811-046db84df038.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 25 日消息，科技媒体 Notebookcheck 今天（12 月 25 日）发布博文， 称在一台高通参考手机上发现了新款中端骁龙 7 Gen 6 芯片的踪迹 ，预估接棒骁龙 7 Gen 4 芯片（2025 年发布，Gen 5 未发布）。 一款搭载骁龙 7 Gen 6 处理器的高通参考手机 IT之家援引博文介绍，参考手机即高通参考设计（…",
       "tags": [
         "行业",
         "爆料",
@@ -102,23 +82,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-d24087654cd6",
-      "title": "苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
+      "id": "coolapk-user-1bf6ceb17a34",
+      "title": "竹本青：上周国内手机市场份额曝光：华为连续4周榜首",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
       "type": "爆料",
-      "trust": "媒体汇总",
+      "trust": "高可信爆料",
       "date": "2026-12-25",
-      "time": "02:31",
-      "publishedAt": "2026-12-25T02:31:03.000Z",
-      "url": "https://www.ithome.com/1/047/322.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/38dad2fb-325a-450c-b668-76096a3b4343.png",
-      "summary": "IT之家 12 月 25 日消息，数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。 IT之家附上相关截图如下： 从图片来看，该盖板玻璃四边均带有弧度，延续了外界此前对苹果纪念版机型采用全曲面设计的预期，此外图中玻璃上方仍保留灵动岛开孔。 延伸阅读 综合多方爆料，…",
+      "time": "06:51",
+      "publishedAt": "2026-12-25T06:51:43.000Z",
+      "url": "https://www.coolapk.com/feed/75793570",
+      "image": "http://image.coolapk.com/feed/2026/1225/14/4248714_694b4961_1502_9405_381@1271x923.jpg",
+      "summary": "【上周（W51）国内手机市场份额曝光：华为连续4周榜首，vivo升至第三】 ● 2026 W51：大盘变化不大 1.华为 —— 25.0%（含OSTA 0.1%） 2.苹果 —— 21.8% 3.vivo —— 14.2%（含iQOO 3.2%） 4.小米 —— 13.1% 5.OPPO —— 12.3%（含一加 2.6%，realme 0.2%） 6.荣…",
       "tags": [
-        "iPhone",
+        "Huawei",
         "爆料",
-        "自动抓取"
+        "酷安博主"
       ]
     },
     {
@@ -142,26 +122,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-e5ef2730eaa9",
-      "title": "竹本青：vivo官宣全新Pro Max手机，主打抗摔耐用",
-      "source": "竹本青",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-25",
-      "time": "01:37",
-      "publishedAt": "2026-12-25T01:37:36.000Z",
-      "url": "https://www.coolapk.com/feed/75788888",
-      "image": "http://image.coolapk.com/feed/2026/1225/09/4248714_bff730ca_2645_0883_672@2000x2666.jpg",
-      "summary": "【vivo官宣全新 Pro Max手机，主打抗摔耐用】 12月25日，vivo官方预热全新Pro Max机型，定位“耐用科技旗舰”，更多信息暂未公布。 此前博主数码闲聊站曾爆料，vivo一款主打抗摔耐用的新机暂定1月发布，配备万级大电池、微晶玻璃，还有同档少见的金属中框。 #今日热点# #数码日常# #vivoY600Pro#",
-      "tags": [
-        "vivo",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-db5c511f926b",
       "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
       "source": "9to5Mac",
@@ -179,46 +139,6 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-189d90ec4593",
-      "title": "全新 Pro Max 来了，vivo“耐用科技旗舰”官宣",
-      "source": "IT之家",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-25",
-      "time": "01:30",
-      "publishedAt": "2026-12-25T01:30:36.000Z",
-      "url": "https://www.ithome.com/1/047/278.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/32e8e892-c426-4140-8524-99895f715b58.png",
-      "summary": "IT之家 12 月 25 日消息，vivo 今日发布三张海报，预告了一款“ 耐用科技旗舰 ”，“全新 Pro Max，来了”。 vivo 官方没有公布新机的完整型号，IT之家小伙伴可以猜测一下。vivo 手机三大系列中，主打耐用的预计属于 Y 系列，目前最新型号为 Y600 系列。 博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息， 一款万级大…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-423f7a6f42d2",
-      "title": "竹本青：【REDMI Turbo6 主要配置曝光：骁龙7 Gen4处理器、9000mAh电池，2亿主摄】 ● 6.59\"1…",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-25",
-      "time": "01:09",
-      "publishedAt": "2026-12-25T01:09:18.000Z",
-      "url": "https://www.coolapk.com/feed/75788557",
-      "image": "http://image.coolapk.com/feed/2026/1225/09/4248714_44a02954_0957_7806_544@1272x380.jpg",
-      "summary": "【REDMI Turbo6 主要配置曝光：骁龙7 Gen4处理器、9000mAh电池，2亿主摄】 ● 6.59\"1.5K OLED中屏 ● 骁龙7 Gen4处理器 ● 9000mAh电池+100W有线 ● 2亿大底+简约双摄 ● 8+256GB起步，最大12+512GB ● 黑/白/绿三色 #数码日常# #HyperOS4# #今日热点#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -322,26 +242,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-625605c67828",
-      "title": "所有8e6和8ee6我都不相信了，不管是荣耀还是小米都一言难尽。。。部分厂商可能调的稍微好一点但底子就有问题，不是厂家的问题是骁龙有问题。9600m又实在咽不下去，所以玄戒O3有计划上直板机吗，实在不行阔直板也能接受[爆怒]#玄戒O3# #REDMIK100ProMax# #荣耀Magic9ProMax#",
-      "source": "酷安热榜",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-25",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75780502",
-      "image": "",
-      "summary": "所有8e6和8ee6我都不相信了，不管是荣耀还是小米都一言难尽。。。部分厂商可能调的稍微好一点但底子就有问题，不是厂家的问题是骁龙有问题。9600m又实在咽不下去，所以玄戒O3有计划上直板机吗，实在不行阔直板也能接受[爆怒]#玄戒O3# #REDMIK100ProMax# #荣耀Magic9ProMax#",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-99aeafbfe5f2",
       "title": "曝REDMI Turbo 6 Pro Max将上探4000元档",
       "source": "酷安热榜",
@@ -362,41 +262,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-27b9c6bbd439",
-      "title": "如果这次你能耐住性子，4599上下起售的话，这台必然是阔屏的一大普及者，这绝无仅有的优势，抓一次吧！ #华为nova17View# #华为# #华为PuraXView#",
+      "id": "newsnow-625605c67828",
+      "title": "所有8e6和8ee6我都不相信了，不管是荣耀还是小米都一言难尽。。。部分厂商可能调的稍微好一点但底子就有问题，不是厂家的问题是骁龙有问题。9600m又实在咽不下去，所以玄戒O3有计划上直板机吗，实在不行阔直板也能接受[爆怒]#玄戒O3# #REDMIK100ProMax# #荣耀Magic9ProMax#",
       "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-25",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75782676",
+      "url": "https://www.coolapk.com/feed/75780502",
       "image": "",
-      "summary": "如果这次你能耐住性子，4599上下起售的话，这台必然是阔屏的一大普及者，这绝无仅有的优势，抓一次吧！ #华为nova17View# #华为# #华为PuraXView#",
+      "summary": "所有8e6和8ee6我都不相信了，不管是荣耀还是小米都一言难尽。。。部分厂商可能调的稍微好一点但底子就有问题，不是厂家的问题是骁龙有问题。9600m又实在咽不下去，所以玄戒O3有计划上直板机吗，实在不行阔直板也能接受[爆怒]#玄戒O3# #REDMIK100ProMax# #荣耀Magic9ProMax#",
       "tags": [
-        "Huawei",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-22019c766034",
-      "title": "#鸿蒙7# #华为Mate70Air# 喜欢折腾的，去学会鸿蒙侧载，很简单，B站就有教程。学会后你会发现鸿蒙的新世界[呲牙]，这些开发者比那些垃圾大厂的员工用心多了，应用动画和美观度还是要比国内安卓生态要好不少。",
-      "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-25",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75778776",
-      "image": "",
-      "summary": "#鸿蒙7# #华为Mate70Air# 喜欢折腾的，去学会鸿蒙侧载，很简单，B站就有教程。学会后你会发现鸿蒙的新世界[呲牙]，这些开发者比那些垃圾大厂的员工用心多了，应用动画和美观度还是要比国内安卓生态要好不少。",
-      "tags": [
-        "Huawei",
+        "HONOR",
         "爆料",
         "NewsNow"
       ]
