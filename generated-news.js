@@ -1,9 +1,209 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-26T05:50:35.619Z",
+  "updatedAt": "2026-12-26T12:59:13.840Z",
   "news": [
     {
+      "id": "coolapk-user-770f139e560e",
+      "title": "竹本青：【iPhone Duo 最新销量曝光：周增约5.33万台，累计超68万台】 ● 截至2026.12.13 —— 约…",
+      "source": "竹本青",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-26",
+      "time": "11:12",
+      "publishedAt": "2026-12-26T11:12:26.000Z",
+      "url": "https://www.coolapk.com/feed/75814342",
+      "image": "http://image.coolapk.com/feed/2026/1226/19/4248714_7e8ceacb_3545_837_411@1272x1034.jpg",
+      "summary": "【iPhone Duo 最新销量曝光：周增约5.33万台，累计超68万台】 ● 截至2026.12.13 —— 约68.78万（增5.33万） 截至2026.12.6 —— 约63.45万（增6.38万） 截至2026.11.29 —— 约57.07万（增6.34万） 截至2026.11.22 —— 约50.73万（增7.16万） 截至2026.11.15…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-ee49e6eb6541",
+      "title": "Get a Google Pixel 11 for Christmas? Here's how to make the most of your new phone",
+      "source": "Android Central",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-26",
+      "time": "11:00",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
+      "url": "https://www.androidcentral.com/phones/google-pixel/get-a-google-pixel-11-for-christmas-heres-how-to-make-the-most-of-your-new-phone",
+      "image": "https://cdn.mos.cms.futurecdn.net/jm7uSoLLSdn3niiXcCnoXN-1920-80.jpg",
+      "summary": "Our top Google Pixel 11 series content to guide you through your new phone.",
+      "tags": [
+        "Pixel",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-829d426e643b",
+      "title": "华为 nova 17 系列部分规格曝光，超能版搭载万级巨容量电池",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-26",
+      "time": "09:54",
+      "publishedAt": "2026-12-26T09:54:56.000Z",
+      "url": "https://www.ithome.com/1/047/939.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e9c8ffb6-d553-4cf4-89ec-7b7548160ada.png",
+      "summary": "IT之家 12 月 26 日消息，博主 @数码闲聊站 今日曝光华为 nova 17 系列新机的部分规格，包括 nova 17 超能版、nova 17 阔直板、nova 17 标准版。 其中，nova 17 超能版中端线搭载 10000mAh+ 巨容量电池，芯片是麒麟 8020；阔直板是天马 OLED (PXV 和星芒也是) 显示屏，搭载 7000mAh 电…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-01441a7bf5b4",
+      "title": "华为 Pura X View 阔直板推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本：新增轮班制闹钟、智感畅行模式等",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-26",
+      "time": "08:57",
+      "publishedAt": "2026-12-26T08:57:03.000Z",
+      "url": "https://www.ithome.com/1/047/925.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/9961382e-2a44-49dc-a231-5119f8f0c889.jpg",
+      "summary": "IT之家 12 月 26 日消息，华为 Pura X View 阔直板等机型推送鸿蒙 HarmonyOS 7.0.0.136 SP8 版本，本次更新时钟支持轮班制闹钟，可根据班次设置闹钟，同时新增智感畅行模式。 IT之家整理如下： 时钟 新增轮班制闹钟，支持根据不同班次情况自定义闹钟，起床闹钟设置更便捷 音频 优化音效体验，调整为尊享模式、舒享模式、静享模…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "weibo-2e41b802e181",
+      "title": "数码闲聊站：iPhone 20 Pro系列信息越来越真实了，一些超前瞻爆料，无边四曲面屏幕…",
+      "source": "数码闲聊站",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-26",
+      "time": "08:23",
+      "publishedAt": "2026-12-26T08:23:00.000Z",
+      "url": "https://weibo.com/6048569942/RxJQY4xoL",
+      "image": "https://tvax3.sinaimg.cn/mw2000/006BlblIgy1ike9884mf7j30zc1qqaxo.jpg",
+      "summary": "iPhone 20 Pro系列信息越来越真实了，一些超前瞻爆料，无边四曲面屏幕+小灵动岛设计，物理尺寸略微加大一点点，你们猜明年安卓旗舰跟不跟？[笑而不语]",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "auto-18d09edf61a9",
+      "title": "华为何刚回顾余承东当年临时宣布只做鸿蒙，未提前与团队商量",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-26",
+      "time": "08:05",
+      "publishedAt": "2026-12-26T08:05:16.000Z",
+      "url": "https://www.ithome.com/1/047/904.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/feb7eca1-2480-4ebc-8661-dece9c5d1b6f.png",
+      "summary": "IT之家 12 月 26 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中回顾了华为当年下定决心全面转向原生鸿蒙的经过。 据其透露，余承东在发布会上临时宣布华为未来新机只做鸿蒙、采用单框架路线，事先并未和团队商量。该决定公布后，余承东事后解释了两点考虑： 一是不给自己留退路，二是给开发者信心 。 何刚提到，不给自己留退路是指如果鸿蒙不…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-38ed8fc7bc98",
+      "title": "内存涨价 + 硬件堆料，消息称小米 REDMI 明年售价或冲上 7K-8K 档位",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-26",
+      "time": "06:45",
+      "publishedAt": "2026-12-26T06:45:19.000Z",
+      "url": "https://www.ithome.com/1/047/881.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/0f4393b1-b949-4a04-812b-191b214c2855.png",
+      "summary": "IT之家 12 月 26 日消息，@数码闲聊站 今天（26 日）下午在微博爆料称，红米明年预计会 冲上 7K-8K 档位 。随后，他在回复网友“是内存涨价太多还是硬件堆料太猛”一问时回复： 两个因素都有 。 就在本月早些时候，小米 REDMI Turbo 5 系列 开启了新一轮价格调整 。 其中 Turbo 5 标准版： 12GB+256GB 版本由首发价…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-bdfeac4edd0e",
+      "title": "消息称小米 18 标准版 10 天累计激活销量 15.6W±，华为 Mate X8 手机 17 天 20.1W",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-26",
+      "time": "06:21",
+      "publishedAt": "2026-12-26T06:21:44.000Z",
+      "url": "https://www.ithome.com/1/047/873.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/59bee2ea-3eb8-4ac5-a339-fbd5e0800246.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 26 日消息，数码博主 @数码闲聊站 今天（12 月 26 日）发布微博， 对比近期新旗舰手机的累计激活销量对比。 IT之家附上微博内容如下： 更新一波近期新旗舰的销量： 某 Mi18 累计激活销量 ——15.6W±(10 天) 某 X8 累计激活销量 ——20.1W (17 天) 从日均数据看，Mi18 的表现略高于 X8。按博文数据…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-a25ccc12d6dd",
+      "title": "竹本青：【曝REDMI 手机售价将冲上7K-8K档位：内存涨价+硬件堆料】 12月26日，据博主数码闲聊站爆料，2027年…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-26",
+      "time": "06:18",
+      "publishedAt": "2026-12-26T06:18:08.000Z",
+      "url": "https://www.coolapk.com/feed/75809690",
+      "image": "http://image.coolapk.com/feed/2026/1226/14/4248714_1e0676ab_6761_7376_934@1271x761.jpg",
+      "summary": "【曝REDMI 手机售价将冲上7K-8K档位：内存涨价+硬件堆料】 12月26日，据博主数码闲聊站爆料，2027年，REDMI手机售价将冲上7000元-8000元档位。原因为“内存涨价太多、硬件堆料太猛”。 作为对照，REDMI目前在售定价最高的手机是今年8月发布的REDMI K100 Pro Max，起售价4499元（12GB+256GB版本），顶配16…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-f06cee87e37d",
+      "title": "竹本青：【OPPO刘作虎：小布今年回答150亿次提问，几乎等于每天回答全世界人两个问题】 12月26日，OPPO首席产品官…",
+      "source": "竹本青",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-26",
+      "time": "05:58",
+      "publishedAt": "2026-12-26T05:58:23.000Z",
+      "url": "https://www.coolapk.com/feed/75809420",
+      "image": "http://image.coolapk.com/feed/2026/1226/13/4248714_a2c5a91d_4700_2736_20@1271x709.jpg",
+      "summary": "【OPPO刘作虎：小布今年回答150亿次提问，几乎等于每天回答全世界人两个问题】 12月26日，OPPO首席产品官刘作虎发文，称今年小布共回答150亿次提问，完成42亿次办事，并表示这几乎等于每天回答全世界人两个问题。 但是，该表述存在明显错误。按一年365天计算，150亿次平均每天约4109万次，远达不到全球每人每天问两个问题。 #今日热点# #Colo…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
       "id": "coolapk-user-7bdf67ae936d",
-      "title": "竹本青：【曝小米18 标准版 首销10天激活量约15.6万台】 首销4天 —— 约8.5万台 首销10天 —— 约15.6…",
+      "title": "竹本青：曝小米18标准版首销10天激活量约15.6万台",
       "source": "竹本青",
       "brand": "Xiaomi",
       "model": "Xiaomi 相关机型",
@@ -42,28 +242,8 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-e44db092edc1",
-      "title": "爱好者开箱 INFOBAR ZERO 手机并成功进入“工厂模式”：显示该机搭载 MT6739 处理器、安卓 12 系统",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-26",
-      "time": "02:07",
-      "publishedAt": "2026-12-26T02:07:32.000Z",
-      "url": "https://www.ithome.com/1/047/803.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/f4596910-b64f-49f8-9fdd-d32d62fb98f0.png",
-      "summary": "IT之家 12 月 26 日消息，日本电信运营商 KDDI 于昨日 12 月 25 日推出 INFOBAR ZERO 手机， 新机售价 3.278 万日元 （IT之家注：现汇率约合 1,353 元人民币） 。作为参考，KDDI 上一次发布 INFOBAR 系列手机还是 2018 年的 INFOBAR xv。 在该机发售当天，就有爱好者 kazusa2go…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "coolapk-user-25083a47f1c9",
-      "title": "竹本青：【华为 nova17系列 处理器曝光：阔直板麒麟9015S、超能版麒麟8020】 ● 超能版：麒麟8020 超10…",
+      "title": "竹本青：华为nova 17系列处理器曝光：阔直板麒麟9015S",
       "source": "竹本青",
       "brand": "Huawei",
       "model": "Huawei 相关机型",
@@ -182,6 +362,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-8e99a99c6768",
+      "title": "兄弟们刚刚取件打款出了一个手机。这种被冻结了，安不安全啊？手机已经发出去了。",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-26",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75808042",
+      "image": "",
+      "summary": "兄弟们刚刚取件打款出了一个手机。这种被冻结了，安不安全啊？手机已经发出去了。",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-eb5e2ae90481",
       "title": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
       "source": "酷安热榜",
@@ -222,39 +422,19 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-3880ac3d683e",
-      "title": "我说大部分人买苹果手机都是有虚荣心的 ，我说我自己想买苹果手机就是为了面子和虚荣心，其实我用过好多苹果手机，从6sp，xr，se3，13pm，14pm，16pm，现在的苹果手机根本不如安卓手机好用，如果你认为安卓手机差请说出来，你觉得苹果好也可以说出来，我是感觉没什么差别，而且苹果缺少一大堆功能，真心难用，录音都没有#iPhone17ProMax# #酷安夜话# #小米15#",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-26",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75800182",
-      "image": "",
-      "summary": "我说大部分人买苹果手机都是有虚荣心的 ，我说我自己想买苹果手机就是为了面子和虚荣心，其实我用过好多苹果手机，从6sp，xr，se3，13pm，14pm，16pm，现在的苹果手机根本不如安卓手机好用，如果你认为安卓手机差请说出来，你觉得苹果好也可以说出来，我是感觉没什么差别，而且苹果缺少一大堆功能，真心难用，录音都没有#iPhone17ProMax# #酷安…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-821f8ed4dda7",
-      "title": "年轻人不换手机有何影响",
-      "source": "今日头条热榜",
+      "id": "newsnow-3d5df16c71fe",
+      "title": "女子捡2.7万元手机称损坏已丢弃",
+      "source": "微博热搜",
       "brand": "行业",
       "model": "智能手机市场",
       "type": "爆料",
-      "trust": "媒体汇总",
+      "trust": "待验证",
       "date": "2026-12-26",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.toutiao.com/trending/7723439716034363914/",
+      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E6%8D%A12.7%E4%B8%87%E5%85%83%E6%89%8B%E6%9C%BA%E7%A7%B0%E6%8D%9F%E5%9D%8F%E5%B7%B2%E4%B8%A2%E5%BC%83%23&t=31&band_rank=6&Refer=top",
       "image": "",
-      "summary": "年轻人不换手机有何影响",
+      "summary": "女子捡2.7万元手机称损坏已丢弃",
       "tags": [
         "行业",
         "爆料",
@@ -322,26 +502,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-264c0e02f9d0",
-      "title": "竹本青：【曝iQOO 16R 1月发布：天玑9600M竞速版，185Hz中屏，2亿主摄+潜望】 ● 天玑9600M竞速版+…",
-      "source": "竹本青",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-25",
-      "time": "15:17",
-      "publishedAt": "2026-12-25T15:17:26.000Z",
-      "url": "https://www.coolapk.com/feed/75801858",
-      "image": "http://image.coolapk.com/feed/2026/1225/23/4248714_96f6484c_1845_698_406@1271x1033.jpg",
-      "summary": "【曝iQOO 16R 1月发布：天玑9600M竞速版，185Hz中屏，2亿主摄+潜望】 ● 天玑9600M竞速版+独显芯 ● 6.59\" 185Hz OLED中屏 ● 9100mAh电池，同尺寸最大 ● 200Mp主摄+50Mp索尼潜望 博主数码闲聊站今晚爆料称，iQOO 16R定位中屏性能旗舰，将在1月节后登场发布。 #iQOO16# #今日热点# #O…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-6eacda4e784e",
       "title": "REDMI Turbo 6 Pro Max leak hints at over 10,000mAh battery and 7-inch display",
       "source": "Gizmochina",
@@ -359,26 +519,6 @@ window.phoneRadarAuto = {
         "Xiaomi",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-958cbddbb349",
-      "title": "竹本青：【移动智能终端生态联盟：11月Top1000应用金标认证通过率77%】 12月25日，移动智能终端生态联盟（金标联…",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-25",
-      "time": "11:31",
-      "publishedAt": "2026-12-25T11:31:46.000Z",
-      "url": "https://www.coolapk.com/feed/75797934",
-      "image": "http://image.coolapk.com/feed/2026/1225/19/4248714_d3a68d28_8302_9608_893@719x489.png",
-      "summary": "【移动智能终端生态联盟：11月Top1000应用金标认证通过率77%】 12月25日，移动智能终端生态联盟（金标联盟）发布最新行业报告： “Top1000应用11月的金标认证通过率77%，环比上升2个百分点；兼容性、稳定性、安全、性能、功耗及大屏各项通过率均高于80%。” 据悉，Top1000应用是同时在OPPO、vivo、小米、荣耀四家应用商店上线，按照…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
