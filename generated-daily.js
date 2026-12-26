@@ -1,11 +1,11 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-26T12:59:13.840Z",
+  "updatedAt": "2026-12-26T18:51:16.857Z",
   "issueDate": "2026-12-26",
   "issue": "VOL.261226",
   "title": "手机情报日报",
-  "intro": "今日筛出 20 条重点，其中 8 条是重点爆料，包含 7 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 21 条重点，其中 8 条是重点爆料，包含 7 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 20,
+    "total": 21,
     "iphone": 7,
     "leaks": 8,
     "official": 0,
@@ -115,49 +115,25 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-38ed8fc7bc98",
-          "title": "内存涨价 + 硬件堆料，消息称小米 REDMI 明年售价或冲上 7K-8K 档位",
+          "id": "coolapk-user-8ef4f39d5ab9",
+          "title": "竹本青：【博主零售机实测：骁龙8E6能效反超8EE6，对比8E5属于正向升级】 12月26日，博主“大米评测”发布零售机实…",
           "originalTitle": "",
-          "source": "IT之家",
+          "source": "竹本青",
           "brand": "Xiaomi",
           "type": "爆料",
-          "trust": "媒体汇总",
+          "trust": "高可信爆料",
           "date": "2026-12-26",
-          "time": "06:45",
-          "publishedAt": "2026-12-26T06:45:19.000Z",
-          "url": "https://www.ithome.com/1/047/881.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/0f4393b1-b949-4a04-812b-191b214c2855.png",
+          "time": "17:23",
+          "publishedAt": "2026-12-26T17:23:19.000Z",
+          "url": "https://www.coolapk.com/feed/75820070",
+          "image": "http://image.coolapk.com/feed/2026/1227/01/4248714_ed1c626f_5795_7911_140@1819x4096.jpg",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 26 日消息，@数码闲聊站 今天（26 日）下午在微博爆料称，红米明年预计会 冲上 7K-8K 档位 。随后，他在回复网友“是内存涨价太多还是硬件堆料太猛”一问时回复： 两个因素都有 。 就在本月早些时候，小米 REDMI Turbo 5 系列 开启了新一轮价格调整 。 其中 Turbo 5 标准版： 12GB+256GB 版本由首发价…",
-          "detail": "IT之家 12 月 26 日消息，@数码闲聊站 今天（26 日）下午在微博爆料称，红米明年预计会 冲上 7K-8K 档位 。随后，他在回复网友“是内存涨价太多还是硬件堆料太猛”一问时回复： 两个因素都有 。 就在本月早些时候，小米 REDMI Turbo 5 系列 开启了新一轮价格调整 。 其中 Turbo 5 标准版： 12GB+256GB 版本由首发价…",
+          "takeaway": "【博主零售机实测：骁龙8E6能效反超8EE6，对比8E5属于正向升级】 12月26日，博主“大米评测”发布零售机实测视频，对比骁龙8 Elite Gen 6（小米18）与骁龙8 Elite Extreme Gen 6（小米18 Pro Max）处理器，并以骁龙8 Elite Gen 5和天玑9600 Pro处理器作为参照。 实测显示，骁龙8E6能效反超骁龙…",
+          "detail": "【博主零售机实测：骁龙8E6能效反超8EE6，对比8E5属于正向升级】 12月26日，博主“大米评测”发布零售机实测视频，对比骁龙8 Elite Gen 6（小米18）与骁龙8 Elite Extreme Gen 6（小米18 Pro Max）处理器，并以骁龙8 Elite Gen 5和天玑9600 Pro处理器作为参照。 实测显示，骁龙8E6能效反超骁龙…",
           "keyPoints": [
-            "成本 / 价格",
-            "爆料来源"
+            "芯片 / 性能"
           ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-bdfeac4edd0e",
-          "title": "消息称小米 18 标准版 10 天累计激活销量 15.6W±，华为 Mate X8 手机 17 天 20.1W",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-26",
-          "time": "06:21",
-          "publishedAt": "2026-12-26T06:21:44.000Z",
-          "url": "https://www.ithome.com/1/047/873.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/59bee2ea-3eb8-4ac5-a339-fbd5e0800246.png?x-bce-process=image/format,f_auto",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 26 日消息，数码博主 @数码闲聊站 今天（12 月 26 日）发布微博， 对比近期新旗舰手机的累计激活销量对比。 IT之家附上微博内容如下： 更新一波近期新旗舰的销量： 某 Mi18 累计激活销量 ——15.6W±(10 天) 某 X8 累计激活销量 ——20.1W (17 天) 从日均数据看，Mi18 的表现略高于 X8。按博文数据…",
-          "detail": "IT之家 12 月 26 日消息，数码博主 @数码闲聊站 今天（12 月 26 日）发布微博， 对比近期新旗舰手机的累计激活销量对比。 IT之家附上微博内容如下： 更新一波近期新旗舰的销量： 某 Mi18 累计激活销量 ——15.6W±(10 天) 某 X8 累计激活销量 ——20.1W (17 天) 从日均数据看，Mi18 的表现略高于 X8。按博文数据…",
-          "keyPoints": [
-            "爆料来源"
-          ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
@@ -186,25 +162,52 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "coolapk-user-7bdf67ae936d",
-          "title": "竹本青：曝小米18标准版首销10天激活量约15.6万台",
+          "id": "auto-117a13fe2a0d",
+          "title": "Galaxy S27 影像能力相关消息",
           "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Xiaomi",
+          "source": "Gizmochina",
+          "brand": "Samsung",
           "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-26",
-          "time": "05:20",
-          "publishedAt": "2026-12-26T05:20:55.000Z",
-          "url": "https://www.coolapk.com/feed/75808928",
-          "image": "http://image.coolapk.com/feed/2026/1226/13/4248714_486f9443_3430_6354_560@2453x3379.jpg",
+          "trust": "媒体汇总",
+          "date": "2026-12-25",
+          "time": "19:13",
+          "publishedAt": "2026-12-25T19:13:26.000Z",
+          "url": "https://www.gizmochina.com/2026/12/25/galaxy-s27-series-leak-hints-at-underwater-video-recording-in-samsungs-ocean-mode/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s27-series-leak-hints-at-a-dedicated-ocean-mode-for-underwater-video-300x169.jpg?x77172",
           "verdict": "先看",
-          "takeaway": "【曝小米18 标准版 首销10天激活量约15.6万台】 首销4天 —— 约8.5万台 首销10天 —— 约15.6万台 12月26日，据数码闲聊站最新爆料，小米18 标准版首销10天累计激活量约15.6万台。此前数据显示，该机首销周（4天）激活销量约8.5万台，较小米17 标准版同比增长9%。 —————————————————— 小米18 标准版于12月…",
-          "detail": "【曝小米18 标准版 首销10天激活量约15.6万台】 首销4天 —— 约8.5万台 首销10天 —— 约15.6万台 12月26日，据数码闲聊站最新爆料，小米18 标准版首销10天累计激活量约15.6万台。此前数据显示，该机首销周（4天）激活销量约8.5万台，较小米17 标准版同比增长9%。 —————————————————— 小米18 标准版于12月…",
+          "takeaway": "Samsung 影像能力相关宣传或案例，主要看是否透露拍摄能力变化。",
+          "detail": "Galaxy S27 影像能力相关消息。重点看影像功能是否和新机硬件有关，如果只是拍摄案例或营销内容，参考价值会低一些。",
           "keyPoints": [
+            "影像硬件",
             "爆料来源"
           ],
-          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-6eacda4e784e",
+          "title": "Xiaomi 电池 / 充电相关消息",
+          "originalTitle": "",
+          "source": "Gizmochina",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-25",
+          "time": "14:56",
+          "publishedAt": "2026-12-25T14:56:20.000Z",
+          "url": "https://www.gizmochina.com/2026/12/25/redmi-turbo-6-pro-max-leak-hints-at-over-10000mah-battery-and-7-inch-display/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-turbo-6-pro-max-leak-hints-at-over-10-000mah-battery-and-7-inch-display-300x169.jpg?x77172",
+          "verdict": "先看",
+          "takeaway": "Xiaomi 电池 / 充电相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "Xiaomi 电池 / 充电相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "屏幕形态",
+            "电池 / 充电",
+            "芯片 / 性能",
+            "爆料来源"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
@@ -307,6 +310,36 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "影响日常体验，尤其是游戏、拍照和长时间使用。",
           "action": "有具体参数就记录到参数库；没有参数就先收藏。"
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "title": "新机与官方发布",
+      "hint": "能直接更新到参数库。",
+      "items": [
+        {
+          "id": "auto-87153937598f",
+          "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-26",
+          "time": "15:34",
+          "publishedAt": "2026-12-26T15:34:17.000Z",
+          "url": "https://www.ithome.com/1/047/990.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/aa740cf5-fb13-4362-b2d7-aa13db00f015.jpg?x-bce-process=image/format,f_auto",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。 官方翻新版本中，Mate 80 官方翻新版仅提供 12GB+512GB 曜石黑版本，售价…",
+          "detail": "IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。 官方翻新版本中，Mate 80 官方翻新版仅提供 12GB+512GB 曜石黑版本，售价…",
+          "keyPoints": [
+            "成本 / 价格"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
         }
       ]
     },
@@ -415,6 +448,29 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
+          "id": "auto-a0ab9c5e2952",
+          "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-26",
+          "time": "15:03",
+          "publishedAt": "2026-12-26T15:03:12.000Z",
+          "url": "https://www.ithome.com/1/047/988.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/1da9ff4c-fafb-4d2a-850a-4e2bedd2c027.jpg",
+          "verdict": "扫一眼",
+          "takeaway": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏>…",
+          "detail": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏>…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+        },
+        {
           "id": "newsnow-8e99a99c6768",
           "title": "兄弟们刚刚取件打款出了一个手机。这种被冻结了，安不安全啊？手机已经发出去了。",
           "originalTitle": "",
@@ -438,25 +494,25 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "newsnow-62330533e82a",
-          "title": "【os7最新信号堆叠真的好看吗】#OriginOS7# #iQOO15# 请问这个信号堆叠是谁审核的？真的觉得好看吗这个5GA那么大啥阴[笑哭]要做好能不能一次性做好 为啥非要骂了才会改",
+          "id": "coolapk-user-e95d6b5f627e",
+          "title": "竹本青：【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智…",
           "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "vivo",
+          "source": "竹本青",
+          "brand": "Huawei",
           "type": "爆料",
-          "trust": "高关注爆料源",
+          "trust": "高可信爆料",
           "date": "2026-12-26",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75801692",
-          "image": "",
+          "time": "18:02",
+          "publishedAt": "2026-12-26T18:02:03.000Z",
+          "url": "https://www.coolapk.com/feed/75820342",
+          "image": "http://image.coolapk.com/feed/2026/1227/02/4248714_6851d376_8093_7607_7@1265x843.jpg",
           "verdict": "扫一眼",
-          "takeaway": "【os7最新信号堆叠真的好看吗】#OriginOS7# #iQOO15# 请问这个信号堆叠是谁审核的？真的觉得好看吗这个5GA那么大啥阴[笑哭]要做好能不能一次性做好 为啥非要骂了才会改",
-          "detail": "【os7最新信号堆叠真的好看吗】#OriginOS7# #iQOO15# 请问这个信号堆叠是谁审核的？真的觉得好看吗这个5GA那么大啥阴[笑哭]要做好能不能一次性做好 为啥非要骂了才会改",
+          "takeaway": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
+          "detail": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
           "keyPoints": [
             "爆料"
           ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
@@ -482,31 +538,6 @@ window.phoneRadarDaily = {
           "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-f4cf9d9e9795",
-          "title": "vivo 外观设计线索曝光",
-          "originalTitle": "",
-          "source": "Gizmochina",
-          "brand": "vivo",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-26",
-          "time": "03:22",
-          "publishedAt": "2026-12-26T03:22:54.000Z",
-          "url": "https://www.gizmochina.com/2026/12/26/iqoo-16r-china-telecom-listing-confirms-design-dimensity-9500m-chip-and-9100mah-battery/",
-          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/12087-300x169.jpg?x77172",
-          "verdict": "可略过",
-          "takeaway": "vivo 外观设计线索曝光。重点看外观、颜色、尺寸是否和上一代有明显变化。",
-          "detail": "vivo 外观设计线索曝光。这类内容主要看外观设计、按键布局、相机模组和尺寸变化，后续最好等更多渲染图或保护壳线索互相验证。",
-          "keyPoints": [
-            "外观 / 配色 / 尺寸",
-            "电池 / 充电",
-            "芯片 / 性能"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响日常体验，尤其是游戏、拍照和长时间使用。",
-          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     }

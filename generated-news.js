@@ -1,6 +1,86 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-26T12:59:13.840Z",
+  "updatedAt": "2026-12-26T18:51:16.857Z",
   "news": [
+    {
+      "id": "coolapk-user-e95d6b5f627e",
+      "title": "竹本青：【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智…",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-26",
+      "time": "18:02",
+      "publishedAt": "2026-12-26T18:02:03.000Z",
+      "url": "https://www.coolapk.com/feed/75820342",
+      "image": "http://image.coolapk.com/feed/2026/1227/02/4248714_6851d376_8093_7607_7@1265x843.jpg",
+      "summary": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-8ef4f39d5ab9",
+      "title": "竹本青：【博主零售机实测：骁龙8E6能效反超8EE6，对比8E5属于正向升级】 12月26日，博主“大米评测”发布零售机实…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-26",
+      "time": "17:23",
+      "publishedAt": "2026-12-26T17:23:19.000Z",
+      "url": "https://www.coolapk.com/feed/75820070",
+      "image": "http://image.coolapk.com/feed/2026/1227/01/4248714_ed1c626f_5795_7911_140@1819x4096.jpg",
+      "summary": "【博主零售机实测：骁龙8E6能效反超8EE6，对比8E5属于正向升级】 12月26日，博主“大米评测”发布零售机实测视频，对比骁龙8 Elite Gen 6（小米18）与骁龙8 Elite Extreme Gen 6（小米18 Pro Max）处理器，并以骁龙8 Elite Gen 5和天玑9600 Pro处理器作为参照。 实测显示，骁龙8E6能效反超骁龙…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-87153937598f",
+      "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-26",
+      "time": "15:34",
+      "publishedAt": "2026-12-26T15:34:17.000Z",
+      "url": "https://www.ithome.com/1/047/990.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/aa740cf5-fb13-4362-b2d7-aa13db00f015.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。 官方翻新版本中，Mate 80 官方翻新版仅提供 12GB+512GB 曜石黑版本，售价…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-a0ab9c5e2952",
+      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-26",
+      "time": "15:03",
+      "publishedAt": "2026-12-26T15:03:12.000Z",
+      "url": "https://www.ithome.com/1/047/988.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/1da9ff4c-fafb-4d2a-850a-4e2bedd2c027.jpg",
+      "summary": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏>…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "coolapk-user-770f139e560e",
       "title": "竹本青：【iPhone Duo 最新销量曝光：周增约5.33万台，累计超68万台】 ● 截至2026.12.13 —— 约…",
@@ -122,46 +202,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-38ed8fc7bc98",
-      "title": "内存涨价 + 硬件堆料，消息称小米 REDMI 明年售价或冲上 7K-8K 档位",
-      "source": "IT之家",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-26",
-      "time": "06:45",
-      "publishedAt": "2026-12-26T06:45:19.000Z",
-      "url": "https://www.ithome.com/1/047/881.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/0f4393b1-b949-4a04-812b-191b214c2855.png",
-      "summary": "IT之家 12 月 26 日消息，@数码闲聊站 今天（26 日）下午在微博爆料称，红米明年预计会 冲上 7K-8K 档位 。随后，他在回复网友“是内存涨价太多还是硬件堆料太猛”一问时回复： 两个因素都有 。 就在本月早些时候，小米 REDMI Turbo 5 系列 开启了新一轮价格调整 。 其中 Turbo 5 标准版： 12GB+256GB 版本由首发价…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-bdfeac4edd0e",
-      "title": "消息称小米 18 标准版 10 天累计激活销量 15.6W±，华为 Mate X8 手机 17 天 20.1W",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-26",
-      "time": "06:21",
-      "publishedAt": "2026-12-26T06:21:44.000Z",
-      "url": "https://www.ithome.com/1/047/873.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/59bee2ea-3eb8-4ac5-a339-fbd5e0800246.png?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 26 日消息，数码博主 @数码闲聊站 今天（12 月 26 日）发布微博， 对比近期新旗舰手机的累计激活销量对比。 IT之家附上微博内容如下： 更新一波近期新旗舰的销量： 某 Mi18 累计激活销量 ——15.6W±(10 天) 某 X8 累计激活销量 ——20.1W (17 天) 从日均数据看，Mi18 的表现略高于 X8。按博文数据…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "coolapk-user-a25ccc12d6dd",
       "title": "竹本青：【曝REDMI 手机售价将冲上7K-8K档位：内存涨价+硬件堆料】 12月26日，据博主数码闲聊站爆料，2027年…",
       "source": "竹本青",
@@ -202,26 +242,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-7bdf67ae936d",
-      "title": "竹本青：曝小米18标准版首销10天激活量约15.6万台",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-26",
-      "time": "05:20",
-      "publishedAt": "2026-12-26T05:20:55.000Z",
-      "url": "https://www.coolapk.com/feed/75808928",
-      "image": "http://image.coolapk.com/feed/2026/1226/13/4248714_486f9443_3430_6354_560@2453x3379.jpg",
-      "summary": "【曝小米18 标准版 首销10天激活量约15.6万台】 首销4天 —— 约8.5万台 首销10天 —— 约15.6万台 12月26日，据数码闲聊站最新爆料，小米18 标准版首销10天累计激活量约15.6万台。此前数据显示，该机首销周（4天）激活销量约8.5万台，较小米17 标准版同比增长9%。 —————————————————— 小米18 标准版于12月…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-f4cf9d9e9795",
       "title": "iQOO 16R carrier listing confirms design, Dimensity 9500M chip, and 9,100mAh battery",
       "source": "Gizmochina",
@@ -239,26 +259,6 @@ window.phoneRadarAuto = {
         "vivo",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-25083a47f1c9",
-      "title": "竹本青：华为nova 17系列处理器曝光：阔直板麒麟9015S",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-26",
-      "time": "01:58",
-      "publishedAt": "2026-12-26T01:58:12.000Z",
-      "url": "https://www.coolapk.com/feed/75805987",
-      "image": "http://image.coolapk.com/feed/2026/1226/09/4248714_6d5f5d11_0290_8947_851@1271x1155.jpg",
-      "summary": "【华为 nova17系列 处理器曝光：阔直板麒麟9015S、超能版麒麟8020】 ● 超能版：麒麟8020 超10000mAh电池 ● 阔直板：麒麟9015S 天马OLED｜7000mAh电池 ● 标准版：麒麟9系 超7000mAh电池｜方圆大矩阵Deco 据该博主昨日爆料，nova 17系列将取消原定位高端的“Ultra”超大杯版本，全新矩阵为：标准版、…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -402,46 +402,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-62330533e82a",
-      "title": "【os7最新信号堆叠真的好看吗】#OriginOS7# #iQOO15# 请问这个信号堆叠是谁审核的？真的觉得好看吗这个5GA那么大啥阴[笑哭]要做好能不能一次性做好 为啥非要骂了才会改",
-      "source": "酷安热榜",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-26",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75801692",
-      "image": "",
-      "summary": "【os7最新信号堆叠真的好看吗】#OriginOS7# #iQOO15# 请问这个信号堆叠是谁审核的？真的觉得好看吗这个5GA那么大啥阴[笑哭]要做好能不能一次性做好 为啥非要骂了才会改",
-      "tags": [
-        "vivo",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-3d5df16c71fe",
-      "title": "女子捡2.7万元手机称损坏已丢弃",
-      "source": "微博热搜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "待验证",
-      "date": "2026-12-26",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E5%AD%90%E6%8D%A12.7%E4%B8%87%E5%85%83%E6%89%8B%E6%9C%BA%E7%A7%B0%E6%8D%9F%E5%9D%8F%E5%B7%B2%E4%B8%A2%E5%BC%83%23&t=31&band_rank=6&Refer=top",
-      "image": "",
-      "summary": "女子捡2.7万元手机称损坏已丢弃",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "auto-607265797649",
       "title": "iPhone 20 tipped to pack a larger battery than iPhone 18 despite being thinner and lighter",
       "source": "Gizmochina",
@@ -502,6 +462,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "auto-cbe3b9422391",
+      "title": "Samsung firmware updates, December 25, 2026: Galaxy S26, Fold 8, and more",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-25",
+      "time": "17:06",
+      "publishedAt": "2026-12-25T17:06:54.000Z",
+      "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-25-2026/",
+      "image": "",
+      "summary": "Samsung updated 94 devices in the last 24 hours, with a total of 1,231 firmware rollouts. They include 198 firmware versions for about 69 countries and regions, and the US got the…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
       "id": "auto-6eacda4e784e",
       "title": "REDMI Turbo 6 Pro Max leak hints at over 10,000mAh battery and 7-inch display",
       "source": "Gizmochina",
@@ -517,6 +497,46 @@ window.phoneRadarAuto = {
       "summary": "According to the latest report, the phone will be powered by a MediaTek Dimensity 9-series chipset. The post REDMI Turbo 6 Pro Max leak hints at over 10,000mAh battery and 7-inch…",
       "tags": [
         "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-127095ac5cfd",
+      "title": "Xiaomi 18 vs Xiaomi 18 Pro: All the Major Upgrades and Differences",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-25",
+      "time": "11:40",
+      "publishedAt": "2026-12-25T11:40:00.000Z",
+      "url": "https://www.gizmochina.com/2026/12/25/xiaomi-18-vs-xiaomi-18-pro-all-the-major-upgrades-and-differences/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-59-300x152.png?x77172",
+      "summary": "Xiaomi 18 and Xiaomi 18 Pro share much of their flagship hardware, but Xiaomi has taken a more distinctive approach with the Pro model. Rather than simply upgrading the processor…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-3192440aea44",
+      "title": "Could the iPhone Duo 2’s rumored camera challenge Galaxy Z Fold 9?",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-25",
+      "time": "07:05",
+      "publishedAt": "2026-12-25T07:05:06.000Z",
+      "url": "https://www.sammobile.com/news/iphone-duo-2-camera-leak-challenge-galaxy-z-fold-9/",
+      "image": "",
+      "summary": "Although Apple’s first foldable is very good, it has not been as much of a slam dunk as expected, and the Galaxy Z Fold 8 holds its own. The real question is whether the iPhone Du…",
+      "tags": [
+        "Samsung",
         "爆料",
         "自动抓取"
       ]
