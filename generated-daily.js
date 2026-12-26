@@ -1,5 +1,5 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-26T18:51:16.857Z",
+  "updatedAt": "2026-12-26T23:39:23.359Z",
   "issueDate": "2026-12-26",
   "issue": "VOL.261226",
   "title": "手机情报日报",
@@ -17,29 +17,6 @@ window.phoneRadarDaily = {
       "title": "重点爆料",
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
-        {
-          "id": "newsnow-eb5e2ae90481",
-          "title": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-26",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75796634",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
-          "detail": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
-          "keyPoints": [
-            "外观 / 配色 / 尺寸"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
         {
           "id": "weibo-2e41b802e181",
           "title": "数码闲聊站：iPhone 20 Pro系列信息越来越真实了，一些超前瞻爆料，无边四曲面屏幕…",
@@ -62,6 +39,29 @@ window.phoneRadarDaily = {
             "爆料来源"
           ],
           "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-6a571e45c5b8",
+          "title": "iPhone 20 Pro 发布 / 上市相关消息",
+          "originalTitle": "",
+          "source": "9to5Mac",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-26",
+          "time": "18:53",
+          "publishedAt": "2026-12-26T18:53:27.000Z",
+          "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-03.jpg?quality=82&strip=all&w=1600",
+          "verdict": "先看",
+          "takeaway": "iPhone 20 Pro 发布 / 上市相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "iPhone 20 Pro 发布 / 上市相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "爆料来源"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
@@ -219,6 +219,29 @@ window.phoneRadarDaily = {
       "hint": "不是硬件爆料，但和 iPhone 体验或路线有关。",
       "items": [
         {
+          "id": "newsnow-aabacc703f04",
+          "title": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-26",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75818457",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
+          "detail": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
           "id": "coolapk-user-770f139e560e",
           "title": "竹本青：【iPhone Duo 最新销量曝光：周增约5.33万台，累计超68万台】 ● 截至2026.12.13 —— 约…",
           "originalTitle": "",
@@ -286,30 +309,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-607265797649",
-          "title": "iPhone 20 电池 / 充电相关消息",
-          "originalTitle": "",
-          "source": "Gizmochina",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-25",
-          "time": "20:03",
-          "publishedAt": "2026-12-25T20:03:15.000Z",
-          "url": "https://www.gizmochina.com/2026/12/25/iphone-20-tipped-to-pack-a-larger-battery-than-iphone-18-despite-being-thinner-and-lighter/",
-          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/iphone-20-tipped-to-pack-a-larger-battery-than-iphone-18-despite-being-thinner-300x169.jpg?x77172",
-          "verdict": "扫一眼",
-          "takeaway": "iPhone 20 电池 / 充电相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "iPhone 20 电池 / 充电相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "外观 / 配色 / 尺寸",
-            "电池 / 充电"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响日常体验，尤其是游戏、拍照和长时间使用。",
-          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     },
@@ -340,6 +339,29 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+        },
+        {
+          "id": "newsnow-c0da4dfd7cb9",
+          "title": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-26",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75811623",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
+          "detail": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -370,29 +392,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        },
-        {
-          "id": "auto-ee49e6eb6541",
-          "title": "Pixel 相关消息",
-          "originalTitle": "",
-          "source": "Android Central",
-          "brand": "Pixel",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-26",
-          "time": "11:00",
-          "publishedAt": "2026-12-26T11:00:00.000Z",
-          "url": "https://www.androidcentral.com/phones/google-pixel/get-a-google-pixel-11-for-christmas-heres-how-to-make-the-most-of-your-new-phone",
-          "image": "https://cdn.mos.cms.futurecdn.net/jm7uSoLLSdn3niiXcCnoXN-1920-80.jpg",
-          "verdict": "可略过",
-          "takeaway": "Pixel 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "Pixel 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -401,29 +400,6 @@ window.phoneRadarDaily = {
       "title": "行业趋势",
       "hint": "看方向，不急着当购买依据。",
       "items": [
-        {
-          "id": "newsnow-d2a7e237bf70",
-          "title": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "OPPO",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-26",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75802370",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
-          "detail": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
         {
           "id": "newsnow-73b64d57d35d",
           "title": "笑死我了，18pm国行的，上来一堆废话就算了，直接开7000，想让他平台付款拖他玩的，结果这diao毛7000都不愿意出，想直接骗我手机，说快递拿走以后再平台付款，这样手机钱都没了。。。。。。现在的人都颠成什么样了，明目张胆片人，甚至不愿意出高价#华为PuraXView# #REDMIK100ProMax#",
@@ -440,6 +416,29 @@ window.phoneRadarDaily = {
           "verdict": "先看",
           "takeaway": "笑死我了，18pm国行的，上来一堆废话就算了，直接开7000，想让他平台付款拖他玩的，结果这diao毛7000都不愿意出，想直接骗我手机，说快递拿走以后再平台付款，这样手机钱都没了。。。。。。现在的人都颠成什么样了，明目张胆片人，甚至不愿意出高价#华为PuraXView# #REDMIK100ProMax#",
           "detail": "笑死我了，18pm国行的，上来一堆废话就算了，直接开7000，想让他平台付款拖他玩的，结果这diao毛7000都不愿意出，想直接骗我手机，说快递拿走以后再平台付款，这样手机钱都没了。。。。。。现在的人都颠成什么样了，明目张胆片人，甚至不愿意出高价#华为PuraXView# #REDMIK100ProMax#",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "newsnow-d2a7e237bf70",
+          "title": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "OPPO",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-26",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75802370",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
+          "detail": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
           "keyPoints": [
             "爆料"
           ],
@@ -471,21 +470,21 @@ window.phoneRadarDaily = {
           "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
         },
         {
-          "id": "newsnow-8e99a99c6768",
-          "title": "兄弟们刚刚取件打款出了一个手机。这种被冻结了，安不安全啊？手机已经发出去了。",
+          "id": "newsnow-2a76319ab706",
+          "title": "大米的8e6能耗测试出来了，简单总结就是9600pro＞8e6＞8e5＞＞8ee6，好像8e6才是8e5的迭代[笑哭][笑哭] #小米18ProMax# #vivoX500ProMax#",
           "originalTitle": "",
           "source": "酷安热榜",
-          "brand": "行业",
+          "brand": "Xiaomi",
           "type": "爆料",
           "trust": "高关注爆料源",
           "date": "2026-12-26",
           "time": "",
           "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75808042",
+          "url": "https://www.coolapk.com/feed/75817252",
           "image": "",
           "verdict": "扫一眼",
-          "takeaway": "兄弟们刚刚取件打款出了一个手机。这种被冻结了，安不安全啊？手机已经发出去了。",
-          "detail": "兄弟们刚刚取件打款出了一个手机。这种被冻结了，安不安全啊？手机已经发出去了。",
+          "takeaway": "大米的8e6能耗测试出来了，简单总结就是9600pro＞8e6＞8e5＞＞8ee6，好像8e6才是8e5的迭代[笑哭][笑哭] #小米18ProMax# #vivoX500ProMax#",
+          "detail": "大米的8e6能耗测试出来了，简单总结就是9600pro＞8e6＞8e5＞＞8ee6，好像8e6才是8e5的迭代[笑哭][笑哭] #小米18ProMax# #vivoX500ProMax#",
           "keyPoints": [
             "爆料"
           ],
@@ -494,48 +493,48 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "coolapk-user-e95d6b5f627e",
-          "title": "竹本青：【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智…",
+          "id": "newsnow-6ef6dad84693",
+          "title": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
           "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Huawei",
+          "source": "酷安热榜",
+          "brand": "HONOR",
           "type": "爆料",
-          "trust": "高可信爆料",
+          "trust": "高关注爆料源",
           "date": "2026-12-26",
-          "time": "18:02",
-          "publishedAt": "2026-12-26T18:02:03.000Z",
-          "url": "https://www.coolapk.com/feed/75820342",
-          "image": "http://image.coolapk.com/feed/2026/1227/02/4248714_6851d376_8093_7607_7@1265x843.jpg",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75819104",
+          "image": "",
           "verdict": "扫一眼",
-          "takeaway": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
-          "detail": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
+          "takeaway": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
+          "detail": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
           "keyPoints": [
             "爆料"
           ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "影响性能和寿命判断，适合放进参数库。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "coolapk-user-f06cee87e37d",
-          "title": "竹本青：【OPPO刘作虎：小布今年回答150亿次提问，几乎等于每天回答全世界人两个问题】 12月26日，OPPO首席产品官…",
+          "id": "newsnow-dafb740640d8",
+          "title": "#人像摄影# 圣诞🎄快乐啊，希望各位小伙伴平平安安快快乐乐开开心心健健康康心想事成万事如意大吉大利发大财🎉(＾▽＾)🎉 #手机摄影# #数码日常#",
           "originalTitle": "",
-          "source": "竹本青",
-          "brand": "OPPO",
+          "source": "酷安热榜",
+          "brand": "行业",
           "type": "爆料",
-          "trust": "高可信爆料",
+          "trust": "高关注爆料源",
           "date": "2026-12-26",
-          "time": "05:58",
-          "publishedAt": "2026-12-26T05:58:23.000Z",
-          "url": "https://www.coolapk.com/feed/75809420",
-          "image": "http://image.coolapk.com/feed/2026/1226/13/4248714_a2c5a91d_4700_2736_20@1271x709.jpg",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75803086",
+          "image": "",
           "verdict": "扫一眼",
-          "takeaway": "【OPPO刘作虎：小布今年回答150亿次提问，几乎等于每天回答全世界人两个问题】 12月26日，OPPO首席产品官刘作虎发文，称今年小布共回答150亿次提问，完成42亿次办事，并表示这几乎等于每天回答全世界人两个问题。 但是，该表述存在明显错误。按一年365天计算，150亿次平均每天约4109万次，远达不到全球每人每天问两个问题。 #今日热点# #Colo…",
-          "detail": "【OPPO刘作虎：小布今年回答150亿次提问，几乎等于每天回答全世界人两个问题】 12月26日，OPPO首席产品官刘作虎发文，称今年小布共回答150亿次提问，完成42亿次办事，并表示这几乎等于每天回答全世界人两个问题。 但是，该表述存在明显错误。按一年365天计算，150亿次平均每天约4109万次，远达不到全球每人每天问两个问题。 #今日热点# #Colo…",
+          "takeaway": "#人像摄影# 圣诞🎄快乐啊，希望各位小伙伴平平安安快快乐乐开开心心健健康康心想事成万事如意大吉大利发大财🎉(＾▽＾)🎉 #手机摄影# #数码日常#",
+          "detail": "#人像摄影# 圣诞🎄快乐啊，希望各位小伙伴平平安安快快乐乐开开心心健健康康心想事成万事如意大吉大利发大财🎉(＾▽＾)🎉 #手机摄影# #数码日常#",
           "keyPoints": [
             "爆料"
           ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }

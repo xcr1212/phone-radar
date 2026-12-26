@@ -1,6 +1,26 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-26T18:51:16.857Z",
+  "updatedAt": "2026-12-26T23:39:23.359Z",
   "news": [
+    {
+      "id": "auto-6a571e45c5b8",
+      "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-26",
+      "time": "18:53",
+      "publishedAt": "2026-12-26T18:53:27.000Z",
+      "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-03.jpg?quality=82&strip=all&w=1600",
+      "summary": "Nearly four years ago at this point, there were plentiful rumors that Apple would be ditching the physical volume and power buttons on the iPhone 15 Pro, in favor of solid state h…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "coolapk-user-e95d6b5f627e",
       "title": "竹本青：【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智…",
@@ -322,21 +342,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-d2a7e237bf70",
-      "title": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
+      "id": "newsnow-2a76319ab706",
+      "title": "大米的8e6能耗测试出来了，简单总结就是9600pro＞8e6＞8e5＞＞8ee6，好像8e6才是8e5的迭代[笑哭][笑哭] #小米18ProMax# #vivoX500ProMax#",
       "source": "酷安热榜",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-26",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75802370",
+      "url": "https://www.coolapk.com/feed/75817252",
       "image": "",
-      "summary": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
+      "summary": "大米的8e6能耗测试出来了，简单总结就是9600pro＞8e6＞8e5＞＞8ee6，好像8e6才是8e5的迭代[笑哭][笑哭] #小米18ProMax# #vivoX500ProMax#",
       "tags": [
-        "OPPO",
+        "Xiaomi",
         "爆料",
         "NewsNow"
       ]
@@ -362,28 +382,48 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-8e99a99c6768",
-      "title": "兄弟们刚刚取件打款出了一个手机。这种被冻结了，安不安全啊？手机已经发出去了。",
+      "id": "newsnow-d2a7e237bf70",
+      "title": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
       "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-26",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75808042",
+      "url": "https://www.coolapk.com/feed/75802370",
       "image": "",
-      "summary": "兄弟们刚刚取件打款出了一个手机。这种被冻结了，安不安全啊？手机已经发出去了。",
+      "summary": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
       "tags": [
-        "行业",
+        "OPPO",
         "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "newsnow-eb5e2ae90481",
-      "title": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
+      "id": "newsnow-c0da4dfd7cb9",
+      "title": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-26",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75811623",
+      "image": "",
+      "summary": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-aabacc703f04",
+      "title": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
       "source": "酷安热榜",
       "brand": "iPhone",
       "model": "iPhone 相关机型",
@@ -392,11 +432,91 @@ window.phoneRadarAuto = {
       "date": "2026-12-26",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75796634",
+      "url": "https://www.coolapk.com/feed/75818457",
       "image": "",
-      "summary": "iPhone 18、iPhone 18e和iPhone Air 2机模曝光",
+      "summary": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
       "tags": [
         "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-6ef6dad84693",
+      "title": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
+      "source": "酷安热榜",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-26",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75819104",
+      "image": "",
+      "summary": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-dafb740640d8",
+      "title": "#人像摄影# 圣诞🎄快乐啊，希望各位小伙伴平平安安快快乐乐开开心心健健康康心想事成万事如意大吉大利发大财🎉(＾▽＾)🎉 #手机摄影# #数码日常#",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-26",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75803086",
+      "image": "",
+      "summary": "#人像摄影# 圣诞🎄快乐啊，希望各位小伙伴平平安安快快乐乐开开心心健健康康心想事成万事如意大吉大利发大财🎉(＾▽＾)🎉 #手机摄影# #数码日常#",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-5b30437f791b",
+      "title": "曝iPhone20Pro四曲面屏",
+      "source": "微博热搜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "待验证",
+      "date": "2026-12-26",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%9DiPhone20Pro%E5%9B%9B%E6%9B%B2%E9%9D%A2%E5%B1%8F&t=31&band_rank=9&Refer=top",
+      "image": "",
+      "summary": "曝iPhone20Pro四曲面屏",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-f760fd743e17",
+      "title": "宝宝突然坐起父母立刻放下手机装睡",
+      "source": "今日头条热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-26",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.toutiao.com/trending/7721578407456899593/",
+      "image": "",
+      "summary": "宝宝突然坐起父母立刻放下手机装睡",
+      "tags": [
+        "行业",
         "爆料",
         "NewsNow"
       ]
@@ -462,26 +582,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-cbe3b9422391",
-      "title": "Samsung firmware updates, December 25, 2026: Galaxy S26, Fold 8, and more",
-      "source": "SamMobile",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-25",
-      "time": "17:06",
-      "publishedAt": "2026-12-25T17:06:54.000Z",
-      "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-25-2026/",
-      "image": "",
-      "summary": "Samsung updated 94 devices in the last 24 hours, with a total of 1,231 firmware rollouts. They include 198 firmware versions for about 69 countries and regions, and the US got the…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-6eacda4e784e",
       "title": "REDMI Turbo 6 Pro Max leak hints at over 10,000mAh battery and 7-inch display",
       "source": "Gizmochina",
@@ -517,26 +617,6 @@ window.phoneRadarAuto = {
       "summary": "Xiaomi 18 and Xiaomi 18 Pro share much of their flagship hardware, but Xiaomi has taken a more distinctive approach with the Pro model. Rather than simply upgrading the processor…",
       "tags": [
         "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-3192440aea44",
-      "title": "Could the iPhone Duo 2’s rumored camera challenge Galaxy Z Fold 9?",
-      "source": "SamMobile",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-25",
-      "time": "07:05",
-      "publishedAt": "2026-12-25T07:05:06.000Z",
-      "url": "https://www.sammobile.com/news/iphone-duo-2-camera-leak-challenge-galaxy-z-fold-9/",
-      "image": "",
-      "summary": "Although Apple’s first foldable is very good, it has not been as much of a slam dunk as expected, and the Galaxy Z Fold 8 holds its own. The real question is whether the iPhone Du…",
-      "tags": [
-        "Samsung",
         "爆料",
         "自动抓取"
       ]
