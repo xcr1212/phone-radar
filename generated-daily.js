@@ -1,15 +1,15 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-27T05:42:01.513Z",
+  "updatedAt": "2026-12-27T13:13:29.591Z",
   "issueDate": "2026-12-27",
   "issue": "VOL.261227",
   "title": "手机情报日报",
-  "intro": "今日筛出 21 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、1 条参数线索。",
+  "intro": "今日筛出 20 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 21,
+    "total": 20,
     "iphone": 8,
     "leaks": 8,
     "official": 0,
-    "specs": 1
+    "specs": 0
   },
   "sections": [
     {
@@ -17,29 +17,6 @@ window.phoneRadarDaily = {
       "title": "重点爆料",
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
-        {
-          "id": "auto-ad8a09add6c0",
-          "title": "曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-27",
-          "time": "01:03",
-          "publishedAt": "2026-12-27T01:03:19.000Z",
-          "url": "https://www.ithome.com/1/048/016.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/063a7bf0-1112-4f2b-8f85-0853d3cc84f9.png",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据， 截至 2026 年第 50 周（12 月 7 日-12 月 13 日）约 68.78 万台 。 IT之家注：iPhone Duo 采用可折叠设计，配备了苹果迄今面积最大的 iPhone 显示屏。展开状态下…",
-          "detail": "IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据， 截至 2026 年第 50 周（12 月 7 日-12 月 13 日）约 68.78 万台 。 IT之家注：iPhone Duo 采用可折叠设计，配备了苹果迄今面积最大的 iPhone 显示屏。展开状态下…",
-          "keyPoints": [
-            "屏幕形态"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
         {
           "id": "weibo-2e41b802e181",
           "title": "数码闲聊站：iPhone 20 Pro系列信息越来越真实了，一些超前瞻爆料，无边四曲面屏幕…",
@@ -90,46 +67,46 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-ed8ee52056ac",
-          "title": "“史上最强荣耀 X 系列”：荣耀 X90 Pro Max 手机定档 1 月 4 日发布",
+          "id": "auto-4dc1fa741036",
+          "title": "iPhone 相关消息",
           "originalTitle": "",
-          "source": "IT之家",
-          "brand": "HONOR",
+          "source": "MacRumors",
+          "brand": "iPhone",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-27",
-          "time": "05:25",
-          "publishedAt": "2026-12-27T05:25:00.000Z",
-          "url": "https://www.ithome.com/1/048/104.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/58ea620e-9af0-41d3-abba-995f049ed06e.png",
+          "time": "09:00",
+          "publishedAt": "2026-12-27T09:00:12.000Z",
+          "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
+          "image": "https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 27 日消息，荣耀手机官方今日宣布， 荣耀 X90 Pro Max 手机将于 1 月 4 日 14:30 发布 。 根据官方此前预热，荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。官方表示，新配色升级微透镜悬浮成像工艺，可以让掌中锦鲤光随影动，栩栩如生。 根据荣耀官方说法，这款新机是“史上最强荣耀 X 系…",
-          "detail": "IT之家 12 月 27 日消息，荣耀手机官方今日宣布， 荣耀 X90 Pro Max 手机将于 1 月 4 日 14:30 发布 。 根据官方此前预热，荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。官方表示，新配色升级微透镜悬浮成像工艺，可以让掌中锦鲤光随影动，栩栩如生。 根据荣耀官方说法，这款新机是“史上最强荣耀 X 系…",
+          "takeaway": "iPhone 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "iPhone 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
-            "外观 / 配色 / 尺寸"
+            "爆料来源"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-d11810cca7e3",
-          "title": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
+          "id": "auto-d9c091b3813f",
+          "title": "iPhone 20 Pro 系统功能 / AI 体验相关消息",
           "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Samsung",
+          "source": "Gizmochina",
+          "brand": "iPhone",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-27",
-          "time": "00:02",
-          "publishedAt": "2026-12-27T00:02:14.000Z",
-          "url": "https://www.ithome.com/1/048/005.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/1033610e-dbbe-4a89-868a-e8475abeea0e.jpg?x-bce-process=image/format,f_auto",
+          "time": "06:36",
+          "publishedAt": "2026-12-27T06:36:17.000Z",
+          "url": "https://www.gizmochina.com/2026/12/27/iphone-20-pros-quad-curved-glass-shows-up-again-in-a-new-leak/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/iPhone-20-Pro-Curved-Glass-Image-300x200.jpg?x77172",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 27 日消息，知名爆料人士 Evan Blass 现已在 X 平台曝光了三星 Galaxy S27 Ultra 手机配色信息，相应机型预计提供以下五种配色：水蓝色（Aqua Blue）、蓝黑色（Blue Black）、奶油色（Cream）、香草粉（Pink Vanilla）和覆盆子红（Raspberry）。 IT之家注意到，这些名称与此…",
-          "detail": "IT之家 12 月 27 日消息，知名爆料人士 Evan Blass 现已在 X 平台曝光了三星 Galaxy S27 Ultra 手机配色信息，相应机型预计提供以下五种配色：水蓝色（Aqua Blue）、蓝黑色（Blue Black）、奶油色（Cream）、香草粉（Pink Vanilla）和覆盆子红（Raspberry）。 IT之家注意到，这些名称与此…",
+          "takeaway": "iPhone 有系统功能或 AI 体验更新，适合关注后续是否影响日常使用。",
+          "detail": "iPhone 20 Pro 系统功能 / AI 体验相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
-            "外观 / 配色 / 尺寸",
+            "屏幕形态",
             "爆料来源"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
@@ -160,23 +137,22 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-44ffadc517df",
-          "title": "消息称苹果 iPhone Air 2 手机 OLED 面板由三星、LG 共同供应",
+          "id": "auto-80a32c675c26",
+          "title": "消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进",
           "originalTitle": "",
           "source": "IT之家",
-          "brand": "Samsung",
+          "brand": "Huawei",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-27",
-          "time": "04:27",
-          "publishedAt": "2026-12-27T04:27:16.000Z",
-          "url": "https://www.ithome.com/1/048/100.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/14c22c65-3767-40cf-86c9-d10f43b49f8d.png",
+          "time": "07:17",
+          "publishedAt": "2026-12-27T07:17:50.000Z",
+          "url": "https://www.ithome.com/1/048/162.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/073022c9-aad8-4533-8873-53a51f8f8c58.jpg",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 27 日消息，分析机构 UBI Research 近日发文称，乐金显示（LG Display）将于 2027 年 1 月起为苹果 iPhone Air 2 手机生产 OLED 面板，年供应规模约为 300 万块。 该机构预计，iPhone Air 2 将于 2027 年 3 月与 iPhone 18 标准版一同上市。苹果从 iPhone…",
-          "detail": "IT之家 12 月 27 日消息，分析机构 UBI Research 近日发文称，乐金显示（LG Display）将于 2027 年 1 月起为苹果 iPhone Air 2 手机生产 OLED 面板，年供应规模约为 300 万块。 该机构预计，iPhone Air 2 将于 2027 年 3 月与 iPhone 18 标准版一同上市。苹果从 iPhone…",
+          "takeaway": "IT之家 12 月 27 日消息，此前的爆料显示，华为 Pura X View 阔直板手机最新销量已逼近 150 万台， 周增量保持着超十万台的态势 。 据博主 @馮偉文 透露，当初华为内部并不看好该项目，多次评审都被毙， 最终还是由余承东（华为常务董事、产品投资委员会主任、终端 BG 董事长）直接拍板推进 。博主提到，这款机型一开始备货没那么多，原本首批…",
+          "detail": "IT之家 12 月 27 日消息，此前的爆料显示，华为 Pura X View 阔直板手机最新销量已逼近 150 万台， 周增量保持着超十万台的态势 。 据博主 @馮偉文 透露，当初华为内部并不看好该项目，多次评审都被毙， 最终还是由余承东（华为常务董事、产品投资委员会主任、终端 BG 董事长）直接拍板推进 。博主提到，这款机型一开始备货没那么多，原本首批…",
           "keyPoints": [
-            "屏幕形态",
             "爆料来源"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
@@ -184,23 +160,48 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-aef11b00ecfa",
-          "title": "华为手机首款万级电池容量曝光，消息称 nova 17 超能版将搭载 11200mAh 电池",
+          "id": "coolapk-user-6fc95f4bb98e",
+          "title": "竹本青：【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU…",
           "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Huawei",
+          "source": "竹本青",
+          "brand": "HONOR",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-12-27",
+          "time": "06:18",
+          "publishedAt": "2026-12-27T06:18:32.000Z",
+          "url": "https://www.coolapk.com/feed/75826184",
+          "image": "http://image.coolapk.com/feed/2026/1227/14/4248714_1abbc207_2309_5031_895@1271x1166.jpg",
+          "verdict": "先看",
+          "takeaway": "【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU： 8+128GB / 8+256GB / 8+512GB 12+256GB / 12+512GB 月影白、年年有鱼、幻夜黑（图2） ● 硬件配置： 7\"1.5K 120Hz 18.8:9微阔直屏 天玑7550 Elite处理器 13500mA…",
+          "detail": "【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU： 8+128GB / 8+256GB / 8+512GB 12+256GB / 12+512GB 月影白、年年有鱼、幻夜黑（图2） ● 硬件配置： 7\"1.5K 120Hz 18.8:9微阔直屏 天玑7550 Elite处理器 13500mA…",
+          "keyPoints": [
+            "屏幕形态",
+            "电池 / 充电",
+            "芯片 / 性能"
+          ],
+          "confidence": "可信度较高，但仍属于发布前线索。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-30a05ef72496",
+          "title": "iPhone 18 Pro 机模 / 配色信息曝光",
+          "originalTitle": "",
+          "source": "9to5Google",
+          "brand": "Samsung",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-27",
-          "time": "02:49",
-          "publishedAt": "2026-12-27T02:49:12.000Z",
-          "url": "https://www.ithome.com/1/048/035.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/81ec0f4e-e41d-4d4c-80c0-3716bd6a27d8.jpg",
+          "time": "02:05",
+          "publishedAt": "2026-12-27T02:05:00.000Z",
+          "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?w=1600",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 27 日消息，华为 nova 17 系列及全场景新品发布会已官宣定档 2027 年 1 月 5 日 14:30 举行。 根据规划，华为届时将推出 nova 17 系列手机，目前 17 View 阔直板手机已确认。爆料显示，系列机型还包括 nova 17 超能版和 nova 17 标准版。 IT之家注意到，博主 @熊猫很禿然 今日发文爆料…",
-          "detail": "IT之家 12 月 27 日消息，华为 nova 17 系列及全场景新品发布会已官宣定档 2027 年 1 月 5 日 14:30 举行。 根据规划，华为届时将推出 nova 17 系列手机，目前 17 View 阔直板手机已确认。爆料显示，系列机型还包括 nova 17 超能版和 nova 17 标准版。 IT之家注意到，博主 @熊猫很禿然 今日发文爆料…",
+          "takeaway": "Samsung 有发布或新功能消息，适合确认是否和新机有关。",
+          "detail": "iPhone 18 Pro 机模 / 配色信息曝光。来源提到未发布机型的机模/配色图，适合先判断外观方向、颜色变化和机身轮廓，但最终量产版本仍可能调整。",
           "keyPoints": [
-            "电池 / 充电",
+            "外观 / 配色 / 尺寸",
             "爆料来源"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
@@ -234,29 +235,6 @@ window.phoneRadarDaily = {
             "爆料"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "coolapk-user-770f139e560e",
-          "title": "竹本青：iPhone Duo最新销量曝光：周增约5.33万台",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-26",
-          "time": "11:12",
-          "publishedAt": "2026-12-26T11:12:26.000Z",
-          "url": "https://www.coolapk.com/feed/75814342",
-          "image": "http://image.coolapk.com/feed/2026/1226/19/4248714_7e8ceacb_3545_837_411@1272x1034.jpg",
-          "verdict": "先看",
-          "takeaway": "【iPhone Duo 最新销量曝光：周增约5.33万台，累计超68万台】 ● 截至2026.12.13 —— 约68.78万（增5.33万） 截至2026.12.6 —— 约63.45万（增6.38万） 截至2026.11.29 —— 约57.07万（增6.34万） 截至2026.11.22 —— 约50.73万（增7.16万） 截至2026.11.15…",
-          "detail": "【iPhone Duo 最新销量曝光：周增约5.33万台，累计超68万台】 ● 截至2026.12.13 —— 约68.78万（增5.33万） 截至2026.12.6 —— 约63.45万（增6.38万） 截至2026.11.29 —— 约57.07万（增6.34万） 截至2026.11.22 —— 约50.73万（增7.16万） 截至2026.11.15…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
@@ -314,29 +292,6 @@ window.phoneRadarDaily = {
       "hint": "能直接更新到参数库。",
       "items": [
         {
-          "id": "auto-87153937598f",
-          "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-26",
-          "time": "15:34",
-          "publishedAt": "2026-12-26T15:34:17.000Z",
-          "url": "https://www.ithome.com/1/047/990.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/aa740cf5-fb13-4362-b2d7-aa13db00f015.jpg?x-bce-process=image/format,f_auto",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。 官方翻新版本中，Mate 80 官方翻新版仅提供 12GB+512GB 曜石黑版本，售价…",
-          "detail": "IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。 官方翻新版本中，Mate 80 官方翻新版仅提供 12GB+512GB 曜石黑版本，售价…",
-          "keyPoints": [
-            "成本 / 价格"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        },
-        {
           "id": "newsnow-2703710ebba8",
           "title": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
           "originalTitle": "",
@@ -362,62 +317,55 @@ window.phoneRadarDaily = {
       ]
     },
     {
-      "id": "specs",
-      "title": "参数、跑分、认证",
-      "hint": "适合验证芯片、屏幕、影像和电池。",
-      "items": [
-        {
-          "id": "auto-7ffb1c81bf0c",
-          "title": "华为 nova 17 View 阔直板手机全版本现身官网，最高 12GB+1TB 规格",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-27",
-          "time": "01:49",
-          "publishedAt": "2026-12-27T01:49:38.000Z",
-          "url": "https://www.ithome.com/1/048/025.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/dfbf5d86-7b93-419a-81ba-ca8ab346909f.jpg?x-bce-process=image/format,f_auto",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 27 日消息，华为 nova 17 View 已于 12 月 24 日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 在预订开启当日，nova 17 View 就现身官网，公布了部分参数信息，不过当时公布的内容并不完整。IT之家注意到，华为官网近日悄悄更新了新机详情页，披露了更多 nova 17 View 的规格参数： 颜色…",
-          "detail": "IT之家 12 月 27 日消息，华为 nova 17 View 已于 12 月 24 日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 在预订开启当日，nova 17 View 就现身官网，公布了部分参数信息，不过当时公布的内容并不完整。IT之家注意到，华为官网近日悄悄更新了新机详情页，披露了更多 nova 17 View 的规格参数： 颜色…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        }
-      ]
-    },
-    {
       "id": "review",
       "title": "评测与体验",
       "hint": "买前再细看，平时扫一眼即可。",
       "items": [
         {
-          "id": "auto-132c210bf19d",
-          "title": "华为何刚称 PC 体验过关是鸿蒙下个里程碑，预期发货超 500 万台才能达到相对手机几千万、上亿水平",
+          "id": "newsnow-c7d362b35a9f",
+          "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
           "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Huawei",
-          "type": "爆料",
+          "source": "少数派热榜",
+          "brand": "vivo",
+          "type": "评测",
           "trust": "媒体汇总",
           "date": "2026-12-27",
-          "time": "04:39",
-          "publishedAt": "2026-12-27T04:39:39.000Z",
-          "url": "https://www.ithome.com/1/048/101.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/554a74cc-aa41-42f2-af5d-3979d90cd15b.png",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了鸿蒙破亿的里程碑时刻。 何刚表示，现在鸿蒙手机上的应用和体验达到了消费者基本的期望，百分之八九十的水平， 但是 PC 差距还蛮大 ，现在有很多鸿蒙 PC 应用还在开发上。最近看到鸿蒙 PC 消费者的一些问题单也挺多的，他们也在抱怨功能欠缺等情况，这是因为…",
-          "detail": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了鸿蒙破亿的里程碑时刻。 何刚表示，现在鸿蒙手机上的应用和体验达到了消费者基本的期望，百分之八九十的水平， 但是 PC 差距还蛮大 ，现在有很多鸿蒙 PC 应用还在开发上。最近看到鸿蒙 PC 消费者的一些问题单也挺多的，他们也在抱怨功能欠缺等情况，这是因为…",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://sspai.com/post/120610",
+          "image": "",
+          "verdict": "可略过",
+          "takeaway": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+          "detail": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
           "keyPoints": [
-            "爆料"
+            "评测"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "auto-ee49e6eb6541",
+          "title": "Pixel 相关消息",
+          "originalTitle": "",
+          "source": "Android Central",
+          "brand": "Pixel",
+          "type": "评测",
+          "trust": "媒体汇总",
+          "date": "2026-12-26",
+          "time": "11:00",
+          "publishedAt": "2026-12-26T11:00:00.000Z",
+          "url": "https://www.androidcentral.com/phones/google-pixel/get-a-google-pixel-11-for-christmas-heres-how-to-make-the-most-of-your-new-phone",
+          "image": "https://cdn.mos.cms.futurecdn.net/jm7uSoLLSdn3niiXcCnoXN-1920-80.jpg",
+          "verdict": "可略过",
+          "takeaway": "Pixel 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "Pixel 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "评测"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -473,52 +421,6 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "newsnow-8c886c8ebe17",
-          "title": "准备过几天出去旅游，只带一台手机，小米 18 和荣耀 magic9pm 带哪一台好点[吃瓜][吃瓜][吃瓜]#小米18# #荣耀Magic9ProMax#",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "HONOR",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-27",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75810539",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "准备过几天出去旅游，只带一台手机，小米 18 和荣耀 magic9pm 带哪一台好点[吃瓜][吃瓜][吃瓜]#小米18# #荣耀Magic9ProMax#",
-          "detail": "准备过几天出去旅游，只带一台手机，小米 18 和荣耀 magic9pm 带哪一台好点[吃瓜][吃瓜][吃瓜]#小米18# #荣耀Magic9ProMax#",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-a0ab9c5e2952",
-          "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-26",
-          "time": "15:03",
-          "publishedAt": "2026-12-26T15:03:12.000Z",
-          "url": "https://www.ithome.com/1/047/988.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/1da9ff4c-fafb-4d2a-850a-4e2bedd2c027.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏>…",
-          "detail": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏>…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        },
-        {
           "id": "newsnow-f219fc2c789f",
           "title": "大米的8e6能耗测试出来了，简单总结就是9600pro＞8e6＞8e5＞＞8ee6，好像8e6才是8e5的迭代[笑哭][笑哭] #小米18ProMax# #vivoX500ProMax#",
           "originalTitle": "",
@@ -538,6 +440,75 @@ window.phoneRadarDaily = {
             "爆料"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "newsnow-17a41c6b9bd4",
+          "title": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "HONOR",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-27",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75819104",
+          "image": "",
+          "verdict": "扫一眼",
+          "takeaway": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
+          "detail": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "影响性能和寿命判断，适合放进参数库。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "coolapk-user-d377d95abc83",
+          "title": "竹本青：【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万…",
+          "originalTitle": "",
+          "source": "竹本青",
+          "brand": "Xiaomi",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-12-27",
+          "time": "07:04",
+          "publishedAt": "2026-12-27T07:04:05.000Z",
+          "url": "https://www.coolapk.com/feed/75826886",
+          "image": "http://image.coolapk.com/feed/2026/1227/15/4248714_a3486193_5044_3457_319@1272x1044.jpg",
+          "verdict": "扫一眼",
+          "takeaway": "【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万（周增1600台） 截至 W49 —— 约13.23万（周增1800台） 截至 W48 —— 约13.05万（周增2000台） 截至 W47 —— 约12.85万（周增2400台） 截至 W46 —— 约12.61万（周增3300台） 截至 W…",
+          "detail": "【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万（周增1600台） 截至 W49 —— 约13.23万（周增1800台） 截至 W48 —— 约13.05万（周增2000台） 截至 W47 —— 约12.85万（周增2400台） 截至 W46 —— 约12.61万（周增3300台） 截至 W…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "可信度较高，但仍属于发布前线索。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "coolapk-user-e95d6b5f627e",
+          "title": "竹本青：华为云通过国家首批智算云服务安全评估试点",
+          "originalTitle": "",
+          "source": "竹本青",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-12-26",
+          "time": "18:02",
+          "publishedAt": "2026-12-26T18:02:03.000Z",
+          "url": "https://www.coolapk.com/feed/75820342",
+          "image": "http://image.coolapk.com/feed/2026/1227/02/4248714_6851d376_8093_7607_7@1265x843.jpg",
+          "verdict": "扫一眼",
+          "takeaway": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
+          "detail": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }

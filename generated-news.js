@@ -1,20 +1,40 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-27T05:42:01.513Z",
+  "updatedAt": "2026-12-27T13:13:29.591Z",
   "news": [
     {
-      "id": "auto-ed8ee52056ac",
-      "title": "“史上最强荣耀 X 系列”：荣耀 X90 Pro Max 手机定档 1 月 4 日发布",
+      "id": "coolapk-user-79aa52424f8d",
+      "title": "竹本青：【比亚迪追投地平线约1亿美元，双方战略合作全方位升级】 12月25日，地平线与比亚迪签署为期五年的全方位战略合作协…",
+      "source": "竹本青",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-27",
+      "time": "12:01",
+      "publishedAt": "2026-12-27T12:01:23.000Z",
+      "url": "https://www.coolapk.com/feed/75831248",
+      "image": "http://image.coolapk.com/feed/2026/1227/20/4248714_8d37cbd3_3067_0543_292@2000x2667.jpg",
+      "summary": "【比亚迪追投地平线约1亿美元，双方战略合作全方位升级】 12月25日，地平线与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。 根据协议，双方将围绕先进技术研发与新兴领域探索（芯片、智驾、智舱、具身智能）、供应链安全与合规、全球供应链协同及品牌影响力等领域展开合作。 同时，在已有持股的基础上，比亚迪将进一步扩大对地平线的战略投资…",
+      "tags": [
+        "行业",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-5e743cb41887",
+      "title": "荣耀 800 与 800 Pro Max 现身数据库，数字系列首迎 Pro Max 标识",
       "source": "IT之家",
       "brand": "HONOR",
       "model": "HONOR 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-27",
-      "time": "05:25",
-      "publishedAt": "2026-12-27T05:25:00.000Z",
-      "url": "https://www.ithome.com/1/048/104.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/58ea620e-9af0-41d3-abba-995f049ed06e.png",
-      "summary": "IT之家 12 月 27 日消息，荣耀手机官方今日宣布， 荣耀 X90 Pro Max 手机将于 1 月 4 日 14:30 发布 。 根据官方此前预热，荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。官方表示，新配色升级微透镜悬浮成像工艺，可以让掌中锦鲤光随影动，栩栩如生。 根据荣耀官方说法，这款新机是“史上最强荣耀 X 系…",
+      "time": "11:29",
+      "publishedAt": "2026-12-27T11:29:30.000Z",
+      "url": "https://www.ithome.com/1/048/222.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/6c7358cc-27e3-4096-89de-9913cde47f38.png",
+      "summary": "IT之家 12 月 27 日消息，GSMA IMEI 数据库 12 月 21 日登记两款荣耀新机，登记主体为 Honor Device Company Limited，面向海外市场： HONOR 800（LIN-NX9） 与 HONOR 800 Pro Max（LNP-NX9） 。 据数据库截图记录，两条登记仅列出品牌、机型名称与型号信息，未披露处理器、屏…",
       "tags": [
         "HONOR",
         "爆料",
@@ -22,39 +42,39 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-132c210bf19d",
-      "title": "华为何刚称 PC 体验过关是鸿蒙下个里程碑，预期发货超 500 万台才能达到相对手机几千万、上亿水平",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
+      "id": "auto-4dc1fa741036",
+      "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-27",
-      "time": "04:39",
-      "publishedAt": "2026-12-27T04:39:39.000Z",
-      "url": "https://www.ithome.com/1/048/101.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/554a74cc-aa41-42f2-af5d-3979d90cd15b.png",
-      "summary": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了鸿蒙破亿的里程碑时刻。 何刚表示，现在鸿蒙手机上的应用和体验达到了消费者基本的期望，百分之八九十的水平， 但是 PC 差距还蛮大 ，现在有很多鸿蒙 PC 应用还在开发上。最近看到鸿蒙 PC 消费者的一些问题单也挺多的，他们也在抱怨功能欠缺等情况，这是因为…",
+      "time": "09:00",
+      "publishedAt": "2026-12-27T09:00:12.000Z",
+      "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
+      "image": "https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg",
+      "summary": "Twenty years ago this month, Apple's first iPhone was rumored to have a slide-out keyboard and two batteries, one for phone calls and the other for listening to music. Digg co-fou…",
       "tags": [
-        "Huawei",
+        "iPhone",
         "爆料",
         "自动抓取"
       ]
     },
     {
-      "id": "auto-44ffadc517df",
-      "title": "消息称苹果 iPhone Air 2 手机 OLED 面板由三星、LG 共同供应",
+      "id": "auto-47c1bd1b8b74",
+      "title": "消息称三星电子发生数据泄露：1625 条员工联系方式外泄，涉事合作商被黑客入侵",
       "source": "IT之家",
       "brand": "Samsung",
       "model": "Samsung 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-27",
-      "time": "04:27",
-      "publishedAt": "2026-12-27T04:27:16.000Z",
-      "url": "https://www.ithome.com/1/048/100.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/14c22c65-3767-40cf-86c9-d10f43b49f8d.png",
-      "summary": "IT之家 12 月 27 日消息，分析机构 UBI Research 近日发文称，乐金显示（LG Display）将于 2027 年 1 月起为苹果 iPhone Air 2 手机生产 OLED 面板，年供应规模约为 300 万块。 该机构预计，iPhone Air 2 将于 2027 年 3 月与 iPhone 18 标准版一同上市。苹果从 iPhone…",
+      "time": "08:19",
+      "publishedAt": "2026-12-27T08:19:59.000Z",
+      "url": "https://www.ithome.com/1/048/183.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/0ab8daa6-f88f-444d-95c5-d939fe5c06d8.png",
+      "summary": "IT之家 12 月 27 日消息，据韩国《韩民族日报》今日报道，三星电子发生数据泄露事件，涉及 DS（器件解决方案）部门外部合作商遭黑客入侵，外泄员工联系方式合计 1625 条 ，其中手机号 975 个、公司办公电话 642 个； 145 条手机号同时外泄姓名 。 报道援引个人信息保护委员会相关资料及三星电子事故申报书称， 黑客先攻陷合作商源代码仓库 ，窃…",
       "tags": [
         "Samsung",
         "爆料",
@@ -62,23 +82,83 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-aef11b00ecfa",
-      "title": "华为手机首款万级电池容量曝光，消息称 nova 17 超能版将搭载 11200mAh 电池",
+      "id": "auto-80a32c675c26",
+      "title": "消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进",
       "source": "IT之家",
       "brand": "Huawei",
       "model": "Huawei 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-27",
-      "time": "02:49",
-      "publishedAt": "2026-12-27T02:49:12.000Z",
-      "url": "https://www.ithome.com/1/048/035.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/81ec0f4e-e41d-4d4c-80c0-3716bd6a27d8.jpg",
-      "summary": "IT之家 12 月 27 日消息，华为 nova 17 系列及全场景新品发布会已官宣定档 2027 年 1 月 5 日 14:30 举行。 根据规划，华为届时将推出 nova 17 系列手机，目前 17 View 阔直板手机已确认。爆料显示，系列机型还包括 nova 17 超能版和 nova 17 标准版。 IT之家注意到，博主 @熊猫很禿然 今日发文爆料…",
+      "time": "07:17",
+      "publishedAt": "2026-12-27T07:17:50.000Z",
+      "url": "https://www.ithome.com/1/048/162.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/073022c9-aad8-4533-8873-53a51f8f8c58.jpg",
+      "summary": "IT之家 12 月 27 日消息，此前的爆料显示，华为 Pura X View 阔直板手机最新销量已逼近 150 万台， 周增量保持着超十万台的态势 。 据博主 @馮偉文 透露，当初华为内部并不看好该项目，多次评审都被毙， 最终还是由余承东（华为常务董事、产品投资委员会主任、终端 BG 董事长）直接拍板推进 。博主提到，这款机型一开始备货没那么多，原本首批…",
       "tags": [
         "Huawei",
         "爆料",
         "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-d377d95abc83",
+      "title": "竹本青：【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-27",
+      "time": "07:04",
+      "publishedAt": "2026-12-27T07:04:05.000Z",
+      "url": "https://www.coolapk.com/feed/75826886",
+      "image": "http://image.coolapk.com/feed/2026/1227/15/4248714_a3486193_5044_3457_319@1272x1044.jpg",
+      "summary": "【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万（周增1600台） 截至 W49 —— 约13.23万（周增1800台） 截至 W48 —— 约13.05万（周增2000台） 截至 W47 —— 约12.85万（周增2400台） 截至 W46 —— 约12.61万（周增3300台） 截至 W…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-d9c091b3813f",
+      "title": "iPhone 20 Pro’s quad-curved glass shows up again in a new leak",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-27",
+      "time": "06:36",
+      "publishedAt": "2026-12-27T06:36:17.000Z",
+      "url": "https://www.gizmochina.com/2026/12/27/iphone-20-pros-quad-curved-glass-shows-up-again-in-a-new-leak/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/iPhone-20-Pro-Curved-Glass-Image-300x200.jpg?x77172",
+      "summary": "Apple has spent years trying to make the iPhone’s front look more like a sheet of glass and less like a screen surrounded by hardware. The iPhone 20 Pro could be the biggest step…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-6fc95f4bb98e",
+      "title": "竹本青：【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU…",
+      "source": "竹本青",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-27",
+      "time": "06:18",
+      "publishedAt": "2026-12-27T06:18:32.000Z",
+      "url": "https://www.coolapk.com/feed/75826184",
+      "image": "http://image.coolapk.com/feed/2026/1227/14/4248714_1abbc207_2309_5031_895@1271x1166.jpg",
+      "summary": "【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU： 8+128GB / 8+256GB / 8+512GB 12+256GB / 12+512GB 月影白、年年有鱼、幻夜黑（图2） ● 硬件配置： 7\"1.5K 120Hz 18.8:9微阔直屏 天玑7550 Elite处理器 13500mA…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "酷安博主"
       ]
     },
     {
@@ -122,26 +202,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-7ffb1c81bf0c",
-      "title": "华为 nova 17 View 阔直板手机全版本现身官网，最高 12GB+1TB 规格",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "01:49",
-      "publishedAt": "2026-12-27T01:49:38.000Z",
-      "url": "https://www.ithome.com/1/048/025.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dfbf5d86-7b93-419a-81ba-ca8ab346909f.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 27 日消息，华为 nova 17 View 已于 12 月 24 日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 在预订开启当日，nova 17 View 就现身官网，公布了部分参数信息，不过当时公布的内容并不完整。IT之家注意到，华为官网近日悄悄更新了新机详情页，披露了更多 nova 17 View 的规格参数： 颜色…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-ea8fc531222b",
       "title": "iPhone 18 and 18e look more alike than ever, while Air 2 gains a second camera in fresh images",
       "source": "Gizmochina",
@@ -157,46 +217,6 @@ window.phoneRadarAuto = {
       "summary": "Photos shared by leakers Sonny Dickson and Techdroider show the three models side by side. The post iPhone 18 and 18e look more alike than ever, while Air 2 gains a second camera…",
       "tags": [
         "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-ad8a09add6c0",
-      "title": "曝苹果 iPhone Duo 销量最新突破 68 万台，国行定价 15,999 元起",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "01:03",
-      "publishedAt": "2026-12-27T01:03:19.000Z",
-      "url": "https://www.ithome.com/1/048/016.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/063a7bf0-1112-4f2b-8f85-0853d3cc84f9.png",
-      "summary": "IT之家 12 月 27 日消息，长期关注国内手机市场份额的数码博主 @RD观测 昨日发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据， 截至 2026 年第 50 周（12 月 7 日-12 月 13 日）约 68.78 万台 。 IT之家注：iPhone Duo 采用可折叠设计，配备了苹果迄今面积最大的 iPhone 显示屏。展开状态下…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-d11810cca7e3",
-      "title": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "00:02",
-      "publishedAt": "2026-12-27T00:02:14.000Z",
-      "url": "https://www.ithome.com/1/048/005.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/1033610e-dbbe-4a89-868a-e8475abeea0e.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 27 日消息，知名爆料人士 Evan Blass 现已在 X 平台曝光了三星 Galaxy S27 Ultra 手机配色信息，相应机型预计提供以下五种配色：水蓝色（Aqua Blue）、蓝黑色（Blue Black）、奶油色（Cream）、香草粉（Pink Vanilla）和覆盆子红（Raspberry）。 IT之家注意到，这些名称与此…",
-      "tags": [
-        "Samsung",
         "爆料",
         "自动抓取"
       ]
@@ -322,26 +342,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-2703710ebba8",
-      "title": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
-      "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75811623",
-      "image": "",
-      "summary": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-bd5dad9ec8cd",
       "title": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
       "source": "酷安热榜",
@@ -362,8 +362,28 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-8c886c8ebe17",
-      "title": "准备过几天出去旅游，只带一台手机，小米 18 和荣耀 magic9pm 带哪一台好点[吃瓜][吃瓜][吃瓜]#小米18# #荣耀Magic9ProMax#",
+      "id": "newsnow-2703710ebba8",
+      "title": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-27",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75811623",
+      "image": "",
+      "summary": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-17a41c6b9bd4",
+      "title": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
       "source": "酷安热榜",
       "brand": "HONOR",
       "model": "HONOR 相关机型",
@@ -372,9 +392,9 @@ window.phoneRadarAuto = {
       "date": "2026-12-27",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75810539",
+      "url": "https://www.coolapk.com/feed/75819104",
       "image": "",
-      "summary": "准备过几天出去旅游，只带一台手机，小米 18 和荣耀 magic9pm 带哪一台好点[吃瓜][吃瓜][吃瓜]#小米18# #荣耀Magic9ProMax#",
+      "summary": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
       "tags": [
         "HONOR",
         "爆料",
@@ -423,7 +443,7 @@ window.phoneRadarAuto = {
     },
     {
       "id": "coolapk-user-e95d6b5f627e",
-      "title": "竹本青：【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智…",
+      "title": "竹本青：华为云通过国家首批智算云服务安全评估试点",
       "source": "竹本青",
       "brand": "Huawei",
       "model": "Huawei 相关机型",
@@ -443,7 +463,7 @@ window.phoneRadarAuto = {
     },
     {
       "id": "coolapk-user-8ef4f39d5ab9",
-      "title": "竹本青：【博主零售机实测：骁龙8E6能效反超8EE6，对比8E5属于正向升级】 12月26日，博主“大米评测”发布零售机实…",
+      "title": "竹本青：博主零售机实测：骁龙8E6能效反超8EE6，对比8E5属于正向升级",
       "source": "竹本青",
       "brand": "Xiaomi",
       "model": "Xiaomi 相关机型",
@@ -457,66 +477,6 @@ window.phoneRadarAuto = {
       "summary": "【博主零售机实测：骁龙8E6能效反超8EE6，对比8E5属于正向升级】 12月26日，博主“大米评测”发布零售机实测视频，对比骁龙8 Elite Gen 6（小米18）与骁龙8 Elite Extreme Gen 6（小米18 Pro Max）处理器，并以骁龙8 Elite Gen 5和天玑9600 Pro处理器作为参照。 实测显示，骁龙8E6能效反超骁龙…",
       "tags": [
         "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-87153937598f",
-      "title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-26",
-      "time": "15:34",
-      "publishedAt": "2026-12-26T15:34:17.000Z",
-      "url": "https://www.ithome.com/1/047/990.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/aa740cf5-fb13-4362-b2d7-aa13db00f015.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 26 日消息，华为商城在 12 月 19 日前后上架了 Mate 80 系列官方翻新机，涵盖 Mate 80、Mate 80 Pro、Mate 80 Pro Max 和 Mate 80 RS 非凡大师四款机型，售价 4199 元至 9999 元。 官方翻新版本中，Mate 80 官方翻新版仅提供 12GB+512GB 曜石黑版本，售价…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-a0ab9c5e2952",
-      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-26",
-      "time": "15:03",
-      "publishedAt": "2026-12-26T15:03:12.000Z",
-      "url": "https://www.ithome.com/1/047/988.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/1da9ff4c-fafb-4d2a-850a-4e2bedd2c027.jpg",
-      "summary": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同时“关怀和无障碍”新增“随选朗读”功能，轻触内容即可朗读。 IT之家整理如下： 系统 新增录屏批注功能，录屏时支持实时手写、圈画、标注重点，边录边批注，内容更直观 (开启录屏>…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-770f139e560e",
-      "title": "竹本青：iPhone Duo最新销量曝光：周增约5.33万台",
-      "source": "竹本青",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-26",
-      "time": "11:12",
-      "publishedAt": "2026-12-26T11:12:26.000Z",
-      "url": "https://www.coolapk.com/feed/75814342",
-      "image": "http://image.coolapk.com/feed/2026/1226/19/4248714_7e8ceacb_3545_837_411@1272x1034.jpg",
-      "summary": "【iPhone Duo 最新销量曝光：周增约5.33万台，累计超68万台】 ● 截至2026.12.13 —— 约68.78万（增5.33万） 截至2026.12.6 —— 约63.45万（增6.38万） 截至2026.11.29 —— 约57.07万（增6.34万） 截至2026.11.22 —— 约50.73万（增7.16万） 截至2026.11.15…",
-      "tags": [
-        "iPhone",
         "爆料",
         "酷安博主"
       ]
@@ -559,26 +519,6 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "微博"
-      ]
-    },
-    {
-      "id": "coolapk-user-a25ccc12d6dd",
-      "title": "竹本青：曝REDMI手机售价将冲上7K-8K档位",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-26",
-      "time": "06:18",
-      "publishedAt": "2026-12-26T06:18:08.000Z",
-      "url": "https://www.coolapk.com/feed/75809690",
-      "image": "http://image.coolapk.com/feed/2026/1226/14/4248714_1e0676ab_6761_7376_934@1271x761.jpg",
-      "summary": "【曝REDMI 手机售价将冲上7K-8K档位：内存涨价+硬件堆料】 12月26日，据博主数码闲聊站爆料，2027年，REDMI手机售价将冲上7000元-8000元档位。原因为“内存涨价太多、硬件堆料太猛”。 作为对照，REDMI目前在售定价最高的手机是今年8月发布的REDMI K100 Pro Max，起售价4499元（12GB+256GB版本），顶配16…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
