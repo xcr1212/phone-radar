@@ -1,6 +1,106 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-27T18:51:59.173Z",
+  "updatedAt": "2026-12-27T23:50:40.652Z",
   "news": [
+    {
+      "id": "auto-282bf8f837b7",
+      "title": "iPhone 18, 18e, and Air 2 launch date tipped",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-27",
+      "time": "23:15",
+      "publishedAt": "2026-12-27T23:15:52.000Z",
+      "url": "https://www.gizmochina.com/2026/12/27/iphone-18-18e-and-air-2-launch-date-tipped/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/iphone-18-launch-date-300x169.jpg?x77172",
+      "summary": "In the middle of the 2026 holiday season, the X account @earlyappleleaks claimed that Apple will “deliver” its first new iPhones of 2027 on Wednesday, March 10. The post iPhone 18…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6a8a0f903e7b",
+      "title": "FuriLabs 推出第四代 Linux 手机 FLX1X：升级 USB-C 3.1 接口、天玑 900 + 8G + 128G 售 550 美元",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-27",
+      "time": "22:58",
+      "publishedAt": "2026-12-27T22:58:11.000Z",
+      "url": "https://www.ithome.com/1/048/270.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/d20d61a3-9a88-4aab-9b97-17d9430e80d5.png",
+      "summary": "IT之家 12 月 28 日消息，FuriLabs 正式推出第四代 Linux 手机 FLX1X，新机接替此前售罄的 FLX1s+，在延续原有机身设计和核心配置的基础上，升级 USB-C 3.1 接口、Asahi Dragontrail 玻璃、立体声扬声器及机身结构，并首次推出限量白色版本。其中黑色版和限量白色版售价均为 550 美元 （IT之家注：现汇率…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-558a7c2c5f79",
+      "title": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-27",
+      "time": "22:47",
+      "publishedAt": "2026-12-27T22:47:55.000Z",
+      "url": "https://www.ithome.com/1/048/268.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/94e4a958-8d76-426a-bf1d-73e247944d75.png",
+      "summary": "IT之家 12 月 28 日消息，据科技媒体 SammyGuru 昨天报道，三星可能将在 Galaxy Z Fold 9 和 Z Fold 9 Ultra 折叠屏手机上重新引入 S Pen 手写笔支持，三星笔记（Samsung Notes）应用近期的代码变动说明，三星正在为即将推出的机型适配手写输入功能。 该媒体拆解 4.4.51.9 版本的三星笔记后发现…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-d569136d36f9",
+      "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-27",
+      "time": "22:40",
+      "publishedAt": "2026-12-27T22:40:13.000Z",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
+      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-Duo-2-Feature-Mock.jpg",
+      "summary": "The Chinese leaker known as \" Fixed Focus Digital \" is increasingly confident that the second-generation iPhone Duo will feature a rear camera module similar to that of the iPhone…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-7393982da226",
+      "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-27",
+      "time": "21:24",
+      "publishedAt": "2026-12-27T21:24:10.000Z",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
+      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg",
+      "summary": "Apple's iPhone 20 Pro and iPhone 20 Pro Max models will be slightly wider than their predecessors and feature larger batteries, according to the Chinese leaker known as \" Fixed Fo…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-fc43d0cb412a",
       "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台",
@@ -42,6 +142,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "coolapk-user-79aa52424f8d",
+      "title": "竹本青：【比亚迪追投地平线约1亿美元，双方战略合作全方位升级】 12月25日，地平线与比亚迪签署为期五年的全方位战略合作协…",
+      "source": "竹本青",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-27",
+      "time": "12:01",
+      "publishedAt": "2026-12-27T12:01:23.000Z",
+      "url": "https://www.coolapk.com/feed/75831248",
+      "image": "http://image.coolapk.com/feed/2026/1227/20/4248714_8d37cbd3_3067_0543_292@2000x2667.jpg",
+      "summary": "【比亚迪追投地平线约1亿美元，双方战略合作全方位升级】 12月25日，地平线与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。 根据协议，双方将围绕先进技术研发与新兴领域探索（芯片、智驾、智舱、具身智能）、供应链安全与合规、全球供应链协同及品牌影响力等领域展开合作。 同时，在已有持股的基础上，比亚迪将进一步扩大对地平线的战略投资…",
+      "tags": [
+        "行业",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
       "id": "auto-5e743cb41887",
       "title": "荣耀 800 与 800 Pro Max 现身数据库，数字系列首迎 Pro Max 标识",
       "source": "IT之家",
@@ -71,7 +191,7 @@ window.phoneRadarAuto = {
       "trust": "媒体汇总",
       "date": "2026-12-27",
       "time": "09:00",
-      "publishedAt": "2026-12-27T09:00:12.000Z",
+      "publishedAt": "2026-12-27T09:00:00.000Z",
       "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
       "image": "https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg",
       "summary": "Twenty years ago this month, Apple's first iPhone was rumored to have a slide-out keyboard and two batteries, one for phone calls and the other for listening to music. Digg co-fou…",
@@ -82,23 +202,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-47c1bd1b8b74",
-      "title": "消息称三星电子发生数据泄露：1625 条员工联系方式外泄，涉事合作商被黑客入侵",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
+      "id": "coolapk-user-d377d95abc83",
+      "title": "竹本青：【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
       "type": "爆料",
-      "trust": "媒体汇总",
+      "trust": "高可信爆料",
       "date": "2026-12-27",
-      "time": "08:19",
-      "publishedAt": "2026-12-27T08:19:59.000Z",
-      "url": "https://www.ithome.com/1/048/183.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/0ab8daa6-f88f-444d-95c5-d939fe5c06d8.png",
-      "summary": "IT之家 12 月 27 日消息，据韩国《韩民族日报》今日报道，三星电子发生数据泄露事件，涉及 DS（器件解决方案）部门外部合作商遭黑客入侵，外泄员工联系方式合计 1625 条 ，其中手机号 975 个、公司办公电话 642 个； 145 条手机号同时外泄姓名 。 报道援引个人信息保护委员会相关资料及三星电子事故申报书称， 黑客先攻陷合作商源代码仓库 ，窃…",
+      "time": "07:04",
+      "publishedAt": "2026-12-27T07:04:05.000Z",
+      "url": "https://www.coolapk.com/feed/75826886",
+      "image": "http://image.coolapk.com/feed/2026/1227/15/4248714_a3486193_5044_3457_319@1272x1044.jpg",
+      "summary": "【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万（周增1600台） 截至 W49 —— 约13.23万（周增1800台） 截至 W48 —— 约13.05万（周增2000台） 截至 W47 —— 约12.85万（周增2400台） 截至 W46 —— 约12.61万（周增3300台） 截至 W…",
       "tags": [
-        "Samsung",
+        "Xiaomi",
         "爆料",
-        "自动抓取"
+        "酷安博主"
       ]
     },
     {
@@ -122,23 +242,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-3da46f5cbe6f",
-      "title": "Galaxy S27 Ultra colors and launch timeframe leak",
-      "source": "SamMobile",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
+      "id": "coolapk-user-6fc95f4bb98e",
+      "title": "竹本青：【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU…",
+      "source": "竹本青",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
       "type": "爆料",
-      "trust": "媒体汇总",
+      "trust": "高可信爆料",
       "date": "2026-12-27",
-      "time": "06:15",
-      "publishedAt": "2026-12-27T06:15:38.000Z",
-      "url": "https://www.sammobile.com/news/galaxy-s27-ultra-colors-and-launch-timeframe-leak/",
-      "image": "",
-      "summary": "Samsung is expected to launch four high-end smartphones early next year. Leaks have already revealed most of the hardware details about the Galaxy S27, Galaxy S27+, Galaxy S27 Pro…",
+      "time": "06:18",
+      "publishedAt": "2026-12-27T06:18:32.000Z",
+      "url": "https://www.coolapk.com/feed/75826184",
+      "image": "http://image.coolapk.com/feed/2026/1227/14/4248714_1abbc207_2309_5031_895@1271x1166.jpg",
+      "summary": "【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU： 8+128GB / 8+256GB / 8+512GB 12+256GB / 12+512GB 月影白、年年有鱼、幻夜黑（图2） ● 硬件配置： 7\"1.5K 120Hz 18.8:9微阔直屏 天玑7550 Elite处理器 13500mA…",
       "tags": [
-        "Samsung",
+        "HONOR",
         "爆料",
-        "自动抓取"
+        "酷安博主"
       ]
     },
     {
@@ -282,101 +402,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-5f0c25a7265d",
-      "title": "笑死我了，18pm国行的，上来一堆废话就算了，直接开7000，想让他平台付款拖他玩的，结果这diao毛7000都不愿意出，想直接骗我手机，说快递拿走以后再平台付款，这样手机钱都没了。。。。。。现在的人都颠成什么样了，明目张胆片人，甚至不愿意出高价#华为PuraXView# #REDMIK100ProMax#",
+      "id": "newsnow-378eb03297b5",
+      "title": "预告一波，做了一个相机优化软件，适配 x8u#手机摄影#",
       "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
+      "brand": "行业",
+      "model": "智能手机市场",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-27",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75805446",
+      "url": "https://www.coolapk.com/feed/75826564",
       "image": "",
-      "summary": "笑死我了，18pm国行的，上来一堆废话就算了，直接开7000，想让他平台付款拖他玩的，结果这diao毛7000都不愿意出，想直接骗我手机，说快递拿走以后再平台付款，这样手机钱都没了。。。。。。现在的人都颠成什么样了，明目张胆片人，甚至不愿意出高价#华为PuraXView# #REDMIK100ProMax#",
+      "summary": "预告一波，做了一个相机优化软件，适配 x8u#手机摄影#",
       "tags": [
-        "Huawei",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-fbc11604142c",
-      "title": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75818457",
-      "image": "",
-      "summary": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-bd5dad9ec8cd",
-      "title": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
-      "source": "酷安热榜",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75802370",
-      "image": "",
-      "summary": "🎄这独属于我的圣诞礼物🎁。直接oppoAI修图师p了下，问就说是懒得用其他软件修图。不要说好不好看，我说情人眼里出西施。#我在酷安晒女友# #手机摄影# #人像摄影#",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-2703710ebba8",
-      "title": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
-      "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75811623",
-      "image": "",
-      "summary": "这种超高端的手机为什么不交给母品牌来做啊，去年k90promax产品力那么强，也被名字拖累了，要是改成17max，和17系列一起发布绝对会很火啊，这手机暂时就叫他红米k100超级至尊版好了，红米k100Elite Extreme #REDMIK100ProMax# #华为nova17View# #iPhone18ProMax#",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-17a41c6b9bd4",
-      "title": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
-      "source": "酷安热榜",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75819104",
-      "image": "",
-      "summary": "骁龙8ee6用户天都塌了，性能倒退严重不如8e5，甚至连8e至尊版都打不过[弱]#iQOO16# #荣耀Magic9ProMax# #一加16#",
-      "tags": [
-        "HONOR",
+        "行业",
         "爆料",
         "NewsNow"
       ]
@@ -419,6 +459,26 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-e95d6b5f627e",
+      "title": "竹本青：华为云通过国家首批智算云服务安全评估试点",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-26",
+      "time": "18:02",
+      "publishedAt": "2026-12-26T18:02:03.000Z",
+      "url": "https://www.coolapk.com/feed/75820342",
+      "image": "http://image.coolapk.com/feed/2026/1227/02/4248714_6851d376_8093_7607_7@1265x843.jpg",
+      "summary": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
       ]
     },
     {
