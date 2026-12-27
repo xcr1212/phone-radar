@@ -1,13 +1,13 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-27T13:13:29.591Z",
+  "updatedAt": "2026-12-27T18:51:59.173Z",
   "issueDate": "2026-12-27",
   "issue": "VOL.261227",
   "title": "手机情报日报",
-  "intro": "今日筛出 20 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 20 条重点，其中 7 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
     "total": 20,
     "iphone": 8,
-    "leaks": 8,
+    "leaks": 7,
     "official": 0,
     "specs": 0
   },
@@ -137,54 +137,6 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-80a32c675c26",
-          "title": "消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-27",
-          "time": "07:17",
-          "publishedAt": "2026-12-27T07:17:50.000Z",
-          "url": "https://www.ithome.com/1/048/162.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/073022c9-aad8-4533-8873-53a51f8f8c58.jpg",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 27 日消息，此前的爆料显示，华为 Pura X View 阔直板手机最新销量已逼近 150 万台， 周增量保持着超十万台的态势 。 据博主 @馮偉文 透露，当初华为内部并不看好该项目，多次评审都被毙， 最终还是由余承东（华为常务董事、产品投资委员会主任、终端 BG 董事长）直接拍板推进 。博主提到，这款机型一开始备货没那么多，原本首批…",
-          "detail": "IT之家 12 月 27 日消息，此前的爆料显示，华为 Pura X View 阔直板手机最新销量已逼近 150 万台， 周增量保持着超十万台的态势 。 据博主 @馮偉文 透露，当初华为内部并不看好该项目，多次评审都被毙， 最终还是由余承东（华为常务董事、产品投资委员会主任、终端 BG 董事长）直接拍板推进 。博主提到，这款机型一开始备货没那么多，原本首批…",
-          "keyPoints": [
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "coolapk-user-6fc95f4bb98e",
-          "title": "竹本青：【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU…",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "HONOR",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-27",
-          "time": "06:18",
-          "publishedAt": "2026-12-27T06:18:32.000Z",
-          "url": "https://www.coolapk.com/feed/75826184",
-          "image": "http://image.coolapk.com/feed/2026/1227/14/4248714_1abbc207_2309_5031_895@1271x1166.jpg",
-          "verdict": "先看",
-          "takeaway": "【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU： 8+128GB / 8+256GB / 8+512GB 12+256GB / 12+512GB 月影白、年年有鱼、幻夜黑（图2） ● 硬件配置： 7\"1.5K 120Hz 18.8:9微阔直屏 天玑7550 Elite处理器 13500mA…",
-          "detail": "【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU： 8+128GB / 8+256GB / 8+512GB 12+256GB / 12+512GB 月影白、年年有鱼、幻夜黑（图2） ● 硬件配置： 7\"1.5K 120Hz 18.8:9微阔直屏 天玑7550 Elite处理器 13500mA…",
-          "keyPoints": [
-            "屏幕形态",
-            "电池 / 充电",
-            "芯片 / 性能"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
           "id": "auto-30a05ef72496",
           "title": "iPhone 18 Pro 机模 / 配色信息曝光",
           "originalTitle": "",
@@ -200,6 +152,30 @@ window.phoneRadarDaily = {
           "verdict": "先看",
           "takeaway": "Samsung 有发布或新功能消息，适合确认是否和新机有关。",
           "detail": "iPhone 18 Pro 机模 / 配色信息曝光。来源提到未发布机型的机模/配色图，适合先判断外观方向、颜色变化和机身轮廓，但最终量产版本仍可能调整。",
+          "keyPoints": [
+            "外观 / 配色 / 尺寸",
+            "爆料来源"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-3da46f5cbe6f",
+          "title": "Galaxy S27 Ultra 机模 / 配色信息曝光",
+          "originalTitle": "",
+          "source": "SamMobile",
+          "brand": "Samsung",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-27",
+          "time": "06:15",
+          "publishedAt": "2026-12-27T06:15:38.000Z",
+          "url": "https://www.sammobile.com/news/galaxy-s27-ultra-colors-and-launch-timeframe-leak/",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "Samsung 有发布或新功能消息，适合确认是否和新机有关。",
+          "detail": "Galaxy S27 Ultra 机模 / 配色信息曝光。来源提到未发布机型的机模/配色图，适合先判断外观方向、颜色变化和机身轮廓，但最终量产版本仍可能调整。",
           "keyPoints": [
             "外观 / 配色 / 尺寸",
             "爆料来源"
@@ -313,6 +289,29 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "auto-eebb5166b514",
+          "title": "HONOR 相关消息",
+          "originalTitle": "",
+          "source": "Gizmochina",
+          "brand": "HONOR",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-27",
+          "time": "13:36",
+          "publishedAt": "2026-12-27T13:36:18.000Z",
+          "url": "https://www.gizmochina.com/2026/12/27/honor-800-and-honor-800-pro-max-show-up-in-imei-database/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/phones-with-a-rear-display-in-2026-4-300x169.png?x77172",
+          "verdict": "可略过",
+          "takeaway": "HONOR 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "HONOR 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     },
@@ -374,6 +373,29 @@ window.phoneRadarDaily = {
       "title": "行业趋势",
       "hint": "看方向，不急着当购买依据。",
       "items": [
+        {
+          "id": "auto-fc43d0cb412a",
+          "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-27",
+          "time": "14:30",
+          "publishedAt": "2026-12-27T14:30:56.000Z",
+          "url": "https://www.ithome.com/1/048/259.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/af8cadcf-4c49-4550-87d0-f87eaf7d6a43.jpg?x-bce-process=image/format,f_auto",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了自己心目中华为终端的下一个里程碑。 他提到，现有业务里最重要的度量的标准就是手机发货。这两年其实手机由于内存涨价，大家整个市场都在下滑。自己过去的定的目标， 就是手机重返一亿台到两亿台（发货） 。 何刚表示，如果以当时的市场规模来说，两亿可能还是可以的，…",
+          "detail": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了自己心目中华为终端的下一个里程碑。 他提到，现有业务里最重要的度量的标准就是手机发货。这两年其实手机由于内存涨价，大家整个市场都在下滑。自己过去的定的目标， 就是手机重返一亿台到两亿台（发货） 。 何刚表示，如果以当时的市场规模来说，两亿可能还是可以的，…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "影响购买预算，值得先看。",
+          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+        },
         {
           "id": "newsnow-5f0c25a7265d",
           "title": "笑死我了，18pm国行的，上来一堆废话就算了，直接开7000，想让他平台付款拖他玩的，结果这diao毛7000都不愿意出，想直接骗我手机，说快递拿走以后再平台付款，这样手机钱都没了。。。。。。现在的人都颠成什么样了，明目张胆片人，甚至不愿意出高价#华为PuraXView# #REDMIK100ProMax#",
@@ -467,50 +489,29 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "coolapk-user-d377d95abc83",
-          "title": "竹本青：【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万…",
+          "id": "auto-f4cf9d9e9795",
+          "title": "vivo 外观设计线索曝光",
           "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Xiaomi",
+          "source": "Gizmochina",
+          "brand": "vivo",
           "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-27",
-          "time": "07:04",
-          "publishedAt": "2026-12-27T07:04:05.000Z",
-          "url": "https://www.coolapk.com/feed/75826886",
-          "image": "http://image.coolapk.com/feed/2026/1227/15/4248714_a3486193_5044_3457_319@1272x1044.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万（周增1600台） 截至 W49 —— 约13.23万（周增1800台） 截至 W48 —— 约13.05万（周增2000台） 截至 W47 —— 约12.85万（周增2400台） 截至 W46 —— 约12.61万（周增3300台） 截至 W…",
-          "detail": "【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万（周增1600台） 截至 W49 —— 约13.23万（周增1800台） 截至 W48 —— 约13.05万（周增2000台） 截至 W47 —— 约12.85万（周增2400台） 截至 W46 —— 约12.61万（周增3300台） 截至 W…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "coolapk-user-e95d6b5f627e",
-          "title": "竹本青：华为云通过国家首批智算云服务安全评估试点",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "高可信爆料",
+          "trust": "媒体汇总",
           "date": "2026-12-26",
-          "time": "18:02",
-          "publishedAt": "2026-12-26T18:02:03.000Z",
-          "url": "https://www.coolapk.com/feed/75820342",
-          "image": "http://image.coolapk.com/feed/2026/1227/02/4248714_6851d376_8093_7607_7@1265x843.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
-          "detail": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
+          "time": "03:22",
+          "publishedAt": "2026-12-26T03:22:54.000Z",
+          "url": "https://www.gizmochina.com/2026/12/26/iqoo-16r-china-telecom-listing-confirms-design-dimensity-9500m-chip-and-9100mah-battery/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/12087-300x169.jpg?x77172",
+          "verdict": "可略过",
+          "takeaway": "vivo 外观设计线索曝光。重点看外观、颜色、尺寸是否和上一代有明显变化。",
+          "detail": "vivo 外观设计线索曝光。这类内容主要看外观设计、按键布局、相机模组和尺寸变化，后续最好等更多渲染图或保护壳线索互相验证。",
           "keyPoints": [
-            "爆料"
+            "外观 / 配色 / 尺寸",
+            "电池 / 充电",
+            "芯片 / 性能"
           ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "影响日常体验，尤其是游戏、拍照和长时间使用。",
+          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     }

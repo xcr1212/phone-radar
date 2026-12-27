@@ -1,24 +1,44 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-27T13:13:29.591Z",
+  "updatedAt": "2026-12-27T18:51:59.173Z",
   "news": [
     {
-      "id": "coolapk-user-79aa52424f8d",
-      "title": "竹本青：【比亚迪追投地平线约1亿美元，双方战略合作全方位升级】 12月25日，地平线与比亚迪签署为期五年的全方位战略合作协…",
-      "source": "竹本青",
-      "brand": "行业",
-      "model": "智能手机市场",
+      "id": "auto-fc43d0cb412a",
+      "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
       "type": "爆料",
-      "trust": "高可信爆料",
+      "trust": "媒体汇总",
       "date": "2026-12-27",
-      "time": "12:01",
-      "publishedAt": "2026-12-27T12:01:23.000Z",
-      "url": "https://www.coolapk.com/feed/75831248",
-      "image": "http://image.coolapk.com/feed/2026/1227/20/4248714_8d37cbd3_3067_0543_292@2000x2667.jpg",
-      "summary": "【比亚迪追投地平线约1亿美元，双方战略合作全方位升级】 12月25日，地平线与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。 根据协议，双方将围绕先进技术研发与新兴领域探索（芯片、智驾、智舱、具身智能）、供应链安全与合规、全球供应链协同及品牌影响力等领域展开合作。 同时，在已有持股的基础上，比亚迪将进一步扩大对地平线的战略投资…",
+      "time": "14:30",
+      "publishedAt": "2026-12-27T14:30:56.000Z",
+      "url": "https://www.ithome.com/1/048/259.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/af8cadcf-4c49-4550-87d0-f87eaf7d6a43.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了自己心目中华为终端的下一个里程碑。 他提到，现有业务里最重要的度量的标准就是手机发货。这两年其实手机由于内存涨价，大家整个市场都在下滑。自己过去的定的目标， 就是手机重返一亿台到两亿台（发货） 。 何刚表示，如果以当时的市场规模来说，两亿可能还是可以的，…",
       "tags": [
-        "行业",
+        "Huawei",
         "爆料",
-        "酷安博主"
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-eebb5166b514",
+      "title": "Honor 800 and Honor 800 Pro Max show up in IMEI database",
+      "source": "Gizmochina",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-27",
+      "time": "13:36",
+      "publishedAt": "2026-12-27T13:36:18.000Z",
+      "url": "https://www.gizmochina.com/2026/12/27/honor-800-and-honor-800-pro-max-show-up-in-imei-database/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/phones-with-a-rear-display-in-2026-4-300x169.png?x77172",
+      "summary": "Honor’s next number series is already showing signs of a lineup change. Just over a month after launching the Honor 700 series in China, the company has two new phones registered…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
       ]
     },
     {
@@ -82,46 +102,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-80a32c675c26",
-      "title": "消息称华为内部起初不看好 Pura X View，最终还是由余承东直接拍板推进",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "07:17",
-      "publishedAt": "2026-12-27T07:17:50.000Z",
-      "url": "https://www.ithome.com/1/048/162.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/073022c9-aad8-4533-8873-53a51f8f8c58.jpg",
-      "summary": "IT之家 12 月 27 日消息，此前的爆料显示，华为 Pura X View 阔直板手机最新销量已逼近 150 万台， 周增量保持着超十万台的态势 。 据博主 @馮偉文 透露，当初华为内部并不看好该项目，多次评审都被毙， 最终还是由余承东（华为常务董事、产品投资委员会主任、终端 BG 董事长）直接拍板推进 。博主提到，这款机型一开始备货没那么多，原本首批…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-d377d95abc83",
-      "title": "竹本青：【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万…",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-27",
-      "time": "07:04",
-      "publishedAt": "2026-12-27T07:04:05.000Z",
-      "url": "https://www.coolapk.com/feed/75826886",
-      "image": "http://image.coolapk.com/feed/2026/1227/15/4248714_a3486193_5044_3457_319@1272x1044.jpg",
-      "summary": "【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万（周增1600台） 截至 W49 —— 约13.23万（周增1800台） 截至 W48 —— 约13.05万（周增2000台） 截至 W47 —— 约12.85万（周增2400台） 截至 W46 —— 约12.61万（周增3300台） 截至 W…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-d9c091b3813f",
       "title": "iPhone 20 Pro’s quad-curved glass shows up again in a new leak",
       "source": "Gizmochina",
@@ -142,23 +122,23 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-6fc95f4bb98e",
-      "title": "竹本青：【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU…",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
+      "id": "auto-3da46f5cbe6f",
+      "title": "Galaxy S27 Ultra colors and launch timeframe leak",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
       "type": "爆料",
-      "trust": "高可信爆料",
+      "trust": "媒体汇总",
       "date": "2026-12-27",
-      "time": "06:18",
-      "publishedAt": "2026-12-27T06:18:32.000Z",
-      "url": "https://www.coolapk.com/feed/75826184",
-      "image": "http://image.coolapk.com/feed/2026/1227/14/4248714_1abbc207_2309_5031_895@1271x1166.jpg",
-      "summary": "【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU： 8+128GB / 8+256GB / 8+512GB 12+256GB / 12+512GB 月影白、年年有鱼、幻夜黑（图2） ● 硬件配置： 7\"1.5K 120Hz 18.8:9微阔直屏 天玑7550 Elite处理器 13500mA…",
+      "time": "06:15",
+      "publishedAt": "2026-12-27T06:15:38.000Z",
+      "url": "https://www.sammobile.com/news/galaxy-s27-ultra-colors-and-launch-timeframe-leak/",
+      "image": "",
+      "summary": "Samsung is expected to launch four high-end smartphones early next year. Leaks have already revealed most of the hardware details about the Galaxy S27, Galaxy S27+, Galaxy S27 Pro…",
       "tags": [
-        "HONOR",
+        "Samsung",
         "爆料",
-        "酷安博主"
+        "自动抓取"
       ]
     },
     {
@@ -439,46 +419,6 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-e95d6b5f627e",
-      "title": "竹本青：华为云通过国家首批智算云服务安全评估试点",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-26",
-      "time": "18:02",
-      "publishedAt": "2026-12-26T18:02:03.000Z",
-      "url": "https://www.coolapk.com/feed/75820342",
-      "image": "http://image.coolapk.com/feed/2026/1227/02/4248714_6851d376_8093_7607_7@1265x843.jpg",
-      "summary": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-8ef4f39d5ab9",
-      "title": "竹本青：博主零售机实测：骁龙8E6能效反超8EE6，对比8E5属于正向升级",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-26",
-      "time": "17:23",
-      "publishedAt": "2026-12-26T17:23:19.000Z",
-      "url": "https://www.coolapk.com/feed/75820070",
-      "image": "http://image.coolapk.com/feed/2026/1227/01/4248714_ed1c626f_5795_7911_140@1819x4096.jpg",
-      "summary": "【博主零售机实测：骁龙8E6能效反超8EE6，对比8E5属于正向升级】 12月26日，博主“大米评测”发布零售机实测视频，对比骁龙8 Elite Gen 6（小米18）与骁龙8 Elite Extreme Gen 6（小米18 Pro Max）处理器，并以骁龙8 Elite Gen 5和天玑9600 Pro处理器作为参照。 实测显示，骁龙8E6能效反超骁龙…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
