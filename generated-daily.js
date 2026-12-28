@@ -1,11 +1,11 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-28T06:26:14.717Z",
+  "updatedAt": "2026-12-28T18:59:23.485Z",
   "issueDate": "2026-12-28",
   "issue": "VOL.261228",
   "title": "手机情报日报",
-  "intro": "今日筛出 9 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 10 条重点，其中 8 条是重点爆料，包含 8 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 9,
+    "total": 10,
     "iphone": 8,
     "leaks": 8,
     "official": 0,
@@ -17,29 +17,6 @@ window.phoneRadarDaily = {
       "title": "重点爆料",
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
-        {
-          "id": "auto-0ab90cb0fa60",
-          "title": "天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-28",
-          "time": "02:30",
-          "publishedAt": "2026-12-28T02:30:05.000Z",
-          "url": "https://www.ithome.com/1/048/326.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/25b52a25-2579-462e-a344-04dbc676b143.png",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&T 用户 ecnalubman 近日在 Reddit 发帖称，自己几乎每隔一天就会收到一台全新的 iPhone 18 Pro，目前家中已经累计收到 8 台 256GB 版本手机，按照每台 1,199.99 美元 （IT之家注：现汇率约合 8,023 元人民币） 的零售价格计算…",
-          "detail": "IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&T 用户 ecnalubman 近日在 Reddit 发帖称，自己几乎每隔一天就会收到一台全新的 iPhone 18 Pro，目前家中已经累计收到 8 台 256GB 版本手机，按照每台 1,199.99 美元 （IT之家注：现汇率约合 8,023 元人民币） 的零售价格计算…",
-          "keyPoints": [
-            "成本 / 价格"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
         {
           "id": "weibo-719a3fad3c00",
           "title": "数码闲聊站：耀子的阔折叠电池已经入网了，额定值4790+2150=6940mAh，典型值7…",
@@ -114,24 +91,23 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-fa7c0e2635e7",
-          "title": "“7 英寸大阔”：荣耀 X90 Pro Max 手机搭载 13500mAh 青海湖电池",
+          "id": "auto-22f99ba349d2",
+          "title": "iPhone 相关消息",
           "originalTitle": "",
-          "source": "IT之家",
-          "brand": "HONOR",
+          "source": "9to5Mac",
+          "brand": "iPhone",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-28",
-          "time": "01:49",
-          "publishedAt": "2026-12-28T01:49:28.000Z",
-          "url": "https://www.ithome.com/1/048/309.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/5d0e1519-0930-49a3-8056-815cb7ba7d5a.jpg",
+          "time": "13:58",
+          "publishedAt": "2026-12-28T13:58:41.000Z",
+          "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/",
+          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&strip=all&w=1600",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 28 日消息，荣耀官方今天宣布，荣耀 X90 Pro Max 手机将搭载 13500mAh 青海湖电池，号称“行业最大”。该机形态为“7 英寸大阔”， 1 月 4 日发布 。 IT之家注意到，根据官方此前预热，荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。官方表示，新配色升级微透镜悬浮成像工艺，可以让掌中…",
-          "detail": "IT之家 12 月 28 日消息，荣耀官方今天宣布，荣耀 X90 Pro Max 手机将搭载 13500mAh 青海湖电池，号称“行业最大”。该机形态为“7 英寸大阔”， 1 月 4 日发布 。 IT之家注意到，根据官方此前预热，荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。官方表示，新配色升级微透镜悬浮成像工艺，可以让掌中…",
+          "takeaway": "iPhone 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "iPhone 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
-            "外观 / 配色 / 尺寸",
-            "电池 / 充电"
+            "爆料来源"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
@@ -153,29 +129,6 @@ window.phoneRadarDaily = {
           "verdict": "先看",
           "takeaway": "iPhone 有系统功能或 AI 体验更新，适合关注后续是否影响日常使用。",
           "detail": "iPhone 18 系统功能 / AI 体验相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-7393982da226",
-          "title": "iPhone 相关消息",
-          "originalTitle": "",
-          "source": "MacRumors",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-27",
-          "time": "21:24",
-          "publishedAt": "2026-12-27T21:24:10.000Z",
-          "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
-          "image": "https://images.macrumors.com/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg",
-          "verdict": "先看",
-          "takeaway": "iPhone 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "iPhone 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
             "爆料来源"
           ],
@@ -206,6 +159,56 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-876a907f7c2d",
+          "title": "荣耀 X90 Pro Max“7 英寸大阔”手机规格曝光，明年 1 月 4 日发布",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "HONOR",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-28",
+          "time": "11:56",
+          "publishedAt": "2026-12-28T11:56:45.000Z",
+          "url": "https://www.ithome.com/1/048/757.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/0f629f73-aeeb-4da1-ab30-63a107dd8c90.png?x-bce-process=image/format,f_auto",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 28 日消息，荣耀首款 7 英寸阔屏手机 —— 荣耀 X90 Pro Max 将于 2027 年 1 月 4 日发布。博主 @熊猫很禿然 今日曝光了新机部分规格。 IT之家整理如下： 7 英寸 1.5K OLED 屏 13500mAh 电池 +90W 快充 联发科天玑 7550 处理器 机身尺寸 165*81.6*8.45mm 重量 2…",
+          "detail": "IT之家 12 月 28 日消息，荣耀首款 7 英寸阔屏手机 —— 荣耀 X90 Pro Max 将于 2027 年 1 月 4 日发布。博主 @熊猫很禿然 今日曝光了新机部分规格。 IT之家整理如下： 7 英寸 1.5K OLED 屏 13500mAh 电池 +90W 快充 联发科天玑 7550 处理器 机身尺寸 165*81.6*8.45mm 重量 2…",
+          "keyPoints": [
+            "外观 / 配色 / 尺寸",
+            "屏幕形态",
+            "电池 / 充电",
+            "芯片 / 性能"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-b3ab2ac2e62e",
+          "title": "消息称华为 nova 17 标准 / 超能版采用常规比例设计，View 阔直板手机后置 2 亿红枫三摄",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-28",
+          "time": "11:21",
+          "publishedAt": "2026-12-28T11:21:51.000Z",
+          "url": "https://www.ithome.com/1/048/718.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/81ec0f4e-e41d-4d4c-80c0-3716bd6a27d8.jpg",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 28 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。 博主 @数码闲聊站 刚刚发文，透露了 nova 17 系列手机的更多配置信息： nova 17 系机子都摸过了， 反正超能版和标准版就是常规比例 ， 万级大电池还是有点意思 ，但大内存给了 8GB+512GB。阔直板顶配给…",
+          "detail": "IT之家 12 月 28 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。 博主 @数码闲聊站 刚刚发文，透露了 nova 17 系列手机的更多配置信息： nova 17 系机子都摸过了， 反正超能版和标准版就是常规比例 ， 万级大电池还是有点意思 ，但大内存给了 8GB+512GB。阔直板顶配给…",
+          "keyPoints": [
+            "电池 / 充电",
+            "爆料来源"
+          ],
+          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
       ]
     },
@@ -215,27 +218,50 @@ window.phoneRadarDaily = {
       "hint": "不是硬件爆料，但和 iPhone 体验或路线有关。",
       "items": [
         {
-          "id": "auto-f5f6b424abb5",
-          "title": "福布斯预测苹果将于 2027 年 3 月 1 日发布 iPhone 18/18e 手机，3 月 12 日开启首销",
+          "id": "newsnow-f7d805acc181",
+          "title": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
           "originalTitle": "",
-          "source": "IT之家",
+          "source": "酷安热榜",
           "brand": "iPhone",
           "type": "爆料",
-          "trust": "媒体汇总",
+          "trust": "高关注爆料源",
           "date": "2026-12-28",
-          "time": "00:57",
-          "publishedAt": "2026-12-28T00:57:59.000Z",
-          "url": "https://www.ithome.com/1/048/294.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/4baf2637-3999-4462-a7fa-37ea570109e3.jpg",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75818457",
+          "image": "",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 28 日消息，福布斯发文，认为苹果预计于 2027 年 3 月 1 日（星期一）正式发布 iPhone 18、iPhone 18e 两款机型， 其中 iPhone 18/18e 将于 2027 年 3 月 12 日（星期五）开启首销 。 福布斯表示，今年 12 月初市场上开始流传“iPhone 18 可能无法按计划于 2027 年 3…",
-          "detail": "IT之家 12 月 28 日消息，福布斯发文，认为苹果预计于 2027 年 3 月 1 日（星期一）正式发布 iPhone 18、iPhone 18e 两款机型， 其中 iPhone 18/18e 将于 2027 年 3 月 12 日（星期五）开启首销 。 福布斯表示，今年 12 月初市场上开始流传“iPhone 18 可能无法按计划于 2027 年 3…",
+          "takeaway": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
+          "detail": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
           "keyPoints": [
             "爆料"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "newsnow-a24c597d74dd",
+          "title": "iPhone 20 Pro 风向标又要回归曲面了，安卓又要跟着变啦。",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2026-12-28",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75833569",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "iPhone 20 Pro 风向标又要回归曲面了，安卓又要跟着变啦。",
+          "detail": "iPhone 20 Pro 风向标又要回归曲面了，安卓又要跟着变啦。",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
     }
