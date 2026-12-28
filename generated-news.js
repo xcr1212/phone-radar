@@ -1,6 +1,566 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-27T23:50:40.652Z",
+  "updatedAt": "2026-12-28T06:26:14.717Z",
   "news": [
+    {
+      "id": "auto-2501d8720b25",
+      "title": "荣耀阔折叠手机电池入网：额定值 6940mAh，消息称新机发布档期为 2-3 月",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "05:06",
+      "publishedAt": "2026-12-28T05:06:19.000Z",
+      "url": "https://www.ithome.com/1/048/404.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/21cc75a9-34a0-4a6c-abb9-de60781dcbdd.png",
+      "summary": "IT之家 12 月 28 日消息，博主 @数码闲聊站 今日发文称，荣耀阔折叠手机的电池已经入网， 额定值 4790+2150=6940mAh ，典型值超 7000mAh。 博主透露，荣耀阔折叠手机的屏幕比例近似 iPhone Duo， 但电池远大于 Duo、折痕远小于 Duo ，发布档期为 2-3 月，内部命名还没定。 据IT之家此前报道，今年 11 月，…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "weibo-719a3fad3c00",
+      "title": "数码闲聊站：耀子的阔折叠电池已经入网了，额定值4790+2150=6940mAh，典型值7…",
+      "source": "数码闲聊站",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-28",
+      "time": "04:46",
+      "publishedAt": "2026-12-28T04:46:00.000Z",
+      "url": "https://weibo.com/6048569942/Ry1hSvsRB",
+      "image": "https://tvax4.sinaimg.cn/mw2000/006BlblIgy1ikgh4zh6wsj30m408cmym.jpg",
+      "summary": "耀子的阔折叠电池已经入网了，额定值4790+2150=6940mAh，典型值7K+，一块电池就等同于iPhone Duo两块了hhhhh 屏幕比例类Duo，但电池远大于Duo，折痕远小于Duo，发布档期就是2-3月，听说内部命名还没定，你们觉得会叫什么？[二哈]",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "auto-145719672437",
+      "title": "Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "04:41",
+      "publishedAt": "2026-12-28T04:41:08.000Z",
+      "url": "https://www.androidauthority.com/galaxy-s27-leak-colors-hint-february-launch-3750015/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-Ultra-white-stood-up-side-angle.jpg",
+      "summary": "Samsung's next flagship could have some delicious-sounding colors.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-7000e6962917",
+      "title": "某厂母系骁龙 8E6 大屏旗舰曝光：双 2 亿影像、暂定 2027Q2，预计为小米 18 Max",
+      "source": "IT之家",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "04:17",
+      "publishedAt": "2026-12-28T04:17:25.000Z",
+      "url": "https://www.ithome.com/1/048/398.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c69023db-6b46-4d63-8349-c62199c79594.png",
+      "summary": "IT之家 12 月 28 日消息，博主 @数码闲聊站 今天在微博发文称，某厂母系骁龙 8E6 大屏旗舰，目前工程机影像参数为双 2 亿，200Mp 1/1.28 英寸超大底主摄、200Mp 1/1.56 英寸大底潜望镜。 IT之家注意到，博主称这台手机的近距离长焦微距还处于待定状态， 排期暂定 2027 年第二季度 。 后续有用户在评论区询问：“电池呢，应…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-ea257b66ded2",
+      "title": "竹本青：【消息称小米18 Max暂定明年Q2发布：双2亿影像，骁龙8E6处理器】 ● 常规四等边大直屏 ● 软/硬件联名影…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-28",
+      "time": "03:34",
+      "publishedAt": "2026-12-28T03:34:15.000Z",
+      "url": "https://www.coolapk.com/feed/75839736",
+      "image": "http://image.coolapk.com/feed/2026/1228/11/4248714_20d6d3c3_8926_2662_330@1272x1246.jpg",
+      "summary": "【消息称小米18 Max暂定明年Q2发布：双2亿影像，骁龙8E6处理器】 ● 常规四等边大直屏 ● 软/硬件联名影调 ● 相对大尺寸马达 ● 影像： 主摄｜200Mp 1/1.28\" 潜望｜200Mp 1/1.56\"，微距待定 超广｜50MP 12月28日，数码闲聊站再次曝光了小米大屏旗舰新机18 Max。他表示，该机拥有“你们喜欢的拍照模式”，发布排期暂…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-16b1b80ebe4c",
+      "title": "JSCHEN小小狐：小米18 Max曝光：双2亿影像，2027Q2发布",
+      "source": "JSCHEN小小狐",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-28",
+      "time": "03:30",
+      "publishedAt": "2026-12-28T03:30:22.000Z",
+      "url": "https://www.coolapk.com/feed/75839679",
+      "image": "http://image.coolapk.com/feed/2026/1228/11/4702274_8eacd74f_8621_7634_921@1440x579.jpg",
+      "summary": "『小米 18 Max 曝光：双 2 亿影像 / 27 Q2 发布』 ◇ 200MP 1/1.28\" 广角主摄 ◇ 200MP 1/1.56\" 潜望长焦 ◇ 近距离长焦微距待定 ◇ 支持「传奇一瞬」 ◇ 暂定 2027 Q2 发布 该机此前爆料如下： · 骁龙 8 Elite Gen6（SM8950） · 6.9\"± 超级像素 OLED 直屏 · 四等边｜相…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "weibo-cfec3170b459",
+      "title": "数码闲聊站：独家信息：母系骁龙8E6大屏奇迹，目前工程机影像就是双2亿，200Mp 1/1…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-28",
+      "time": "03:25",
+      "publishedAt": "2026-12-28T03:25:00.000Z",
+      "url": "https://weibo.com/6048569942/Ry0L0dlGB",
+      "image": "",
+      "summary": "独家信息，母系骁龙8E6大屏奇迹，目前工程机影像就是双2亿，200Mp 1/1.28\"超大底主摄，200Mp 1/1.56\"大底潜望镜，近距离长焦微距待定，有你们喜欢的拍照模式，排期暂定2027Q2～",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
+      ]
+    },
+    {
+      "id": "auto-fb520baa9e4f",
+      "title": "荣耀 X90 Pro Max“7 英寸大阔”手机现身官网：至高 12GB+512GB，明年 1 月 4 日发布",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "02:50",
+      "publishedAt": "2026-12-28T02:50:07.000Z",
+      "url": "https://www.ithome.com/1/048/333.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/887e6fd2-89c2-4087-b6b8-6b1f5aa1f4fc.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 28 日消息，荣耀正式官宣首款 7 英寸阔屏手机 —— 荣耀 X90 Pro Max。该机也是荣耀首款 7 英寸超窄边框大阔屏直板手机，定档 2027 年 1 月 4 日发布。 目前，荣耀 X90 Pro Max 已现身官网，公布了部分配置版本信息： 颜色 月影白 年年有鱼 幻夜黑 版本 8GB+128GB 8GB+256GB 8GB+…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-64da87741eb3",
+      "title": "竹本青：华为余承东现身刘德华演唱会，乘坐尊界S800到场",
+      "source": "竹本青",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-28",
+      "time": "02:49",
+      "publishedAt": "2026-12-28T02:49:47.000Z",
+      "url": "https://www.coolapk.com/feed/75839037",
+      "image": "http://image.coolapk.com/feed/2026/1228/10/4248714_7d24f968_6535_8632_43-livepic@2160x3840.jpg",
+      "summary": "【华为余承东现身刘德华演唱会，乘坐尊界S800到场】 12月26日晚，华为常务董事、终端BG董事长余承东现身中国香港红馆，观看刘德华《About Life》巡回演唱会中国香港站。 现场画面显示，余承东乘坐尊界S800到场；被网友认出后挥手致意，并对镜头说“你好”。 公开信息显示，刘德华自2023年9月起担任华为超高端品牌ULTIMATE DESIGN非凡大…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-5162bbfaf6c0",
+      "title": "From the OG Pixel to Pixel 11, Google’s official wallpapers show what’s inside your phone",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "02:49",
+      "publishedAt": "2026-12-28T02:49:23.000Z",
+      "url": "https://www.androidauthority.com/google-pixel-internal-wallpapers-all-generations-3749988/",
+      "image": "",
+      "summary": "Finally, a way to see your Pixel's insides without risking a cracked screen.",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-238a9c8cd954",
+      "title": "又有新机：HTC Wildfire E9 Plus 手机发布，紫光展锐 T7300 + 8G + 256G 规格",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "02:38",
+      "publishedAt": "2026-12-28T02:38:54.000Z",
+      "url": "https://www.ithome.com/1/048/331.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e768812f-6bf2-4ed1-b6d5-f1a76d5280c3.png",
+      "summary": "IT之家 12 月 28 日消息， 继 HTC Wildfire E9 发布 后，如今 HTC 又推出了一款 Wildfire E9 Plus 手机，该机采用紫光展锐 T7300 八核处理器，售价 770 沙特里亚尔 （IT之家注：现汇率约合 1,371 元人民币） ，比标准版 HTC Wildfire E9 定价高出约 48 美元 （现汇率约合 320.…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-0ab90cb0fa60",
+      "title": "天上掉下近万美元苹果手机：美国男子接连收到未订购的 iPhone 18 Pro，已攒够 8 台却退不掉",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "02:30",
+      "publishedAt": "2026-12-28T02:30:05.000Z",
+      "url": "https://www.ithome.com/1/048/326.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/25b52a25-2579-462e-a344-04dbc676b143.png",
+      "summary": "IT之家 12 月 28 日消息，据 PhoneArena 报道，一名美国 AT&T 用户 ecnalubman 近日在 Reddit 发帖称，自己几乎每隔一天就会收到一台全新的 iPhone 18 Pro，目前家中已经累计收到 8 台 256GB 版本手机，按照每台 1,199.99 美元 （IT之家注：现汇率约合 8,023 元人民币） 的零售价格计算…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-36566ee7bd88",
+      "title": "vivo 官宣 14 款机型 OriginOS 7 尝鲜招募：X90、iQOO 11 系列在列",
+      "source": "IT之家",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "02:12",
+      "publishedAt": "2026-12-28T02:12:16.000Z",
+      "url": "https://www.ithome.com/1/048/316.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/8de00ae7-d78e-43a3-b688-6ba1aaf65191.jpg",
+      "summary": "IT之家 12 月 28 日消息，vivo 官方今日正式公布 OriginOS 7 第二批升级尝鲜招募计划， 涵盖 X90 系列、iQOO 11 系列等共 14 款机型 ，申请通道于 2026 年 12 月 28 日 10:00 正式开启。 OriginOS 7 是 vivo 于 2026 年 9 月推出的最新操作系统 ，以「大模型 + Harness」重…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-f3379ff439a7",
+      "title": "荣耀官宣首款7英寸阔屏手机，定档1月4日发布",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "02:08",
+      "publishedAt": "2026-12-28T02:08:33.000Z",
+      "url": "https://www.ithome.com/1/048/319.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/8c6ec161-5e71-42e4-8be8-67f34c6c885c.jpg",
+      "summary": "IT之家 12 月 28 日消息，荣耀正式官宣首款 7 英寸阔屏手机 —— 荣耀X90 Pro Max。作为荣耀首款 7 英寸超窄边框大阔屏直板手机，该机定档 2027 年 1 月 4 日发布，主打大阔屏视野与长续航体验。 具体来看，荣耀X90 Pro Max 采用了一块 7 英寸 1.5K 绿洲护眼大阔屏，屏占比达到 94%，屏幕比例设定为独有的 18.…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-6c203d6a733f",
+      "title": "竹本青：荣耀X90 Pro Max屏幕预热：档位首个7英寸大阔屏",
+      "source": "竹本青",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-28",
+      "time": "02:02",
+      "publishedAt": "2026-12-28T02:02:48.000Z",
+      "url": "https://www.coolapk.com/feed/75838180",
+      "image": "http://image.coolapk.com/feed/2026/1228/10/4248714_2b507704_3367_6884_293@2000x3556.jpg",
+      "summary": "【荣耀X90 Pro Max屏幕预热：档位首个7英寸大阔屏】 ○ 7英寸1.5K 120Hz 18.8:9直屏 ○ 分辨率2760*1320 ○ 荣耀绿洲护眼技术 ○ 3840Hz PWM调光 ○ 全局峰值1600nits #今日热点# #荣耀X90ProMax# #MagicOS11#",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-4e85cc140239",
+      "title": "HMD Solo 2 手机更多渲染图曝光：紫光展锐 T7250 + 8GB RAM",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "01:56",
+      "publishedAt": "2026-12-28T01:56:31.000Z",
+      "url": "https://www.ithome.com/1/048/314.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/3a6a76ac-3799-40cd-857c-96f32d35fb98.png",
+      "summary": "IT之家 12 月 28 日消息，消息源 Evan Blass 现已曝光了 HMD Solo 2 手机更多渲染图，并透露该机将于明年 2 月上市。 事实上，HMD 从未销售过名为“Solo 1”或任何名为“Solo”的手机，因此该机命名为 Solo 2 有些令人奇怪，可能指的是“手机电量能用 2 天”。 规格方面，该机型号为 TA-1771，机身正面采用…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-fa7c0e2635e7",
+      "title": "“7 英寸大阔”：荣耀 X90 Pro Max 手机搭载 13500mAh 青海湖电池",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "01:49",
+      "publishedAt": "2026-12-28T01:49:28.000Z",
+      "url": "https://www.ithome.com/1/048/309.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/5d0e1519-0930-49a3-8056-815cb7ba7d5a.jpg",
+      "summary": "IT之家 12 月 28 日消息，荣耀官方今天宣布，荣耀 X90 Pro Max 手机将搭载 13500mAh 青海湖电池，号称“行业最大”。该机形态为“7 英寸大阔”， 1 月 4 日发布 。 IT之家注意到，根据官方此前预热，荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。官方表示，新配色升级微透镜悬浮成像工艺，可以让掌中…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e97d2d62a90c",
+      "title": "Galaxy S26 Ultra drops to as low as $953 on Amazon, down from $1,400",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "01:11",
+      "publishedAt": "2026-12-28T01:11:20.000Z",
+      "url": "https://www.gizmochina.com/2026/12/28/galaxy-s26-ultra-drops-to-as-low-as-953-on-amazon-down-from-1400/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-s26-ultra-discount-300x169.jpg?x77172",
+      "summary": "On Amazon, one active listing for the 256GB model is currently priced between $952.50 and $979.50, depending on the color option. The post Galaxy S26 Ultra drops to as low as $953…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-07cce6a769e5",
+      "title": "vivo“耐用科技旗舰”新机官宣定名 Y700 Pro Max：自带手电筒，1 月 5 日见",
+      "source": "IT之家",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "01:09",
+      "publishedAt": "2026-12-28T01:09:21.000Z",
+      "url": "https://www.ithome.com/1/048/297.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/32d96f0e-c4f8-4b94-9b62-38e6e49ba27c.jpg",
+      "summary": "IT之家 12 月 28 日消息，vivo 今日官宣，“耐用科技旗舰”新机将定名 vivo Y700 Pro Max ，1 月 5 日见。 vivo Y700 Pro Max 采用天圆地方经典设计，搭载“ 超耐摔微晶玻璃 ”和“ 超可靠航空铝金属中框 ”，拥有 5 大耐用科技。 博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息，一款 万级大电池…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-de0392377dfd",
+      "title": "竹本青：vivo Y700 Pro Max 官宣：Y系列全新定位，1月5日发布",
+      "source": "竹本青",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-28",
+      "time": "01:04",
+      "publishedAt": "2026-12-28T01:04:53.000Z",
+      "url": "https://www.coolapk.com/feed/75837400",
+      "image": "http://image.coolapk.com/feed/2026/1228/09/4248714_fa221c98_9892_258_203@2000x1125.jpg",
+      "summary": "【vivo Y700 Pro Max官宣：Y系列全新定位，1月5日发布】 ● 加强加厚微晶玻璃 ● 航空铝金属中框 ● vivo史上最强深水防水 ● 12300mAh抗极寒电池 ● 创新通信与实用体验 12月28日，vivo高管黄韬官宣，Y700 Pro Max将于1月5日发布。他表示，从这一代开始，Y系列将拥有全新定位——耐用科技旗舰，在做到硬核耐用的同…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-f5f6b424abb5",
+      "title": "福布斯预测苹果将于 2027 年 3 月 1 日发布 iPhone 18/18e 手机，3 月 12 日开启首销",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "00:57",
+      "publishedAt": "2026-12-28T00:57:59.000Z",
+      "url": "https://www.ithome.com/1/048/294.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/4baf2637-3999-4462-a7fa-37ea570109e3.jpg",
+      "summary": "IT之家 12 月 28 日消息，福布斯发文，认为苹果预计于 2027 年 3 月 1 日（星期一）正式发布 iPhone 18、iPhone 18e 两款机型， 其中 iPhone 18/18e 将于 2027 年 3 月 12 日（星期五）开启首销 。 福布斯表示，今年 12 月初市场上开始流传“iPhone 18 可能无法按计划于 2027 年 3…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "newsnow-59253464781b",
+      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+      "source": "少数派热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://sspai.com/post/121233",
+      "image": "",
+      "summary": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+      "tags": [
+        "iPhone",
+        "评测",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-105b327997ce",
+      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "source": "少数派热榜",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://sspai.com/post/120610",
+      "image": "",
+      "summary": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "tags": [
+        "vivo",
+        "评测",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-2a6a0167151e",
+      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "source": "少数派热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://sspai.com/post/119798",
+      "image": "",
+      "summary": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+      "tags": [
+        "iPhone",
+        "评测",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-f7d805acc181",
+      "title": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
+      "source": "酷安热榜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75818457",
+      "image": "",
+      "summary": "美版 iPhone 18 Pro Max 的中国广电 + 中国移动 5GA 都已经跑通，状态栏激活 SA 真 5GA（实测挂在 n41 频段），使用体验与稳定性已非常接近国行，并且已经写出理论上覆盖四大运营商的软件供使用。",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-baf7a8cbb8cc",
+      "title": "曝REDMI手机售价将冲上7K-8K档位",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75809690",
+      "image": "",
+      "summary": "曝REDMI手机售价将冲上7K-8K档位",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-3ec150fb370f",
+      "title": "预告一波，做了一个相机优化软件，适配 x8u#手机摄影#",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75826564",
+      "image": "",
+      "summary": "预告一波，做了一个相机优化软件，适配 x8u#手机摄影#",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-d16493257560",
+      "title": "大米的8e6能耗测试出来了，简单总结就是9600pro＞8e6＞8e5＞＞8ee6，好像8e6才是8e5的迭代[笑哭][笑哭] #小米18ProMax# #vivoX500ProMax#",
+      "source": "酷安热榜",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-28",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75817252",
+      "image": "",
+      "summary": "大米的8e6能耗测试出来了，简单总结就是9600pro＞8e6＞8e5＞＞8ee6，好像8e6才是8e5的迭代[笑哭][笑哭] #小米18ProMax# #vivoX500ProMax#",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "NewsNow"
+      ]
+    },
     {
       "id": "auto-282bf8f837b7",
       "title": "iPhone 18, 18e, and Air 2 launch date tipped",
@@ -17,46 +577,6 @@ window.phoneRadarAuto = {
       "summary": "In the middle of the 2026 holiday season, the X account @earlyappleleaks claimed that Apple will “deliver” its first new iPhones of 2027 on Wednesday, March 10. The post iPhone 18…",
       "tags": [
         "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-6a8a0f903e7b",
-      "title": "FuriLabs 推出第四代 Linux 手机 FLX1X：升级 USB-C 3.1 接口、天玑 900 + 8G + 128G 售 550 美元",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "22:58",
-      "publishedAt": "2026-12-27T22:58:11.000Z",
-      "url": "https://www.ithome.com/1/048/270.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/d20d61a3-9a88-4aab-9b97-17d9430e80d5.png",
-      "summary": "IT之家 12 月 28 日消息，FuriLabs 正式推出第四代 Linux 手机 FLX1X，新机接替此前售罄的 FLX1s+，在延续原有机身设计和核心配置的基础上，升级 USB-C 3.1 接口、Asahi Dragontrail 玻璃、立体声扬声器及机身结构，并首次推出限量白色版本。其中黑色版和限量白色版售价均为 550 美元 （IT之家注：现汇率…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-558a7c2c5f79",
-      "title": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "22:47",
-      "publishedAt": "2026-12-27T22:47:55.000Z",
-      "url": "https://www.ithome.com/1/048/268.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/94e4a958-8d76-426a-bf1d-73e247944d75.png",
-      "summary": "IT之家 12 月 28 日消息，据科技媒体 SammyGuru 昨天报道，三星可能将在 Galaxy Z Fold 9 和 Z Fold 9 Ultra 折叠屏手机上重新引入 S Pen 手写笔支持，三星笔记（Samsung Notes）应用近期的代码变动说明，三星正在为即将推出的机型适配手写输入功能。 该媒体拆解 4.4.51.9 版本的三星笔记后发现…",
-      "tags": [
-        "Samsung",
         "爆料",
         "自动抓取"
       ]
@@ -102,26 +622,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-fc43d0cb412a",
-      "title": "何刚称华为手机目标重返 2 亿台发货量，历史峰值 2019 年曾超 2.4 亿台",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "14:30",
-      "publishedAt": "2026-12-27T14:30:56.000Z",
-      "url": "https://www.ithome.com/1/048/259.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/af8cadcf-4c49-4550-87d0-f87eaf7d6a43.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 27 日消息，华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》节目中，谈及了自己心目中华为终端的下一个里程碑。 他提到，现有业务里最重要的度量的标准就是手机发货。这两年其实手机由于内存涨价，大家整个市场都在下滑。自己过去的定的目标， 就是手机重返一亿台到两亿台（发货） 。 何刚表示，如果以当时的市场规模来说，两亿可能还是可以的，…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-eebb5166b514",
       "title": "Honor 800 and Honor 800 Pro Max show up in IMEI database",
       "source": "Gizmochina",
@@ -135,46 +635,6 @@ window.phoneRadarAuto = {
       "url": "https://www.gizmochina.com/2026/12/27/honor-800-and-honor-800-pro-max-show-up-in-imei-database/",
       "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/phones-with-a-rear-display-in-2026-4-300x169.png?x77172",
       "summary": "Honor’s next number series is already showing signs of a lineup change. Just over a month after launching the Honor 700 series in China, the company has two new phones registered…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-79aa52424f8d",
-      "title": "竹本青：【比亚迪追投地平线约1亿美元，双方战略合作全方位升级】 12月25日，地平线与比亚迪签署为期五年的全方位战略合作协…",
-      "source": "竹本青",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-27",
-      "time": "12:01",
-      "publishedAt": "2026-12-27T12:01:23.000Z",
-      "url": "https://www.coolapk.com/feed/75831248",
-      "image": "http://image.coolapk.com/feed/2026/1227/20/4248714_8d37cbd3_3067_0543_292@2000x2667.jpg",
-      "summary": "【比亚迪追投地平线约1亿美元，双方战略合作全方位升级】 12月25日，地平线与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。 根据协议，双方将围绕先进技术研发与新兴领域探索（芯片、智驾、智舱、具身智能）、供应链安全与合规、全球供应链协同及品牌影响力等领域展开合作。 同时，在已有持股的基础上，比亚迪将进一步扩大对地平线的战略投资…",
-      "tags": [
-        "行业",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-5e743cb41887",
-      "title": "荣耀 800 与 800 Pro Max 现身数据库，数字系列首迎 Pro Max 标识",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "11:29",
-      "publishedAt": "2026-12-27T11:29:30.000Z",
-      "url": "https://www.ithome.com/1/048/222.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/6c7358cc-27e3-4096-89de-9913cde47f38.png",
-      "summary": "IT之家 12 月 27 日消息，GSMA IMEI 数据库 12 月 21 日登记两款荣耀新机，登记主体为 Honor Device Company Limited，面向海外市场： HONOR 800（LIN-NX9） 与 HONOR 800 Pro Max（LNP-NX9） 。 据数据库截图记录，两条登记仅列出品牌、机型名称与型号信息，未披露处理器、屏…",
       "tags": [
         "HONOR",
         "爆料",
@@ -202,26 +662,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-d377d95abc83",
-      "title": "竹本青：【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万…",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-27",
-      "time": "07:04",
-      "publishedAt": "2026-12-27T07:04:05.000Z",
-      "url": "https://www.coolapk.com/feed/75826886",
-      "image": "http://image.coolapk.com/feed/2026/1227/15/4248714_a3486193_5044_3457_319@1272x1044.jpg",
-      "summary": "【小米18 Fold 最新销量曝光：周增约1600台，累计近13.4万台】 ● 截至 W50 —— 约13.39万（周增1600台） 截至 W49 —— 约13.23万（周增1800台） 截至 W48 —— 约13.05万（周增2000台） 截至 W47 —— 约12.85万（周增2400台） 截至 W46 —— 约12.61万（周增3300台） 截至 W…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-d9c091b3813f",
       "title": "iPhone 20 Pro’s quad-curved glass shows up again in a new leak",
       "source": "Gizmochina",
@@ -239,26 +679,6 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-6fc95f4bb98e",
-      "title": "竹本青：【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU…",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-27",
-      "time": "06:18",
-      "publishedAt": "2026-12-27T06:18:32.000Z",
-      "url": "https://www.coolapk.com/feed/75826184",
-      "image": "http://image.coolapk.com/feed/2026/1227/14/4248714_1abbc207_2309_5031_895@1271x1166.jpg",
-      "summary": "【荣耀X90 Pro Max 定档1月4日发布：天玑7550 Elite处理器，13500mAh电池】 ● SKU： 8+128GB / 8+256GB / 8+512GB 12+256GB / 12+512GB 月影白、年年有鱼、幻夜黑（图2） ● 硬件配置： 7\"1.5K 120Hz 18.8:9微阔直屏 天玑7550 Elite处理器 13500mA…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "酷安博主"
       ]
     },
     {
@@ -317,226 +737,6 @@ window.phoneRadarAuto = {
       "summary": "Photos shared by leakers Sonny Dickson and Techdroider show the three models side by side. The post iPhone 18 and 18e look more alike than ever, while Air 2 gains a second camera…",
       "tags": [
         "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "newsnow-17b13a33f9d2",
-      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-      "source": "少数派热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://sspai.com/post/121233",
-      "image": "",
-      "summary": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-      "tags": [
-        "iPhone",
-        "评测",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-c7d362b35a9f",
-      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-      "source": "少数派热榜",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://sspai.com/post/120610",
-      "image": "",
-      "summary": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-      "tags": [
-        "vivo",
-        "评测",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-48445eb59181",
-      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-      "source": "少数派热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://sspai.com/post/119798",
-      "image": "",
-      "summary": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-      "tags": [
-        "iPhone",
-        "评测",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-f219fc2c789f",
-      "title": "大米的8e6能耗测试出来了，简单总结就是9600pro＞8e6＞8e5＞＞8ee6，好像8e6才是8e5的迭代[笑哭][笑哭] #小米18ProMax# #vivoX500ProMax#",
-      "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75817252",
-      "image": "",
-      "summary": "大米的8e6能耗测试出来了，简单总结就是9600pro＞8e6＞8e5＞＞8ee6，好像8e6才是8e5的迭代[笑哭][笑哭] #小米18ProMax# #vivoX500ProMax#",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-378eb03297b5",
-      "title": "预告一波，做了一个相机优化软件，适配 x8u#手机摄影#",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75826564",
-      "image": "",
-      "summary": "预告一波，做了一个相机优化软件，适配 x8u#手机摄影#",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-8272d58b8310",
-      "title": "上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？",
-      "source": "知乎热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "市场报告",
-      "trust": "媒体汇总",
-      "date": "2026-12-27",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.zhihu.com/question/2120446047357101411",
-      "image": "",
-      "summary": "上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？",
-      "tags": [
-        "行业",
-        "市场报告",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "auto-6a571e45c5b8",
-      "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
-      "source": "9to5Mac",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-26",
-      "time": "18:53",
-      "publishedAt": "2026-12-26T18:53:27.000Z",
-      "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-03.jpg?quality=82&strip=all&w=1600",
-      "summary": "Nearly four years ago at this point, there were plentiful rumors that Apple would be ditching the physical volume and power buttons on the iPhone 15 Pro, in favor of solid state h…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-e95d6b5f627e",
-      "title": "竹本青：华为云通过国家首批智算云服务安全评估试点",
-      "source": "竹本青",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-26",
-      "time": "18:02",
-      "publishedAt": "2026-12-26T18:02:03.000Z",
-      "url": "https://www.coolapk.com/feed/75820342",
-      "image": "http://image.coolapk.com/feed/2026/1227/02/4248714_6851d376_8093_7607_7@1265x843.jpg",
-      "summary": "【华为云通过国家首批智算云服务安全评估试点】 12月26日，华为中国官方宣布，由国家网信办牵头、四部委联合组织的智算云安全评估总结会近日召开，华为云试点顺利通过首批智算云服务安全评估。 在落地实践中，某政务单位依托政务云平台夯实数字底座，并在此基础上搭建专属的智算云平台，形成“基础支撑+智能算力”的双轮驱动架构，为各委办局及事业单位，提供高效、安全的政务云…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-ee49e6eb6541",
-      "title": "Get a Google Pixel 11 for Christmas? Here's how to make the most of your new phone",
-      "source": "Android Central",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
-      "date": "2026-12-26",
-      "time": "11:00",
-      "publishedAt": "2026-12-26T11:00:00.000Z",
-      "url": "https://www.androidcentral.com/phones/google-pixel/get-a-google-pixel-11-for-christmas-heres-how-to-make-the-most-of-your-new-phone",
-      "image": "https://cdn.mos.cms.futurecdn.net/jm7uSoLLSdn3niiXcCnoXN-1920-80.jpg",
-      "summary": "Our top Google Pixel 11 series content to guide you through your new phone.",
-      "tags": [
-        "Pixel",
-        "评测",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "weibo-2e41b802e181",
-      "title": "数码闲聊站：iPhone 20 Pro系列信息越来越真实了，一些超前瞻爆料，无边四曲面屏幕…",
-      "source": "数码闲聊站",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-26",
-      "time": "08:23",
-      "publishedAt": "2026-12-26T08:23:00.000Z",
-      "url": "https://weibo.com/6048569942/RxJQY4xoL",
-      "image": "https://tvax3.sinaimg.cn/mw2000/006BlblIgy1ike9884mf7j30zc1qqaxo.jpg",
-      "summary": "iPhone 20 Pro系列信息越来越真实了，一些超前瞻爆料，无边四曲面屏幕+小灵动岛设计，物理尺寸略微加大一点点，你们猜明年安卓旗舰跟不跟？[笑而不语]",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "微博"
-      ]
-    },
-    {
-      "id": "auto-f4cf9d9e9795",
-      "title": "iQOO 16R carrier listing confirms design, Dimensity 9500M chip, and 9,100mAh battery",
-      "source": "Gizmochina",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-26",
-      "time": "03:22",
-      "publishedAt": "2026-12-26T03:22:54.000Z",
-      "url": "https://www.gizmochina.com/2026/12/26/iqoo-16r-china-telecom-listing-confirms-design-dimensity-9500m-chip-and-9100mah-battery/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/12087-300x169.jpg?x77172",
-      "summary": "According to a post shared by a tipster on X, this 16R is a substantially different phone. It is powered by MediaTek’s Dimensity 9500M, a binned version of the flagship Dimensity…",
-      "tags": [
-        "vivo",
         "爆料",
         "自动抓取"
       ]
