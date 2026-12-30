@@ -1,24 +1,204 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-30T02:40:52.796Z",
+  "updatedAt": "2026-12-30T11:51:35.675Z",
   "news": [
     {
-      "id": "coolapk-user-ac5e64cf0a73",
-      "title": "竹本青：【微信iOS版 灰度测试「聊天记录云备份」功能：加密存储并支持自动备份】 12月30日，多位博主及网友晒出截图显示…",
-      "source": "竹本青",
+      "id": "auto-63de15f9e6c4",
+      "title": "CINNO Research：2026 年中国折叠屏手机销量预计达 1,044 万台，2027 年有望同比增长 15%",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "11:24",
+      "publishedAt": "2026-12-30T11:24:38.000Z",
+      "url": "https://www.ithome.com/1/050/000.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/fdcdb605-85bb-407b-87d5-ea03614c439f.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 30 日消息，据 CINNO Research 最新报告，2026 年前三季度，中国折叠屏手机市场销量约 704 万台，同比下降 18%； 预计全年销量约 1,044 万台，同比下滑 2% 。随着苹果、华为年末新品集中上市，市场有望在四季度明显回暖。 从节奏看，2026 年国内折叠屏手机市场呈现明显的“前低后高”特征。市场在 3 月达到…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-a89b4945d732",
+      "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
+      "source": "MacRumors",
       "brand": "iPhone",
       "model": "iPhone 相关机型",
       "type": "爆料",
-      "trust": "高可信爆料",
+      "trust": "媒体汇总",
       "date": "2026-12-30",
-      "time": "02:21",
-      "publishedAt": "2026-12-30T02:21:48.000Z",
-      "url": "https://www.coolapk.com/feed/75870464",
-      "image": "http://image.coolapk.com/feed/2026/1230/10/4248714_75d6aaa0_7302_522_479@1271x2248.jpg",
-      "summary": "【微信iOS版 灰度测试「聊天记录云备份」功能：加密存储并支持自动备份】 12月30日，多位博主及网友晒出截图显示，微信iOS版在设置页面新增“云备份”入口，开始灰度测试「聊天记录云备份」功能。 开启该功能后，聊天记录将加密储存在云端，仅当前账号可查看已备份内容，并支持接入网络时的每天自动备份。 从测试截图看，用户可备份全部聊天记录，也可指定联系人、群聊及…",
+      "time": "11:24",
+      "publishedAt": "2026-12-30T11:24:19.000Z",
+      "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/",
+      "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
+      "summary": "Apple's rumored titanium iPhone 20 Pro variant feels \"unbeatable\" in the hand and could be slightly smaller, according to the Chinese leaker known as \" Fixed Focus Digital .\" In a…",
       "tags": [
         "iPhone",
         "爆料",
-        "酷安博主"
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-d4bd95cde3b8",
+      "title": "Galaxy S28 Ultra leak says Samsung could finally offer a 200MP zoom camera",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "10:57",
+      "publishedAt": "2026-12-30T10:57:06.000Z",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Samsung-Galaxy-S26-Ultra-camera-closeup-scaled.jpg",
+      "summary": "Samsung could finally offer a 200MP tele camera in 2028, several years after rival Android brands first embraced the tech.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2f7c92fe9eb6",
+      "title": "曝某厂影像阔直板“大大杯”工程机屏幕有望支持双层 OLED 技术，预计归属华为 Pura 100 系列",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "10:39",
+      "publishedAt": "2026-12-30T10:39:52.000Z",
+      "url": "https://www.ithome.com/1/049/984.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/32083807-6411-4357-9ed7-fa5703b1df8f.png",
+      "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了某厂影像阔直板手机的配置信息。从爆料内容来看，系列机型将至少提供“两杯”， 包括“大杯”和“大大杯” （分别对应 Pro 和 Pro Max）。 某厂的影像阔直板，大杯工程机是 6.39\" TM OLED， 电路设计升级为 1-120Hz LTPO ；大大杯工程机是 6.39\" 120H…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-3b2425e1fc0b",
+      "title": "摩托罗拉 RAZR 27 折叠手机曝光：3 种配色、高通第五代骁龙 8 芯片",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "10:10",
+      "publishedAt": "2026-12-30T10:10:13.000Z",
+      "url": "https://www.ithome.com/1/049/977.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/98199276-c10e-482f-8c6d-5ba806d2ba0d.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 30 日消息，德国科技媒体 WinFuture 今天（12 月 30 日）发布博文，分享了一组渲染图，展示了摩托罗拉 moto RAZR 27， 这款小折叠手机有望在 1 月 6 日 CES 2027 活动期间发布。 外观方面，从曝光后的渲染图来看，RAZR 27 延续上下翻折的形态，展开后尺寸与普通直板智能手机相近，内屏仍是长宽比较修…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-b8afe19d6d18",
+      "title": "Galaxy S28 Ultra may bring Samsung’s 200MP sensors to its zoom camera",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "09:38",
+      "publishedAt": "2026-12-30T09:38:00.000Z",
+      "url": "https://www.gizmochina.com/2026/12/30/galaxy-s28-ultra-200mp-telephoto-camera-rumor/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/featured-galaxy-s26-ultra-1200x675-1-300x169.jpg?x77172",
+      "summary": "Recent rumors about Samsung‘s Galaxy S28 series have mostly concerned its battery, with one forecast pointing to a larger cell for the Ultra model. Another leak in November sugges…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-54c82ad3ed58",
+      "title": "Redmi’s first wide-screen phone tipped with a 16:9 OLED display and large battery",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "09:32",
+      "publishedAt": "2026-12-30T09:32:47.000Z",
+      "url": "https://www.gizmochina.com/2026/12/30/redmis-first-wide-screen-phone-tipped-with-a-169-oled-display-and-large-battery/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/08/huawei-pura-x-view-color-1-xs-300x241.jpg?x77172",
+      "summary": "We first heard rumors of Xiaomi’s first 16:9 wide-screen smartphone back in November. A new leak from China now claims the device could launch under Redmi’s branding. It is said t…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-ca0523c25573",
+      "title": "消息称三星 Galaxy S28 Ultra 手机将搭载 2 亿像素长焦摄像头，电池继续增大",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "09:26",
+      "publishedAt": "2026-12-30T09:26:20.000Z",
+      "url": "https://www.ithome.com/1/049/915.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2025/8/e8186f98-aafa-4406-90fe-bfdf341c8868.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 30 日消息，据荷兰科技媒体 GalaxyClub 于当地时间 12 月 30 日报道，三星可能正在为旗下“Ultra”旗舰筹备一次重磅长焦影像升级，但这一变化要等到 Galaxy S28 Ultra 才会登场。 报道指出，关于即将到来的 Galaxy S27 Ultra，目前主要规格细节基本已经明朗。在影像方面，该机将带来一些显著调整…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-24054050c5a1",
+      "title": "iQOO 16R teaser released, with iQOO highlighting photography and performance",
+      "source": "Gizmochina",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "06:43",
+      "publishedAt": "2026-12-30T06:43:36.000Z",
+      "url": "https://www.gizmochina.com/2026/12/30/iqoo-16r-official-teaser-rumored-specifications/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/featured-10-300x169.jpg?x77172",
+      "summary": "Several leaks have already surfaced about the upcoming iQOO 16R, most recently a reported China Telecom listing that revealed the phone’s design. Earlier rumors had also connected…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-81652a21748b",
+      "title": "Pixel 11 users are still struggling with a scrolling bug that Google acknowledged months ago",
+      "source": "Android Authority",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "06:03",
+      "publishedAt": "2026-12-30T06:03:15.000Z",
+      "url": "https://www.androidauthority.com/google-pixel-11-scrolling-touch-sensitivity-issues-3750815/",
+      "image": "",
+      "summary": "The issue affects both vertical and horizontal swipes.",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
       ]
     },
     {
@@ -37,66 +217,6 @@ window.phoneRadarAuto = {
       "summary": "Google is shutting it down",
       "tags": [
         "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-3bbfcfaf25fb",
-      "title": "曝微信 iOS 版灰度测试云端备份聊天记录功能：加密存储、还能帮手机“瘦身”",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "01:43",
-      "publishedAt": "2026-12-30T01:43:04.000Z",
-      "url": "https://www.ithome.com/1/049/473.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/63a42980-04a6-498f-99ff-680cd52566c7.png",
-      "summary": "IT之家 12 月 30 日消息，据多名用户 / 博主爆料，微信 iOS 版现已开始灰度测试全新的 聊天记录云端备份 功能。 目前公开的信息显示，该功能可将聊天记录 加密存储至云端 ，仅当前账号可以查看已备份的内容，且支持自动备份。同时，用户还可借助该功能优化微信使用的空间。若设备空间不足，聊天中的图片、视频和文件将自动替换为适用于设备的较小版本，原始图片…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-a69a03d2cf98",
-      "title": "vivo 预告新机 Y700 Pro Max：第二代半固态电池技术、6 年持久流畅",
-      "source": "IT之家",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "01:17",
-      "publishedAt": "2026-12-30T01:17:46.000Z",
-      "url": "https://www.ithome.com/1/049/466.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/508b3973-75ab-4884-8a1f-b3c60bd523c0.jpg",
-      "summary": "IT之家 12 月 30 日消息，今天（30 日）上午，vivo 官微宣布，旗下将于明年 1 月 5 日发布的新机 ——vivo Y700 Pro Max“耐用科技旗舰”，将有 5 大耐用科技加持：超耐摔微晶玻璃，耐用安心；还有第二代半固态电池技术、行业首创信号雷达图，实用好用；6 年持久流畅，久用如新。 根据官方的预告图，新机的“5 大耐用科技”如下：…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-d128c29992a8",
-      "title": "入戏太深：30 岁夫妻沉迷短剧“狗血反转”，互相猜疑到失眠崩溃双双就医",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "01:07",
-      "publishedAt": "2026-12-30T01:07:55.000Z",
-      "url": "https://www.ithome.com/1/049/463.htm",
-      "image": "",
-      "summary": "IT之家 12 月 30 日消息，@荔枝新闻 昨日（12 月 29 日）发布博文，报道称一对约 30 岁的夫妻因沉迷短剧，出现互相猜疑、试探，最终失眠、情绪崩溃，双双到医院就诊。经心理医生开导后，两人的症状有所缓解。 IT之家附上相关视频如下： 报道称夫妻两人起初只是在闲暇时随手刷短剧打发时间。后来发展到吃饭、睡前都抱着手机，长时间沉浸在各类冲突、反转的剧…",
-      "tags": [
-        "行业",
         "爆料",
         "自动抓取"
       ]
@@ -202,63 +322,43 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-601d4838ca33",
-      "title": "Droidmony这也太流畅了吧，感觉格外的丝滑，动画也很细腻，大佬们太厉害了，没想到有朝一日能在安卓上体验到ios和纯血鸿蒙[受虐滑稽][受虐滑稽]",
+      "id": "newsnow-2cef49c0957f",
+      "title": "微信iOS版灰度测试「聊天记录云备份」功能",
       "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-30",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75853582",
+      "url": "https://www.coolapk.com/feed/75870464",
       "image": "",
-      "summary": "Droidmony这也太流畅了吧，感觉格外的丝滑，动画也很细腻，大佬们太厉害了，没想到有朝一日能在安卓上体验到ios和纯血鸿蒙[受虐滑稽][受虐滑稽]",
+      "summary": "微信iOS版灰度测试「聊天记录云备份」功能",
       "tags": [
-        "Huawei",
+        "iPhone",
         "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "auto-d45554f919c7",
-      "title": "摩托罗拉首款宽屏折叠手机 Razr Flex 27 偷跑：5000mAh 电池 + 165Hz 高刷屏",
-      "source": "IT之家",
+      "id": "newsnow-e897f5a84185",
+      "title": "为什么有的人手机一看就很有活力",
+      "source": "微博热搜",
       "brand": "行业",
       "model": "智能手机市场",
       "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-29",
-      "time": "23:37",
-      "publishedAt": "2026-12-29T23:37:19.000Z",
-      "url": "https://www.ithome.com/1/049/451.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/2ead2d91-d1ec-44e9-b5ed-a8bd1df01451.png",
-      "summary": "IT之家 12 月 30 日消息，科技媒体 GSMArena 昨日（12 月 29 日）发布博文， 报道称摩托罗拉首款宽屏折叠手机 Razr Flex 27 已偷跑现身意大利 eBay 网站。 根据页面显示本次上架产品配色为 Pantone Botanical Garden（绿色），页面只有一张产品图。页面显示 12GB+512GB 标价为 1,796 欧…",
+      "trust": "待验证",
+      "date": "2026-12-30",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E7%9A%84%E4%BA%BA%E6%89%8B%E6%9C%BA%E4%B8%80%E7%9C%8B%E5%B0%B1%E5%BE%88%E6%9C%89%E6%B4%BB%E5%8A%9B&t=31&band_rank=29&Refer=top",
+      "image": "",
+      "summary": "为什么有的人手机一看就很有活力",
       "tags": [
         "行业",
         "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-ce42b37957f9",
-      "title": "补齐最大短板：iPhone Duo 3 有望首发苹果二代屏下摄像头",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-29",
-      "time": "23:06",
-      "publishedAt": "2026-12-29T23:06:34.000Z",
-      "url": "https://www.ithome.com/1/049/443.htm",
-      "image": "",
-      "summary": "IT之家 12 月 30 日消息，消息源 yeux1122 昨日（12 月 29 日）在 Naver 平台爆料，援引供应链消息， 苹果正在研发第二代 iPhone 屏下摄像头，目标是在 2028 年或 2029 年推出。 IT之家援引博文介绍，本次研发聚焦进光量与显示均一性，目标在让摄像头正上方的屏幕区域与其他区域保持同样的亮度前提下，让更多光线抵达摄像头…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
+        "NewsNow"
       ]
     },
     {
@@ -694,7 +794,7 @@ window.phoneRadarAuto = {
       "publishedAt": "2026-12-29T02:04:31.000Z",
       "url": "https://www.coolapk.com/feed/75854267",
       "image": "http://image.coolapk.com/feed/2026/1229/10/4702274_aa12b384_2397_3598_372@800x800.png",
-      "summary": "『华为 nova 17 上架商城: 今日 12:08 开启预订』 颜色：幻彩蓝、幻彩粉、幻彩白、幻夜黑 版本： 12GB+256GB / 12GB+512GB ◇ 预计搭载 麒麟 9010S 处理器 ◇ 6.68\" 1.5K 120Hz OLED 直屏 ◇ 50MP 主摄 + 50MP 潜望 + 红枫 ◇ 50MP 前摄｜7200mAh + 100W #今…",
+      "summary": "『华为 nova 17 上架商城: 今日 12:08 开启预订』 颜色：幻彩蓝、幻彩粉、幻彩白、幻夜黑 版本： 12GB+256GB / 12GB+512GB ◇ 预计搭载 麒麟 9010S 处理器 ◇ 6.68\" 1.5K 120Hz OLED 直屏 ◇ 200MP 主摄 + 50MP 潜望 + 红枫 ◇ 50MP 前摄｜7200mAh + 100W #…",
       "tags": [
         "Huawei",
         "爆料",
@@ -739,26 +839,6 @@ window.phoneRadarAuto = {
         "Huawei",
         "爆料",
         "酷安博主"
-      ]
-    },
-    {
-      "id": "weibo-eefa5d8804a8",
-      "title": "数码闲聊站：独家，听说你们更喜欢骁龙8E5？子系性能旗舰的中杯安排了，7英寸2K+185H…",
-      "source": "数码闲聊站",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-29",
-      "time": "00:59",
-      "publishedAt": "2026-12-29T00:59:06.000Z",
-      "url": "https://weibo.com/6048569942/Ry9ehf3xT",
-      "image": "",
-      "summary": "独家，听说你们更喜欢骁龙8E5？子系性能旗舰的中杯安排了，7英寸2K+185Hz旗舰大直屏✓10000mAh级大容量电池✓均衡外围✓喜欢吗",
-      "tags": [
-        "行业",
-        "爆料",
-        "微博"
       ]
     }
   ]

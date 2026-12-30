@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-30T02:40:52.796Z",
+  "updatedAt": "2026-12-30T11:51:35.675Z",
   "issueDate": "2026-12-30",
   "issue": "VOL.261230",
   "title": "手机情报日报",
-  "intro": "今日筛出 15 条重点，其中 8 条是重点爆料，包含 9 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 13 条重点，其中 8 条是重点爆料，包含 7 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 15,
-    "iphone": 9,
+    "total": 13,
+    "iphone": 7,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -17,53 +17,6 @@ window.phoneRadarDaily = {
       "title": "重点爆料",
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
-        {
-          "id": "auto-3bbfcfaf25fb",
-          "title": "曝微信 iOS 版灰度测试云端备份聊天记录功能：加密存储、还能帮手机“瘦身”",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-30",
-          "time": "01:43",
-          "publishedAt": "2026-12-30T01:43:04.000Z",
-          "url": "https://www.ithome.com/1/049/473.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/63a42980-04a6-498f-99ff-680cd52566c7.png",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 30 日消息，据多名用户 / 博主爆料，微信 iOS 版现已开始灰度测试全新的 聊天记录云端备份 功能。 目前公开的信息显示，该功能可将聊天记录 加密存储至云端 ，仅当前账号可以查看已备份的内容，且支持自动备份。同时，用户还可借助该功能优化微信使用的空间。若设备空间不足，聊天中的图片、视频和文件将自动替换为适用于设备的较小版本，原始图片…",
-          "detail": "IT之家 12 月 30 日消息，据多名用户 / 博主爆料，微信 iOS 版现已开始灰度测试全新的 聊天记录云端备份 功能。 目前公开的信息显示，该功能可将聊天记录 加密存储至云端 ，仅当前账号可以查看已备份的内容，且支持自动备份。同时，用户还可借助该功能优化微信使用的空间。若设备空间不足，聊天中的图片、视频和文件将自动替换为适用于设备的较小版本，原始图片…",
-          "keyPoints": [
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-ce42b37957f9",
-          "title": "补齐最大短板：iPhone Duo 3 有望首发苹果二代屏下摄像头",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-29",
-          "time": "23:06",
-          "publishedAt": "2026-12-29T23:06:34.000Z",
-          "url": "https://www.ithome.com/1/049/443.htm",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "IT之家 12 月 30 日消息，消息源 yeux1122 昨日（12 月 29 日）在 Naver 平台爆料，援引供应链消息， 苹果正在研发第二代 iPhone 屏下摄像头，目标是在 2028 年或 2029 年推出。 IT之家援引博文介绍，本次研发聚焦进光量与显示均一性，目标在让摄像头正上方的屏幕区域与其他区域保持同样的亮度前提下，让更多光线抵达摄像头…",
-          "detail": "IT之家 12 月 30 日消息，消息源 yeux1122 昨日（12 月 29 日）在 Naver 平台爆料，援引供应链消息， 苹果正在研发第二代 iPhone 屏下摄像头，目标是在 2028 年或 2029 年推出。 IT之家援引博文介绍，本次研发聚焦进光量与显示均一性，目标在让摄像头正上方的屏幕区域与其他区域保持同样的亮度前提下，让更多光线抵达摄像头…",
-          "keyPoints": [
-            "屏幕形态",
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
         {
           "id": "weibo-047adb974f40",
           "title": "数码闲聊站：25年底就超前瞻过iPhone Air2，48Mp双摄增加一颗超广角，其它就是…",
@@ -109,6 +62,29 @@ window.phoneRadarDaily = {
             "爆料来源"
           ],
           "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-a89b4945d732",
+          "title": "iPhone 相关消息",
+          "originalTitle": "",
+          "source": "MacRumors",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-30",
+          "time": "11:24",
+          "publishedAt": "2026-12-30T11:24:19.000Z",
+          "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/",
+          "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
+          "verdict": "先看",
+          "takeaway": "iPhone 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "iPhone 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "爆料来源"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
@@ -159,49 +135,74 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-d45554f919c7",
-          "title": "摩托罗拉首款宽屏折叠手机 Razr Flex 27 偷跑：5000mAh 电池 + 165Hz 高刷屏",
+          "id": "auto-3b2425e1fc0b",
+          "title": "摩托罗拉 RAZR 27 折叠手机曝光：3 种配色、高通第五代骁龙 8 芯片",
           "originalTitle": "",
           "source": "IT之家",
           "brand": "行业",
           "type": "爆料",
           "trust": "媒体汇总",
-          "date": "2026-12-29",
-          "time": "23:37",
-          "publishedAt": "2026-12-29T23:37:19.000Z",
-          "url": "https://www.ithome.com/1/049/451.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/2ead2d91-d1ec-44e9-b5ed-a8bd1df01451.png",
+          "date": "2026-12-30",
+          "time": "10:10",
+          "publishedAt": "2026-12-30T10:10:13.000Z",
+          "url": "https://www.ithome.com/1/049/977.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/98199276-c10e-482f-8c6d-5ba806d2ba0d.png?x-bce-process=image/format,f_auto",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 30 日消息，科技媒体 GSMArena 昨日（12 月 29 日）发布博文， 报道称摩托罗拉首款宽屏折叠手机 Razr Flex 27 已偷跑现身意大利 eBay 网站。 根据页面显示本次上架产品配色为 Pantone Botanical Garden（绿色），页面只有一张产品图。页面显示 12GB+512GB 标价为 1,796 欧…",
-          "detail": "IT之家 12 月 30 日消息，科技媒体 GSMArena 昨日（12 月 29 日）发布博文， 报道称摩托罗拉首款宽屏折叠手机 Razr Flex 27 已偷跑现身意大利 eBay 网站。 根据页面显示本次上架产品配色为 Pantone Botanical Garden（绿色），页面只有一张产品图。页面显示 12GB+512GB 标价为 1,796 欧…",
+          "takeaway": "IT之家 12 月 30 日消息，德国科技媒体 WinFuture 今天（12 月 30 日）发布博文，分享了一组渲染图，展示了摩托罗拉 moto RAZR 27， 这款小折叠手机有望在 1 月 6 日 CES 2027 活动期间发布。 外观方面，从曝光后的渲染图来看，RAZR 27 延续上下翻折的形态，展开后尺寸与普通直板智能手机相近，内屏仍是长宽比较修…",
+          "detail": "IT之家 12 月 30 日消息，德国科技媒体 WinFuture 今天（12 月 30 日）发布博文，分享了一组渲染图，展示了摩托罗拉 moto RAZR 27， 这款小折叠手机有望在 1 月 6 日 CES 2027 活动期间发布。 外观方面，从曝光后的渲染图来看，RAZR 27 延续上下翻折的形态，展开后尺寸与普通直板智能手机相近，内屏仍是长宽比较修…",
           "keyPoints": [
             "外观 / 配色 / 尺寸",
-            "电池 / 充电"
+            "芯片 / 性能"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-a69a03d2cf98",
-          "title": "vivo 预告新机 Y700 Pro Max：第二代半固态电池技术、6 年持久流畅",
+          "id": "auto-63de15f9e6c4",
+          "title": "CINNO Research：2026 年中国折叠屏手机销量预计达 1,044 万台，2027 年有望同比增长 15%",
           "originalTitle": "",
           "source": "IT之家",
-          "brand": "vivo",
+          "brand": "Huawei",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-30",
-          "time": "01:17",
-          "publishedAt": "2026-12-30T01:17:46.000Z",
-          "url": "https://www.ithome.com/1/049/466.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/508b3973-75ab-4884-8a1f-b3c60bd523c0.jpg",
+          "time": "11:24",
+          "publishedAt": "2026-12-30T11:24:38.000Z",
+          "url": "https://www.ithome.com/1/050/000.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/fdcdb605-85bb-407b-87d5-ea03614c439f.png?x-bce-process=image/format,f_auto",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 30 日消息，今天（30 日）上午，vivo 官微宣布，旗下将于明年 1 月 5 日发布的新机 ——vivo Y700 Pro Max“耐用科技旗舰”，将有 5 大耐用科技加持：超耐摔微晶玻璃，耐用安心；还有第二代半固态电池技术、行业首创信号雷达图，实用好用；6 年持久流畅，久用如新。 根据官方的预告图，新机的“5 大耐用科技”如下：…",
-          "detail": "IT之家 12 月 30 日消息，今天（30 日）上午，vivo 官微宣布，旗下将于明年 1 月 5 日发布的新机 ——vivo Y700 Pro Max“耐用科技旗舰”，将有 5 大耐用科技加持：超耐摔微晶玻璃，耐用安心；还有第二代半固态电池技术、行业首创信号雷达图，实用好用；6 年持久流畅，久用如新。 根据官方的预告图，新机的“5 大耐用科技”如下：…",
+          "takeaway": "IT之家 12 月 30 日消息，据 CINNO Research 最新报告，2026 年前三季度，中国折叠屏手机市场销量约 704 万台，同比下降 18%； 预计全年销量约 1,044 万台，同比下滑 2% 。随着苹果、华为年末新品集中上市，市场有望在四季度明显回暖。 从节奏看，2026 年国内折叠屏手机市场呈现明显的“前低后高”特征。市场在 3 月达到…",
+          "detail": "IT之家 12 月 30 日消息，据 CINNO Research 最新报告，2026 年前三季度，中国折叠屏手机市场销量约 704 万台，同比下降 18%； 预计全年销量约 1,044 万台，同比下滑 2% 。随着苹果、华为年末新品集中上市，市场有望在四季度明显回暖。 从节奏看，2026 年国内折叠屏手机市场呈现明显的“前低后高”特征。市场在 3 月达到…",
           "keyPoints": [
-            "电池 / 充电"
+            "屏幕形态"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-2f7c92fe9eb6",
+          "title": "曝某厂影像阔直板“大大杯”工程机屏幕有望支持双层 OLED 技术，预计归属华为 Pura 100 系列",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-30",
+          "time": "10:39",
+          "publishedAt": "2026-12-30T10:39:52.000Z",
+          "url": "https://www.ithome.com/1/049/984.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/32083807-6411-4357-9ed7-fa5703b1df8f.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了某厂影像阔直板手机的配置信息。从爆料内容来看，系列机型将至少提供“两杯”， 包括“大杯”和“大大杯” （分别对应 Pro 和 Pro Max）。 某厂的影像阔直板，大杯工程机是 6.39\" TM OLED， 电路设计升级为 1-120Hz LTPO ；大大杯工程机是 6.39\" 120H…",
+          "detail": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了某厂影像阔直板手机的配置信息。从爆料内容来看，系列机型将至少提供“两杯”， 包括“大杯”和“大大杯” （分别对应 Pro 和 Pro Max）。 某厂的影像阔直板，大杯工程机是 6.39\" TM OLED， 电路设计升级为 1-120Hz LTPO ；大大杯工程机是 6.39\" 120H…",
+          "keyPoints": [
+            "影像硬件",
+            "屏幕形态",
+            "爆料来源"
+          ],
+          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
@@ -213,25 +214,25 @@ window.phoneRadarDaily = {
       "hint": "不是硬件爆料，但和 iPhone 体验或路线有关。",
       "items": [
         {
-          "id": "coolapk-user-ac5e64cf0a73",
-          "title": "竹本青：【微信iOS版 灰度测试「聊天记录云备份」功能：加密存储并支持自动备份】 12月30日，多位博主及网友晒出截图显示…",
+          "id": "newsnow-2cef49c0957f",
+          "title": "微信iOS版灰度测试「聊天记录云备份」功能",
           "originalTitle": "",
-          "source": "竹本青",
+          "source": "酷安热榜",
           "brand": "iPhone",
           "type": "爆料",
-          "trust": "高可信爆料",
+          "trust": "高关注爆料源",
           "date": "2026-12-30",
-          "time": "02:21",
-          "publishedAt": "2026-12-30T02:21:48.000Z",
+          "time": "",
+          "publishedAt": "",
           "url": "https://www.coolapk.com/feed/75870464",
-          "image": "http://image.coolapk.com/feed/2026/1230/10/4248714_75d6aaa0_7302_522_479@1271x2248.jpg",
+          "image": "",
           "verdict": "先看",
-          "takeaway": "【微信iOS版 灰度测试「聊天记录云备份」功能：加密存储并支持自动备份】 12月30日，多位博主及网友晒出截图显示，微信iOS版在设置页面新增“云备份”入口，开始灰度测试「聊天记录云备份」功能。 开启该功能后，聊天记录将加密储存在云端，仅当前账号可查看已备份内容，并支持接入网络时的每天自动备份。 从测试截图看，用户可备份全部聊天记录，也可指定联系人、群聊及…",
-          "detail": "【微信iOS版 灰度测试「聊天记录云备份」功能：加密存储并支持自动备份】 12月30日，多位博主及网友晒出截图显示，微信iOS版在设置页面新增“云备份”入口，开始灰度测试「聊天记录云备份」功能。 开启该功能后，聊天记录将加密储存在云端，仅当前账号可查看已备份内容，并支持接入网络时的每天自动备份。 从测试截图看，用户可备份全部聊天记录，也可指定联系人、群聊及…",
+          "takeaway": "微信iOS版灰度测试「聊天记录云备份」功能",
+          "detail": "微信iOS版灰度测试「聊天记录云备份」功能",
           "keyPoints": [
             "爆料"
           ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
@@ -256,59 +257,6 @@ window.phoneRadarDaily = {
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-4641534f2683",
-          "title": "iPhone 影像能力相关消息",
-          "originalTitle": "",
-          "source": "9to5Mac",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-29",
-          "time": "21:16",
-          "publishedAt": "2026-12-29T21:16:50.000Z",
-          "url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
-          "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-03.jpg?quality=82&strip=all&w=1600",
-          "verdict": "扫一眼",
-          "takeaway": "iPhone 影像能力相关宣传或案例，主要看是否透露拍摄能力变化。",
-          "detail": "iPhone 影像能力相关消息。重点看影像功能是否和新机硬件有关，如果只是拍摄案例或营销内容，参考价值会低一些。",
-          "keyPoints": [
-            "影像硬件"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响拍照体验，买旗舰机时值得关注。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        }
-      ]
-    },
-    {
-      "id": "review",
-      "title": "评测与体验",
-      "hint": "买前再细看，平时扫一眼即可。",
-      "items": [
-        {
-          "id": "newsnow-601d4838ca33",
-          "title": "Droidmony这也太流畅了吧，感觉格外的丝滑，动画也很细腻，大佬们太厉害了，没想到有朝一日能在安卓上体验到ios和纯血鸿蒙[受虐滑稽][受虐滑稽]",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-30",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75853582",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "Droidmony这也太流畅了吧，感觉格外的丝滑，动画也很细腻，大佬们太厉害了，没想到有朝一日能在安卓上体验到ios和纯血鸿蒙[受虐滑稽][受虐滑稽]",
-          "detail": "Droidmony这也太流畅了吧，感觉格外的丝滑，动画也很细腻，大佬们太厉害了，没想到有朝一日能在安卓上体验到ios和纯血鸿蒙[受虐滑稽][受虐滑稽]",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         }
       ]
