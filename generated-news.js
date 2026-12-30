@@ -1,6 +1,366 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-30T11:51:35.675Z",
+  "updatedAt": "2026-12-30T23:37:10.507Z",
   "news": [
+    {
+      "id": "auto-f326b79ee1f5",
+      "title": "正版 Win11 激活失败，微软客服竟用破解脚本救场",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "23:05",
+      "publishedAt": "2026-12-30T23:05:09.000Z",
+      "url": "https://www.ithome.com/1/050/068.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dc730756-a1f8-4266-9a89-ff7a735104f9.jpg",
+      "summary": "IT之家 12 月 31 日消息，科技媒体 Windows Latest 今天（12 月 31 日）发布博文，报道称一名 Windows 11 专业版用户称， 微软客服人员在远程协助中，使用了来自 GitHub 的 Windows 激活脚本，用于激活其正版系统。 根据该用户反馈，他在更新 BIOS 后，无法重新激活正版 Windows 11 系统，于是联系…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-9c91c3698b9c",
+      "title": "Oppo Reno17 and Reno17c India launch date confirmed, with 50MP telephoto cameras",
+      "source": "Gizmochina",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "22:42",
+      "publishedAt": "2026-12-30T22:42:10.000Z",
+      "url": "https://www.gizmochina.com/2026/12/30/oppo-reno17-and-reno17c-india-launch-date-confirmed-with-50mp-telephoto-cameras/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/oppo-confirmed-reno-17-series-india-launch-date-300x169.webp?x77172",
+      "summary": "The company has confirmed that the Reno17 and Reno17c will launch in India on January 7, 2027. The post Oppo Reno17 and Reno17c India launch date confirmed, with 50MP telephoto ca…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-db835479d4d5",
+      "title": "Galaxy Z Fold 9 Ultra trade records hint at less protruding camera bump",
+      "source": "Gizmochina",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "20:38",
+      "publishedAt": "2026-12-30T20:38:31.000Z",
+      "url": "https://www.gizmochina.com/2026/12/30/galaxy-z-fold-9-ultra-trade-records-hint-at-less-protruding-camera-bump/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-z-fold-9-ultra-reduced-camera-bump-2-300x169.png?x77172",
+      "summary": "It could reduce the camera bump that currently causes the Fold 8 Ultra to wobble when placed on a flat surface. The post Galaxy Z Fold 9 Ultra trade records hint at less protrudin…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2d35f118e30c",
+      "title": "Motorola Razr Flex’s odd Qi2 charging placement shows up in accessories leak",
+      "source": "9to5Google",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "17:48",
+      "publishedAt": "2026-12-30T17:48:00.000Z",
+      "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Motorola-Razr-Flex-accessories-11.jpg?quality=82&strip=all&w=1400",
+      "summary": "Motorola is close to announcing its competitor to the iPhone Duo and Galaxy Z Fold 8 – the Razr Flex. As that approaches, Razr Flex accessory leaks give us better clues around the…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2a233abd3ca9",
+      "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
+      "source": "9to5Google",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "16:35",
+      "publishedAt": "2026-12-30T16:35:00.000Z",
+      "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/S26-Ultra-camera.jpg?quality=82&strip=all&w=1600",
+      "summary": "With a downgrade set to be followed by another downgrade, Samsung is rumored to finally improve its telephoto camera on the Galaxy S28 Ultra. more…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-d56c3ce445aa",
+      "title": "竹本青：【荣耀畅玩 90 Pro官网上架：骁龙4 Gen4处理器，720P LCD大屏，2599元起】 6GB+256GB…",
+      "source": "竹本青",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-30",
+      "time": "16:31",
+      "publishedAt": "2026-12-30T16:31:47.000Z",
+      "url": "https://www.coolapk.com/feed/75882666",
+      "image": "http://image.coolapk.com/feed/2026/1231/00/4248714_ff25048a_8304_8913_785@750x1325.jpg",
+      "summary": "【荣耀畅玩 90 Pro官网上架：骁龙4 Gen4处理器，720P LCD大屏，2599元起】 6GB+256GB —— 2599元 8GB+256GB —— 2899元 核心： ● 骁龙4 Gen4处理器 ● 6.87\"120Hz 720P LCD屏 ● 8300mAh电池+45W有线 ● 防护： SGS金标五星抗跌耐摔+抗挤压认证 太极缓震架构设计 I…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-c4a28e420207",
+      "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
+      "source": "9to5Google",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "16:23",
+      "publishedAt": "2026-12-30T16:23:57.000Z",
+      "url": "https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/honor-magic-v6-space-wallpaper.jpg?quality=82&strip=all&w=1600",
+      "summary": "Honor looks to be jumping headfirst into the wide phone trend, with two major releases early in 2027, according to one leak. more…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6b6f7ffadb5c",
+      "title": "The Galaxy S27 could dig through your email to remind you of appointments",
+      "source": "Android Police",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "16:02",
+      "publishedAt": "2026-12-30T16:02:14.000Z",
+      "url": "https://www.androidpolice.com/galaxy-s27-personal-data-intelligence-email/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/02/s26-now-nudge-2.jpg",
+      "summary": "Never miss a concert or flight.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-65194bdb3f10",
+      "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+      "source": "9to5Google",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "15:24",
+      "publishedAt": "2026-12-30T15:24:39.000Z",
+      "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-onl-1.webp?w=1600",
+      "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning. Alongside CES taking over Las Vegas next week — and, apparently, the arrival of an al…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-1dd445fa8b7c",
+      "title": "New iPhone 20 Pro leak signals an unexpected size change",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "14:58",
+      "publishedAt": "2026-12-30T14:58:50.000Z",
+      "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-17-pro-blue-angle-two.jpg?quality=82&strip=all&w=1600",
+      "summary": "Next year’s iPhone 20 Pro will reportedly come with larger screens, but per a new leak, the 20th anniversary models might also be slightly smaller in overall size. more…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-c5984846d487",
+      "title": "华为 nova 17 标准版手机现身官网：四色高清外观图公开，1 月 5 日发布",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "14:24",
+      "publishedAt": "2026-12-30T14:24:30.000Z",
+      "url": "https://www.ithome.com/1/050/048.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/01dd75f8-69fc-4aab-a211-8200087bd605.jpg",
+      "summary": "IT之家 12 月 30 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。华为官方昨日也公布了 nova 17 标准版的外观。 IT之家注意到，目前 nova 17 标准版已现身华为官网，并公布了部分配置信息： 颜色 幻彩蓝 幻彩粉 幻夜黑 幻彩白 版本 12GB+256GB 12GB+512GB…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e24ba02d95da",
+      "title": "iQOO 16 vs iQOO 16s: What Do You Miss by Saving $200?",
+      "source": "Gizmochina",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "14:06",
+      "publishedAt": "2026-12-30T14:06:29.000Z",
+      "url": "https://www.gizmochina.com/2026/12/30/iqoo-16-vs-iqoo-16s-differences/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-62-300x152.png?x77172",
+      "summary": "iQOO 16s is around $200 cheaper than the iQOO 16, but the difference between the two goes beyond just performance. The cheaper model still packs a massive 7,650mAh battery, a 50MP…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-259df38381c1",
+      "title": "苹果转向自研基带 + 安卓市场疲软，分析师预测高通 2026 年手机芯片业务双重承压",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "13:33",
+      "publishedAt": "2026-12-30T13:33:38.000Z",
+      "url": "https://www.ithome.com/1/050/030.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e6a6f8cd-0f95-444a-a10d-daee9924a671.png?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 30 日消息，高通的手机芯片业务正面临来自苹果和安卓市场的双重压力。 SemiAnalysis 分析师斯拉万 · 昆多贾拉（Sravan Kundojjala）昨日在 X 平台发文称，预计高通 2026 年面向安卓智能手机的处理器收入将下降 24%，来自苹果业务（主要是基带）的收入也将下降 21%，他形容这一局面为“双重打击”。 苹果此…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-bafdacad2525",
+      "title": "New leak shows Galaxy S27 could tap into your email to show bookings and events",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "13:13",
+      "publishedAt": "2026-12-30T13:13:20.000Z",
+      "url": "https://www.androidauthority.com/samsung-email-galaxy-s27-now-brief-nudge-leak-3750954/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/Now-Brief-visible-on-Samsung-Galaxy-S26-Ultras-Home-Screen.jpg",
+      "summary": "Upcoming reservations and bookings could appear through Now Nudge and Now Brief.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-fd123a6cb8b4",
+      "title": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "13:10",
+      "publishedAt": "2026-12-30T13:10:28.000Z",
+      "url": "https://www.ithome.com/1/050/025.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2025/11/17ff6a08-00a9-4331-826c-880012aae481.jpg?x-bce-process=image/format,f_auto",
+      "summary": "IT之家 12 月 30 日消息，据《首尔经济日报》（서울경제）韩国时间 12 月 30 日报道，智能手机所搭载的存储芯片价格走势正出现明显分化。 预测显示，明年（2027 年）第一季度移动 DRAM 固定交易价将环比大涨最高 21%，而同期用于智能手机的 NAND 闪存产品 UFS 固定交易价却将下跌 8%。 分析指出，存储厂商将产能集中投向人工智能（A…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-b04d103ed33e",
+      "title": "卖二手机不怕数据遭“翻新”了！电子产品信息清除技术要求强制性国家标准明年 1 月 1 日起实施",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "13:07",
+      "publishedAt": "2026-12-30T13:07:54.000Z",
+      "url": "https://www.ithome.com/1/050/024.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/56b7d6ec-b8cc-402e-9405-19ed97698506.jpg",
+      "summary": "IT之家 12 月 30 日消息，据市场监管总局消息，2027 年 1 月 1 日起， 《数据安全技术电子产品信息清除技术要求》（GB 46864—2025）强制性国家标准将正式实施 。这项标准的实施，对于我国规范二手电子产品流通、推进消费品以旧换新、保护消费者个人信息权益具有重要意义。 图源：Pexels 一是提供让消费者放心的信息清除方法。 该标准规定…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-7f73b1c0da40",
+      "title": "荣耀畅玩 90 Pro 手机上架：第四代骁龙 4、电池 8300mAh，2599 元起",
+      "source": "IT之家",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "12:58",
+      "publishedAt": "2026-12-30T12:58:36.000Z",
+      "url": "https://www.ithome.com/1/050/022.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/4af85bbb-9717-4c42-bdd2-2eb88f253792.jpg",
+      "summary": "IT之家 12 月 30 日消息，荣耀畅玩 90 Pro 手机现已上架荣耀商城，目前显示为“到货通知”，6GB+256GB 版本售价 2599 元，8GB+256GB 版本售价 2899 元。 这款手机搭载 第四代骁龙 4 ，长 168.3mm、宽 78.54mm、厚 8.30mm、重 216.5g，有旭日橙、雪原白、幻夜黑三种颜色可选；支持 IP68/6…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-19abc3438493",
+      "title": "Galaxy S27 launch date leak points to February Unpacked event with four flagship phones",
+      "source": "Android Authority",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "11:59",
+      "publishedAt": "2026-12-30T11:59:28.000Z",
+      "url": "https://www.androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-series-showing-backs-1.jpg",
+      "summary": "Roses are red, February is near, four Galaxies could appear.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-63de15f9e6c4",
       "title": "CINNO Research：2026 年中国折叠屏手机销量预计达 1,044 万台，2027 年有望同比增长 15%",
@@ -62,46 +422,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-2f7c92fe9eb6",
-      "title": "曝某厂影像阔直板“大大杯”工程机屏幕有望支持双层 OLED 技术，预计归属华为 Pura 100 系列",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "10:39",
-      "publishedAt": "2026-12-30T10:39:52.000Z",
-      "url": "https://www.ithome.com/1/049/984.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/32083807-6411-4357-9ed7-fa5703b1df8f.png",
-      "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了某厂影像阔直板手机的配置信息。从爆料内容来看，系列机型将至少提供“两杯”， 包括“大杯”和“大大杯” （分别对应 Pro 和 Pro Max）。 某厂的影像阔直板，大杯工程机是 6.39\" TM OLED， 电路设计升级为 1-120Hz LTPO ；大大杯工程机是 6.39\" 120H…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-3b2425e1fc0b",
-      "title": "摩托罗拉 RAZR 27 折叠手机曝光：3 种配色、高通第五代骁龙 8 芯片",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "10:10",
-      "publishedAt": "2026-12-30T10:10:13.000Z",
-      "url": "https://www.ithome.com/1/049/977.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/98199276-c10e-482f-8c6d-5ba806d2ba0d.png?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 30 日消息，德国科技媒体 WinFuture 今天（12 月 30 日）发布博文，分享了一组渲染图，展示了摩托罗拉 moto RAZR 27， 这款小折叠手机有望在 1 月 6 日 CES 2027 活动期间发布。 外观方面，从曝光后的渲染图来看，RAZR 27 延续上下翻折的形态，展开后尺寸与普通直板智能手机相近，内屏仍是长宽比较修…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-b8afe19d6d18",
       "title": "Galaxy S28 Ultra may bring Samsung’s 200MP sensors to its zoom camera",
       "source": "Gizmochina",
@@ -142,26 +462,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-ca0523c25573",
-      "title": "消息称三星 Galaxy S28 Ultra 手机将搭载 2 亿像素长焦摄像头，电池继续增大",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "09:26",
-      "publishedAt": "2026-12-30T09:26:20.000Z",
-      "url": "https://www.ithome.com/1/049/915.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2025/8/e8186f98-aafa-4406-90fe-bfdf341c8868.png?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 30 日消息，据荷兰科技媒体 GalaxyClub 于当地时间 12 月 30 日报道，三星可能正在为旗下“Ultra”旗舰筹备一次重磅长焦影像升级，但这一变化要等到 Galaxy S28 Ultra 才会登场。 报道指出，关于即将到来的 Galaxy S27 Ultra，目前主要规格细节基本已经明朗。在影像方面，该机将带来一些显著调整…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-24054050c5a1",
       "title": "iQOO 16R teaser released, with iQOO highlighting photography and performance",
       "source": "Gizmochina",
@@ -195,26 +495,6 @@ window.phoneRadarAuto = {
       "url": "https://www.androidauthority.com/google-pixel-11-scrolling-touch-sensitivity-issues-3750815/",
       "image": "",
       "summary": "The issue affects both vertical and horizontal swipes.",
-      "tags": [
-        "Pixel",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-1672f692eb97",
-      "title": "Google is killing Camera Coach on the Pixel 10 and Pixel 11",
-      "source": "Android Police",
-      "brand": "Pixel",
-      "model": "Pixel 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "01:55",
-      "publishedAt": "2026-12-30T01:55:08.000Z",
-      "url": "https://www.androidpolice.com/camera-coach-missing-on-the-pixel-10-and-pixel-11/",
-      "image": "",
-      "summary": "Google is shutting it down",
       "tags": [
         "Pixel",
         "爆料",
@@ -282,48 +562,48 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-dd4d19bd8dba",
-      "title": "闲鱼挂了个手机卖出去，买家签收后说不要了，现在让我给他发地址寄过来给我。他直接退款退货，不就是能寄回来给我了吗？为什么要单独让我给他发地址？",
+      "id": "newsnow-72d21a6d5713",
+      "title": "这几天给丈母娘换手机，她一直在用iPhone11 promax，我看了下，电池状态都是维修状态了，还有那屏幕卡卡的简直是没法用，本来是把媳妇儿的旧iPhone 16 promax给她用，结果一看电池状态也一般，而且又大又重，放弃了，其实我一直想给她换成安卓，可奈何媳妇儿不同意，因为她觉得安卓不好，说到这里，不得不承认，人的成见确实是一座大山，像我媳妇儿之前就用过一台安卓机，三星的S4，当时我自作主张给刷了CM的系统，我记得这个cm当时有两个大问题，一是手机发热严重，二是拍照非常一般，体验确实不好，后来她就换了iPhone，从此以后，在她心中，就一直觉得安卓不好用，转机出现在我今年给了她一台小米17promax做备用机，她才发现安卓现在如此好用，甚至还放出狂言，以后可以不用苹果了，原因是现在的苹果机器确实太贵，但最后还是架不住iPhone Duo真香。",
       "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-30",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75861646",
+      "url": "https://www.coolapk.com/feed/75879717",
       "image": "",
-      "summary": "闲鱼挂了个手机卖出去，买家签收后说不要了，现在让我给他发地址寄过来给我。他直接退款退货，不就是能寄回来给我了吗？为什么要单独让我给他发地址？",
+      "summary": "这几天给丈母娘换手机，她一直在用iPhone11 promax，我看了下，电池状态都是维修状态了，还有那屏幕卡卡的简直是没法用，本来是把媳妇儿的旧iPhone 16 promax给她用，结果一看电池状态也一般，而且又大又重，放弃了，其实我一直想给她换成安卓，可奈何媳妇儿不同意，因为她觉得安卓不好，说到这里，不得不承认，人的成见确实是一座大山，像我媳妇儿之前…",
       "tags": [
-        "行业",
+        "Samsung",
         "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "newsnow-32c3a1f8e262",
-      "title": "2026年就要过去了，我宣布，小米18是我这一年用的众多手机中最流畅的，最好用的手机，没有之一[呲牙]。",
+      "id": "newsnow-32a2f66cd27d",
+      "title": "不得不说了，这手机就是卡[捂脸]比Mate80ProMax差远了，我没想到麒麟9030Pro和麒麟9030s差距这么大，还有12G和16G差别太大了，一直犹豫要不要换，现在还能卖5700，想换Mate90Pro或者Magic9ProMax，换Mate90Pro要加2k，换Magic9ProMax需要加800#华为鸿蒙# #荣耀Magic9ProMax# #华为Mate90Pro#",
       "source": "酷安热榜",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-30",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75851347",
+      "url": "https://www.coolapk.com/feed/75879529",
       "image": "",
-      "summary": "2026年就要过去了，我宣布，小米18是我这一年用的众多手机中最流畅的，最好用的手机，没有之一[呲牙]。",
+      "summary": "不得不说了，这手机就是卡[捂脸]比Mate80ProMax差远了，我没想到麒麟9030Pro和麒麟9030s差距这么大，还有12G和16G差别太大了，一直犹豫要不要换，现在还能卖5700，想换Mate90Pro或者Magic9ProMax，换Mate90Pro要加2k，换Magic9ProMax需要加800#华为鸿蒙# #荣耀Magic9ProMax# #…",
       "tags": [
-        "Xiaomi",
+        "HONOR",
         "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "newsnow-2cef49c0957f",
-      "title": "微信iOS版灰度测试「聊天记录云备份」功能",
+      "id": "newsnow-679a3254ebc0",
+      "title": "年年考年年错，给女生推荐手机，只能推荐苹果",
       "source": "酷安热榜",
       "brand": "iPhone",
       "model": "iPhone 相关机型",
@@ -332,31 +612,11 @@ window.phoneRadarAuto = {
       "date": "2026-12-30",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75870464",
+      "url": "https://www.coolapk.com/feed/75872267",
       "image": "",
-      "summary": "微信iOS版灰度测试「聊天记录云备份」功能",
+      "summary": "年年考年年错，给女生推荐手机，只能推荐苹果",
       "tags": [
         "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-e897f5a84185",
-      "title": "为什么有的人手机一看就很有活力",
-      "source": "微博热搜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "待验证",
-      "date": "2026-12-30",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E7%9A%84%E4%BA%BA%E6%89%8B%E6%9C%BA%E4%B8%80%E7%9C%8B%E5%B0%B1%E5%BE%88%E6%9C%89%E6%B4%BB%E5%8A%9B&t=31&band_rank=29&Refer=top",
-      "image": "",
-      "summary": "为什么有的人手机一看就很有活力",
-      "tags": [
-        "行业",
         "爆料",
         "NewsNow"
       ]
