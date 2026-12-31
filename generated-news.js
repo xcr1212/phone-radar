@@ -1,20 +1,320 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-31T01:01:17.069Z",
+  "updatedAt": "2026-12-31T09:23:46.283Z",
   "news": [
     {
-      "id": "coolapk-user-7261061c9705",
-      "title": "JSCHEN小小狐：『华为 Mate90 系列新年礼遇：至高减 1000 元』 Mate90（麒麟 9030） 12GB + 256G…",
+      "id": "auto-c168d1e28bea",
+      "title": "Honor X10 Note takes on Huawei Pura X View in these 4 features",
+      "source": "Huawei Central",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "08:55",
+      "publishedAt": "2026-12-31T08:55:27.000Z",
+      "url": "https://www.huaweicentral.com/honor-x10-note-takes-on-huawei-pura-x-view-in-these-4-features/",
+      "image": "",
+      "summary": "Honor X10 Note is now official in the market and is garnering attention for its large canvas and 4 features that put it ahead of the Huawei Pura X View in some aspects. While both…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-85abb64372c1",
+      "title": "品牌 Logo 暗藏玄机：苹果 iPhone 窃密软件 P7 新变种曝光，可窃取密码与微信消息",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "08:36",
+      "publishedAt": "2026-12-31T08:36:27.000Z",
+      "url": "https://www.ithome.com/1/050/404.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/7071fc3d-9e03-4668-81ab-ac4e9db2d511.jpg",
+      "summary": "IT之家 12 月 31 日消息，网络安全机构 iVerify 于当地时间 12 月 29 日发布报告，披露了一种名为 P7 的 iPhone 窃密软件。 该软件利用图像隐写技术，将命令与控制（C2）服务器地址藏在耐克、Facebook、Telegram 等品牌 Logo 的图片像素中，以逃避安全检测。 iVerify 根据 12 月下旬监测到的网络流量估…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-d37f5557be04",
+      "title": "投票：微信被曝灰测聊天记录云备份，如果付费你愿意吗？",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "08:27",
+      "publishedAt": "2026-12-31T08:27:40.000Z",
+      "url": "https://www.ithome.com/1/050/403.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/562edb32-e766-4125-b0bd-2b61371c25ae.jpg",
+      "summary": "IT之家 12 月 31 日消息，日前有多名网友 / 博主爆料称，等了 N 年的微信聊天记录云端备份终于来了， 微信 iOS 版现已开始灰度测试全新的聊天记录云端备份功能 。 腾讯 2026 年第三季度财报显示，微信及 WeChat 合并月活跃账户数已达 14.49 亿。随着微信用户量越来越庞大，如果云备份功能付费，你愿意花钱使用吗？ document.w…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-51f856170a29",
+      "title": "Honor’s first wide foldable could use an iPhone Duo-like under-display camera",
+      "source": "Huawei Central",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "07:44",
+      "publishedAt": "2026-12-31T07:44:44.000Z",
+      "url": "https://www.huaweicentral.com/honors-wide-foldable-under-display-camera/",
+      "image": "https://www.huaweicentral.com/wp-content/uploads/2026/12/Honors-wide-foldable-leak.webp",
+      "summary": "Honor’s first wide foldable is in the works, and it could be the first Android folding phone to feature an under-display camera. A new leak suggests the company could integrate an…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-1728ec9e8dc4",
+      "title": "JSCHEN小小狐：长光辰芯推出52MP M43传感器GCINE2252",
       "source": "JSCHEN小小狐",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-31",
+      "time": "07:22",
+      "publishedAt": "2026-12-31T07:22:45.000Z",
+      "url": "https://www.coolapk.com/feed/75889638",
+      "image": "http://image.coolapk.com/feed/2026/1231/15/4702274_dc29a478_1763_7386_544@1280x720.jpg",
+      "summary": "长光辰芯推出 52MP M43 传感器 GCINE2252 2026 年 12 月 31 日，长光辰芯（Gpixel，股票代码 03277.HK）正式推出首款面向专业影像应用的低功耗高动态 5200 万像素 M43 画幅 2.15μm 背照式 CMOS 图像传感器 —— GCINE2252。 ◇ 8368 (H) × 6276 (V) 分辨率 ◇ 支持全局…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-ff3be2e5d290",
+      "title": "iQOO 16R 手机现身跑分平台：185Hz 中屏、2 亿主摄，预计 1 月登场",
+      "source": "IT之家",
+      "brand": "vivo",
+      "model": "vivo 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "07:20",
+      "publishedAt": "2026-12-31T07:20:08.000Z",
+      "url": "https://www.ithome.com/1/050/381.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/b60fc08b-95b5-446b-bd5a-25b4c2a36dc2.jpg",
+      "summary": "IT之家 12 月 31 日消息，一款型号为 vivo V2629A 的新机于 12 月 30 日现身 Geekbench 跑分平台，预计为即将发布的 iQOO 16 R 手机。 平台显示，该机在 Geekbench 7.1.0 for Android AArch64 版本中取得了单核 3037 分、多核 10195 分的成绩。CPU 由 1 Core @…",
+      "tags": [
+        "vivo",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-332d1a9081a3",
+      "title": "竹本青：曝2027年国产手机将用QLC内存：寿命短速度慢",
+      "source": "竹本青",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-31",
+      "time": "07:17",
+      "publishedAt": "2026-12-31T07:17:26.000Z",
+      "url": "https://www.coolapk.com/feed/75889544",
+      "image": "http://image.coolapk.com/feed/2026/1231/15/4248714_30cd518a_1455_5894_387@1270x735.jpg",
+      "summary": "【曝2027年国产手机将搭载QLC闪存：寿命短+速度慢，“对标苹果”】 12月31日，博主数码闲聊站爆料称，2027年国产手机将“对标苹果”，搭载QLC闪存方案。 QLC即Quad-Level Cell（四层单元闪存），单个存储单元可写入4位数据，相比当前主流的TLC（三层单元闪存），同等容量下颗粒成本更低，也更易推出大容量版本。但短板同样突出：擦写循环次…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-5a5671a031a6",
+      "title": "“对标苹果”：消息称 2027 年国产手机也要上 QLC 闪存",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "06:59",
+      "publishedAt": "2026-12-31T06:59:05.000Z",
+      "url": "https://www.ithome.com/1/050/354.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/75e09d05-695e-4a09-926c-c6615386d2d3.jpg",
+      "summary": "IT之家 12 月 31 日消息，博主 @数码闲聊站 今日爆料称，对标苹果，2027 年国产机也要上 QLC 内存了（IT之家注：此处的内存并非 RAM，而是指 ROM / 闪存 / 存储）。 QLC 与 TLC 的核心区别在于每单元存储位数：TLC 每单元存 3 bit，QLC 存 4 bit。在相同芯片面积下，QLC 的理论存储密度高约 33%，单 G…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-92a2a9a73637",
+      "title": "改用主动式静电技术：三星部分 2027 款 Galaxy Z 折叠屏智能手机或支持触控笔",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "06:45",
+      "publishedAt": "2026-12-31T06:45:32.000Z",
+      "url": "https://www.ithome.com/1/050/302.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ff9c3542-1fab-46de-a5c9-85a176528356.jpg",
+      "summary": "IT之家 12 月 31 日消息，韩媒 ZDNET Korea 当地时间今日报道称，三星电子 MX（移动体验）业务考虑在 2027 年推出的 Galaxy Z Fold9 / Fold9 Ultra / TriFold2 三款折叠屏智能手机上带回 S Pen 支持 ，增强设备生产力。而由于尺寸上的限制，Flip9 可能不会支持触控笔。 三星 MX 此前在…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-bfb258465e4a",
+      "title": "HMD G55 Pro shows up with iPhone-Air like design, 7,000mAh battery",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "06:40",
+      "publishedAt": "2026-12-31T06:40:18.000Z",
+      "url": "https://www.gizmochina.com/2026/12/31/hmd-g55-pro-shows-up-with-iphone-air-like-design-7000mah-battery/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/HMD-G55-Pro-Design-300x200.jpg?x77172",
+      "summary": "HMD has been working on a range of budget smartphones, like the Solo 2 that made rounds in the rumor mill earlier this month. Now, a new HMD phone, called the HMD G55 Pro, has sur…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-0c3a5bb4b1ff",
+      "title": "三星承认 Galaxy S26 Ultra 手机存在电池统计 Bug，修复已在路上",
+      "source": "IT之家",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "06:36",
+      "publishedAt": "2026-12-31T06:36:20.000Z",
+      "url": "https://www.ithome.com/1/050/291.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/90c98000-a2d3-4723-815b-2dd9d8af5e12.png",
+      "summary": "IT之家 12 月 31 日消息，科技媒体 sammyguru 昨日（12 月 30 日）发布博文，报道称三星承认 Galaxy S26 Ultra 旗舰手机的电池追踪器（Battery Tracker）存在 Bug，目前已找到问题根源，将发布应用更新修复。 IT之家注：电池追踪器隶属于 Good Guardians 套件，主要用于显示手机各应用的耗电情况…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-afdd2e6bf119",
+      "title": "明日起，京广高铁、京广铁路新增火车票预约购票服务",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "06:35",
+      "publishedAt": "2026-12-31T06:35:52.000Z",
+      "url": "https://www.ithome.com/1/050/289.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/1dba3c8f-1668-4c4e-b90b-cc6ea1ba60d0.png",
+      "summary": "IT之家 12 月 31 日消息，据中国铁路官方， 2027 年 1 月 1 日起，铁路部门将在京广高铁、京广铁路的 300 多趟列车新增火车票预约购票服务 ，继续提供火车票预售、退票、改签服务，旅客可通过铁路 12306 手机客户端“预约购票”专区，在列车开车前第 30 天至第 17 天填报预约需求，铁路 12306 系统将于开车前第 20 天至第 16…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-6069cd59ec5c",
+      "title": "华为 nova 17 超能版上架官网：三款配色亮相，今日开启预订",
+      "source": "IT之家",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "06:12",
+      "publishedAt": "2026-12-31T06:12:16.000Z",
+      "url": "https://www.ithome.com/1/050/240.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/98eb5651-6563-4ebd-ad39-113a8521004b.jpg",
+      "summary": "IT之家 12 月 31 日消息，华为 nova 17 超能版今日开启预订，目前这款新机已经在官网上架，并公布 SKU。 配色： 丝绒红、幻夜黑、零度白 版本： 256GB、512GB 作为华为首款万级电池手机，nova 17 超能版手机将拥有“超能续航 + 超强防护”， 搭载 12100mAh 巨鲸超大电池 ，官方暂时没有披露新机的更多配置信息。据IT之…",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-d2cf1701ff6f",
+      "title": "2027 年，这可能是你最该为 iPhone 做的第一件事",
+      "source": "爱范儿",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "04:11",
+      "publishedAt": "2026-12-31T04:11:31.000Z",
+      "url": "https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798690103057-1.jpg",
+      "summary": "手机「养老」也有代价",
+      "tags": [
+        "iPhone",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-4fe61dde4f70",
+      "title": "竹本青：ColorOS17公布1月升级计划，将适配OPPO Find N2系列",
+      "source": "竹本青",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-31",
+      "time": "04:02",
+      "publishedAt": "2026-12-31T04:02:29.000Z",
+      "url": "https://www.coolapk.com/feed/75887099",
+      "image": "http://image.coolapk.com/feed/2026/1231/12/4248714_1d9ab393_9748_7852_490@1080x7366.jpg",
+      "summary": "【ColorOS 17 公布1月升级计划，将适配OPPO Find N2系列】 OPPO今天公布 2027 年 1 月 ColorOS 17 升级适配计划，Find N2 与 OPPO Find N2 Flip 两款折叠屏机型将于 1 月 26 日开始推送。官方同时说明，A 系列机型将视适配情况另行发布。 #今日热点# #ColorOS17# #OPPOF…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "coolapk-user-b1ca850196a4",
+      "title": "竹本青：华为nova17系列核心参数曝光：麒麟9010S／9015S",
+      "source": "竹本青",
       "brand": "Huawei",
       "model": "Huawei 相关机型",
       "type": "爆料",
       "trust": "高可信爆料",
       "date": "2026-12-31",
-      "time": "00:34",
-      "publishedAt": "2026-12-31T00:34:09.000Z",
-      "url": "https://www.coolapk.com/feed/75884467",
-      "image": "http://image.coolapk.com/feed/2026/1231/08/4702274_5cf96fa7_7247_8542_10@1771x2657.jpg",
-      "summary": "『华为 Mate90 系列新年礼遇：至高减 1000 元』 Mate90（麒麟 9030） 12GB + 256GB：5999 元 ↘ 5499 元 12GB + 512GB：6999 元 ↘ 6499 元 12GB + 1TB：8499 元 ↘ 7999 元 Mate90 Pro（麒麟 9035） 12GB + 256GB：6999 元 ↘ 6499 元…",
+      "time": "01:55",
+      "publishedAt": "2026-12-31T01:55:43.000Z",
+      "url": "https://www.coolapk.com/feed/75885325",
+      "image": "http://image.coolapk.com/feed/2026/1231/09/4248714_26fe2253_2142_5306_6@1440x642.jpg",
+      "summary": "【华为nova17系列 核心参数曝光：麒麟9010S／9015S芯片，2亿大底主摄】 ● nova17 标准版： 6.68\"1.5K LTPS直屏 麒麟9010S处理器 7200mAh+100W有线 侧边指纹｜塑料中框 顶配12GB+512GB 影像：前置50Mp+主摄200Mp大底+潜望50Mp 3.3X+红枫多光谱 ● nova17 View： 6.3…",
       "tags": [
         "Huawei",
         "爆料",
@@ -22,23 +322,43 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-4468beeeb386",
-      "title": "背面类 iPhone Air 设计：HMD G55 Pro 手机曝光，7000mAh 打破自家纪录",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
+      "id": "coolapk-user-d07b11fadbdf",
+      "title": "JSCHEN小小狐：『华为 nova 17、nova 17 View 曝光参数汇总』 华为 nova 17： ◇ 6.68\" 1.5K…",
+      "source": "JSCHEN小小狐",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
       "type": "爆料",
-      "trust": "媒体汇总",
+      "trust": "高可信爆料",
       "date": "2026-12-31",
-      "time": "00:06",
-      "publishedAt": "2026-12-31T00:06:25.000Z",
-      "url": "https://www.ithome.com/1/050/080.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/87dc80b1-e623-47ff-b117-7b5f0b6a45c0.jpg",
-      "summary": "IT之家 12 月 31 日消息，科技媒体 Notebookcheck 昨日（12 月 30 日）发布博文， 报道称 HMD Global 计划推出 G55 系列手机，包含标准版和 Pro 版本。 其中 HMD G55 标准版内部开发代号为 Solo 2， IT之家曾于 12 月 18 日分享了该手机工程机外观谍照 。 该机型号为 TA-1771，机身正面…",
+      "time": "01:18",
+      "publishedAt": "2026-12-31T01:18:14.000Z",
+      "url": "https://www.coolapk.com/feed/75884902",
+      "image": "http://image.coolapk.com/feed/2026/1231/09/4702274_9019a9b7_9893_8055_716@1440x1005.jpg",
+      "summary": "『华为 nova 17、nova 17 View 曝光参数汇总』 华为 nova 17： ◇ 6.68\" 1.5K 120Hz LTPS 直屏 ◇ 麒麟 9010S 处理器 ◇ 7200mAh + 100W ◇ 侧边指纹 + 塑料边框 主摄｜200MP 1/1.56\" GCB0H5 长焦｜50MP 1/2.5\" 3.3X 潜望 前摄｜50MP 1/2.5\"…",
       "tags": [
-        "iPhone",
+        "Huawei",
         "爆料",
-        "自动抓取"
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "weibo-d2533e69f2c7",
+      "title": "数码闲聊站：nova17标准版是6.68\"1.5K LTPS直屏，麒麟9010S，前置50…",
+      "source": "数码闲聊站",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-31",
+      "time": "01:13",
+      "publishedAt": "2026-12-31T01:13:47.000Z",
+      "url": "https://weibo.com/6048569942/Rysbel4Rl",
+      "image": "",
+      "summary": "nova17标准版是6.68\"1.5K LTPS直屏，麒麟9010S，前置50Mp，后置200Mp大底主摄+50Mp 3.3X潜望长焦，红枫多光谱镜头，7200mAh+100W快充，侧边指纹，塑料中框 nova17阔直板是6.39\"16:9.5 LTPS直屏，麒麟9015S，前置50Mp，后置200Mp大底主摄+超广角+50Mp 3.7X潜望长焦，红枫多光…",
+      "tags": [
+        "行业",
+        "爆料",
+        "微博"
       ]
     },
     {
@@ -162,23 +482,63 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-f326b79ee1f5",
-      "title": "正版 Win11 激活失败，微软客服竟用破解脚本救场",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
+      "id": "newsnow-1789b692fb81",
+      "title": "华为Mate90系列官方降价了",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-31",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75882999",
+      "image": "",
+      "summary": "华为Mate90系列官方降价了",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-37c6590cc71a",
+      "title": "华为把手机电池做到了12100mAh",
+      "source": "今日头条热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "23:05",
-      "publishedAt": "2026-12-30T23:05:09.000Z",
-      "url": "https://www.ithome.com/1/050/068.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/dc730756-a1f8-4266-9a89-ff7a735104f9.jpg",
-      "summary": "IT之家 12 月 31 日消息，科技媒体 Windows Latest 今天（12 月 31 日）发布博文，报道称一名 Windows 11 专业版用户称， 微软客服人员在远程协助中，使用了来自 GitHub 的 Windows 激活脚本，用于激活其正版系统。 根据该用户反馈，他在更新 BIOS 后，无法重新激活正版 Windows 11 系统，于是联系…",
+      "date": "2026-12-31",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.toutiao.com/trending/7725272384244417051/",
+      "image": "",
+      "summary": "华为把手机电池做到了12100mAh",
       "tags": [
-        "iPhone",
+        "Huawei",
         "爆料",
-        "自动抓取"
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-7860fe88f02b",
+      "title": "欠银行十几万没还用9999手机号抵债",
+      "source": "百度热搜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.baidu.com/s?wd=%E6%AC%A0%E9%93%B6%E8%A1%8C%E5%8D%81%E5%87%A0%E4%B8%87%E6%B2%A1%E8%BF%98%E7%94%A89999%E6%89%8B%E6%9C%BA%E5%8F%B7%E6%8A%B5%E5%80%BA",
+      "image": "",
+      "summary": "欠银行十几万没还用9999手机号抵债",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
       ]
     },
     {
@@ -262,26 +622,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-d56c3ce445aa",
-      "title": "竹本青：【荣耀畅玩 90 Pro官网上架：骁龙4 Gen4处理器，720P LCD大屏，2599元起】 6GB+256GB…",
-      "source": "竹本青",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-30",
-      "time": "16:31",
-      "publishedAt": "2026-12-30T16:31:47.000Z",
-      "url": "https://www.coolapk.com/feed/75882666",
-      "image": "http://image.coolapk.com/feed/2026/1231/00/4248714_ff25048a_8304_8913_785@750x1325.jpg",
-      "summary": "【荣耀畅玩 90 Pro官网上架：骁龙4 Gen4处理器，720P LCD大屏，2599元起】 6GB+256GB —— 2599元 8GB+256GB —— 2899元 核心： ● 骁龙4 Gen4处理器 ● 6.87\"120Hz 720P LCD屏 ● 8300mAh电池+45W有线 ● 防护： SGS金标五星抗跌耐摔+抗挤压认证 太极缓震架构设计 I…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-c4a28e420207",
       "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
       "source": "9to5Google",
@@ -342,26 +682,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-c5984846d487",
-      "title": "华为 nova 17 标准版手机现身官网：四色高清外观图公开，1 月 5 日发布",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "14:24",
-      "publishedAt": "2026-12-30T14:24:30.000Z",
-      "url": "https://www.ithome.com/1/050/048.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/01dd75f8-69fc-4aab-a211-8200087bd605.jpg",
-      "summary": "IT之家 12 月 30 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。华为官方昨日也公布了 nova 17 标准版的外观。 IT之家注意到，目前 nova 17 标准版已现身华为官网，并公布了部分配置信息： 颜色 幻彩蓝 幻彩粉 幻夜黑 幻彩白 版本 12GB+256GB 12GB+512GB…",
-      "tags": [
-        "Huawei",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-e24ba02d95da",
       "title": "iQOO 16 vs iQOO 16s: What Do You Miss by Saving $200?",
       "source": "Gizmochina",
@@ -382,26 +702,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-259df38381c1",
-      "title": "苹果转向自研基带 + 安卓市场疲软，分析师预测高通 2026 年手机芯片业务双重承压",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "13:33",
-      "publishedAt": "2026-12-30T13:33:38.000Z",
-      "url": "https://www.ithome.com/1/050/030.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/e6a6f8cd-0f95-444a-a10d-daee9924a671.png?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 30 日消息，高通的手机芯片业务正面临来自苹果和安卓市场的双重压力。 SemiAnalysis 分析师斯拉万 · 昆多贾拉（Sravan Kundojjala）昨日在 X 平台发文称，预计高通 2026 年面向安卓智能手机的处理器收入将下降 24%，来自苹果业务（主要是基带）的收入也将下降 21%，他形容这一局面为“双重打击”。 苹果此…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-bafdacad2525",
       "title": "New leak shows Galaxy S27 could tap into your email to show bookings and events",
       "source": "Android Authority",
@@ -417,66 +717,6 @@ window.phoneRadarAuto = {
       "summary": "Upcoming reservations and bookings could appear through Now Nudge and Now Brief.",
       "tags": [
         "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-fd123a6cb8b4",
-      "title": "消息称三星向苹果提出移动 DRAM 涨价约 30%，对方已接受",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "13:10",
-      "publishedAt": "2026-12-30T13:10:28.000Z",
-      "url": "https://www.ithome.com/1/050/025.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2025/11/17ff6a08-00a9-4331-826c-880012aae481.jpg?x-bce-process=image/format,f_auto",
-      "summary": "IT之家 12 月 30 日消息，据《首尔经济日报》（서울경제）韩国时间 12 月 30 日报道，智能手机所搭载的存储芯片价格走势正出现明显分化。 预测显示，明年（2027 年）第一季度移动 DRAM 固定交易价将环比大涨最高 21%，而同期用于智能手机的 NAND 闪存产品 UFS 固定交易价却将下跌 8%。 分析指出，存储厂商将产能集中投向人工智能（A…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-b04d103ed33e",
-      "title": "卖二手机不怕数据遭“翻新”了！电子产品信息清除技术要求强制性国家标准明年 1 月 1 日起实施",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "13:07",
-      "publishedAt": "2026-12-30T13:07:54.000Z",
-      "url": "https://www.ithome.com/1/050/024.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/56b7d6ec-b8cc-402e-9405-19ed97698506.jpg",
-      "summary": "IT之家 12 月 30 日消息，据市场监管总局消息，2027 年 1 月 1 日起， 《数据安全技术电子产品信息清除技术要求》（GB 46864—2025）强制性国家标准将正式实施 。这项标准的实施，对于我国规范二手电子产品流通、推进消费品以旧换新、保护消费者个人信息权益具有重要意义。 图源：Pexels 一是提供让消费者放心的信息清除方法。 该标准规定…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-7f73b1c0da40",
-      "title": "荣耀畅玩 90 Pro 手机上架：第四代骁龙 4、电池 8300mAh，2599 元起",
-      "source": "IT之家",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "12:58",
-      "publishedAt": "2026-12-30T12:58:36.000Z",
-      "url": "https://www.ithome.com/1/050/022.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/4af85bbb-9717-4c42-bdd2-2eb88f253792.jpg",
-      "summary": "IT之家 12 月 30 日消息，荣耀畅玩 90 Pro 手机现已上架荣耀商城，目前显示为“到货通知”，6GB+256GB 版本售价 2599 元，8GB+256GB 版本售价 2899 元。 这款手机搭载 第四代骁龙 4 ，长 168.3mm、宽 78.54mm、厚 8.30mm、重 216.5g，有旭日橙、雪原白、幻夜黑三种颜色可选；支持 IP68/6…",
-      "tags": [
-        "HONOR",
         "爆料",
         "自动抓取"
       ]
@@ -535,6 +775,26 @@ window.phoneRadarAuto = {
       "url": "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/",
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Samsung-Galaxy-S26-Ultra-camera-closeup-scaled.jpg",
       "summary": "Samsung could finally offer a 200MP tele camera in 2028, several years after rival Android brands first embraced the tech.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-a610f05da406",
+      "title": "Samsung Galaxy S28 Ultra could welcome 200MP zoom camera upgrade",
+      "source": "Huawei Central",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-30",
+      "time": "10:19",
+      "publishedAt": "2026-12-30T10:19:26.000Z",
+      "url": "https://www.huaweicentral.com/samsung-galaxy-s28-ultra-could-welcome-200mp-zoom-camera-upgrade/",
+      "image": "",
+      "summary": "Looks like Samsung is finally planning a major zoom camera upgrade with the Galaxy S28 Ultra flagship. The company could launch the top-tier model in early 2028 with a 200MP telep…",
       "tags": [
         "Samsung",
         "爆料",

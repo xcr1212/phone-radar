@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2026-12-31T01:01:17.069Z",
+  "updatedAt": "2026-12-31T09:23:46.283Z",
   "issueDate": "2026-12-31",
   "issue": "VOL.261231",
   "title": "手机情报日报",
-  "intro": "今日筛出 18 条重点，其中 8 条是重点爆料，包含 5 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 11 条重点，其中 8 条是重点爆料，包含 7 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 18,
-    "iphone": 5,
+    "total": 11,
+    "iphone": 7,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -18,46 +18,73 @@ window.phoneRadarDaily = {
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
         {
-          "id": "auto-4468beeeb386",
-          "title": "背面类 iPhone Air 设计：HMD G55 Pro 手机曝光，7000mAh 打破自家纪录",
+          "id": "auto-5a5671a031a6",
+          "title": "“对标苹果”：消息称 2027 年国产手机也要上 QLC 闪存",
           "originalTitle": "",
           "source": "IT之家",
           "brand": "iPhone",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-31",
-          "time": "00:06",
-          "publishedAt": "2026-12-31T00:06:25.000Z",
-          "url": "https://www.ithome.com/1/050/080.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/87dc80b1-e623-47ff-b117-7b5f0b6a45c0.jpg",
+          "time": "06:59",
+          "publishedAt": "2026-12-31T06:59:05.000Z",
+          "url": "https://www.ithome.com/1/050/354.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/75e09d05-695e-4a09-926c-c6615386d2d3.jpg",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 31 日消息，科技媒体 Notebookcheck 昨日（12 月 30 日）发布博文， 报道称 HMD Global 计划推出 G55 系列手机，包含标准版和 Pro 版本。 其中 HMD G55 标准版内部开发代号为 Solo 2， IT之家曾于 12 月 18 日分享了该手机工程机外观谍照 。 该机型号为 TA-1771，机身正面…",
-          "detail": "IT之家 12 月 31 日消息，科技媒体 Notebookcheck 昨日（12 月 30 日）发布博文， 报道称 HMD Global 计划推出 G55 系列手机，包含标准版和 Pro 版本。 其中 HMD G55 标准版内部开发代号为 Solo 2， IT之家曾于 12 月 18 日分享了该手机工程机外观谍照 。 该机型号为 TA-1771，机身正面…",
+          "takeaway": "IT之家 12 月 31 日消息，博主 @数码闲聊站 今日爆料称，对标苹果，2027 年国产机也要上 QLC 内存了（IT之家注：此处的内存并非 RAM，而是指 ROM / 闪存 / 存储）。 QLC 与 TLC 的核心区别在于每单元存储位数：TLC 每单元存 3 bit，QLC 存 4 bit。在相同芯片面积下，QLC 的理论存储密度高约 33%，单 G…",
+          "detail": "IT之家 12 月 31 日消息，博主 @数码闲聊站 今日爆料称，对标苹果，2027 年国产机也要上 QLC 内存了（IT之家注：此处的内存并非 RAM，而是指 ROM / 闪存 / 存储）。 QLC 与 TLC 的核心区别在于每单元存储位数：TLC 每单元存 3 bit，QLC 存 4 bit。在相同芯片面积下，QLC 的理论存储密度高约 33%，单 G…",
           "keyPoints": [
-            "外观 / 配色 / 尺寸"
+            "芯片 / 性能",
+            "爆料来源"
           ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-259df38381c1",
-          "title": "苹果转向自研基带 + 安卓市场疲软，分析师预测高通 2026 年手机芯片业务双重承压",
+          "id": "coolapk-user-332d1a9081a3",
+          "title": "竹本青：曝2027年国产手机将用QLC内存：寿命短速度慢",
           "originalTitle": "",
-          "source": "IT之家",
+          "source": "竹本青",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-12-31",
+          "time": "07:17",
+          "publishedAt": "2026-12-31T07:17:26.000Z",
+          "url": "https://www.coolapk.com/feed/75889544",
+          "image": "http://image.coolapk.com/feed/2026/1231/15/4248714_30cd518a_1455_5894_387@1270x735.jpg",
+          "verdict": "先看",
+          "takeaway": "【曝2027年国产手机将搭载QLC闪存：寿命短+速度慢，“对标苹果”】 12月31日，博主数码闲聊站爆料称，2027年国产手机将“对标苹果”，搭载QLC闪存方案。 QLC即Quad-Level Cell（四层单元闪存），单个存储单元可写入4位数据，相比当前主流的TLC（三层单元闪存），同等容量下颗粒成本更低，也更易推出大容量版本。但短板同样突出：擦写循环次…",
+          "detail": "【曝2027年国产手机将搭载QLC闪存：寿命短+速度慢，“对标苹果”】 12月31日，博主数码闲聊站爆料称，2027年国产手机将“对标苹果”，搭载QLC闪存方案。 QLC即Quad-Level Cell（四层单元闪存），单个存储单元可写入4位数据，相比当前主流的TLC（三层单元闪存），同等容量下颗粒成本更低，也更易推出大容量版本。但短板同样突出：擦写循环次…",
+          "keyPoints": [
+            "成本 / 价格",
+            "爆料来源"
+          ],
+          "confidence": "来自常见高关注爆料源，适合重点看，但仍需等第二来源或发布会确认。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-bfb258465e4a",
+          "title": "iPhone 外观设计线索曝光",
+          "originalTitle": "",
+          "source": "Gizmochina",
           "brand": "iPhone",
           "type": "爆料",
           "trust": "媒体汇总",
-          "date": "2026-12-30",
-          "time": "13:33",
-          "publishedAt": "2026-12-30T13:33:38.000Z",
-          "url": "https://www.ithome.com/1/050/030.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/e6a6f8cd-0f95-444a-a10d-daee9924a671.png?x-bce-process=image/format,f_auto",
+          "date": "2026-12-31",
+          "time": "06:40",
+          "publishedAt": "2026-12-31T06:40:18.000Z",
+          "url": "https://www.gizmochina.com/2026/12/31/hmd-g55-pro-shows-up-with-iphone-air-like-design-7000mah-battery/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/HMD-G55-Pro-Design-300x200.jpg?x77172",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 30 日消息，高通的手机芯片业务正面临来自苹果和安卓市场的双重压力。 SemiAnalysis 分析师斯拉万 · 昆多贾拉（Sravan Kundojjala）昨日在 X 平台发文称，预计高通 2026 年面向安卓智能手机的处理器收入将下降 24%，来自苹果业务（主要是基带）的收入也将下降 21%，他形容这一局面为“双重打击”。 苹果此…",
-          "detail": "IT之家 12 月 30 日消息，高通的手机芯片业务正面临来自苹果和安卓市场的双重压力。 SemiAnalysis 分析师斯拉万 · 昆多贾拉（Sravan Kundojjala）昨日在 X 平台发文称，预计高通 2026 年面向安卓智能手机的处理器收入将下降 24%，来自苹果业务（主要是基带）的收入也将下降 21%，他形容这一局面为“双重打击”。 苹果此…",
+          "takeaway": "iPhone 外观设计线索曝光。重点看外观、颜色、尺寸是否和上一代有明显变化。",
+          "detail": "iPhone 外观设计线索曝光。这类内容主要看外观设计、按键布局、相机模组和尺寸变化，后续最好等更多渲染图或保护壳线索互相验证。",
           "keyPoints": [
-            "芯片 / 性能"
+            "外观 / 配色 / 尺寸",
+            "电池 / 充电",
+            "爆料来源"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
@@ -88,47 +115,70 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-c5984846d487",
-          "title": "华为 nova 17 标准版手机现身官网：四色高清外观图公开，1 月 5 日发布",
+          "id": "auto-ff3be2e5d290",
+          "title": "iQOO 16R 手机现身跑分平台：185Hz 中屏、2 亿主摄，预计 1 月登场",
           "originalTitle": "",
           "source": "IT之家",
-          "brand": "Huawei",
+          "brand": "vivo",
           "type": "爆料",
           "trust": "媒体汇总",
-          "date": "2026-12-30",
-          "time": "14:24",
-          "publishedAt": "2026-12-30T14:24:30.000Z",
-          "url": "https://www.ithome.com/1/050/048.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/01dd75f8-69fc-4aab-a211-8200087bd605.jpg",
+          "date": "2026-12-31",
+          "time": "07:20",
+          "publishedAt": "2026-12-31T07:20:08.000Z",
+          "url": "https://www.ithome.com/1/050/381.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/b60fc08b-95b5-446b-bd5a-25b4c2a36dc2.jpg",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 30 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。华为官方昨日也公布了 nova 17 标准版的外观。 IT之家注意到，目前 nova 17 标准版已现身华为官网，并公布了部分配置信息： 颜色 幻彩蓝 幻彩粉 幻夜黑 幻彩白 版本 12GB+256GB 12GB+512GB…",
-          "detail": "IT之家 12 月 30 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。华为官方昨日也公布了 nova 17 标准版的外观。 IT之家注意到，目前 nova 17 标准版已现身华为官网，并公布了部分配置信息： 颜色 幻彩蓝 幻彩粉 幻夜黑 幻彩白 版本 12GB+256GB 12GB+512GB…",
+          "takeaway": "IT之家 12 月 31 日消息，一款型号为 vivo V2629A 的新机于 12 月 30 日现身 Geekbench 跑分平台，预计为即将发布的 iQOO 16 R 手机。 平台显示，该机在 Geekbench 7.1.0 for Android AArch64 版本中取得了单核 3037 分、多核 10195 分的成绩。CPU 由 1 Core @…",
+          "detail": "IT之家 12 月 31 日消息，一款型号为 vivo V2629A 的新机于 12 月 30 日现身 Geekbench 跑分平台，预计为即将发布的 iQOO 16 R 手机。 平台显示，该机在 Geekbench 7.1.0 for Android AArch64 版本中取得了单核 3037 分、多核 10195 分的成绩。CPU 由 1 Core @…",
           "keyPoints": [
-            "外观 / 配色 / 尺寸"
+            "芯片 / 性能"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
-          "id": "auto-7f73b1c0da40",
-          "title": "荣耀畅玩 90 Pro 手机上架：第四代骁龙 4、电池 8300mAh，2599 元起",
+          "id": "auto-92a2a9a73637",
+          "title": "改用主动式静电技术：三星部分 2027 款 Galaxy Z 折叠屏智能手机或支持触控笔",
           "originalTitle": "",
           "source": "IT之家",
-          "brand": "HONOR",
+          "brand": "Samsung",
           "type": "爆料",
           "trust": "媒体汇总",
-          "date": "2026-12-30",
-          "time": "12:58",
-          "publishedAt": "2026-12-30T12:58:36.000Z",
-          "url": "https://www.ithome.com/1/050/022.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/4af85bbb-9717-4c42-bdd2-2eb88f253792.jpg",
+          "date": "2026-12-31",
+          "time": "06:45",
+          "publishedAt": "2026-12-31T06:45:32.000Z",
+          "url": "https://www.ithome.com/1/050/302.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/ff9c3542-1fab-46de-a5c9-85a176528356.jpg",
           "verdict": "先看",
-          "takeaway": "IT之家 12 月 30 日消息，荣耀畅玩 90 Pro 手机现已上架荣耀商城，目前显示为“到货通知”，6GB+256GB 版本售价 2599 元，8GB+256GB 版本售价 2899 元。 这款手机搭载 第四代骁龙 4 ，长 168.3mm、宽 78.54mm、厚 8.30mm、重 216.5g，有旭日橙、雪原白、幻夜黑三种颜色可选；支持 IP68/6…",
-          "detail": "IT之家 12 月 30 日消息，荣耀畅玩 90 Pro 手机现已上架荣耀商城，目前显示为“到货通知”，6GB+256GB 版本售价 2599 元，8GB+256GB 版本售价 2899 元。 这款手机搭载 第四代骁龙 4 ，长 168.3mm、宽 78.54mm、厚 8.30mm、重 216.5g，有旭日橙、雪原白、幻夜黑三种颜色可选；支持 IP68/6…",
+          "takeaway": "IT之家 12 月 31 日消息，韩媒 ZDNET Korea 当地时间今日报道称，三星电子 MX（移动体验）业务考虑在 2027 年推出的 Galaxy Z Fold9 / Fold9 Ultra / TriFold2 三款折叠屏智能手机上带回 S Pen 支持 ，增强设备生产力。而由于尺寸上的限制，Flip9 可能不会支持触控笔。 三星 MX 此前在…",
+          "detail": "IT之家 12 月 31 日消息，韩媒 ZDNET Korea 当地时间今日报道称，三星电子 MX（移动体验）业务考虑在 2027 年推出的 Galaxy Z Fold9 / Fold9 Ultra / TriFold2 三款折叠屏智能手机上带回 S Pen 支持 ，增强设备生产力。而由于尺寸上的限制，Flip9 可能不会支持触控笔。 三星 MX 此前在…",
           "keyPoints": [
-            "电池 / 充电",
-            "成本 / 价格"
+            "外观 / 配色 / 尺寸",
+            "屏幕形态"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "auto-0c3a5bb4b1ff",
+          "title": "三星承认 Galaxy S26 Ultra 手机存在电池统计 Bug，修复已在路上",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "Samsung",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-31",
+          "time": "06:36",
+          "publishedAt": "2026-12-31T06:36:20.000Z",
+          "url": "https://www.ithome.com/1/050/291.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/90c98000-a2d3-4723-815b-2dd9d8af5e12.png",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 31 日消息，科技媒体 sammyguru 昨日（12 月 30 日）发布博文，报道称三星承认 Galaxy S26 Ultra 旗舰手机的电池追踪器（Battery Tracker）存在 Bug，目前已找到问题根源，将发布应用更新修复。 IT之家注：电池追踪器隶属于 Good Guardians 套件，主要用于显示手机各应用的耗电情况…",
+          "detail": "IT之家 12 月 31 日消息，科技媒体 sammyguru 昨日（12 月 30 日）发布博文，报道称三星承认 Galaxy S26 Ultra 旗舰手机的电池追踪器（Battery Tracker）存在 Bug，目前已找到问题根源，将发布应用更新修复。 IT之家注：电池追踪器隶属于 Good Guardians 套件，主要用于显示手机各应用的耗电情况…",
+          "keyPoints": [
+            "电池 / 充电"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
@@ -157,54 +207,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "coolapk-user-d56c3ce445aa",
-          "title": "竹本青：【荣耀畅玩 90 Pro官网上架：骁龙4 Gen4处理器，720P LCD大屏，2599元起】 6GB+256GB…",
-          "originalTitle": "",
-          "source": "竹本青",
-          "brand": "HONOR",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-30",
-          "time": "16:31",
-          "publishedAt": "2026-12-30T16:31:47.000Z",
-          "url": "https://www.coolapk.com/feed/75882666",
-          "image": "http://image.coolapk.com/feed/2026/1231/00/4248714_ff25048a_8304_8913_785@750x1325.jpg",
-          "verdict": "先看",
-          "takeaway": "【荣耀畅玩 90 Pro官网上架：骁龙4 Gen4处理器，720P LCD大屏，2599元起】 6GB+256GB —— 2599元 8GB+256GB —— 2899元 核心： ● 骁龙4 Gen4处理器 ● 6.87\"120Hz 720P LCD屏 ● 8300mAh电池+45W有线 ● 防护： SGS金标五星抗跌耐摔+抗挤压认证 太极缓震架构设计 I…",
-          "detail": "【荣耀畅玩 90 Pro官网上架：骁龙4 Gen4处理器，720P LCD大屏，2599元起】 6GB+256GB —— 2599元 8GB+256GB —— 2899元 核心： ● 骁龙4 Gen4处理器 ● 6.87\"120Hz 720P LCD屏 ● 8300mAh电池+45W有线 ● 防护： SGS金标五星抗跌耐摔+抗挤压认证 太极缓震架构设计 I…",
-          "keyPoints": [
-            "电池 / 充电",
-            "芯片 / 性能"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-2a233abd3ca9",
-          "title": "Galaxy S28 Ultra 影像能力相关消息",
-          "originalTitle": "",
-          "source": "9to5Google",
-          "brand": "Samsung",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-30",
-          "time": "16:35",
-          "publishedAt": "2026-12-30T16:35:00.000Z",
-          "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/",
-          "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/S26-Ultra-camera.jpg?quality=82&strip=all&w=1600",
-          "verdict": "先看",
-          "takeaway": "Samsung 影像能力相关宣传或案例，主要看是否透露拍摄能力变化。",
-          "detail": "Galaxy S28 Ultra 影像能力相关消息。重点看影像功能是否和新机硬件有关，如果只是拍摄案例或营销内容，参考价值会低一些。",
-          "keyPoints": [
-            "影像硬件",
-            "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         }
       ]
     },
@@ -213,6 +215,52 @@ window.phoneRadarDaily = {
       "title": "iPhone 重点",
       "hint": "不是硬件爆料，但和 iPhone 体验或路线有关。",
       "items": [
+        {
+          "id": "auto-85abb64372c1",
+          "title": "品牌 Logo 暗藏玄机：苹果 iPhone 窃密软件 P7 新变种曝光，可窃取密码与微信消息",
+          "originalTitle": "",
+          "source": "IT之家",
+          "brand": "iPhone",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2026-12-31",
+          "time": "08:36",
+          "publishedAt": "2026-12-31T08:36:27.000Z",
+          "url": "https://www.ithome.com/1/050/404.htm",
+          "image": "https://img.ithome.com/newsuploadfiles/2026/12/7071fc3d-9e03-4668-81ab-ac4e9db2d511.jpg",
+          "verdict": "先看",
+          "takeaway": "IT之家 12 月 31 日消息，网络安全机构 iVerify 于当地时间 12 月 29 日发布报告，披露了一种名为 P7 的 iPhone 窃密软件。 该软件利用图像隐写技术，将命令与控制（C2）服务器地址藏在耐克、Facebook、Telegram 等品牌 Logo 的图片像素中，以逃避安全检测。 iVerify 根据 12 月下旬监测到的网络流量估…",
+          "detail": "IT之家 12 月 31 日消息，网络安全机构 iVerify 于当地时间 12 月 29 日发布报告，披露了一种名为 P7 的 iPhone 窃密软件。 该软件利用图像隐写技术，将命令与控制（C2）服务器地址藏在耐克、Facebook、Telegram 等品牌 Logo 的图片像素中，以逃避安全检测。 iVerify 根据 12 月下旬监测到的网络流量估…",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+        },
+        {
+          "id": "auto-d2cf1701ff6f",
+          "title": "2027 年，这可能是你最该为 iPhone 做的第一件事",
+          "originalTitle": "",
+          "source": "爱范儿",
+          "brand": "iPhone",
+          "type": "评测",
+          "trust": "媒体汇总",
+          "date": "2026-12-31",
+          "time": "04:11",
+          "publishedAt": "2026-12-31T04:11:31.000Z",
+          "url": "https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign",
+          "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798690103057-1.jpg",
+          "verdict": "先看",
+          "takeaway": "手机「养老」也有代价",
+          "detail": "手机「养老」也有代价",
+          "keyPoints": [
+            "评测"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
+          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
+        },
         {
           "id": "newsnow-9c7787baaf93",
           "title": "年年考年年错，给女生推荐手机，只能推荐苹果",
@@ -235,234 +283,6 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "newsnow-2ecf31d53452",
-          "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-          "originalTitle": "",
-          "source": "少数派热榜",
-          "brand": "iPhone",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-31",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://sspai.com/post/121233",
-          "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-          "detail": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        }
-      ]
-    },
-    {
-      "id": "launch",
-      "title": "新机与官方发布",
-      "hint": "能直接更新到参数库。",
-      "items": [
-        {
-          "id": "auto-9c91c3698b9c",
-          "title": "OPPO 影像能力相关消息",
-          "originalTitle": "",
-          "source": "Gizmochina",
-          "brand": "OPPO",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-30",
-          "time": "22:42",
-          "publishedAt": "2026-12-30T22:42:10.000Z",
-          "url": "https://www.gizmochina.com/2026/12/30/oppo-reno17-and-reno17c-india-launch-date-confirmed-with-50mp-telephoto-cameras/",
-          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/oppo-confirmed-reno-17-series-india-launch-date-300x169.webp?x77172",
-          "verdict": "可略过",
-          "takeaway": "OPPO 影像能力相关宣传或案例，主要看是否透露拍摄能力变化。",
-          "detail": "OPPO 影像能力相关消息。重点看影像功能是否和新机硬件有关，如果只是拍摄案例或营销内容，参考价值会低一些。",
-          "keyPoints": [
-            "影像硬件"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响拍照体验，买旗舰机时值得关注。",
-          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
-        }
-      ]
-    },
-    {
-      "id": "review",
-      "title": "评测与体验",
-      "hint": "买前再细看，平时扫一眼即可。",
-      "items": [
-        {
-          "id": "newsnow-5416e55fcb4b",
-          "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "originalTitle": "",
-          "source": "少数派热榜",
-          "brand": "vivo",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2026-12-31",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://sspai.com/post/120610",
-          "image": "",
-          "verdict": "可略过",
-          "takeaway": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "detail": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        }
-      ]
-    },
-    {
-      "id": "market",
-      "title": "行业趋势",
-      "hint": "看方向，不急着当购买依据。",
-      "items": [
-        {
-          "id": "newsnow-46e835950ec4",
-          "title": "【Droidmony：安卓手机运行HarmonyOS】",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-31",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75851854",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "【Droidmony：安卓手机运行HarmonyOS】",
-          "detail": "【Droidmony：安卓手机运行HarmonyOS】",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "newsnow-e25e3e2e33a4",
-          "title": "不得不说了，这手机就是卡[捂脸]比Mate80ProMax差远了，我没想到麒麟9030Pro和麒麟9030s差距这么大，还有12G和16G差别太大了，一直犹豫要不要换，现在还能卖5700，想换Mate90Pro或者Magic9ProMax，换Mate90Pro要加2k，换Magic9ProMax需要加800#华为鸿蒙# #荣耀Magic9ProMax# #华为Mate90Pro#",
-          "originalTitle": "",
-          "source": "酷安热榜",
-          "brand": "HONOR",
-          "type": "爆料",
-          "trust": "高关注爆料源",
-          "date": "2026-12-31",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75879529",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "不得不说了，这手机就是卡[捂脸]比Mate80ProMax差远了，我没想到麒麟9030Pro和麒麟9030s差距这么大，还有12G和16G差别太大了，一直犹豫要不要换，现在还能卖5700，想换Mate90Pro或者Magic9ProMax，换Mate90Pro要加2k，换Magic9ProMax需要加800#华为鸿蒙# #荣耀Magic9ProMax# #…",
-          "detail": "不得不说了，这手机就是卡[捂脸]比Mate80ProMax差远了，我没想到麒麟9030Pro和麒麟9030s差距这么大，还有12G和16G差别太大了，一直犹豫要不要换，现在还能卖5700，想换Mate90Pro或者Magic9ProMax，换Mate90Pro要加2k，换Magic9ProMax需要加800#华为鸿蒙# #荣耀Magic9ProMax# #…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-b04d103ed33e",
-          "title": "卖二手机不怕数据遭“翻新”了！电子产品信息清除技术要求强制性国家标准明年 1 月 1 日起实施",
-          "originalTitle": "",
-          "source": "IT之家",
-          "brand": "行业",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-30",
-          "time": "13:07",
-          "publishedAt": "2026-12-30T13:07:54.000Z",
-          "url": "https://www.ithome.com/1/050/024.htm",
-          "image": "https://img.ithome.com/newsuploadfiles/2026/12/56b7d6ec-b8cc-402e-9405-19ed97698506.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "IT之家 12 月 30 日消息，据市场监管总局消息，2027 年 1 月 1 日起， 《数据安全技术电子产品信息清除技术要求》（GB 46864—2025）强制性国家标准将正式实施 。这项标准的实施，对于我国规范二手电子产品流通、推进消费品以旧换新、保护消费者个人信息权益具有重要意义。 图源：Pexels 一是提供让消费者放心的信息清除方法。 该标准规定…",
-          "detail": "IT之家 12 月 30 日消息，据市场监管总局消息，2027 年 1 月 1 日起， 《数据安全技术电子产品信息清除技术要求》（GB 46864—2025）强制性国家标准将正式实施 。这项标准的实施，对于我国规范二手电子产品流通、推进消费品以旧换新、保护消费者个人信息权益具有重要意义。 图源：Pexels 一是提供让消费者放心的信息清除方法。 该标准规定…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "中文源可以直接点开快读；看完只保留和购机有关的点。"
-        },
-        {
-          "id": "coolapk-user-7261061c9705",
-          "title": "JSCHEN小小狐：『华为 Mate90 系列新年礼遇：至高减 1000 元』 Mate90（麒麟 9030） 12GB + 256G…",
-          "originalTitle": "",
-          "source": "JSCHEN小小狐",
-          "brand": "Huawei",
-          "type": "爆料",
-          "trust": "高可信爆料",
-          "date": "2026-12-31",
-          "time": "00:34",
-          "publishedAt": "2026-12-31T00:34:09.000Z",
-          "url": "https://www.coolapk.com/feed/75884467",
-          "image": "http://image.coolapk.com/feed/2026/1231/08/4702274_5cf96fa7_7247_8542_10@1771x2657.jpg",
-          "verdict": "扫一眼",
-          "takeaway": "『华为 Mate90 系列新年礼遇：至高减 1000 元』 Mate90（麒麟 9030） 12GB + 256GB：5999 元 ↘ 5499 元 12GB + 512GB：6999 元 ↘ 6499 元 12GB + 1TB：8499 元 ↘ 7999 元 Mate90 Pro（麒麟 9035） 12GB + 256GB：6999 元 ↘ 6499 元…",
-          "detail": "『华为 Mate90 系列新年礼遇：至高减 1000 元』 Mate90（麒麟 9030） 12GB + 256GB：5999 元 ↘ 5499 元 12GB + 512GB：6999 元 ↘ 6499 元 12GB + 1TB：8499 元 ↘ 7999 元 Mate90 Pro（麒麟 9035） 12GB + 256GB：6999 元 ↘ 6499 元…",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "可信度较高，但仍属于发布前线索。",
-          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
-        {
-          "id": "auto-db835479d4d5",
-          "title": "Samsung 折叠屏相关消息",
-          "originalTitle": "",
-          "source": "Gizmochina",
-          "brand": "Samsung",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-30",
-          "time": "20:38",
-          "publishedAt": "2026-12-30T20:38:31.000Z",
-          "url": "https://www.gizmochina.com/2026/12/30/galaxy-z-fold-9-ultra-trade-records-hint-at-less-protruding-camera-bump/",
-          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/galaxy-z-fold-9-ultra-reduced-camera-bump-2-300x169.png?x77172",
-          "verdict": "可略过",
-          "takeaway": "Samsung 影像能力相关宣传或案例，主要看是否透露拍摄能力变化。",
-          "detail": "Samsung 折叠屏相关消息。重点看折痕、铰链、厚度、屏幕可靠性和重量是否有实质改善。",
-          "keyPoints": [
-            "影像硬件"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响拍照体验，买旗舰机时值得关注。",
-          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
-        },
-        {
-          "id": "auto-e24ba02d95da",
-          "title": "vivo 相关消息",
-          "originalTitle": "",
-          "source": "Gizmochina",
-          "brand": "vivo",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-30",
-          "time": "14:06",
-          "publishedAt": "2026-12-30T14:06:29.000Z",
-          "url": "https://www.gizmochina.com/2026/12/30/iqoo-16-vs-iqoo-16s-differences/",
-          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-62-300x152.png?x77172",
-          "verdict": "可略过",
-          "takeaway": "vivo 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "vivo 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "电池 / 充电"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响日常体验，尤其是游戏、拍照和长时间使用。",
-          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     }
