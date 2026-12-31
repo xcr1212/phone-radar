@@ -1,9 +1,69 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-31T17:53:39.209Z",
+  "updatedAt": "2026-12-31T23:35:08.717Z",
   "news": [
     {
+      "id": "auto-00fef303caf2",
+      "title": "黑客加紧开发漏洞利用工具，研究人员警告全球 3.5 亿部 iPhone 恐面临安全威胁",
+      "source": "IT之家",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "23:10",
+      "publishedAt": "2026-12-31T23:10:46.000Z",
+      "url": "https://www.ithome.com/1/050/674.htm",
+      "image": "https://img.ithome.com/gallery/2021/09/p-1381/379544ff-c0fb-4f56-9c8e-b6936e1fc494.jpg?x-bce-process=image/resize,w_1200,h_768",
+      "summary": "IT之家 1 月 1 日消息，据路透社报道，当地时间 12 月 31 日，移动安全公司 iVerify 和浏览器安全公司 Report URI 的研究人员警告，黑客正加紧开发一套漏洞利用工具，全球数亿部 iPhone 的安全或将受到威胁。 两家公司向路透社提供的调查结果显示，一伙身份不明的黑客尝试 将近期发现的两个漏洞串联起来， 反复测试、改进恶意代码。…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-ea693e446f60",
+      "title": "What's on Your Apple Wish List for 2027?",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "18:57",
+      "publishedAt": "2026-12-31T18:57:10.000Z",
+      "url": "https://www.macrumors.com/guide/2027-apple-wishlist/",
+      "image": "https://images.macrumors.com/article-new/2026/12/What-Do-You-Want-to-See-From-Apple-in-2027-Feature.jpg",
+      "summary": "From what we've heard so far, 2027 is going to be an interesting year for Apple. The iPhone will celebrate its 20th anniversary, and as with the 10th anniversary, Apple will mark…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-158b53ee7e8c",
+      "title": "Samsung's Galaxy Z TriFold 2 could finally be practical to use one-handed",
+      "source": "Android Police",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "18:32",
+      "publishedAt": "2026-12-31T18:32:45.000Z",
+      "url": "https://www.androidpolice.com/samsung-galaxy-z-trifold-2-design/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/02/img_2686.jpg",
+      "summary": "And kinder to your arms when open.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
       "id": "auto-e034d80046e4",
-      "title": "Why You Should Update Your iPhone Before the New Year",
+      "title": "Why You Should Update Your iPhone Software Before the New Year",
       "source": "MacRumors",
       "brand": "iPhone",
       "model": "iPhone 相关机型",
@@ -42,21 +102,21 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-e418caa208db",
-      "title": "Samsung may keep Galaxy S27 prices flat, even with memory costs rising",
-      "source": "Android Police",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
+      "id": "auto-70894874d56c",
+      "title": "暴跌 30.7%：信通院报告 2026 年 11 月国内手机出货量遇冷，厂商集体按下“减速键”",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-31",
-      "time": "15:56",
-      "publishedAt": "2026-12-31T15:56:21.000Z",
-      "url": "https://www.androidpolice.com/samsung-galaxy-s27-price/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/02/galaxy-s26-ultra-screen-1.JPG",
-      "summary": "You might not see a second round of price hikes.",
+      "time": "16:00",
+      "publishedAt": "2026-12-31T16:00:48.000Z",
+      "url": "https://www.ithome.com/1/050/670.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2027/1/be6b821f-39de-4cfa-bb5d-82fcf1fb2440.png",
+      "summary": "IT之家 1 月 1 日消息，中国信通院发布 2026 年 11 月国内手机市场运行分析报告： 出货量 2090.3 万部，同比下降 30.7%，其中，5G 手机 1927.0 万部，同比下降 30.2% ，占同期手机出货量的 92.2%。 国内手机市场总体情况 2026 年 1-11 月，国内市场手机出货量 2.39 亿部，同比下降 15.2%，其中，5…",
       "tags": [
-        "Samsung",
+        "行业",
         "爆料",
         "自动抓取"
       ]
@@ -182,26 +242,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-b36320b4fd16",
-      "title": "竹本青：【小米澎程全系 新增价值28000元限时权益】 ● 珍珠白车漆 ● 砂陶米/摩卡棕双色内饰 ● 前排双零重力座椅…",
-      "source": "竹本青",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-31",
-      "time": "12:07",
-      "publishedAt": "2026-12-31T12:07:16.000Z",
-      "url": "https://www.coolapk.com/feed/75893559",
-      "image": "http://image.coolapk.com/feed/2026/1231/20/4248714_91179a23_8833_9806_602@2000x2667.jpg",
-      "summary": "【小米澎程全系 新增价值28000元限时权益】 ● 珍珠白车漆 ● 砂陶米/摩卡棕双色内饰 ● 前排双零重力座椅 12月31日，小米澎程发布新年限时购车权益，明日起-2月28日下定的用户，可享受车漆、内饰及座椅等权益。 小米澎程系列于今年9月7日上市。其中N70为中大型大五座SUV，售价20.99万元起；N90为大七座SUV，二排配备1.94米超长滑轨；N…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
       "id": "auto-36e410bb28f1",
       "title": "iPhone 20 Pro's Rumored MagSafe Redesign May Have Just Leaked",
       "source": "MacRumors",
@@ -275,26 +315,6 @@ window.phoneRadarAuto = {
       "url": "https://www.gizmochina.com/2026/12/31/motorola-razr-flex-27-vs-iphone-duo-teaser/",
       "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-64-300x120.png?x77172",
       "summary": "Motorola is turning up the heat ahead of CES 2027, taking a playful dig at Apple’s iPhone Duo with its latest Razr Flex 27 teaser. The company isn’t focusing on bigger displays or…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-37d1439dd3c3",
-      "title": "苹果玩起“魔术”：iPhone 20 Pro 视觉零边框探秘，透镜效应藏起黑边",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-31",
-      "time": "09:45",
-      "publishedAt": "2026-12-31T09:45:25.000Z",
-      "url": "https://www.ithome.com/1/050/532.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/60f2f08b-70f3-42ae-a1bf-e9fb95d1baa9.png",
-      "summary": "IT之家 12 月 31 日消息，数码博主 @i冰宇宙 今天（12 月 31 日）发布微博，声称在苹果 iPhone 20 Pro 的玻璃盖板视频中，发现了一个非常有意思的细节。 视频显示， 盖板边缘出现明显的透镜效应，盖板背后的直线经过玻璃边缘时发生了弯曲。 博主推测，这很可能就是苹果隐藏黑边的方法。IT之家附上相关视频如下： 苹果或许利用光线折射，让屏…",
       "tags": [
         "iPhone",
         "爆料",
@@ -522,67 +542,47 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-b9a67dbb8cfd",
-      "title": "这几天给丈母娘换手机，她一直在用iPhone11 promax，我看了下，电池状态都是维修状态了，还有那屏幕卡卡的简直是没法用，本来是把媳妇儿的旧iPhone 16 promax给她用，结果一看电池状态也一般，而且又大又重，放弃了，其实我一直想给她换成安卓，可奈何媳妇儿不同意，因为她觉得安卓不好，说到这里，不得不承认，人的成见确实是一座大山，像我媳妇儿之前就用过一台安卓机，三星的S4，当时我自作主张给刷了CM的系统，我记得这个cm当时有两个大问题，一是手机发热严重，二是拍照非常一般，体验确实不好，后来她就换了iPhone，从此以后，在她心中，就一直觉得安卓不好用，转机出现在我今年给了她一台小米17promax做备用机，她才发现安卓现在如此好用，甚至还放出狂言，以后可以不用苹果了，原因是现在的苹果机器确实太贵，但最后还是架不住iPhone Duo真香。",
+      "id": "newsnow-406735463589",
+      "title": "4700买落后两代的手机，是不是49年入国军？我在想是留着用还是退了换个其他的？",
       "source": "酷安热榜",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
+      "brand": "行业",
+      "model": "智能手机市场",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-31",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75879717",
+      "url": "https://www.coolapk.com/feed/75893488",
       "image": "",
-      "summary": "这几天给丈母娘换手机，她一直在用iPhone11 promax，我看了下，电池状态都是维修状态了，还有那屏幕卡卡的简直是没法用，本来是把媳妇儿的旧iPhone 16 promax给她用，结果一看电池状态也一般，而且又大又重，放弃了，其实我一直想给她换成安卓，可奈何媳妇儿不同意，因为她觉得安卓不好，说到这里，不得不承认，人的成见确实是一座大山，像我媳妇儿之前…",
+      "summary": "4700买落后两代的手机，是不是49年入国军？我在想是留着用还是退了换个其他的？",
       "tags": [
-        "Samsung",
+        "行业",
         "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "newsnow-e25e3e2e33a4",
-      "title": "不得不说了，这手机就是卡[捂脸]比Mate80ProMax差远了，我没想到麒麟9030Pro和麒麟9030s差距这么大，还有12G和16G差别太大了，一直犹豫要不要换，现在还能卖5700，想换Mate90Pro或者Magic9ProMax，换Mate90Pro要加2k，换Magic9ProMax需要加800#华为鸿蒙# #荣耀Magic9ProMax# #华为Mate90Pro#",
+      "id": "newsnow-f9a9ad826c29",
+      "title": "#我的2026年度总结# 又一年过去了，又是拍妹的一年，虽然一事无成，但也无病无灾平平安安，不希望明年能多成功，只希望一切顺顺利利的就好。 #数码日常# #手机摄影#",
       "source": "酷安热榜",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
+      "brand": "行业",
+      "model": "智能手机市场",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-31",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75879529",
+      "url": "https://www.coolapk.com/feed/75879938",
       "image": "",
-      "summary": "不得不说了，这手机就是卡[捂脸]比Mate80ProMax差远了，我没想到麒麟9030Pro和麒麟9030s差距这么大，还有12G和16G差别太大了，一直犹豫要不要换，现在还能卖5700，想换Mate90Pro或者Magic9ProMax，换Mate90Pro要加2k，换Magic9ProMax需要加800#华为鸿蒙# #荣耀Magic9ProMax# #…",
+      "summary": "#我的2026年度总结# 又一年过去了，又是拍妹的一年，虽然一事无成，但也无病无灾平平安安，不希望明年能多成功，只希望一切顺顺利利的就好。 #数码日常# #手机摄影#",
       "tags": [
-        "HONOR",
+        "行业",
         "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "newsnow-9c7787baaf93",
-      "title": "年年考年年错，给女生推荐手机，只能推荐苹果",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-31",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75872267",
-      "image": "",
-      "summary": "年年考年年错，给女生推荐手机，只能推荐苹果",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-492a8dfda07c",
+      "id": "newsnow-0b409a0666b5",
       "title": "旧版iPhone零点击攻击",
       "source": "微博热搜",
       "brand": "iPhone",
@@ -592,7 +592,7 @@ window.phoneRadarAuto = {
       "date": "2026-12-31",
       "time": "",
       "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%E6%97%A7%E7%89%88iPhone%E9%9B%B6%E7%82%B9%E5%87%BB%E6%94%BB%E5%87%BB&t=31&band_rank=20&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%E6%97%A7%E7%89%88iPhone%E9%9B%B6%E7%82%B9%E5%87%BB%E6%94%BB%E5%87%BB&t=31&band_rank=19&Refer=top",
       "image": "",
       "summary": "旧版iPhone零点击攻击",
       "tags": [
@@ -637,6 +637,26 @@ window.phoneRadarAuto = {
       "summary": "欠银行十几万没还用9999手机号抵债",
       "tags": [
         "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-37c6590cc71a",
+      "title": "华为把手机电池做到了12100mAh",
+      "source": "今日头条热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.toutiao.com/trending/7725272384244417051/",
+      "image": "",
+      "summary": "华为把手机电池做到了12100mAh",
+      "tags": [
+        "Huawei",
         "爆料",
         "NewsNow"
       ]
@@ -877,66 +897,6 @@ window.phoneRadarAuto = {
       "summary": "Samsung could finally offer a 200MP tele camera in 2028, several years after rival Android brands first embraced the tech.",
       "tags": [
         "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-b8afe19d6d18",
-      "title": "Galaxy S28 Ultra may bring Samsung’s 200MP sensors to its zoom camera",
-      "source": "Gizmochina",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "09:38",
-      "publishedAt": "2026-12-30T09:38:00.000Z",
-      "url": "https://www.gizmochina.com/2026/12/30/galaxy-s28-ultra-200mp-telephoto-camera-rumor/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/11/featured-galaxy-s26-ultra-1200x675-1-300x169.jpg?x77172",
-      "summary": "Recent rumors about Samsung‘s Galaxy S28 series have mostly concerned its battery, with one forecast pointing to a larger cell for the Ultra model. Another leak in November sugges…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-54c82ad3ed58",
-      "title": "Redmi’s first wide-screen phone tipped with a 16:9 OLED display and large battery",
-      "source": "Gizmochina",
-      "brand": "Xiaomi",
-      "model": "Xiaomi 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "09:32",
-      "publishedAt": "2026-12-30T09:32:47.000Z",
-      "url": "https://www.gizmochina.com/2026/12/30/redmis-first-wide-screen-phone-tipped-with-a-169-oled-display-and-large-battery/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/08/huawei-pura-x-view-color-1-xs-300x241.jpg?x77172",
-      "summary": "We first heard rumors of Xiaomi’s first 16:9 wide-screen smartphone back in November. A new leak from China now claims the device could launch under Redmi’s branding. It is said t…",
-      "tags": [
-        "Xiaomi",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-24054050c5a1",
-      "title": "iQOO 16R teaser released, with iQOO highlighting photography and performance",
-      "source": "Gizmochina",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "06:43",
-      "publishedAt": "2026-12-30T06:43:36.000Z",
-      "url": "https://www.gizmochina.com/2026/12/30/iqoo-16r-official-teaser-rumored-specifications/",
-      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/featured-10-300x169.jpg?x77172",
-      "summary": "Several leaks have already surfaced about the upcoming iQOO 16R, most recently a reported China Telecom listing that revealed the phone’s design. Earlier rumors had also connected…",
-      "tags": [
-        "vivo",
         "爆料",
         "自动抓取"
       ]
