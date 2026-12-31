@@ -1,40 +1,300 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2026-12-31T09:23:46.283Z",
+  "updatedAt": "2026-12-31T17:53:39.209Z",
   "news": [
     {
-      "id": "auto-c168d1e28bea",
-      "title": "Honor X10 Note takes on Huawei Pura X View in these 4 features",
-      "source": "Huawei Central",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
+      "id": "auto-e034d80046e4",
+      "title": "Why You Should Update Your iPhone Before the New Year",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-31",
-      "time": "08:55",
-      "publishedAt": "2026-12-31T08:55:27.000Z",
-      "url": "https://www.huaweicentral.com/honor-x10-note-takes-on-huawei-pura-x-view-in-these-4-features/",
-      "image": "",
-      "summary": "Honor X10 Note is now official in the market and is garnering attention for its large canvas and 4 features that put it ahead of the Huawei Pura X View in some aspects. While both…",
+      "time": "17:16",
+      "publishedAt": "2026-12-31T17:16:37.000Z",
+      "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+      "image": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
+      "summary": "iPhone hackers are rapidly developing software exploits that could give them access to users' online accounts without a download or even a tap on a website, according to researche…",
       "tags": [
-        "HONOR",
+        "iPhone",
         "爆料",
         "自动抓取"
       ]
     },
     {
-      "id": "auto-85abb64372c1",
-      "title": "品牌 Logo 暗藏玄机：苹果 iPhone 窃密软件 P7 新变种曝光，可窃取密码与微信消息",
+      "id": "auto-7534e8cc1c4e",
+      "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "16:06",
+      "publishedAt": "2026-12-31T16:06:29.000Z",
+      "url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/",
+      "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg",
+      "summary": "WhatsApp is testing a new feature for iOS that pulls together your recently received photos, videos, and links shared over the platform into a single hub, so you don't have to rem…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e418caa208db",
+      "title": "Samsung may keep Galaxy S27 prices flat, even with memory costs rising",
+      "source": "Android Police",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "15:56",
+      "publishedAt": "2026-12-31T15:56:21.000Z",
+      "url": "https://www.androidpolice.com/samsung-galaxy-s27-price/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/02/galaxy-s26-ultra-screen-1.JPG",
+      "summary": "You might not see a second round of price hikes.",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-23ded265a434",
+      "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "15:25",
+      "publishedAt": "2026-12-31T15:25:28.000Z",
+      "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&strip=all&w=1600",
+      "summary": "Next year’s iPhone 20 Pro is rumored to have an all-new design, and the latest leaks offer more details on two potential updates. more…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-8be3e582a118",
+      "title": "Xiaomi 18 Pro vs Xiaomi 18 Pro Max: What Do You Actually Gain by Going Bigger?",
+      "source": "Gizmochina",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "14:16",
+      "publishedAt": "2026-12-31T14:16:01.000Z",
+      "url": "https://www.gizmochina.com/2026/12/31/xiaomi-18-pro-vs-xiaomi-18-pro-max/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-66-300x156.png?x77172",
+      "summary": "Xiaomi’s two flagship phones share remarkably similar DNA, but the Pro Max isn’t simply a stretched-out version of the 18 Pro. A different Snapdragon chip, substantially larger ba…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-46b404c8528f",
+      "title": "Vivo X500 Pro Max edges Oppo Find X10 Pro Max in DxOMark camera rankings",
+      "source": "Gizmochina",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "14:01",
+      "publishedAt": "2026-12-31T14:01:29.000Z",
+      "url": "https://www.gizmochina.com/2026/12/31/vivo-x500-pro-max-edges-oppo-find-x10-pro-max-in-dxomark-camera-rankings/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/vivo-x500-pro-max-beats-beats-oppo-find-x10-pro-max-in-dxomark-camera-test-300x200.jpg?x77172",
+      "summary": "DxOMark’s breakdown shows the X500 Pro Max does not lead any single category. Instead, it performs consistently near the top across most areas, establishing itself as a strong all…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-12e17b6ac6fc",
+      "title": "竹本青：【李健预告：荣耀阔折叠手机、全新影像产品，MWC 2027见】 12月31日，荣耀CEO李健发文预告，荣耀将在20…",
+      "source": "竹本青",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-31",
+      "time": "13:39",
+      "publishedAt": "2026-12-31T13:39:31.000Z",
+      "url": "https://www.coolapk.com/feed/75894769",
+      "image": "http://image.coolapk.com/feed/2026/1231/21/4248714_ff16aee9_4370_2568_458@1271x1876.jpg",
+      "summary": "【李健预告：荣耀阔折叠手机、全新影像产品，MWC 2027见】 12月31日，荣耀CEO李健发文预告，荣耀将在2027年举行的MWC展会上带来首款搭载阿莱电影感影调的阔折叠产品，同时还有一款全新的影像产品将同步亮相。 围绕这款阔折叠新品，博主数码闲聊站此前爆料称，其电池典型值超7000mAh，搭载骁龙 8 Elite Gen6处理器，主打超平整无感折痕。至…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-bbe9ff2f59c6",
+      "title": "iPhone 20 Pro Could Use an Optical Trick to Hide Its Bezels",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "12:16",
+      "publishedAt": "2026-12-31T12:16:45.000Z",
+      "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-could-use-optical-trick/",
+      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
+      "summary": "Apple's 20th-anniversary iPhone, expected to arrive next year , could use specially curved glass to create the illusion of a virtually bezel-free display, according to a prolific…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-7ee13ac3436e",
+      "title": "Apple A20 Pro vs A19 Pro: Benchmark scores, spec sheet, and more",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "12:11",
+      "publishedAt": "2026-12-31T12:11:07.000Z",
+      "url": "https://www.gizmochina.com/2026/12/31/apple-a20-pro-vs-a19-pro-benchmark-scores-specs-and-upgrades/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Apple-A20-Pro-300x200.png?x77172",
+      "summary": "Apple A20 Pro is a high-end chipset that powers the iPhone 18 Pro and 18 Pro Max. But unlike most years, this isn’t just an annual refresh. Apple has brought some serious upgrades…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "coolapk-user-b36320b4fd16",
+      "title": "竹本青：【小米澎程全系 新增价值28000元限时权益】 ● 珍珠白车漆 ● 砂陶米/摩卡棕双色内饰 ● 前排双零重力座椅…",
+      "source": "竹本青",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 相关机型",
+      "type": "爆料",
+      "trust": "高可信爆料",
+      "date": "2026-12-31",
+      "time": "12:07",
+      "publishedAt": "2026-12-31T12:07:16.000Z",
+      "url": "https://www.coolapk.com/feed/75893559",
+      "image": "http://image.coolapk.com/feed/2026/1231/20/4248714_91179a23_8833_9806_602@2000x2667.jpg",
+      "summary": "【小米澎程全系 新增价值28000元限时权益】 ● 珍珠白车漆 ● 砂陶米/摩卡棕双色内饰 ● 前排双零重力座椅 12月31日，小米澎程发布新年限时购车权益，明日起-2月28日下定的用户，可享受车漆、内饰及座椅等权益。 小米澎程系列于今年9月7日上市。其中N70为中大型大五座SUV，售价20.99万元起；N90为大七座SUV，二排配备1.94米超长滑轨；N…",
+      "tags": [
+        "Xiaomi",
+        "爆料",
+        "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-36e410bb28f1",
+      "title": "iPhone 20 Pro's Rumored MagSafe Redesign May Have Just Leaked",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "10:33",
+      "publishedAt": "2026-12-31T10:33:46.000Z",
+      "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-rumored-magsafe-redesign-leaked/",
+      "image": "https://images.macrumors.com/article-new/2026/12/magsafe-redesign-iphone-20-pro-fixed-focus-digital@2x-scaled.jpg",
+      "summary": "An allegedly leaked image of an iPhone 20 Pro component may provide our first look at a rumored redesign of Apple's MagSafe magnetic attachment system. In a post on Weibo today, C…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-e83bc698e114",
+      "title": "厦门宣判 3 起手机销售强迫交易案：11 人用低价引流套路逼迫消费者买高价机获刑",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "10:24",
+      "publishedAt": "2026-12-31T10:24:46.000Z",
+      "url": "https://www.ithome.com/1/050/591.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/c5516665-4832-4725-8592-d2526ecc5e17.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
+      "summary": "IT之家 12 月 31 日消息，厦门市思明区人民法院昨日通报，近日对 3 起手机销售领域强迫交易恶势力犯罪案件进行集中公开宣判， 11 名被告人均因犯强迫交易罪，一审被判处有期徒刑并处罚金。 法院审理查明，3 起案件的作案手法高度相似，均由手机店店主组织、指挥，店员分工配合，形成成员相对固定的恶势力犯罪团伙。 据IT之家了解， 这些团伙先在网络平台发布低…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-b624c7e76f8c",
+      "title": "实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南",
+      "source": "爱范儿",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "评测",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "10:20",
+      "publishedAt": "2026-12-31T10:20:30.000Z",
+      "url": "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign",
+      "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798712320820-1.jpg",
+      "summary": "云备份，来得有点晚",
+      "tags": [
+        "iPhone",
+        "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-a32d52c83d65",
+      "title": "Motorola Mocks Apple’s iPhone Duo With Its Surprisingly Compact Razr Flex 27",
+      "source": "Gizmochina",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "10:00",
+      "publishedAt": "2026-12-31T10:00:42.000Z",
+      "url": "https://www.gizmochina.com/2026/12/31/motorola-razr-flex-27-vs-iphone-duo-teaser/",
+      "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-64-300x120.png?x77172",
+      "summary": "Motorola is turning up the heat ahead of CES 2027, taking a playful dig at Apple’s iPhone Duo with its latest Razr Flex 27 teaser. The company isn’t focusing on bigger displays or…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-37d1439dd3c3",
+      "title": "苹果玩起“魔术”：iPhone 20 Pro 视觉零边框探秘，透镜效应藏起黑边",
       "source": "IT之家",
       "brand": "iPhone",
       "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-31",
-      "time": "08:36",
-      "publishedAt": "2026-12-31T08:36:27.000Z",
-      "url": "https://www.ithome.com/1/050/404.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/7071fc3d-9e03-4668-81ab-ac4e9db2d511.jpg",
-      "summary": "IT之家 12 月 31 日消息，网络安全机构 iVerify 于当地时间 12 月 29 日发布报告，披露了一种名为 P7 的 iPhone 窃密软件。 该软件利用图像隐写技术，将命令与控制（C2）服务器地址藏在耐克、Facebook、Telegram 等品牌 Logo 的图片像素中，以逃避安全检测。 iVerify 根据 12 月下旬监测到的网络流量估…",
+      "time": "09:45",
+      "publishedAt": "2026-12-31T09:45:25.000Z",
+      "url": "https://www.ithome.com/1/050/532.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2026/12/60f2f08b-70f3-42ae-a1bf-e9fb95d1baa9.png",
+      "summary": "IT之家 12 月 31 日消息，数码博主 @i冰宇宙 今天（12 月 31 日）发布微博，声称在苹果 iPhone 20 Pro 的玻璃盖板视频中，发现了一个非常有意思的细节。 视频显示， 盖板边缘出现明显的透镜效应，盖板背后的直线经过玻璃边缘时发生了弯曲。 博主推测，这很可能就是苹果隐藏黑边的方法。IT之家附上相关视频如下： 苹果或许利用光线折射，让屏…",
       "tags": [
         "iPhone",
         "爆料",
@@ -62,26 +322,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-51f856170a29",
-      "title": "Honor’s first wide foldable could use an iPhone Duo-like under-display camera",
-      "source": "Huawei Central",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-31",
-      "time": "07:44",
-      "publishedAt": "2026-12-31T07:44:44.000Z",
-      "url": "https://www.huaweicentral.com/honors-wide-foldable-under-display-camera/",
-      "image": "https://www.huaweicentral.com/wp-content/uploads/2026/12/Honors-wide-foldable-leak.webp",
-      "summary": "Honor’s first wide foldable is in the works, and it could be the first Android folding phone to feature an under-display camera. A new leak suggests the company could integrate an…",
-      "tags": [
-        "HONOR",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "coolapk-user-1728ec9e8dc4",
       "title": "JSCHEN小小狐：长光辰芯推出52MP M43传感器GCINE2252",
       "source": "JSCHEN小小狐",
@@ -102,86 +342,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-ff3be2e5d290",
-      "title": "iQOO 16R 手机现身跑分平台：185Hz 中屏、2 亿主摄，预计 1 月登场",
-      "source": "IT之家",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-31",
-      "time": "07:20",
-      "publishedAt": "2026-12-31T07:20:08.000Z",
-      "url": "https://www.ithome.com/1/050/381.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/b60fc08b-95b5-446b-bd5a-25b4c2a36dc2.jpg",
-      "summary": "IT之家 12 月 31 日消息，一款型号为 vivo V2629A 的新机于 12 月 30 日现身 Geekbench 跑分平台，预计为即将发布的 iQOO 16 R 手机。 平台显示，该机在 Geekbench 7.1.0 for Android AArch64 版本中取得了单核 3037 分、多核 10195 分的成绩。CPU 由 1 Core @…",
-      "tags": [
-        "vivo",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "coolapk-user-332d1a9081a3",
-      "title": "竹本青：曝2027年国产手机将用QLC内存：寿命短速度慢",
-      "source": "竹本青",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-31",
-      "time": "07:17",
-      "publishedAt": "2026-12-31T07:17:26.000Z",
-      "url": "https://www.coolapk.com/feed/75889544",
-      "image": "http://image.coolapk.com/feed/2026/1231/15/4248714_30cd518a_1455_5894_387@1270x735.jpg",
-      "summary": "【曝2027年国产手机将搭载QLC闪存：寿命短+速度慢，“对标苹果”】 12月31日，博主数码闲聊站爆料称，2027年国产手机将“对标苹果”，搭载QLC闪存方案。 QLC即Quad-Level Cell（四层单元闪存），单个存储单元可写入4位数据，相比当前主流的TLC（三层单元闪存），同等容量下颗粒成本更低，也更易推出大容量版本。但短板同样突出：擦写循环次…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "auto-5a5671a031a6",
-      "title": "“对标苹果”：消息称 2027 年国产手机也要上 QLC 闪存",
-      "source": "IT之家",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-31",
-      "time": "06:59",
-      "publishedAt": "2026-12-31T06:59:05.000Z",
-      "url": "https://www.ithome.com/1/050/354.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/75e09d05-695e-4a09-926c-c6615386d2d3.jpg",
-      "summary": "IT之家 12 月 31 日消息，博主 @数码闲聊站 今日爆料称，对标苹果，2027 年国产机也要上 QLC 内存了（IT之家注：此处的内存并非 RAM，而是指 ROM / 闪存 / 存储）。 QLC 与 TLC 的核心区别在于每单元存储位数：TLC 每单元存 3 bit，QLC 存 4 bit。在相同芯片面积下，QLC 的理论存储密度高约 33%，单 G…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-92a2a9a73637",
-      "title": "改用主动式静电技术：三星部分 2027 款 Galaxy Z 折叠屏智能手机或支持触控笔",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-31",
-      "time": "06:45",
-      "publishedAt": "2026-12-31T06:45:32.000Z",
-      "url": "https://www.ithome.com/1/050/302.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/ff9c3542-1fab-46de-a5c9-85a176528356.jpg",
-      "summary": "IT之家 12 月 31 日消息，韩媒 ZDNET Korea 当地时间今日报道称，三星电子 MX（移动体验）业务考虑在 2027 年推出的 Galaxy Z Fold9 / Fold9 Ultra / TriFold2 三款折叠屏智能手机上带回 S Pen 支持 ，增强设备生产力。而由于尺寸上的限制，Flip9 可能不会支持触控笔。 三星 MX 此前在…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-bfb258465e4a",
       "title": "HMD G55 Pro shows up with iPhone-Air like design, 7,000mAh battery",
       "source": "Gizmochina",
@@ -197,66 +357,6 @@ window.phoneRadarAuto = {
       "summary": "HMD has been working on a range of budget smartphones, like the Solo 2 that made rounds in the rumor mill earlier this month. Now, a new HMD phone, called the HMD G55 Pro, has sur…",
       "tags": [
         "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-0c3a5bb4b1ff",
-      "title": "三星承认 Galaxy S26 Ultra 手机存在电池统计 Bug，修复已在路上",
-      "source": "IT之家",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-31",
-      "time": "06:36",
-      "publishedAt": "2026-12-31T06:36:20.000Z",
-      "url": "https://www.ithome.com/1/050/291.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/90c98000-a2d3-4723-815b-2dd9d8af5e12.png",
-      "summary": "IT之家 12 月 31 日消息，科技媒体 sammyguru 昨日（12 月 30 日）发布博文，报道称三星承认 Galaxy S26 Ultra 旗舰手机的电池追踪器（Battery Tracker）存在 Bug，目前已找到问题根源，将发布应用更新修复。 IT之家注：电池追踪器隶属于 Good Guardians 套件，主要用于显示手机各应用的耗电情况…",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-afdd2e6bf119",
-      "title": "明日起，京广高铁、京广铁路新增火车票预约购票服务",
-      "source": "IT之家",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-31",
-      "time": "06:35",
-      "publishedAt": "2026-12-31T06:35:52.000Z",
-      "url": "https://www.ithome.com/1/050/289.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/1dba3c8f-1668-4c4e-b90b-cc6ea1ba60d0.png",
-      "summary": "IT之家 12 月 31 日消息，据中国铁路官方， 2027 年 1 月 1 日起，铁路部门将在京广高铁、京广铁路的 300 多趟列车新增火车票预约购票服务 ，继续提供火车票预售、退票、改签服务，旅客可通过铁路 12306 手机客户端“预约购票”专区，在列车开车前第 30 天至第 17 天填报预约需求，铁路 12306 系统将于开车前第 20 天至第 16…",
-      "tags": [
-        "行业",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-6069cd59ec5c",
-      "title": "华为 nova 17 超能版上架官网：三款配色亮相，今日开启预订",
-      "source": "IT之家",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-31",
-      "time": "06:12",
-      "publishedAt": "2026-12-31T06:12:16.000Z",
-      "url": "https://www.ithome.com/1/050/240.htm",
-      "image": "https://img.ithome.com/newsuploadfiles/2026/12/98eb5651-6563-4ebd-ad39-113a8521004b.jpg",
-      "summary": "IT之家 12 月 31 日消息，华为 nova 17 超能版今日开启预订，目前这款新机已经在官网上架，并公布 SKU。 配色： 丝绒红、幻夜黑、零度白 版本： 256GB、512GB 作为华为首款万级电池手机，nova 17 超能版手机将拥有“超能续航 + 超强防护”， 搭载 12100mAh 巨鲸超大电池 ，官方暂时没有披露新机的更多配置信息。据IT之…",
-      "tags": [
-        "Huawei",
         "爆料",
         "自动抓取"
       ]
@@ -282,39 +382,19 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "coolapk-user-4fe61dde4f70",
-      "title": "竹本青：ColorOS17公布1月升级计划，将适配OPPO Find N2系列",
-      "source": "竹本青",
-      "brand": "OPPO",
-      "model": "OPPO 相关机型",
-      "type": "爆料",
-      "trust": "高可信爆料",
-      "date": "2026-12-31",
-      "time": "04:02",
-      "publishedAt": "2026-12-31T04:02:29.000Z",
-      "url": "https://www.coolapk.com/feed/75887099",
-      "image": "http://image.coolapk.com/feed/2026/1231/12/4248714_1d9ab393_9748_7852_490@1080x7366.jpg",
-      "summary": "【ColorOS 17 公布1月升级计划，将适配OPPO Find N2系列】 OPPO今天公布 2027 年 1 月 ColorOS 17 升级适配计划，Find N2 与 OPPO Find N2 Flip 两款折叠屏机型将于 1 月 26 日开始推送。官方同时说明，A 系列机型将视适配情况另行发布。 #今日热点# #ColorOS17# #OPPOF…",
-      "tags": [
-        "OPPO",
-        "爆料",
-        "酷安博主"
-      ]
-    },
-    {
-      "id": "coolapk-user-b1ca850196a4",
-      "title": "竹本青：华为nova17系列核心参数曝光：麒麟9010S／9015S",
-      "source": "竹本青",
+      "id": "coolapk-user-090f95a1691f",
+      "title": "JSCHEN小小狐：华为nova 17超能版上架商城：最高 8+512GB",
+      "source": "JSCHEN小小狐",
       "brand": "Huawei",
       "model": "Huawei 相关机型",
       "type": "爆料",
       "trust": "高可信爆料",
       "date": "2026-12-31",
-      "time": "01:55",
-      "publishedAt": "2026-12-31T01:55:43.000Z",
-      "url": "https://www.coolapk.com/feed/75885325",
-      "image": "http://image.coolapk.com/feed/2026/1231/09/4248714_26fe2253_2142_5306_6@1440x642.jpg",
-      "summary": "【华为nova17系列 核心参数曝光：麒麟9010S／9015S芯片，2亿大底主摄】 ● nova17 标准版： 6.68\"1.5K LTPS直屏 麒麟9010S处理器 7200mAh+100W有线 侧边指纹｜塑料中框 顶配12GB+512GB 影像：前置50Mp+主摄200Mp大底+潜望50Mp 3.3X+红枫多光谱 ● nova17 View： 6.3…",
+      "time": "02:36",
+      "publishedAt": "2026-12-31T02:36:40.000Z",
+      "url": "https://www.coolapk.com/feed/75885869",
+      "image": "http://image.coolapk.com/feed/2026/1231/10/4702274_71188405_4598_0086_454@800x800.png",
+      "summary": "『华为 nova 17 超能版上架商城：最高 8+512G』 颜色：丝绒红、零度白、幻夜黑 版本： 8GB+256GB / 8GB+512GB ◇ 麒麟 8020 处理器，配备畅享 X 键 ◇ 6.84\" 1.5K 120Hz LTPS OLED 直屏 ◇ 50MP 后置主摄 + 红枫原色摄像头 ◇ 12100mAh 巨鲸电池 + 66W 有线 ◇ 侧边指…",
       "tags": [
         "Huawei",
         "爆料",
@@ -402,6 +482,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "newsnow-b1a0ebd6c5b4",
+      "title": "兄弟们啊，和女性朋友一起出来玩，她主动提的。到长沙之后她用我手机选的房，选的是一间大床房（她应该是为了省钱），而且她用包把大床从中间分成两半，也让我不准碰她，来个大师给我看看[抱拳][抱拳][抱拳][酷币][酷币][酷币]",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2026-12-31",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75885830",
+      "image": "",
+      "summary": "兄弟们啊，和女性朋友一起出来玩，她主动提的。到长沙之后她用我手机选的房，选的是一间大床房（她应该是为了省钱），而且她用包把大床从中间分成两半，也让我不准碰她，来个大师给我看看[抱拳][抱拳][抱拳][酷币][酷币][酷币]",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
       "id": "newsnow-46e835950ec4",
       "title": "【Droidmony：安卓手机运行HarmonyOS】",
       "source": "酷安热榜",
@@ -442,26 +542,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-9c7787baaf93",
-      "title": "年年考年年错，给女生推荐手机，只能推荐苹果",
-      "source": "酷安热榜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2026-12-31",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75872267",
-      "image": "",
-      "summary": "年年考年年错，给女生推荐手机，只能推荐苹果",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
       "id": "newsnow-e25e3e2e33a4",
       "title": "不得不说了，这手机就是卡[捂脸]比Mate80ProMax差远了，我没想到麒麟9030Pro和麒麟9030s差距这么大，还有12G和16G差别太大了，一直犹豫要不要换，现在还能卖5700，想换Mate90Pro或者Magic9ProMax，换Mate90Pro要加2k，换Magic9ProMax需要加800#华为鸿蒙# #荣耀Magic9ProMax# #华为Mate90Pro#",
       "source": "酷安热榜",
@@ -482,48 +562,88 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-1789b692fb81",
-      "title": "华为Mate90系列官方降价了",
+      "id": "newsnow-9c7787baaf93",
+      "title": "年年考年年错，给女生推荐手机，只能推荐苹果",
       "source": "酷安热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
       "type": "爆料",
       "trust": "高关注爆料源",
       "date": "2026-12-31",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75882999",
+      "url": "https://www.coolapk.com/feed/75872267",
       "image": "",
-      "summary": "华为Mate90系列官方降价了",
+      "summary": "年年考年年错，给女生推荐手机，只能推荐苹果",
       "tags": [
-        "Huawei",
+        "iPhone",
         "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "newsnow-37c6590cc71a",
-      "title": "华为把手机电池做到了12100mAh",
+      "id": "newsnow-492a8dfda07c",
+      "title": "旧版iPhone零点击攻击",
+      "source": "微博热搜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "待验证",
+      "date": "2026-12-31",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://s.weibo.com/weibo?q=%E6%97%A7%E7%89%88iPhone%E9%9B%B6%E7%82%B9%E5%87%BB%E6%94%BB%E5%87%BB&t=31&band_rank=20&Refer=top",
+      "image": "",
+      "summary": "旧版iPhone零点击攻击",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-0c1a2b5b0c25",
+      "title": "多家手机厂商宣布降价",
       "source": "今日头条热榜",
-      "brand": "Huawei",
-      "model": "Huawei 相关机型",
+      "brand": "行业",
+      "model": "智能手机市场",
       "type": "爆料",
       "trust": "媒体汇总",
       "date": "2026-12-31",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.toutiao.com/trending/7725272384244417051/",
+      "url": "https://www.toutiao.com/trending/7725355103850562099/",
       "image": "",
-      "summary": "华为把手机电池做到了12100mAh",
+      "summary": "多家手机厂商宣布降价",
       "tags": [
-        "Huawei",
+        "行业",
         "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "newsnow-7860fe88f02b",
+      "id": "newsnow-b711320b9cb9",
       "title": "欠银行十几万没还用9999手机号抵债",
+      "source": "今日头条热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.toutiao.com/trending/7725084872846721587/",
+      "image": "",
+      "summary": "欠银行十几万没还用9999手机号抵债",
+      "tags": [
+        "行业",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-f71c689d64e4",
+      "title": "手机降价潮来了",
       "source": "百度热搜",
       "brand": "行业",
       "model": "智能手机市场",
@@ -532,9 +652,9 @@ window.phoneRadarAuto = {
       "date": "2026-12-31",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.baidu.com/s?wd=%E6%AC%A0%E9%93%B6%E8%A1%8C%E5%8D%81%E5%87%A0%E4%B8%87%E6%B2%A1%E8%BF%98%E7%94%A89999%E6%89%8B%E6%9C%BA%E5%8F%B7%E6%8A%B5%E5%80%BA",
+      "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E6%BD%AE%E6%9D%A5%E4%BA%86",
       "image": "",
-      "summary": "欠银行十几万没还用9999手机号抵债",
+      "summary": "手机降价潮来了",
       "tags": [
         "行业",
         "爆料",
@@ -742,26 +862,6 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "auto-a89b4945d732",
-      "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "11:24",
-      "publishedAt": "2026-12-30T11:24:19.000Z",
-      "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/",
-      "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
-      "summary": "Apple's rumored titanium iPhone 20 Pro variant feels \"unbeatable\" in the hand and could be slightly smaller, according to the Chinese leaker known as \" Fixed Focus Digital .\" In a…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
       "id": "auto-d4bd95cde3b8",
       "title": "Galaxy S28 Ultra leak says Samsung could finally offer a 200MP zoom camera",
       "source": "Android Authority",
@@ -775,26 +875,6 @@ window.phoneRadarAuto = {
       "url": "https://www.androidauthority.com/samsung-galaxy-s28-ultra-200mp-telephoto-camera-leak-3750912/",
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Samsung-Galaxy-S26-Ultra-camera-closeup-scaled.jpg",
       "summary": "Samsung could finally offer a 200MP tele camera in 2028, several years after rival Android brands first embraced the tech.",
-      "tags": [
-        "Samsung",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-a610f05da406",
-      "title": "Samsung Galaxy S28 Ultra could welcome 200MP zoom camera upgrade",
-      "source": "Huawei Central",
-      "brand": "Samsung",
-      "model": "Samsung 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-30",
-      "time": "10:19",
-      "publishedAt": "2026-12-30T10:19:26.000Z",
-      "url": "https://www.huaweicentral.com/samsung-galaxy-s28-ultra-could-welcome-200mp-zoom-camera-upgrade/",
-      "image": "",
-      "summary": "Looks like Samsung is finally planning a major zoom camera upgrade with the Galaxy S28 Ultra flagship. The company could launch the top-tier model in early 2028 with a 200MP telep…",
       "tags": [
         "Samsung",
         "爆料",
