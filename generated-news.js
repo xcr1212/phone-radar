@@ -1,6 +1,66 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2027-01-01T06:50:52.198Z",
+  "updatedAt": "2027-01-01T16:40:26.698Z",
   "news": [
+    {
+      "id": "auto-53dac3abbaa6",
+      "title": "亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信",
+      "source": "IT之家",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "13:05",
+      "publishedAt": "2027-01-01T13:05:25.000Z",
+      "url": "https://www.ithome.com/1/050/820.htm",
+      "image": "https://img.ithome.com/newsuploadfiles/2027/1/9e7a6964-f996-4697-a5c0-1561bc7c740d.jpg",
+      "summary": "IT之家 1 月 1 日消息，一位父亲原本想把儿子的恐龙造型玩具手机改造成智能家居遥控器，却在 Claude 的帮助下，从固件中发现了一个隐藏的联网程序，具备向服务器上报 SIM 卡信息、按远程指令发送短信的能力，但这款玩具手机实际上并没有配备 SIM 卡槽、天线、eSIM 芯片等可供联网的硬件。 博主 Aaddrick Williams 于当地时间 20…",
+      "tags": [
+        "行业",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-2213035dc276",
+      "title": "Pixel 11 Pro gets pricier in the US, UK, Germany and Japan",
+      "source": "Gizmochina",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "12:32",
+      "publishedAt": "2027-01-01T12:32:17.000Z",
+      "url": "https://www.gizmochina.com/2027/01/01/pixel-11-pro-price-hike-us-uk-germany-japan/",
+      "image": "",
+      "summary": "Google was reported in December to be preparing higher Pixel 11 prices for Indian buyers, scheduled to begin on January 1, 2027. That earlier report concerned only the Indian mark…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-99a88cd7ed21",
+      "title": "Apple Just Broke a Tradition It Held for 19 Years",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "08:01",
+      "publishedAt": "2027-01-01T08:01:11.000Z",
+      "url": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/",
+      "image": "",
+      "summary": "With 2026 now over, Apple has officially broken a 19-year tradition of releasing a new generation of its standard flagship iPhone every calendar year. From the original model in 2…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "coolapk-user-9ed626dea363",
       "title": "竹本青：iPhone Duo最新销量曝光：周增约7.1万台",
@@ -58,26 +118,6 @@ window.phoneRadarAuto = {
       "tags": [
         "vivo",
         "评测",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-d144962f987b",
-      "title": "兄弟们啊，和女性朋友一起出来玩，她主动提的。到长沙之后她用我手机选的房，选的是一间大床房（她应该是为了省钱），而且她用包把大床从中间分成两半，也让我不准碰她，来个大师给我看看[抱拳][抱拳][抱拳][酷币][酷币][酷币]",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2027-01-01",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75885830",
-      "image": "",
-      "summary": "兄弟们啊，和女性朋友一起出来玩，她主动提的。到长沙之后她用我手机选的房，选的是一间大床房（她应该是为了省钱），而且她用包把大床从中间分成两半，也让我不准碰她，来个大师给我看看[抱拳][抱拳][抱拳][酷币][酷币][酷币]",
-      "tags": [
-        "行业",
-        "爆料",
         "NewsNow"
       ]
     },
@@ -142,19 +182,79 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-b0a682442ba4",
-      "title": "3.5亿台iPhone有危险？研究人员警告",
-      "source": "百度热搜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
+      "id": "newsnow-79b79d898ff8",
+      "title": "酷友们来聊聊小米18这块屏幕 真的是越用越不得劲 总感觉怪怪的 不是瞎眼流泪 就感觉色彩寡淡饱和度低灰蒙蒙的 可视角度也差 一句话就是不够通透 彩虹纹肉眼可见 我前面也发过帖子说这块屏幕的刷新频率调度有问题 不够线性 导致观感不佳 拖影和末尾卡顿 但不是一直这样 是偶尔出现的 这应该是代码就能解决的 所以跳过不说 然后我以为这块屏幕不行是我的错觉 我也去线下店里对比过 确实不如友商通透 上面配图也说明了我这不是个例 我以为今年米 18 下放了 pro 的 rgb 三原色排列会很牛大 结果啪啪被打脸 我果然还是高估了雷总 我居然忘了他营销鬼才的尊号了[黑线] 小米的营销卖点 可以信一点但是不能信全部 要对比友商才能知道真相 有一说一 影像这块米作为主打确实下功夫了 就只有影像的传宣我认为是靠谱的 其他都不靠谱 #荣耀Magic9# #小米18# #数码日常#... 查看更多",
+      "source": "酷安热榜",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
       "type": "爆料",
-      "trust": "媒体汇总",
+      "trust": "高关注爆料源",
       "date": "2027-01-01",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.baidu.com/s?wd=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A",
+      "url": "https://www.coolapk.com/feed/75899017",
       "image": "",
-      "summary": "3.5亿台iPhone有危险？研究人员警告",
+      "summary": "酷友们来聊聊小米18这块屏幕 真的是越用越不得劲 总感觉怪怪的 不是瞎眼流泪 就感觉色彩寡淡饱和度低灰蒙蒙的 可视角度也差 一句话就是不够通透 彩虹纹肉眼可见 我前面也发过帖子说这块屏幕的刷新频率调度有问题 不够线性 导致观感不佳 拖影和末尾卡顿 但不是一直这样 是偶尔出现的 这应该是代码就能解决的 所以跳过不说 然后我以为这块屏幕不行是我的错觉 我也去线…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-e552a602e48f",
+      "title": "关于很多人说的苹果刷抖音都比安卓清晰，我真替你们试过了， 42的电是iphone 18 pro max，一眼看过去就发现苹果的分辨率更低，更模糊，并且画面更绿，然后我就截图对比了，仔细看草地和人物的细节以及后面的树，iPhone确实分辨率更低。由此可以证明，iPhone刷抖音更清晰，简直就是个暴论，只不过因为你花了更多的钱。不过扬声器效果，iPhone确实吊打，起码oppo在他面前是个弟弟[挨打][挨打]#iPhone18ProMax# #数码日常#",
+      "source": "酷安热榜",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2027-01-01",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75903761",
+      "image": "",
+      "summary": "关于很多人说的苹果刷抖音都比安卓清晰，我真替你们试过了， 42的电是iphone 18 pro max，一眼看过去就发现苹果的分辨率更低，更模糊，并且画面更绿，然后我就截图对比了，仔细看草地和人物的细节以及后面的树，iPhone确实分辨率更低。由此可以证明，iPhone刷抖音更清晰，简直就是个暴论，只不过因为你花了更多的钱。不过扬声器效果，iPhone确实…",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-65b5e3f1d9cc",
+      "title": "3.5亿台iPhone或面临威胁",
+      "source": "微博热搜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "待验证",
+      "date": "2027-01-01",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23&t=31&band_rank=1&Refer=top",
+      "image": "",
+      "summary": "3.5亿台iPhone或面临威胁",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-7ebd8efeced1",
+      "title": "苹果手机尽快升级",
+      "source": "微博热搜",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "待验证",
+      "date": "2027-01-01",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E5%B0%BD%E5%BF%AB%E5%8D%87%E7%BA%A7%23&t=31&band_rank=22&Refer=top",
+      "image": "",
+      "summary": "苹果手机尽快升级",
       "tags": [
         "iPhone",
         "爆料",
@@ -335,26 +435,6 @@ window.phoneRadarAuto = {
       "url": "https://www.gizmochina.com/2026/12/31/apple-a20-pro-vs-a19-pro-benchmark-scores-specs-and-upgrades/",
       "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/Apple-A20-Pro-300x200.png?x77172",
       "summary": "Apple A20 Pro is a high-end chipset that powers the iPhone 18 Pro and 18 Pro Max. But unlike most years, this isn’t just an annual refresh. Apple has brought some serious upgrades…",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-36e410bb28f1",
-      "title": "iPhone 20 Pro's Rumored MagSafe Redesign May Have Just Leaked",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-31",
-      "time": "10:33",
-      "publishedAt": "2026-12-31T10:33:46.000Z",
-      "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-rumored-magsafe-redesign-leaked/",
-      "image": "https://images.macrumors.com/article-new/2026/12/magsafe-redesign-iphone-20-pro-fixed-focus-digital@2x-scaled.jpg",
-      "summary": "An allegedly leaked image of an iPhone 20 Pro component may provide our first look at a rumored redesign of Apple's MagSafe magnetic attachment system. In a post on Weibo today, C…",
       "tags": [
         "iPhone",
         "爆料",
