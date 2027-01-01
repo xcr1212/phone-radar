@@ -1,6 +1,106 @@
 window.phoneRadarAuto = {
-  "updatedAt": "2027-01-01T16:40:26.698Z",
+  "updatedAt": "2027-01-01T23:35:18.532Z",
   "news": [
+    {
+      "id": "auto-7b61e7ebbfeb",
+      "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+      "source": "9to5Mac",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "23:35",
+      "publishedAt": "2027-01-01T23:35:10.000Z",
+      "url": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-japan-new-year-daruma-airtag-2027.jpg?quality=82&strip=all&w=1600",
+      "summary": "Apple’s four-day New Year sale is live in Japan, where it’s already January 2. Select Macs come with an Apple Gift Card worth up to ¥48,000 (about $295). Four iPhone models qualif…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-98a63d0aab77",
+      "title": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
+      "source": "MacRumors",
+      "brand": "iPhone",
+      "model": "iPhone 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "20:00",
+      "publishedAt": "2027-01-01T20:00:12.000Z",
+      "url": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/",
+      "image": "https://images.macrumors.com/article-new/2026/12/welcome-to-2007.png",
+      "summary": "Twenty years ago, Apple greeted visitors to its website with an 11-word message just eight days before Steve Jobs unveiled the original iPhone. \"The first 30 years were just the b…",
+      "tags": [
+        "iPhone",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-82ce5b695020",
+      "title": "Google botched the Pixel HiLight launch, but potential remains",
+      "source": "9to5Google",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "20:00",
+      "publishedAt": "2027-01-01T20:00:00.000Z",
+      "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential/",
+      "image": "",
+      "summary": "You only get one chance to make a first impression. The HiLight notification light on the Pixel 11 Pro, Pro XL, and Fold botched its debut by launching with too few features. That…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-4db02d5414d5",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "source": "The Verge",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "18:03",
+      "publishedAt": "2027-01-01T18:03:32.000Z",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "image": "",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-7cb7a9ee661a",
+      "title": "Google raises Pixel 11 prices to start 2027, up to $350 more",
+      "source": "9to5Google",
+      "brand": "Pixel",
+      "model": "Pixel 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "16:49",
+      "publishedAt": "2027-01-01T16:49:46.000Z",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+      "image": "",
+      "summary": "Google has kicked off the new year with some new price hikes on the Pixel 11 series, with some variants up by hundreds. more…",
+      "tags": [
+        "Pixel",
+        "爆料",
+        "自动抓取"
+      ]
+    },
     {
       "id": "auto-53dac3abbaa6",
       "title": "亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信",
@@ -62,6 +162,26 @@ window.phoneRadarAuto = {
       ]
     },
     {
+      "id": "auto-9dac0e60b8ec",
+      "title": "Samsung releases new software update for Galaxy S26 series",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "05:15",
+      "publishedAt": "2027-01-01T05:15:54.000Z",
+      "url": "https://www.sammobile.com/news/samsung-releases-new-software-updates-galaxy-s26-series/",
+      "image": "",
+      "summary": "Samsung has started rolling out a new software update for the Galaxy S26, Galaxy S26+, and Galaxy S26 Ultra. According to the changelog, the update brings improvements to device s…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
       "id": "coolapk-user-9ed626dea363",
       "title": "竹本青：iPhone Duo最新销量曝光：周增约7.1万台",
       "source": "竹本青",
@@ -79,6 +199,46 @@ window.phoneRadarAuto = {
         "iPhone",
         "爆料",
         "酷安博主"
+      ]
+    },
+    {
+      "id": "auto-80bd6772a018",
+      "title": "Galaxy S27 series may have to compete with four iPhone 20 Pro models",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "03:29",
+      "publishedAt": "2027-01-01T03:29:50.000Z",
+      "url": "https://www.sammobile.com/news/galaxy-s27-compete-four-iphone-20-pro-models/",
+      "image": "https://www.sammobile.com/wp-content/uploads/2026/12/Apple-iPhone-20-Pro-Four-Sided-Curved-Screen-Concept.jpg",
+      "summary": "A few days ago, reports suggested that the iPhone Duo 2 could get camera upgrades, potentially putting the Galaxy Z Fold 9 at a disadvantage. However, that isn’t the only high-end…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-76c834bd6b9e",
+      "title": "Samsung firmware updates, December 31, 2026: Galaxy S23, Galaxy S24, and more",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2027-01-01",
+      "time": "00:05",
+      "publishedAt": "2027-01-01T00:05:09.000Z",
+      "url": "https://www.sammobile.com/news/samsung-firmware-updates-december-31-2026/",
+      "image": "",
+      "summary": "Samsung closed out 2026 with 389 firmware rollouts in the last 24 hours. They cover 59 firmware versions for 45 devices, in about 29 countries and regions. The Galaxy S23, S23+ an…",
+      "tags": [
+        "Samsung",
+        "爆料",
+        "自动抓取"
       ]
     },
     {
@@ -102,28 +262,28 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-27acd9fa01da",
-      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-      "source": "少数派热榜",
-      "brand": "vivo",
-      "model": "vivo 相关机型",
-      "type": "评测",
-      "trust": "媒体汇总",
+      "id": "newsnow-681d532eb51f",
+      "title": "#酷安夜话# 今年26了 出来工作也满五年了 给爸妈还有奶奶买个好手机用 [呲牙][呲牙][呲牙]",
+      "source": "酷安热榜",
+      "brand": "行业",
+      "model": "智能手机市场",
+      "type": "爆料",
+      "trust": "高关注爆料源",
       "date": "2027-01-01",
       "time": "",
       "publishedAt": "",
-      "url": "https://sspai.com/post/120610",
+      "url": "https://www.coolapk.com/feed/75904864",
       "image": "",
-      "summary": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "summary": "#酷安夜话# 今年26了 出来工作也满五年了 给爸妈还有奶奶买个好手机用 [呲牙][呲牙][呲牙]",
       "tags": [
-        "vivo",
-        "评测",
+        "行业",
+        "爆料",
         "NewsNow"
       ]
     },
     {
-      "id": "newsnow-b77e00bbc139",
-      "title": "【Droidmony：安卓手机运行HarmonyOS】",
+      "id": "newsnow-4acc73cced64",
+      "title": "这么卖下去，我们的华为mate该怎么办啊[捂脸][捂脸]，今年的90已经拉完了，明年的mate100绝对还是过不了500万，我在mate90发布的时候猜500万看来都是猜高了，现在能不能有300万都是问题，mate100如果还恶心人的话，销量300万就是成功了，昨晚各大跨年晚会镜头一给到台下就是苹果手机，安卓加鸿蒙能占到一成吗，今天又官降500，1000，看来实在是着急了，不知道这么卖下去，6000块钱以上还有没有华为mate的事了，至于p系列就不用讲了，今年要不pxv发布给争了一把脸，现在简直就不能看了，明年p100了不起了上个9050，典藏版上个9050pro，标准版还是9030，250万台已经顶天了",
       "source": "酷安热榜",
       "brand": "Huawei",
       "model": "Huawei 相关机型",
@@ -132,9 +292,9 @@ window.phoneRadarAuto = {
       "date": "2027-01-01",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75851854",
+      "url": "https://www.coolapk.com/feed/75900957",
       "image": "",
-      "summary": "【Droidmony：安卓手机运行HarmonyOS】",
+      "summary": "这么卖下去，我们的华为mate该怎么办啊[捂脸][捂脸]，今年的90已经拉完了，明年的mate100绝对还是过不了500万，我在mate90发布的时候猜500万看来都是猜高了，现在能不能有300万都是问题，mate100如果还恶心人的话，销量300万就是成功了，昨晚各大跨年晚会镜头一给到台下就是苹果手机，安卓加鸿蒙能占到一成吗，今天又官降500，1000，…",
       "tags": [
         "Huawei",
         "爆料",
@@ -142,8 +302,8 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-b5bcccf3c755",
-      "title": "#我的2026年度总结# 又一年过去了，又是拍妹的一年，虽然一事无成，但也无病无灾平平安安，不希望明年能多成功，只希望一切顺顺利利的就好。 #数码日常# #手机摄影#",
+      "id": "newsnow-b83d40a95468",
+      "title": "兄弟们，翻车了，昨天又冲动下单了一台黑色的18，半夜起来上厕所发型手机亮着，一看成这样了，查了下说是基带丢失刷机啥的，可手机刚到不到12小时啊，别说刷机了，睡前才刚刚装完常用软件，我真是服了[流泪]",
       "source": "酷安热榜",
       "brand": "行业",
       "model": "智能手机市场",
@@ -152,51 +312,11 @@ window.phoneRadarAuto = {
       "date": "2027-01-01",
       "time": "",
       "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75879938",
+      "url": "https://www.coolapk.com/feed/75899622",
       "image": "",
-      "summary": "#我的2026年度总结# 又一年过去了，又是拍妹的一年，虽然一事无成，但也无病无灾平平安安，不希望明年能多成功，只希望一切顺顺利利的就好。 #数码日常# #手机摄影#",
+      "summary": "兄弟们，翻车了，昨天又冲动下单了一台黑色的18，半夜起来上厕所发型手机亮着，一看成这样了，查了下说是基带丢失刷机啥的，可手机刚到不到12小时啊，别说刷机了，睡前才刚刚装完常用软件，我真是服了[流泪]",
       "tags": [
         "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-175f611c9077",
-      "title": "4700买落后两代的手机，是不是49年入国军？我在想是留着用还是退了换个其他的？",
-      "source": "酷安热榜",
-      "brand": "行业",
-      "model": "智能手机市场",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2027-01-01",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75893488",
-      "image": "",
-      "summary": "4700买落后两代的手机，是不是49年入国军？我在想是留着用还是退了换个其他的？",
-      "tags": [
-        "行业",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-79b79d898ff8",
-      "title": "酷友们来聊聊小米18这块屏幕 真的是越用越不得劲 总感觉怪怪的 不是瞎眼流泪 就感觉色彩寡淡饱和度低灰蒙蒙的 可视角度也差 一句话就是不够通透 彩虹纹肉眼可见 我前面也发过帖子说这块屏幕的刷新频率调度有问题 不够线性 导致观感不佳 拖影和末尾卡顿 但不是一直这样 是偶尔出现的 这应该是代码就能解决的 所以跳过不说 然后我以为这块屏幕不行是我的错觉 我也去线下店里对比过 确实不如友商通透 上面配图也说明了我这不是个例 我以为今年米 18 下放了 pro 的 rgb 三原色排列会很牛大 结果啪啪被打脸 我果然还是高估了雷总 我居然忘了他营销鬼才的尊号了[黑线] 小米的营销卖点 可以信一点但是不能信全部 要对比友商才能知道真相 有一说一 影像这块米作为主打确实下功夫了 就只有影像的传宣我认为是靠谱的 其他都不靠谱 #荣耀Magic9# #小米18# #数码日常#... 查看更多",
-      "source": "酷安热榜",
-      "brand": "HONOR",
-      "model": "HONOR 相关机型",
-      "type": "爆料",
-      "trust": "高关注爆料源",
-      "date": "2027-01-01",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://www.coolapk.com/feed/75899017",
-      "image": "",
-      "summary": "酷友们来聊聊小米18这块屏幕 真的是越用越不得劲 总感觉怪怪的 不是瞎眼流泪 就感觉色彩寡淡饱和度低灰蒙蒙的 可视角度也差 一句话就是不够通透 彩虹纹肉眼可见 我前面也发过帖子说这块屏幕的刷新频率调度有问题 不够线性 导致观感不佳 拖影和末尾卡顿 但不是一直这样 是偶尔出现的 这应该是代码就能解决的 所以跳过不说 然后我以为这块屏幕不行是我的错觉 我也去线…",
-      "tags": [
-        "HONOR",
         "爆料",
         "NewsNow"
       ]
@@ -222,7 +342,87 @@ window.phoneRadarAuto = {
       ]
     },
     {
-      "id": "newsnow-65b5e3f1d9cc",
+      "id": "newsnow-b77e00bbc139",
+      "title": "【Droidmony：安卓手机运行HarmonyOS】",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2027-01-01",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75851854",
+      "image": "",
+      "summary": "【Droidmony：安卓手机运行HarmonyOS】",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-c5732d773643",
+      "title": "线下7999拿下mate90promax 16+512[呲牙]#鸿蒙7#",
+      "source": "酷安热榜",
+      "brand": "Huawei",
+      "model": "Huawei 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2027-01-01",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75906988",
+      "image": "",
+      "summary": "线下7999拿下mate90promax 16+512[呲牙]#鸿蒙7#",
+      "tags": [
+        "Huawei",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-79b79d898ff8",
+      "title": "酷友们来聊聊小米18这块屏幕 真的是越用越不得劲 总感觉怪怪的 不是瞎眼流泪 就感觉色彩寡淡饱和度低灰蒙蒙的 可视角度也差 一句话就是不够通透 彩虹纹肉眼可见 我前面也发过帖子说这块屏幕的刷新频率调度有问题 不够线性 导致观感不佳 拖影和末尾卡顿 但不是一直这样 是偶尔出现的 这应该是代码就能解决的 所以跳过不说 然后我以为这块屏幕不行是我的错觉 我也去线下店里对比过 确实不如友商通透 上面配图也说明了我这不是个例 我以为今年米 18 下放了 pro 的 rgb 三原色排列会很牛大 结果啪啪被打脸 我果然还是高估了雷总 我居然忘了他营销鬼才的尊号了[黑线] 小米的营销卖点 可以信一点但是不能信全部 要对比友商才能知道真相 有一说一 影像这块米作为主打确实下功夫了 就只有影像的传宣我认为是靠谱的 其他都不靠谱 #荣耀Magic9# #小米18# #数码日常#... 查看更多",
+      "source": "酷安热榜",
+      "brand": "HONOR",
+      "model": "HONOR 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2027-01-01",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75899017",
+      "image": "",
+      "summary": "酷友们来聊聊小米18这块屏幕 真的是越用越不得劲 总感觉怪怪的 不是瞎眼流泪 就感觉色彩寡淡饱和度低灰蒙蒙的 可视角度也差 一句话就是不够通透 彩虹纹肉眼可见 我前面也发过帖子说这块屏幕的刷新频率调度有问题 不够线性 导致观感不佳 拖影和末尾卡顿 但不是一直这样 是偶尔出现的 这应该是代码就能解决的 所以跳过不说 然后我以为这块屏幕不行是我的错觉 我也去线…",
+      "tags": [
+        "HONOR",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-90a1dd136542",
+      "title": "决赛圈，由于某种不可抗力不能用外国牌子手机了，最终决赛圈是18和oppo findx10pm，米感觉质感手感都不错，就是系统有点担心，喜欢oppo系统但这个230多克贴膜带壳得奔300了，而且天玑处理器后面说不好，大佬们有什么建议吗",
+      "source": "酷安热榜",
+      "brand": "OPPO",
+      "model": "OPPO 相关机型",
+      "type": "爆料",
+      "trust": "高关注爆料源",
+      "date": "2027-01-01",
+      "time": "",
+      "publishedAt": "",
+      "url": "https://www.coolapk.com/feed/75894798",
+      "image": "",
+      "summary": "决赛圈，由于某种不可抗力不能用外国牌子手机了，最终决赛圈是18和oppo findx10pm，米感觉质感手感都不错，就是系统有点担心，喜欢oppo系统但这个230多克贴膜带壳得奔300了，而且天玑处理器后面说不好，大佬们有什么建议吗",
+      "tags": [
+        "OPPO",
+        "爆料",
+        "NewsNow"
+      ]
+    },
+    {
+      "id": "newsnow-d6e4704c5834",
       "title": "3.5亿台iPhone或面临威胁",
       "source": "微博热搜",
       "brand": "iPhone",
@@ -232,29 +432,9 @@ window.phoneRadarAuto = {
       "date": "2027-01-01",
       "time": "",
       "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23&t=31&band_rank=1&Refer=top",
+      "url": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23&t=31&band_rank=2&Refer=top",
       "image": "",
       "summary": "3.5亿台iPhone或面临威胁",
-      "tags": [
-        "iPhone",
-        "爆料",
-        "NewsNow"
-      ]
-    },
-    {
-      "id": "newsnow-7ebd8efeced1",
-      "title": "苹果手机尽快升级",
-      "source": "微博热搜",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "待验证",
-      "date": "2027-01-01",
-      "time": "",
-      "publishedAt": "",
-      "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E5%B0%BD%E5%BF%AB%E5%8D%87%E7%BA%A7%23&t=31&band_rank=22&Refer=top",
-      "image": "",
-      "summary": "苹果手机尽快升级",
       "tags": [
         "iPhone",
         "爆料",
@@ -278,6 +458,26 @@ window.phoneRadarAuto = {
       "tags": [
         "iPhone",
         "评测",
+        "自动抓取"
+      ]
+    },
+    {
+      "id": "auto-d959a178e8c5",
+      "title": "Galaxy Z Fold 9 may not feature an under-display camera",
+      "source": "SamMobile",
+      "brand": "Samsung",
+      "model": "Samsung 相关机型",
+      "type": "爆料",
+      "trust": "媒体汇总",
+      "date": "2026-12-31",
+      "time": "20:16",
+      "publishedAt": "2026-12-31T20:16:36.000Z",
+      "url": "https://www.sammobile.com/news/galaxy-z-fold-9-may-not-feature-under-display-camera/",
+      "image": "",
+      "summary": "Samsung’s Galaxy Z Fold 3 was the brand’s first smartphone to feature an under-display camera (UDC). It hid the selfie camera hole beneath the inner display to offer a more immers…",
+      "tags": [
+        "Samsung",
+        "爆料",
         "自动抓取"
       ]
     },
@@ -397,26 +597,6 @@ window.phoneRadarAuto = {
       "summary": "DxOMark’s breakdown shows the X500 Pro Max does not lead any single category. Instead, it performs consistently near the top across most areas, establishing itself as a strong all…",
       "tags": [
         "OPPO",
-        "爆料",
-        "自动抓取"
-      ]
-    },
-    {
-      "id": "auto-bbe9ff2f59c6",
-      "title": "iPhone 20 Pro Could Use an Optical Trick to Hide Its Bezels",
-      "source": "MacRumors",
-      "brand": "iPhone",
-      "model": "iPhone 相关机型",
-      "type": "爆料",
-      "trust": "媒体汇总",
-      "date": "2026-12-31",
-      "time": "12:16",
-      "publishedAt": "2026-12-31T12:16:45.000Z",
-      "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-could-use-optical-trick/",
-      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
-      "summary": "Apple's 20th-anniversary iPhone, expected to arrive next year , could use specially curved glass to create the illusion of a virtually bezel-free display, according to a prolific…",
-      "tags": [
-        "iPhone",
         "爆料",
         "自动抓取"
       ]

@@ -1,12 +1,12 @@
 window.phoneRadarDaily = {
-  "updatedAt": "2027-01-01T16:40:26.698Z",
+  "updatedAt": "2027-01-01T23:35:18.532Z",
   "issueDate": "2027-01-01",
   "issue": "VOL.270101",
   "title": "手机情报日报",
-  "intro": "今日筛出 19 条重点，其中 8 条是重点爆料，包含 10 条 iPhone 相关、0 条官方确认、0 条参数线索。",
+  "intro": "今日筛出 21 条重点，其中 8 条是重点爆料，包含 9 条 iPhone 相关、0 条官方确认、0 条参数线索。",
   "stats": {
-    "total": 19,
-    "iphone": 10,
+    "total": 21,
+    "iphone": 9,
     "leaks": 8,
     "official": 0,
     "specs": 0
@@ -17,29 +17,6 @@ window.phoneRadarDaily = {
       "title": "重点爆料",
       "hint": "机模、配色、影像、屏幕、电池和芯片线索先看。",
       "items": [
-        {
-          "id": "newsnow-7ebd8efeced1",
-          "title": "苹果手机尽快升级",
-          "originalTitle": "",
-          "source": "微博热搜",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "待验证",
-          "date": "2027-01-01",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E5%B0%BD%E5%BF%AB%E5%8D%87%E7%BA%A7%23&t=31&band_rank=22&Refer=top",
-          "image": "",
-          "verdict": "先看",
-          "takeaway": "苹果手机尽快升级",
-          "detail": "苹果手机尽快升级",
-          "keyPoints": [
-            "爆料"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
         {
           "id": "auto-e034d80046e4",
           "title": "iPhone 功能更新或覆盖范围扩大",
@@ -83,29 +60,6 @@ window.phoneRadarDaily = {
             "外观 / 配色 / 尺寸",
             "电池 / 充电",
             "爆料来源"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
-          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
-        },
-        {
-          "id": "auto-bbe9ff2f59c6",
-          "title": "iPhone 相关消息",
-          "originalTitle": "",
-          "source": "MacRumors",
-          "brand": "iPhone",
-          "type": "爆料",
-          "trust": "媒体汇总",
-          "date": "2026-12-31",
-          "time": "12:16",
-          "publishedAt": "2026-12-31T12:16:45.000Z",
-          "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-could-use-optical-trick/",
-          "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
-          "verdict": "先看",
-          "takeaway": "iPhone 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
-          "detail": "iPhone 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
-          "keyPoints": [
-            "屏幕形态"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
@@ -161,6 +115,29 @@ window.phoneRadarDaily = {
           "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
         },
         {
+          "id": "newsnow-90a1dd136542",
+          "title": "决赛圈，由于某种不可抗力不能用外国牌子手机了，最终决赛圈是18和oppo findx10pm，米感觉质感手感都不错，就是系统有点担心，喜欢oppo系统但这个230多克贴膜带壳得奔300了，而且天玑处理器后面说不好，大佬们有什么建议吗",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "OPPO",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2027-01-01",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75894798",
+          "image": "",
+          "verdict": "先看",
+          "takeaway": "决赛圈，由于某种不可抗力不能用外国牌子手机了，最终决赛圈是18和oppo findx10pm，米感觉质感手感都不错，就是系统有点担心，喜欢oppo系统但这个230多克贴膜带壳得奔300了，而且天玑处理器后面说不好，大佬们有什么建议吗",
+          "detail": "决赛圈，由于某种不可抗力不能用外国牌子手机了，最终决赛圈是18和oppo findx10pm，米感觉质感手感都不错，就是系统有点担心，喜欢oppo系统但这个230多克贴膜带壳得奔300了，而且天玑处理器后面说不好，大佬们有什么建议吗",
+          "keyPoints": [
+            "芯片 / 性能"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
           "id": "auto-53dac3abbaa6",
           "title": "亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信",
           "originalTitle": "",
@@ -201,6 +178,31 @@ window.phoneRadarDaily = {
           "detail": "长光辰芯推出 52MP M43 传感器 GCINE2252 2026 年 12 月 31 日，长光辰芯（Gpixel，股票代码 03277.HK）正式推出首款面向专业影像应用的低功耗高动态 5200 万像素 M43 画幅 2.15μm 背照式 CMOS 图像传感器 —— GCINE2252。 ◇ 8368 (H) × 6276 (V) 分辨率 ◇ 支持全局…",
           "keyPoints": [
             "影像硬件"
+          ],
+          "confidence": "可信度较高，但仍属于发布前线索。",
+          "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
+          "action": "先收藏到重点爆料；等第二个可靠来源、认证或发布会再确认。"
+        },
+        {
+          "id": "coolapk-user-090f95a1691f",
+          "title": "JSCHEN小小狐：华为nova 17超能版上架商城：最高 8+512GB",
+          "originalTitle": "",
+          "source": "JSCHEN小小狐",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "高可信爆料",
+          "date": "2026-12-31",
+          "time": "02:36",
+          "publishedAt": "2026-12-31T02:36:40.000Z",
+          "url": "https://www.coolapk.com/feed/75885869",
+          "image": "http://image.coolapk.com/feed/2026/1231/10/4702274_71188405_4598_0086_454@800x800.png",
+          "verdict": "先看",
+          "takeaway": "『华为 nova 17 超能版上架商城：最高 8+512G』 颜色：丝绒红、零度白、幻夜黑 版本： 8GB+256GB / 8GB+512GB ◇ 麒麟 8020 处理器，配备畅享 X 键 ◇ 6.84\" 1.5K 120Hz LTPS OLED 直屏 ◇ 50MP 后置主摄 + 红枫原色摄像头 ◇ 12100mAh 巨鲸电池 + 66W 有线 ◇ 侧边指…",
+          "detail": "『华为 nova 17 超能版上架商城：最高 8+512G』 颜色：丝绒红、零度白、幻夜黑 版本： 8GB+256GB / 8GB+512GB ◇ 麒麟 8020 处理器，配备畅享 X 键 ◇ 6.84\" 1.5K 120Hz LTPS OLED 直屏 ◇ 50MP 后置主摄 + 红枫原色摄像头 ◇ 12100mAh 巨鲸电池 + 66W 有线 ◇ 侧边指…",
+          "keyPoints": [
+            "屏幕形态",
+            "电池 / 充电",
+            "芯片 / 性能"
           ],
           "confidence": "可信度较高，但仍属于发布前线索。",
           "impact": "这是提前爆料，能决定你要不要继续等某款机型，但还要交叉验证。",
@@ -306,7 +308,7 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "newsnow-65b5e3f1d9cc",
+          "id": "newsnow-d6e4704c5834",
           "title": "3.5亿台iPhone或面临威胁",
           "originalTitle": "",
           "source": "微博热搜",
@@ -316,7 +318,7 @@ window.phoneRadarDaily = {
           "date": "2027-01-01",
           "time": "",
           "publishedAt": "",
-          "url": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23&t=31&band_rank=1&Refer=top",
+          "url": "https://s.weibo.com/weibo?q=%233.5%E4%BA%BF%E5%8F%B0iPhone%E6%88%96%E9%9D%A2%E4%B8%B4%E5%A8%81%E8%83%81%23&t=31&band_rank=2&Refer=top",
           "image": "",
           "verdict": "扫一眼",
           "takeaway": "3.5亿台iPhone或面临威胁",
@@ -327,70 +329,40 @@ window.phoneRadarDaily = {
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        }
-      ]
-    },
-    {
-      "id": "review",
-      "title": "评测与体验",
-      "hint": "买前再细看，平时扫一眼即可。",
-      "items": [
-        {
-          "id": "newsnow-27acd9fa01da",
-          "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "originalTitle": "",
-          "source": "少数派热榜",
-          "brand": "vivo",
-          "type": "评测",
-          "trust": "媒体汇总",
-          "date": "2027-01-01",
-          "time": "",
-          "publishedAt": "",
-          "url": "https://sspai.com/post/120610",
-          "image": "",
-          "verdict": "可略过",
-          "takeaway": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "detail": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-          "keyPoints": [
-            "评测"
-          ],
-          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "这是实际体验内容，买前适合重点看缺点和取舍。",
-          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "auto-46b404c8528f",
-          "title": "OPPO 影像能力相关消息",
+          "id": "auto-a32d52c83d65",
+          "title": "iPhone 相关消息",
           "originalTitle": "",
           "source": "Gizmochina",
-          "brand": "OPPO",
+          "brand": "iPhone",
           "type": "爆料",
           "trust": "媒体汇总",
           "date": "2026-12-31",
-          "time": "14:01",
-          "publishedAt": "2026-12-31T14:01:29.000Z",
-          "url": "https://www.gizmochina.com/2026/12/31/vivo-x500-pro-max-edges-oppo-find-x10-pro-max-in-dxomark-camera-rankings/",
-          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/vivo-x500-pro-max-beats-beats-oppo-find-x10-pro-max-in-dxomark-camera-test-300x200.jpg?x77172",
-          "verdict": "可略过",
-          "takeaway": "OPPO 影像能力相关宣传或案例，主要看是否透露拍摄能力变化。",
-          "detail": "OPPO 影像能力相关消息。重点看影像功能是否和新机硬件有关，如果只是拍摄案例或营销内容，参考价值会低一些。",
+          "time": "10:00",
+          "publishedAt": "2026-12-31T10:00:42.000Z",
+          "url": "https://www.gizmochina.com/2026/12/31/motorola-razr-flex-27-vs-iphone-duo-teaser/",
+          "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/image-64-300x120.png?x77172",
+          "verdict": "扫一眼",
+          "takeaway": "iPhone 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "iPhone 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
           "keyPoints": [
-            "影像硬件"
+            "屏幕形态"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
-          "impact": "影响拍照体验，买旗舰机时值得关注。",
+          "impact": "影响手感和显示体验，适合和其他机型对比。",
           "action": "有具体参数就记录到参数库；没有参数就先收藏。"
         }
       ]
     },
     {
-      "id": "market",
-      "title": "行业趋势",
-      "hint": "看方向，不急着当购买依据。",
+      "id": "launch",
+      "title": "新机与官方发布",
+      "hint": "能直接更新到参数库。",
       "items": [
         {
-          "id": "newsnow-b77e00bbc139",
-          "title": "【Droidmony：安卓手机运行HarmonyOS】",
+          "id": "newsnow-4acc73cced64",
+          "title": "这么卖下去，我们的华为mate该怎么办啊[捂脸][捂脸]，今年的90已经拉完了，明年的mate100绝对还是过不了500万，我在mate90发布的时候猜500万看来都是猜高了，现在能不能有300万都是问题，mate100如果还恶心人的话，销量300万就是成功了，昨晚各大跨年晚会镜头一给到台下就是苹果手机，安卓加鸿蒙能占到一成吗，今天又官降500，1000，看来实在是着急了，不知道这么卖下去，6000块钱以上还有没有华为mate的事了，至于p系列就不用讲了，今年要不pxv发布给争了一把脸，现在简直就不能看了，明年p100了不起了上个9050，典藏版上个9050pro，标准版还是9030，250万台已经顶天了",
           "originalTitle": "",
           "source": "酷安热榜",
           "brand": "Huawei",
@@ -399,18 +371,25 @@ window.phoneRadarDaily = {
           "date": "2027-01-01",
           "time": "",
           "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75851854",
+          "url": "https://www.coolapk.com/feed/75900957",
           "image": "",
           "verdict": "先看",
-          "takeaway": "【Droidmony：安卓手机运行HarmonyOS】",
-          "detail": "【Droidmony：安卓手机运行HarmonyOS】",
+          "takeaway": "这么卖下去，我们的华为mate该怎么办啊[捂脸][捂脸]，今年的90已经拉完了，明年的mate100绝对还是过不了500万，我在mate90发布的时候猜500万看来都是猜高了，现在能不能有300万都是问题，mate100如果还恶心人的话，销量300万就是成功了，昨晚各大跨年晚会镜头一给到台下就是苹果手机，安卓加鸿蒙能占到一成吗，今天又官降500，1000，…",
+          "detail": "这么卖下去，我们的华为mate该怎么办啊[捂脸][捂脸]，今年的90已经拉完了，明年的mate100绝对还是过不了500万，我在mate90发布的时候猜500万看来都是猜高了，现在能不能有300万都是问题，mate100如果还恶心人的话，销量300万就是成功了，昨晚各大跨年晚会镜头一给到台下就是苹果手机，安卓加鸿蒙能占到一成吗，今天又官降500，1000，…",
           "keyPoints": [
             "爆料"
           ],
           "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
           "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
-        },
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "title": "行业趋势",
+      "hint": "看方向，不急着当购买依据。",
+      "items": [
         {
           "id": "newsnow-e552a602e48f",
           "title": "关于很多人说的苹果刷抖音都比安卓清晰，我真替你们试过了， 42的电是iphone 18 pro max，一眼看过去就发现苹果的分辨率更低，更模糊，并且画面更绿，然后我就截图对比了，仔细看草地和人物的细节以及后面的树，iPhone确实分辨率更低。由此可以证明，iPhone刷抖音更清晰，简直就是个暴论，只不过因为你花了更多的钱。不过扬声器效果，iPhone确实吊打，起码oppo在他面前是个弟弟[挨打][挨打]#iPhone18ProMax# #数码日常#",
@@ -435,21 +414,21 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "newsnow-b5bcccf3c755",
-          "title": "#我的2026年度总结# 又一年过去了，又是拍妹的一年，虽然一事无成，但也无病无灾平平安安，不希望明年能多成功，只希望一切顺顺利利的就好。 #数码日常# #手机摄影#",
+          "id": "newsnow-b77e00bbc139",
+          "title": "【Droidmony：安卓手机运行HarmonyOS】",
           "originalTitle": "",
           "source": "酷安热榜",
-          "brand": "行业",
+          "brand": "Huawei",
           "type": "爆料",
           "trust": "高关注爆料源",
           "date": "2027-01-01",
           "time": "",
           "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75879938",
+          "url": "https://www.coolapk.com/feed/75851854",
           "image": "",
-          "verdict": "扫一眼",
-          "takeaway": "#我的2026年度总结# 又一年过去了，又是拍妹的一年，虽然一事无成，但也无病无灾平平安安，不希望明年能多成功，只希望一切顺顺利利的就好。 #数码日常# #手机摄影#",
-          "detail": "#我的2026年度总结# 又一年过去了，又是拍妹的一年，虽然一事无成，但也无病无灾平平安安，不希望明年能多成功，只希望一切顺顺利利的就好。 #数码日常# #手机摄影#",
+          "verdict": "先看",
+          "takeaway": "【Droidmony：安卓手机运行HarmonyOS】",
+          "detail": "【Droidmony：安卓手机运行HarmonyOS】",
           "keyPoints": [
             "爆料"
           ],
@@ -458,8 +437,31 @@ window.phoneRadarDaily = {
           "action": "英文源先别打开，除非你要我帮你翻译/判断。"
         },
         {
-          "id": "newsnow-175f611c9077",
-          "title": "4700买落后两代的手机，是不是49年入国军？我在想是留着用还是退了换个其他的？",
+          "id": "auto-80bd6772a018",
+          "title": "Samsung 相关消息",
+          "originalTitle": "",
+          "source": "SamMobile",
+          "brand": "Samsung",
+          "type": "爆料",
+          "trust": "媒体汇总",
+          "date": "2027-01-01",
+          "time": "03:29",
+          "publishedAt": "2027-01-01T03:29:50.000Z",
+          "url": "https://www.sammobile.com/news/galaxy-s27-compete-four-iphone-20-pro-models/",
+          "image": "https://www.sammobile.com/wp-content/uploads/2026/12/Apple-iPhone-20-Pro-Four-Sided-Curved-Screen-Concept.jpg",
+          "verdict": "扫一眼",
+          "takeaway": "Samsung 相关消息。已转成中文摘要展示，详细内容可打开原文核对。",
+          "detail": "Samsung 相关消息。这条来自英文来源，已先转成中文结论；需要更细节时再打开原文核对。",
+          "keyPoints": [
+            "影像硬件"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "影响拍照体验，买旗舰机时值得关注。",
+          "action": "有具体参数就记录到参数库；没有参数就先收藏。"
+        },
+        {
+          "id": "newsnow-681d532eb51f",
+          "title": "#酷安夜话# 今年26了 出来工作也满五年了 给爸妈还有奶奶买个好手机用 [呲牙][呲牙][呲牙]",
           "originalTitle": "",
           "source": "酷安热榜",
           "brand": "行业",
@@ -468,11 +470,57 @@ window.phoneRadarDaily = {
           "date": "2027-01-01",
           "time": "",
           "publishedAt": "",
-          "url": "https://www.coolapk.com/feed/75893488",
+          "url": "https://www.coolapk.com/feed/75904864",
           "image": "",
           "verdict": "扫一眼",
-          "takeaway": "4700买落后两代的手机，是不是49年入国军？我在想是留着用还是退了换个其他的？",
-          "detail": "4700买落后两代的手机，是不是49年入国军？我在想是留着用还是退了换个其他的？",
+          "takeaway": "#酷安夜话# 今年26了 出来工作也满五年了 给爸妈还有奶奶买个好手机用 [呲牙][呲牙][呲牙]",
+          "detail": "#酷安夜话# 今年26了 出来工作也满五年了 给爸妈还有奶奶买个好手机用 [呲牙][呲牙][呲牙]",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "newsnow-b83d40a95468",
+          "title": "兄弟们，翻车了，昨天又冲动下单了一台黑色的18，半夜起来上厕所发型手机亮着，一看成这样了，查了下说是基带丢失刷机啥的，可手机刚到不到12小时啊，别说刷机了，睡前才刚刚装完常用软件，我真是服了[流泪]",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "行业",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2027-01-01",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75899622",
+          "image": "",
+          "verdict": "扫一眼",
+          "takeaway": "兄弟们，翻车了，昨天又冲动下单了一台黑色的18，半夜起来上厕所发型手机亮着，一看成这样了，查了下说是基带丢失刷机啥的，可手机刚到不到12小时啊，别说刷机了，睡前才刚刚装完常用软件，我真是服了[流泪]",
+          "detail": "兄弟们，翻车了，昨天又冲动下单了一台黑色的18，半夜起来上厕所发型手机亮着，一看成这样了，查了下说是基带丢失刷机啥的，可手机刚到不到12小时啊，别说刷机了，睡前才刚刚装完常用软件，我真是服了[流泪]",
+          "keyPoints": [
+            "爆料"
+          ],
+          "confidence": "媒体汇总或普通传闻，适合先收藏观察，不当作最终参数。",
+          "impact": "当作提前信号，别急着下结论，等第二个来源验证。",
+          "action": "英文源先别打开，除非你要我帮你翻译/判断。"
+        },
+        {
+          "id": "newsnow-c5732d773643",
+          "title": "线下7999拿下mate90promax 16+512[呲牙]#鸿蒙7#",
+          "originalTitle": "",
+          "source": "酷安热榜",
+          "brand": "Huawei",
+          "type": "爆料",
+          "trust": "高关注爆料源",
+          "date": "2027-01-01",
+          "time": "",
+          "publishedAt": "",
+          "url": "https://www.coolapk.com/feed/75906988",
+          "image": "",
+          "verdict": "扫一眼",
+          "takeaway": "线下7999拿下mate90promax 16+512[呲牙]#鸿蒙7#",
+          "detail": "线下7999拿下mate90promax 16+512[呲牙]#鸿蒙7#",
           "keyPoints": [
             "爆料"
           ],
